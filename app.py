@@ -21,6 +21,7 @@ REGION_ICON_DIR = Path(__file__).with_name("progetto modifica psd") / "regioni"
 TOURNAMENT_ICON_DIR = Path(__file__).with_name("progetto modifica psd") / "icone"
 STANDINGS_DIR = Path(__file__).with_name("progetto modifica psd") / "standings"
 PREVIOUS_RANKING_FILE = Path(__file__).with_name("progetto modifica psd") / "prev ranking.txt"
+BRAND_LOGO_FILE = Path(__file__).with_name("bafforank-logo.png")
 MAJOR_TOURNAMENTS = (
 	("S", "Smash Masterclass 6"),
 	("A+", "Ducato Binding Blade"),
@@ -961,15 +962,17 @@ def render_player_page(player, report_text):
 
 
 PAGE = r'''<!doctype html><html lang="en"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>Player Index</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Player Index</title><link rel="icon" type="image/png" href="/bafforank-logo.png">
 <style>
 :root{color-scheme:dark;--bg:#0b0e13;--panel:#121720;--line:#27313e;--text:#edf1f6;--muted:#8793a4;--accent:#c8f169}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}.wrap{max-width:1450px;margin:auto;padding:28px 30px 48px}.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:32px}.brand{font-weight:800;letter-spacing:.06em}.brand small{display:block;color:var(--muted);font-size:10px;font-weight:500;letter-spacing:.14em}.source{color:var(--muted);font-size:12px}.hero{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:22px}.eyebrow{color:var(--accent);font-size:11px;text-transform:uppercase;letter-spacing:.15em;font-weight:700}.hero h1{font-size:34px;letter-spacing:-.04em;margin:5px 0}.hero p{color:var(--muted);margin:0}.upload,.control{border:1px solid var(--line);border-radius:8px;background:var(--panel);color:var(--text);padding:9px 12px}.upload{position:relative;cursor:pointer;font-weight:650}.upload input{position:absolute;inset:0;width:100%;opacity:0;cursor:pointer}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px}.stat,.box{background:var(--panel);border:1px solid var(--line);border-radius:11px}.stat{padding:14px 17px}.label{color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.1em}.value{font-size:23px;font-weight:750;margin:4px 0}.sub{color:var(--muted);font-size:11px}.toolbar{display:flex;gap:9px;padding:13px;border-bottom:1px solid var(--line);align-items:center}.search{flex:1;min-width:160px;background:#0d1219;border:1px solid var(--line);border-radius:8px;color:var(--text);padding:9px 11px}.count{color:var(--muted);white-space:nowrap;font-size:12px}.tabs{display:flex;gap:5px;padding:0 12px;background:#10151d;border-bottom:1px solid var(--line)}.tab{border:0;background:none;color:var(--muted);padding:11px;border-bottom:2px solid transparent;cursor:pointer}.tab.active{color:var(--accent);border-color:var(--accent)}.tablewrap{overflow:auto;max-height:68vh}table{width:100%;border-collapse:collapse;white-space:nowrap}thead{position:sticky;top:0;background:#151b24}th{color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.08em;text-align:right;padding:11px;border-bottom:1px solid var(--line)}th:first-child,td:first-child,th:nth-child(2),td:nth-child(2){text-align:left}th:nth-child(2){min-width:180px}td{padding:9px 11px;border-bottom:1px solid #202833;text-align:right;color:#c7cfda;font-size:12px}tbody tr:hover{background:#19212c}td.name{color:var(--text);font-weight:650}td.name button{border:0;background:none;color:inherit;font-weight:inherit;cursor:pointer;padding:0}.ability{color:var(--accent);font-weight:700}.tier{color:#a7b3c2}.good{color:#b9e789}.bad{color:#ff9b8e}.empty{padding:35px;text-align:center;color:var(--muted)}.note{padding:12px;color:var(--muted);font-size:12px;border-top:1px solid var(--line)}.shade{display:none;position:fixed;inset:0;background:#05070bd0;z-index:2;align-items:center;justify-content:center;padding:18px}.shade.open{display:flex}.modal{width:min(650px,100%);max-height:85vh;overflow:auto;background:#151b24;border:1px solid #344050;border-radius:13px;padding:22px}.modalhead{display:flex;justify-content:space-between}.modal h2{margin:5px 0 15px;font-size:25px}.close{background:#202936;border:1px solid var(--line);color:var(--text);border-radius:7px;padding:5px 10px;cursor:pointer}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px}.card{padding:10px;background:#0d1219;border-radius:7px}.card span{display:block;color:var(--muted);font-size:10px;text-transform:uppercase}.detail{border-top:1px solid var(--line);padding:12px 0;white-space:pre-wrap;overflow-wrap:anywhere}.detail b{display:block;color:var(--muted);font-size:10px;text-transform:uppercase;letter-spacing:.09em}
 @media(max-width:800px){.wrap{padding:18px 12px}.hero{align-items:start;flex-direction:column}.hero h1{font-size:29px}.stats{grid-template-columns:repeat(2,1fr)}.toolbar{flex-wrap:wrap}.search{flex-basis:100%}.count{width:100%}}
 .metric-filter{border:0;background:none;color:inherit;font:inherit;padding:0;cursor:pointer;border-bottom:1px dotted transparent}.metric-filter:hover,.metric-filter.active{color:var(--accent);border-bottom-color:currentColor}.filterbar{display:flex;align-items:center;gap:7px;flex-wrap:wrap;padding:9px 13px;border-bottom:1px solid var(--line);color:var(--muted);font-size:11px}.filterbar[hidden]{display:none}.filter-chip{border:1px solid var(--line);border-radius:999px;background:#1a222e;color:var(--text);padding:4px 9px;cursor:pointer}.filter-chip:hover{border-color:var(--accent);color:var(--accent)}.filter-clear{border:0;background:none;color:var(--muted);text-decoration:underline;cursor:pointer}.tabs{overflow-x:auto}.tab{white-space:nowrap}
 .player-link{color:inherit;text-decoration:none}.player-link:hover{color:var(--accent);text-decoration:underline}.character-icon{width:30px;height:30px;object-fit:contain;vertical-align:middle;margin-right:7px}.region-icon{width:24px;height:24px;object-fit:contain;vertical-align:middle;margin-right:8px}.region-icon,.character-icon{cursor:pointer;transition:transform .15s,filter .15s}.region-icon:hover,.character-icon:hover,.region-icon:focus-visible,.character-icon:focus-visible,.region-icon.active,.character-icon.active{filter:drop-shadow(0 0 5px var(--accent));transform:scale(1.08);outline:none}.profile-character{width:72px;height:72px;object-fit:contain;vertical-align:middle;margin-right:12px}.country-flag{width:20px;height:14px;object-fit:cover;vertical-align:middle;margin-right:5px;border-radius:2px}.country-flag-fallback{margin-right:5px;font-family:"Segoe UI Emoji",sans-serif}.rating{color:var(--accent);font-weight:700}.manual-marker{margin-left:2px;color:var(--muted);font-size:.72em;vertical-align:super;cursor:help}
+.brand-home{display:flex;align-items:center;gap:10px;min-width:0;color:inherit;text-decoration:none}.brand-home:hover .brand{color:var(--accent)}.brand-logo{display:block;width:58px;height:58px;flex:none;object-fit:contain}
+@media(max-width:600px){.top{gap:10px}.brand-home{gap:8px}.brand-logo{width:44px;height:44px}.source{text-align:right;max-width:42%;overflow-wrap:anywhere}}
 </style></head><body><main class="wrap">
-<header class="top"><div class="brand">PLAYER INDEX<small>COMPETITIVE CATALOGUE</small></div><div class="source" id="source">Loading rankings…</div></header>
+<header class="top"><a class="brand-home" href="./index.html"><img class="brand-logo" src="./bafforank-logo.png" alt="Bafforank"><span class="brand">PLAYER INDEX<small>COMPETITIVE CATALOGUE</small></span></a><div class="source" id="source">Loading rankings…</div></header>
 <section class="hero"><div><div class="eyebrow">Bradley–Terry · 14 Dec 2026</div><h1>Player rankings</h1><p>Browse player abilities, results, rivalries and tournament records.</p></div><label class="upload">Load rankings TXT<input id="file" type="file" accept=".txt,text/plain"></label></section>
 <section class="stats"><div class="stat"><div class="label">Players indexed</div><div class="value" id="total">—</div><div class="sub">Ranked and invader entries</div></div><div class="stat"><div class="label">Top rating</div><div class="value" id="best">—</div><div class="sub" id="bestname">Highest rated player</div></div><div class="stat"><div class="label">Invaders</div><div class="value" id="invaders">—</div><div class="sub">International entries</div></div></section>
 <section class="box"><div class="toolbar"><input id="search" class="search" placeholder="Search players…" autocomplete="off"><select id="sort" class="control"><option value="rank">Sort: rank</option><option value="rating">Rating</option><option value="winrate">Win rate</option><option value="tournaments">Tournaments</option><option value="name">Name</option></select><select id="direction" class="control"><option value="top">Top first</option><option value="bottom">Bottom first</option></select><select id="filter" class="control"><option value="all">Any win rate</option><option value="60">60%+</option><option value="75">75%+</option><option value="low">Below 50%</option></select><span class="count" id="count"></span></div>
@@ -1022,7 +1025,7 @@ $('#file').onchange=async e=>{if(!e.target.files[0])return;let r=await fetch('/u
 </script></body></html>'''
 
 PLAYER_PAGE = r'''<!doctype html><html lang="it"><head><meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1"><title>Player report</title>
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Player report</title><link rel="icon" type="image/png" href="/bafforank-logo.png">
 <style>
 :root{color-scheme:dark;--bg:#090d12;--panel:#111821;--panel-raised:#151f2a;--line:#263340;--text:#eef3f8;--muted:#91a0b0;--accent:#c8f169;--blue:#8eb8ff}
 *{box-sizing:border-box}
@@ -1034,6 +1037,8 @@ body{margin:0;background:radial-gradient(ellipse at 50% -18%,#20303b 0,transpare
 .back:hover{color:var(--accent)}
 .brand{color:#dce5ed;font-size:11px;font-weight:800;letter-spacing:.12em;text-align:right}
 .brand small{display:block;color:var(--muted);font-size:9px;font-weight:500;letter-spacing:.16em;margin-top:2px}
+.brand-home{display:flex;align-items:center;gap:9px;color:inherit;text-decoration:none}
+.brand-logo{display:block;width:48px;height:48px;flex:none;object-fit:contain}
 .profile-hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr) 260px;gap:24px;align-items:center;overflow:hidden;padding:28px;border:1px solid #334250;border-radius:18px;background:linear-gradient(115deg,#18232e 0%,#111821 63%,#15202a 100%);box-shadow:0 18px 50px #0005}
 .profile-hero:after{content:"";position:absolute;width:330px;height:330px;right:110px;top:-240px;border-radius:50%;background:#c8f16912;pointer-events:none}
 .identity{display:flex;align-items:center;gap:22px;min-width:0}
@@ -1133,9 +1138,9 @@ body{margin:0;background:radial-gradient(ellipse at 50% -18%,#20303b 0,transpare
 .report-panel[open] summary{border-bottom:1px solid var(--line)}
 .report-panel pre{margin:0;max-height:75vh;overflow:auto;padding:18px;background:#0b1118;color:#d7deea;font:11px/1.6 ui-monospace,SFMono-Regular,Consolas,monospace;white-space:pre}
 @media(max-width:800px){.wrap{padding:18px 14px 42px}.profile-hero{grid-template-columns:1fr;padding:21px}.hero-side{max-width:370px}.metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.major-results{grid-template-columns:repeat(2,minmax(0,1fr))}.tournament-lists{grid-template-columns:1fr}}
-@media(max-width:520px){.brand{font-size:9px}.profile-hero{padding:17px}.identity{align-items:flex-start;gap:12px}.player-avatar{padding-top:7px}.player-avatar .profile-character{width:55px;height:55px}.profile-title{font-size:29px}.hero-side{grid-template-columns:1fr 1fr}.panel{padding:15px}.section-heading h2{font-size:17px}.metric-card{padding:11px}.metric-card strong{font-size:19px}.result-table th,.result-table td{padding:9px 10px}.report-panel summary{padding:15px}}
+@media(max-width:520px){.brand{font-size:9px}.brand-logo{width:38px;height:38px}.brand-home{gap:6px}.profile-hero{padding:17px}.identity{align-items:flex-start;gap:12px}.player-avatar{padding-top:7px}.player-avatar .profile-character{width:55px;height:55px}.profile-title{font-size:29px}.hero-side{grid-template-columns:1fr 1fr}.panel{padding:15px}.section-heading h2{font-size:17px}.metric-card{padding:11px}.metric-card strong{font-size:19px}.result-table th,.result-table td{padding:9px 10px}.report-panel summary{padding:15px}}
 </style></head><body><main class="wrap">
-<header class="sitebar"><a class="back" href="/"><span aria-hidden="true">←</span> Torna alla classifica</a><div class="brand">PLAYER INDEX<small>COMPETITIVE PLAYER DATA</small></div></header>
+<header class="sitebar"><a class="back" href="/"><span aria-hidden="true">←</span> Torna alla classifica</a><a class="brand-home" href="/"><img class="brand-logo" src="/bafforank-logo.png" alt="Bafforank"><span class="brand">PLAYER INDEX<small>COMPETITIVE PLAYER DATA</small></span></a></header>
 <section class="profile-hero">
 <div class="identity"><div class="player-avatar">__PLAYER_AVATAR__</div><div class="identity-copy"><div class="eyebrow">Player profile · 14 dicembre 2026</div><h1 class="profile-title">__PLAYER_TITLE__</h1></div></div>
 <div class="hero-side"><div class="rank-chip"><span>Placement</span><strong>__PLAYER_RANK__</strong></div><div class="score-card"><span>Rating</span><strong>__PLAYER_RATING____PLAYER_RATING_MARKER__</strong></div></div>
@@ -1182,6 +1187,7 @@ def render_tournament_page(tournament_name, player_name=""):
 	back_label = "Torna al profilo" if player_name else "Torna alla classifica"
 	return f'''<!doctype html><html lang="it"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" type="image/png" href="/bafforank-logo.png">
 <title>Piazzamenti · {title}</title>
 <style>
 :root{{color-scheme:dark;--bg:#090d12;--panel:#111821;--line:#263340;--text:#eef3f8;--muted:#91a0b0;--accent:#c8f169}}
@@ -1248,6 +1254,11 @@ class App(BaseHTTPRequestHandler):
 				self.send_error(404)
 				return
 			body, kind = flag_svg.encode("utf-8"), "image/svg+xml; charset=utf-8"
+		elif path == "/bafforank-logo.png":
+			if not BRAND_LOGO_FILE.is_file():
+				self.send_error(404)
+				return
+			body, kind = BRAND_LOGO_FILE.read_bytes(), "image/png"
 		elif path == "/player":
 			name = parse_qs(urlparse(self.path).query).get("name", [""])[0]
 			text = uploaded_text

@@ -24,6 +24,7 @@ def copy_png_assets(source, destination):
 
 def build_index(players, profile_paths):
 	page = app.PAGE
+	page = page.replace('href="/bafforank-logo.png"', 'href="./bafforank-logo.png"')
 	page = page.replace(
 		'<label class="upload">Load rankings TXT<input id="file" type="file" accept=".txt,text/plain"></label>',
 		"",
@@ -66,6 +67,8 @@ def build_index(players, profile_paths):
 
 def make_profile_relative(page, profile_paths, tournament_paths):
 	page = page.replace('href="/"', 'href="../index.html"')
+	page = page.replace('href="/bafforank-logo.png"', 'href="../bafforank-logo.png"')
+	page = page.replace('src="/bafforank-logo.png"', 'src="../bafforank-logo.png"')
 	for route, directory in (
 		("/tournament-icons/", "../tournament-icons/"),
 		("/region-icons/", "../region-icons/"),
@@ -99,6 +102,8 @@ def make_profile_relative(page, profile_paths, tournament_paths):
 
 def make_tournament_relative(page, profile_paths):
 	page = page.replace('href="/"', 'href="../index.html"')
+	page = page.replace('href="/bafforank-logo.png"', 'href="../bafforank-logo.png"')
+	page = page.replace('src="/bafforank-logo.png"', 'src="../bafforank-logo.png"')
 	for route, directory in (
 		("/tournament-icons/", "../tournament-icons/"),
 		("/region-icons/", "../region-icons/"),
@@ -165,6 +170,7 @@ def build_site():
 	copy_png_assets(app.CHARACTER_ICON_DIR, OUTPUT_DIR / "characters")
 	copy_png_assets(app.REGION_ICON_DIR, OUTPUT_DIR / "region-icons")
 	copy_png_assets(app.TOURNAMENT_ICON_DIR, OUTPUT_DIR / "tournament-icons")
+	shutil.copy2(app.BRAND_LOGO_FILE, OUTPUT_DIR / app.BRAND_LOGO_FILE.name)
 	(OUTPUT_DIR / "flags").mkdir(parents=True, exist_ok=True)
 	for country_code in app.COUNTRY_FLAG_SVGS:
 		flag = app.country_flag_svg(country_code)

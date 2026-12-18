@@ -17,6 +17,8 @@ not committed; GitHub Actions builds and deploys it automatically on pushes to
 pages, with player names linking back to available profiles.
 Player profiles also include each matching historical placement from
 `progetto modifica psd/prev ranking.txt`, including honorable mentions.
+The Bafforank logo is used in the home and player headers and as the site
+favicon; its source image is `bafforank-logo.png`.
 
 ## GitHub Pages
 
