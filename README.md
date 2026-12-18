@@ -1,21 +1,22 @@
 # Bafforank Archive
 
-A local player-ranking and tournament-results catalogue.
+Static player-ranking and tournament-results site, published with GitHub Pages.
 
-## Requirements
+## Local preview
 
-- Python 3
-- No third-party Python packages; the app uses the Python standard library.
-
-## Run locally
-
-From the repository folder, run:
+Requirements: Python 3; no third-party packages are needed.
 
 ```powershell
-py app.py
+py build_site.py
+py -m http.server 8000 --directory docs
 ```
 
-Then open <http://127.0.0.1:8000>.
+Open <http://127.0.0.1:8000>. The `docs/` folder is generated locally and is
+not committed; GitHub Actions builds and deploys it automatically on pushes to
+`main`.
 
-The rankings, player reports, tournament standings, and image assets are stored
-in this repository and loaded using paths relative to `app.py`.
+## GitHub Pages
+
+In the repository settings, set **Pages → Build and deployment → Source** to
+**GitHub Actions**. The workflow in `.github/workflows/pages.yml` builds the
+static pages from the rankings, player reports, standings, and image assets.
