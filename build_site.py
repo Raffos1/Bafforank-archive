@@ -51,7 +51,8 @@ def build_index(players, profile_paths):
 	payload = []
 	for player in players:
 		entry = dict(player)
-		entry["profile_url"] = profile_paths.get(app.report_name_key(player["name"]))
+		profile_path = profile_paths.get(app.report_name_key(player["name"]))
+		entry["profile_url"] = f"players/{profile_path}" if profile_path else None
 		payload.append(entry)
 	page_data = json.dumps(
 		{"players": payload, "source": app.FILE_NAME},
