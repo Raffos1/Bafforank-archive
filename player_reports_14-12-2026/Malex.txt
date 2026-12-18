@@ -1,0 +1,86 @@
+Report per Malex (#65) (#53)
+Ability: 7.5781
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 1-3 (25.0%)
+Record vs Top 50 ITA: 2-5 (28.6%)
+Record vs Tutti: 32-14 (69.6%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Tamenko                   (#70) | 2-0 (w=2.50-0.00) | Loss ≈ 1.095 | Vitt Tot ≈ 0.887 (Med ≈ 0.355) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.887 (Med ≈ 0.355) | Tournaments: Ducato Binding Blade, Judikes Brawl VIII
+  Tournaments by impact (most -> least):
+    - Judikes Brawl VIII: 1-0 (w=1.50-0.00) | Tot ≈ 0.532 (W ≈ 0.532, L ≈ -0.000)
+    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.355 (W ≈ 0.355, L ≈ -0.000)
+vs Sasyzza                   (#19) | 1-0 (w=1.00-0.00) | Loss ≈ 2.169 | Vitt Tot ≈ 0.886 (Med ≈ 0.886) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.886 (Med ≈ 0.886) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.886 (W ≈ 0.886, L ≈ -0.000)
+vs Kartina                   (#30) | 1-1 (w=1.50-1.50) | Loss ≈ 2.714 | Vitt Tot ≈ 1.190 (Med ≈ 0.794) | Sconf Tot ≈ -0.310 (Med ≈ -0.206) | Tot ≈ 0.881 (Med ≈ 0.294) | Tournaments: Judikes Brawl VIII
+  Tournaments by impact (most -> least):
+    - Judikes Brawl VIII: 1-1 (w=1.50-1.50) | Tot ≈ 0.881 (W ≈ 1.190, L ≈ -0.310)
+vs Roxas2305                 (#125) | 1-0 (w=1.00-0.00) | Loss ≈ 0.106 | Vitt Tot ≈ 0.100 (Med ≈ 0.100) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.100 (Med ≈ 0.100) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.100 (W ≈ 0.100, L ≈ -0.000)
+vs Peppe                     (#165) | 1-0 (w=1.50-0.00) | Loss ≈ 0.043 | Vitt Tot ≈ 0.042 (Med ≈ 0.028) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.042 (Med ≈ 0.028) | Tournaments: Judikes Brawl VIII
+  Tournaments by impact (most -> least):
+    - Judikes Brawl VIII: 1-0 (w=1.50-0.00) | Tot ≈ 0.042 (W ≈ 0.042, L ≈ -0.000)
+vs ArrobAbgius               (#193) | 1-0 (w=1.50-0.00) | Loss ≈ 0.010 | Vitt Tot ≈ 0.010 (Med ≈ 0.007) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.010 (Med ≈ 0.007) | Tournaments: Judikes Brawl VIII
+  Tournaments by impact (most -> least):
+    - Judikes Brawl VIII: 1-0 (w=1.50-0.00) | Tot ≈ 0.010 (W ≈ 0.010, L ≈ -0.000)
+vs Ryusei                    (#219) | 1-0 (w=2.50-0.00) | Loss ≈ 0.007 | Vitt Tot ≈ 0.007 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.007 (Med ≈ 0.003) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.007 (W ≈ 0.007, L ≈ -0.000)
+vs Meltedheart               (#270) | 2-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Cariddi Smash Reboot A Volte Ritornano, Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot A Volte Ritornano: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+    - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs ZeroTwo                   (#271) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs 70x1c                     (#408) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Zavok65                   (#506) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Cariddi Smash Reboot A Volte Ritornano
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot A Volte Ritornano: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs NFL                       (#2) | 0-1 (w=0.00-1.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.004 (Med ≈ -0.004) | Tot ≈ -0.004 (Med ≈ -0.004) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.004 (W ≈ 0.000, L ≈ -0.004)
+vs Ben97                     (#17) | 0-1 (w=0.00-1.50) | Loss ≈ 0.154 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.146 (Med ≈ -0.098) | Tot ≈ -0.146 (Med ≈ -0.098) | Tournaments: Judikes Brawl VIII
+  Tournaments by impact (most -> least):
+    - Judikes Brawl VIII: 0-1 (w=0.00-1.50) | Tot ≈ -0.146 (W ≈ 0.000, L ≈ -0.146)
+vs DAIQUIRI<3                   (#26) | 0-1 (w=0.00-1.00) | Loss ≈ 0.201 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.182 (Med ≈ -0.182) | Tot ≈ -0.182 (Med ≈ -0.182) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.182 (W ≈ 0.000, L ≈ -0.182)
+vs bertoleo                  (#20) | 0-1 (w=0.00-2.50) | Loss ≈ 0.327 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.306 (Med ≈ -0.122) | Tot ≈ -0.306 (Med ≈ -0.122) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.306 (W ≈ 0.000, L ≈ -0.306)
+vs Aether                    (#221) | 3-1 (w=2.25-0.75) | Loss ≈ 4.572 | Vitt Tot ≈ 0.005 (Med ≈ 0.002) | Sconf Tot ≈ -0.748 (Med ≈ -0.998) | Tot ≈ -0.743 (Med ≈ -0.248) | Tournaments: Cariddi Smash Reboot A Volte Ritornano, Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 1-0 (w=0.75-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
+    - Cariddi Smash Reboot A Volte Ritornano: 2-1 (w=1.50-0.75) | Tot ≈ -0.745 (W ≈ 0.003, L ≈ -0.748)
+vs MIG                       (#69) | 0-1 (w=0.00-2.50) | Loss ≈ 2.123 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.431 (Med ≈ -0.572) | Tot ≈ -1.431 (Med ≈ -0.572) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -1.431 (W ≈ 0.000, L ≈ -1.431)
+
+Tournament summary (by absolute impact):
+  - Smash Masterclass 6: 1-2 (w=2.50-5.00) | Abs ≈ 1.743 | Signed ≈ -1.730
+  - Judikes Brawl VIII: 4-2 (w=6.00-3.00) | Abs ≈ 1.612 | Signed ≈ 1.319
+  - Ducato Binding Blade: 3-2 (w=3.00-2.00) | Abs ≈ 1.526 | Signed ≈ 1.155
+  - Cariddi Smash Reboot A Volte Ritornano: 4-1 (w=3.00-0.75) | Abs ≈ 0.745 | Signed ≈ -0.745
+  - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 4-0 (w=3.00-0.00) | Abs ≈ 0.002 | Signed ≈ 0.002
+Total sets across tournaments: 23 | Total signed impact ≈ 0.002 | Total abs impact ≈ 5.629
+
+Tournaments by signed impact (best -> worst):
+  - Judikes Brawl VIII: 4-2 | Signed ≈ 1.319 | Abs ≈ 1.612
+  - Ducato Binding Blade: 3-2 | Signed ≈ 1.155 | Abs ≈ 1.526
+  - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 4-0 | Signed ≈ 0.002 | Abs ≈ 0.002
+  - Cariddi Smash Reboot A Volte Ritornano: 4-1 | Signed ≈ -0.745 | Abs ≈ 0.745
+  - Smash Masterclass 6: 1-2 | Signed ≈ -1.730 | Abs ≈ 1.743
+
+Quick summary:
+  - Most impactful (by Abs): Smash Masterclass 6.csv -> 1-2 | Abs ≈ 1.743 | Signed ≈ -1.730
+  - Best tournament (by Signed): Judikes Brawl VIII.csv -> 4-2 | Signed ≈ 1.319 | Abs ≈ 1.612
+  - Worst tournament (by Signed): Smash Masterclass 6.csv -> 1-2 | Signed ≈ -1.730 | Abs ≈ 1.743

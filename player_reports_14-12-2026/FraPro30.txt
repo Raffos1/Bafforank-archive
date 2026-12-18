@@ -1,0 +1,36 @@
+Report per FraPro30 (#265)
+Ability: 0.0973
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-1 (0.0%)
+Record vs Tutti: 4-4 (50.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Gobby                     (#284) | 1-0 (w=0.75-0.00) | Loss ≈ 0.333 | Vitt Tot ≈ 0.269 (Med ≈ 0.359) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.269 (Med ≈ 0.359) | Tournaments: Super Smash Brothers Club 2nd Edition
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club 2nd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.269 (W ≈ 0.269, L ≈ -0.000)
+vs Parapeppe                 (#344) | 1-0 (w=0.75-0.00) | Loss ≈ 0.036 | Vitt Tot ≈ 0.035 (Med ≈ 0.046) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.035 (Med ≈ 0.046) | Tournaments: Super Smash Brothers Club 2nd Edition
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club 2nd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.035 (W ≈ 0.035, L ≈ -0.000)
+vs One O'Seven               (#37) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Super Smash Brothers Club 2nd Edition
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club 2nd Edition: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs kooty                     (#256) | 0-1 (w=0.00-0.75) | Loss ≈ 0.389 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.304 (Med ≈ -0.405) | Tot ≈ -0.304 (Med ≈ -0.405) | Tournaments: Super Smash Brothers Club 2nd Edition
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club 2nd Edition: 0-1 (w=0.00-0.75) | Tot ≈ -0.304 (W ≈ 0.000, L ≈ -0.304)
+
+Tournament summary (by absolute impact):
+  - Super Smash Brothers Club 2nd Edition: 2-2 (w=1.50-1.50) | Abs ≈ 0.607 | Signed ≈ 0.000
+Total sets across tournaments: 4 | Total signed impact ≈ 0.000 | Total abs impact ≈ 0.607
+
+Tournaments by signed impact (best -> worst):
+  - Super Smash Brothers Club 2nd Edition: 2-2 | Signed ≈ 0.000 | Abs ≈ 0.607
+
+Quick summary:
+  - Most impactful (by Abs): Super Smash Brothers Club 2nd Edition.csv -> 2-2 | Abs ≈ 0.607 | Signed ≈ 0.000
+  - Best tournament (by Signed): Super Smash Brothers Club 2nd Edition.csv -> 2-2 | Signed ≈ 0.000 | Abs ≈ 0.607
+  - Worst tournament (by Signed): Super Smash Brothers Club 2nd Edition.csv -> 2-2 | Signed ≈ 0.000 | Abs ≈ 0.607

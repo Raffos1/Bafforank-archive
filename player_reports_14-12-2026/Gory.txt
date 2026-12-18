@@ -1,0 +1,86 @@
+Report per Gory (#249) (#158)
+Ability: 0.7306
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 0-2 (0.0%)
+Record vs Tutti: 24-20 (54.5%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs YestaChronos              (#237) | 2-0 (w=1.50-0.00) | Loss ≈ 1.369 | Vitt Tot ≈ 0.898 (Med ≈ 0.599) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.898 (Med ≈ 0.599) | Tournaments: F-air & Balanced Mensile 1, F-air & Balanced Mensile 2
+  Tournaments by impact (most -> least):
+    - F-air & Balanced Mensile 1: 1-0 (w=0.75-0.00) | Tot ≈ 0.449 (W ≈ 0.449, L ≈ -0.000)
+    - F-air & Balanced Mensile 2: 1-0 (w=0.75-0.00) | Tot ≈ 0.449 (W ≈ 0.449, L ≈ -0.000)
+vs Cashew                    (#240) | 2-0 (w=1.50-0.00) | Loss ≈ 1.261 | Vitt Tot ≈ 0.853 (Med ≈ 0.569) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.853 (Med ≈ 0.569) | Tournaments: Super Smash Brothers Club 2nd Edition, Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club 2nd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.426 (W ≈ 0.426, L ≈ -0.000)
+    - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.426 (W ≈ 0.426, L ≈ -0.000)
+vs MrLogic                   (#310) | 1-0 (w=0.75-0.00) | Loss ≈ 0.047 | Vitt Tot ≈ 0.046 (Med ≈ 0.061) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.046 (Med ≈ 0.061) | Tournaments: Super Smash Brothers Club 2nd Edition
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club 2nd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.046 (W ≈ 0.046, L ≈ -0.000)
+vs hiro                      (#324) | 1-0 (w=0.75-0.00) | Loss ≈ 0.034 | Vitt Tot ≈ 0.034 (Med ≈ 0.045) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.034 (Med ≈ 0.045) | Tournaments: Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.034 (W ≈ 0.034, L ≈ -0.000)
+vs Porroboy44                (#350) | 2-0 (w=1.50-0.00) | Loss ≈ 0.026 | Vitt Tot ≈ 0.025 (Med ≈ 0.017) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.025 (Med ≈ 0.017) | Tournaments: F-air & Balanced Mensile 1, F-air & Balanced Mensile 2
+  Tournaments by impact (most -> least):
+    - F-air & Balanced Mensile 1: 1-0 (w=0.75-0.00) | Tot ≈ 0.013 (W ≈ 0.013, L ≈ -0.000)
+    - F-air & Balanced Mensile 2: 1-0 (w=0.75-0.00) | Tot ≈ 0.013 (W ≈ 0.013, L ≈ -0.000)
+vs WDPG                      (#452) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Signor_Lei                (#7) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: F-air & Balanced Mensile 1
+  Tournaments by impact (most -> least):
+    - F-air & Balanced Mensile 1: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs BigEma                    (#44) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Super Smash Brothers Club 2nd Edition
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club 2nd Edition: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Wavelight                 (#124) | 0-1 (w=0.00-0.75) | Loss ≈ 0.005 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.005 (Med ≈ -0.007) | Tot ≈ -0.005 (Med ≈ -0.007) | Tournaments: Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club: 0-1 (w=0.00-0.75) | Tot ≈ -0.005 (W ≈ 0.000, L ≈ -0.005)
+vs Greed                     (#174) | 0-1 (w=0.00-1.50) | Loss ≈ 0.073 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.071 (Med ≈ -0.047) | Tot ≈ -0.071 (Med ≈ -0.047) | Tournaments: Winds of Piracy 19
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 19: 0-1 (w=0.00-1.50) | Tot ≈ -0.071 (W ≈ 0.000, L ≈ -0.071)
+vs MurdererFight             (#253) | 1-1 (w=0.75-0.75) | Loss ≈ 1.048 | Vitt Tot ≈ 0.336 (Med ≈ 0.447) | Sconf Tot ≈ -0.414 (Med ≈ -0.553) | Tot ≈ -0.079 (Med ≈ -0.053) | Tournaments: F-air & Balanced Mensile 2, Super Smash Brothers Club 2nd Edition
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club 2nd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.336 (W ≈ 0.336, L ≈ -0.000)
+    - F-air & Balanced Mensile 2: 0-1 (w=0.00-0.75) | Tot ≈ -0.414 (W ≈ 0.000, L ≈ -0.414)
+vs UnderDog                  (#204) | 0-1 (w=0.00-0.75) | Loss ≈ 0.100 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.094 (Med ≈ -0.125) | Tot ≈ -0.094 (Med ≈ -0.125) | Tournaments: Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club: 0-1 (w=0.00-0.75) | Tot ≈ -0.094 (W ≈ 0.000, L ≈ -0.094)
+vs logic                     (#203) | 0-1 (w=0.00-0.75) | Loss ≈ 0.105 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.098 (Med ≈ -0.131) | Tot ≈ -0.098 (Med ≈ -0.131) | Tournaments: F-air & Balanced Mensile 1
+  Tournaments by impact (most -> least):
+    - F-air & Balanced Mensile 1: 0-1 (w=0.00-0.75) | Tot ≈ -0.098 (W ≈ 0.000, L ≈ -0.098)
+vs diegorz                   (#230) | 0-1 (w=0.00-0.75) | Loss ≈ 0.316 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.258 (Med ≈ -0.344) | Tot ≈ -0.258 (Med ≈ -0.344) | Tournaments: Super Smash Brothers Club 2nd Edition
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club 2nd Edition: 0-1 (w=0.00-0.75) | Tot ≈ -0.258 (W ≈ 0.000, L ≈ -0.258)
+vs kooty                     (#256) | 0-1 (w=0.00-0.75) | Loss ≈ 0.627 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.425 (Med ≈ -0.567) | Tot ≈ -0.425 (Med ≈ -0.567) | Tournaments: F-air & Balanced Mensile 2
+  Tournaments by impact (most -> least):
+    - F-air & Balanced Mensile 2: 0-1 (w=0.00-0.75) | Tot ≈ -0.425 (W ≈ 0.000, L ≈ -0.425)
+vs Gobby                     (#284) | 2-1 (w=1.50-1.50) | Loss ≈ 2.619 | Vitt Tot ≈ 0.338 (Med ≈ 0.225) | Sconf Tot ≈ -1.162 (Med ≈ -0.775) | Tot ≈ -0.825 (Med ≈ -0.275) | Tournaments: F-air & Balanced Mensile 2, Super Smash Brothers Club 2nd Edition, Winds of Piracy 19
+  Tournaments by impact (most -> least):
+    - F-air & Balanced Mensile 2: 1-0 (w=0.75-0.00) | Tot ≈ 0.169 (W ≈ 0.169, L ≈ -0.000)
+    - Super Smash Brothers Club 2nd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.169 (W ≈ 0.169, L ≈ -0.000)
+    - Winds of Piracy 19: 0-1 (w=0.00-1.50) | Tot ≈ -1.162 (W ≈ 0.000, L ≈ -1.162)
+
+Tournament summary (by absolute impact):
+  - F-air & Balanced Mensile 2: 3-2 (w=2.25-1.50) | Abs ≈ 1.470 | Signed ≈ -0.209
+  - Super Smash Brothers Club 2nd Edition: 4-2 (w=3.00-1.50) | Abs ≈ 1.234 | Signed ≈ 0.718
+  - Winds of Piracy 19: 0-2 (w=0.00-3.00) | Abs ≈ 1.233 | Signed ≈ -1.233
+  - F-air & Balanced Mensile 1: 2-2 (w=1.50-1.50) | Abs ≈ 0.560 | Signed ≈ 0.363
+  - Super Smash Brothers Club: 3-2 (w=2.25-1.50) | Abs ≈ 0.559 | Signed ≈ 0.361
+Total sets across tournaments: 22 | Total signed impact ≈ 0.000 | Total abs impact ≈ 5.057
+
+Tournaments by signed impact (best -> worst):
+  - Super Smash Brothers Club 2nd Edition: 4-2 | Signed ≈ 0.718 | Abs ≈ 1.234
+  - F-air & Balanced Mensile 1: 2-2 | Signed ≈ 0.363 | Abs ≈ 0.560
+  - Super Smash Brothers Club: 3-2 | Signed ≈ 0.361 | Abs ≈ 0.559
+  - F-air & Balanced Mensile 2: 3-2 | Signed ≈ -0.209 | Abs ≈ 1.470
+  - Winds of Piracy 19: 0-2 | Signed ≈ -1.233 | Abs ≈ 1.233
+
+Quick summary:
+  - Most impactful (by Abs): F-air & Balanced Mensile 2.csv -> 3-2 | Abs ≈ 1.470 | Signed ≈ -0.209
+  - Best tournament (by Signed): Super Smash Brothers Club 2nd Edition.csv -> 4-2 | Signed ≈ 0.718 | Abs ≈ 1.234
+  - Worst tournament (by Signed): Winds of Piracy 19.csv -> 0-2 | Signed ≈ -1.233 | Abs ≈ 1.233

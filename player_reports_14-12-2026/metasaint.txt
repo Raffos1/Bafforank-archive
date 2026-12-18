@@ -1,0 +1,56 @@
+Report per metasaint (#299)
+Ability: -1.4606
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 12-16 (42.9%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs gransex                   (#445) | 2-0 (w=1.50-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.002) | Tournaments: Puglia FGC - Round 15, Puglia FGC - Round 17
+  Tournaments by impact (most -> least):
+    - Puglia FGC - Round 15: 1-0 (w=0.75-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+    - Puglia FGC - Round 17: 1-0 (w=0.75-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs GRAND SEX                 (#430) | 1-0 (w=0.75-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.002) | Tournaments: Puglia FGC - Round 13
+  Tournaments by impact (most -> least):
+    - Puglia FGC - Round 13: 1-0 (w=0.75-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
+vs Trejohn6 (US)             (#19.5) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Puglia FGC - Round 13
+  Tournaments by impact (most -> least):
+    - Puglia FGC - Round 13: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs reverseZ                  (#61) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Puglia FGC - Round 13
+  Tournaments by impact (most -> least):
+    - Puglia FGC - Round 13: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Miiky                     (#46) | 0-3 (w=0.00-2.25) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Puglia FGC - Round 15, Puglia FGC - Round 17
+  Tournaments by impact (most -> least):
+    - Puglia FGC - Round 15: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+    - Puglia FGC - Round 17: 0-2 (w=0.00-1.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Tjson                     (#90) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Puglia FGC - Round 16
+  Tournaments by impact (most -> least):
+    - Puglia FGC - Round 16: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs dany                      (#313) | 3-2 (w=2.25-1.50) | Loss ≈ 2.524 | Vitt Tot ≈ 0.897 (Med ≈ 0.399) | Sconf Tot ≈ -0.902 (Med ≈ -0.601) | Tot ≈ -0.004 (Med ≈ -0.001) | Tournaments: Puglia FGC - Round 13, Puglia FGC - Round 15, Puglia FGC - Round 16, Puglia FGC - Round 17
+  Tournaments by impact (most -> least):
+    - Puglia FGC - Round 17: 2-0 (w=1.50-0.00) | Tot ≈ 0.598 (W ≈ 0.598, L ≈ -0.000)
+    - Puglia FGC - Round 13: 1-0 (w=0.75-0.00) | Tot ≈ 0.299 (W ≈ 0.299, L ≈ -0.000)
+    - Puglia FGC - Round 15: 0-1 (w=0.00-0.75) | Tot ≈ -0.451 (W ≈ 0.000, L ≈ -0.451)
+    - Puglia FGC - Round 16: 0-1 (w=0.00-0.75) | Tot ≈ -0.451 (W ≈ 0.000, L ≈ -0.451)
+
+Tournament summary (by absolute impact):
+  - Puglia FGC - Round 17: 3-2 (w=2.25-1.50) | Abs ≈ 0.600 | Signed ≈ 0.600
+  - Puglia FGC - Round 15: 1-2 (w=0.75-1.50) | Abs ≈ 0.452 | Signed ≈ -0.450
+  - Puglia FGC - Round 16: 0-2 (w=0.00-1.50) | Abs ≈ 0.451 | Signed ≈ -0.451
+  - Puglia FGC - Round 13: 2-2 (w=1.50-1.50) | Abs ≈ 0.301 | Signed ≈ 0.301
+Total sets across tournaments: 14 | Total signed impact ≈ -0.000 | Total abs impact ≈ 1.804
+
+Tournaments by signed impact (best -> worst):
+  - Puglia FGC - Round 17: 3-2 | Signed ≈ 0.600 | Abs ≈ 0.600
+  - Puglia FGC - Round 13: 2-2 | Signed ≈ 0.301 | Abs ≈ 0.301
+  - Puglia FGC - Round 15: 1-2 | Signed ≈ -0.450 | Abs ≈ 0.452
+  - Puglia FGC - Round 16: 0-2 | Signed ≈ -0.451 | Abs ≈ 0.451
+
+Quick summary:
+  - Most impactful (by Abs): Puglia FGC - Round 17.csv -> 3-2 | Abs ≈ 0.600 | Signed ≈ 0.600
+  - Best tournament (by Signed): Puglia FGC - Round 17.csv -> 3-2 | Signed ≈ 0.600 | Abs ≈ 0.600
+  - Worst tournament (by Signed): Puglia FGC - Round 16.csv -> 0-2 | Signed ≈ -0.451 | Abs ≈ 0.451

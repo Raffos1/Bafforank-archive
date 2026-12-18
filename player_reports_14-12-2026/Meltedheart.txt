@@ -1,0 +1,80 @@
+Report per Meltedheart (#270) (#168)
+Ability: -0.1098
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 0-2 (0.0%)
+Record vs Tutti: 20-20 (50.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Aether                    (#221) | 1-1 (w=0.75-0.75) | Loss ≈ 1.646 | Vitt Tot ≈ 0.654 (Med ≈ 0.872) | Sconf Tot ≈ -0.096 (Med ≈ -0.128) | Tot ≈ 0.558 (Med ≈ 0.372) | Tournaments: Cariddi Smash Reboot A Volte Ritornano, Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 1-0 (w=0.75-0.00) | Tot ≈ 0.654 (W ≈ 0.654, L ≈ -0.000)
+    - Cariddi Smash Reboot A Volte Ritornano: 0-1 (w=0.00-0.75) | Tot ≈ -0.096 (W ≈ 0.000, L ≈ -0.096)
+vs Oli :3                    (#362) | 1-0 (w=0.75-0.00) | Loss ≈ 0.019 | Vitt Tot ≈ 0.019 (Med ≈ 0.025) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.019 (Med ≈ 0.025) | Tournaments: Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 1-0 (w=0.75-0.00) | Tot ≈ 0.019 (W ≈ 0.019, L ≈ -0.000)
+vs 70x1c                     (#408) | 1-0 (w=0.75-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.002) | Tournaments: Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 1-0 (w=0.75-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs WoodlandCharlie           (#480) | 3-0 (w=3.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Cariddi Smash Reboot A Volte Ritornano, Winds of Piracy 20
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot A Volte Ritornano: 2-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+    - Winds of Piracy 20: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Coree                     (#521) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Cariddi Smash Reboot A Volte Ritornano
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot A Volte Ritornano: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Hikari                    (#524) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Andoominio                (#525) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Sasyzza                   (#19) | 0-1 (w=0.00-1.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Winds of Piracy 20
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 20: 0-1 (w=0.00-1.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs One O'Seven               (#37) | 0-1 (w=0.00-2.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: L'Arena Dei Pupi
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Malex                     (#65) | 0-2 (w=0.00-1.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Cariddi Smash Reboot A Volte Ritornano, Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot A Volte Ritornano: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+    - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs ZeroTwo                   (#271) | 1-1 (w=0.75-0.75) | Loss ≈ 1.040 | Vitt Tot ≈ 0.373 (Med ≈ 0.497) | Sconf Tot ≈ -0.377 (Med ≈ -0.503) | Tot ≈ -0.004 (Med ≈ -0.003) | Tournaments: Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 1-1 (w=0.75-0.75) | Tot ≈ -0.004 (W ≈ 0.373, L ≈ -0.377)
+vs Reki                      (#123) | 0-1 (w=0.00-1.50) | Loss ≈ 0.005 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.005 (Med ≈ -0.003) | Tot ≈ -0.005 (Med ≈ -0.003) | Tournaments: Winds of Piracy 20
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 20: 0-1 (w=0.00-1.50) | Tot ≈ -0.005 (W ≈ 0.000, L ≈ -0.005)
+vs Emerillion                (#207) | 0-1 (w=0.00-1.50) | Loss ≈ 0.120 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.116 (Med ≈ -0.077) | Tot ≈ -0.116 (Med ≈ -0.077) | Tournaments: Winds of Piracy 19
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 19: 0-1 (w=0.00-1.50) | Tot ≈ -0.116 (W ≈ 0.000, L ≈ -0.116)
+vs ZioJanny                  (#209) | 0-1 (w=0.00-2.00) | Loss ≈ 0.171 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.164 (Med ≈ -0.082) | Tot ≈ -0.164 (Med ≈ -0.082) | Tournaments: L'Arena Dei Pupi
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.164 (W ≈ 0.000, L ≈ -0.164)
+vs RdC                       (#232) | 0-1 (w=0.00-1.50) | Loss ≈ 0.321 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.289 (Med ≈ -0.193) | Tot ≈ -0.289 (Med ≈ -0.193) | Tournaments: Winds of Piracy 19
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 19: 0-1 (w=0.00-1.50) | Tot ≈ -0.289 (W ≈ 0.000, L ≈ -0.289)
+
+Tournament summary (by absolute impact):
+  - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 6-2 (w=4.50-1.50) | Abs ≈ 0.678 | Signed ≈ 0.670
+  - Winds of Piracy 19: 0-2 (w=0.00-3.00) | Abs ≈ 0.405 | Signed ≈ -0.405
+  - L'Arena Dei Pupi: 0-2 (w=0.00-4.00) | Abs ≈ 0.164 | Signed ≈ -0.164
+  - Cariddi Smash Reboot A Volte Ritornano: 3-2 (w=2.25-1.50) | Abs ≈ 0.096 | Signed ≈ -0.096
+  - Winds of Piracy 20: 1-2 (w=1.50-3.00) | Abs ≈ 0.005 | Signed ≈ -0.005
+Total sets across tournaments: 20 | Total signed impact ≈ -0.000 | Total abs impact ≈ 1.349
+
+Tournaments by signed impact (best -> worst):
+  - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 6-2 | Signed ≈ 0.670 | Abs ≈ 0.678
+  - Winds of Piracy 20: 1-2 | Signed ≈ -0.005 | Abs ≈ 0.005
+  - Cariddi Smash Reboot A Volte Ritornano: 3-2 | Signed ≈ -0.096 | Abs ≈ 0.096
+  - L'Arena Dei Pupi: 0-2 | Signed ≈ -0.164 | Abs ≈ 0.164
+  - Winds of Piracy 19: 0-2 | Signed ≈ -0.405 | Abs ≈ 0.405
+
+Quick summary:
+  - Most impactful (by Abs): Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo.csv -> 6-2 | Abs ≈ 0.678 | Signed ≈ 0.670
+  - Best tournament (by Signed): Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo.csv -> 6-2 | Signed ≈ 0.670 | Abs ≈ 0.678
+  - Worst tournament (by Signed): Winds of Piracy 19.csv -> 0-2 | Signed ≈ -0.405 | Abs ≈ 0.405

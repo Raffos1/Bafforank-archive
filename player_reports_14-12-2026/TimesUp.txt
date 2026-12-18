@@ -1,0 +1,50 @@
+Report per TimesUp (#176)
+Ability: 3.5743
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 0-1 (0.0%)
+Record vs Tutti: 8-8 (50.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs KennyOrnitorinco          (#179) | 1-0 (w=1.50-0.00) | Loss ≈ 0.935 | Vitt Tot ≈ 0.696 (Med ≈ 0.464) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.696 (Med ≈ 0.464) | Tournaments: The Great Office Onslaught - Domenica
+  Tournaments by impact (most -> least):
+    - The Great Office Onslaught - Domenica: 1-0 (w=1.50-0.00) | Tot ≈ 0.696 (W ≈ 0.696, L ≈ -0.000)
+vs Prodepon                  (#216) | 1-0 (w=0.75-0.00) | Loss ≈ 0.128 | Vitt Tot ≈ 0.118 (Med ≈ 0.157) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.118 (Med ≈ 0.157) | Tournaments: StraSmash #24
+  Tournaments by impact (most -> least):
+    - StraSmash #24: 1-0 (w=0.75-0.00) | Tot ≈ 0.118 (W ≈ 0.118, L ≈ -0.000)
+vs Mongoose                  (#243) | 1-0 (w=1.50-0.00) | Loss ≈ 0.083 | Vitt Tot ≈ 0.081 (Med ≈ 0.054) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.081 (Med ≈ 0.054) | Tournaments: The Great Office Onslaught - Domenica
+  Tournaments by impact (most -> least):
+    - The Great Office Onslaught - Domenica: 1-0 (w=1.50-0.00) | Tot ≈ 0.081 (W ≈ 0.081, L ≈ -0.000)
+vs Ale (Marche)              (#229) | 1-0 (w=0.75-0.00) | Loss ≈ 0.068 | Vitt Tot ≈ 0.065 (Med ≈ 0.087) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.065 (Med ≈ 0.087) | Tournaments: StraSmash #24
+  Tournaments by impact (most -> least):
+    - StraSmash #24: 1-0 (w=0.75-0.00) | Tot ≈ 0.065 (W ≈ 0.065, L ≈ -0.000)
+vs GANDIX                    (#6) | 0-1 (w=0.00-1.50) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.000) | Tot ≈ -0.001 (Med ≈ -0.000) | Tournaments: The Great Office Onslaught - Domenica
+  Tournaments by impact (most -> least):
+    - The Great Office Onslaught - Domenica: 0-1 (w=0.00-1.50) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
+vs Orochix                   (#71) | 0-1 (w=0.00-1.50) | Loss ≈ 0.047 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.046 (Med ≈ -0.031) | Tot ≈ -0.046 (Med ≈ -0.031) | Tournaments: The Great Office Onslaught - Domenica
+  Tournaments by impact (most -> least):
+    - The Great Office Onslaught - Domenica: 0-1 (w=0.00-1.50) | Tot ≈ -0.046 (W ≈ 0.000, L ≈ -0.046)
+vs Tiger                     (#140) | 0-1 (w=0.00-0.75) | Loss ≈ 0.234 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.201 (Med ≈ -0.268) | Tot ≈ -0.201 (Med ≈ -0.268) | Tournaments: StraSmash #24
+  Tournaments by impact (most -> least):
+    - StraSmash #24: 0-1 (w=0.00-0.75) | Tot ≈ -0.201 (W ≈ 0.000, L ≈ -0.201)
+vs franceccio                (#244) | 0-1 (w=0.00-0.75) | Loss ≈ 2.208 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.710 (Med ≈ -0.947) | Tot ≈ -0.710 (Med ≈ -0.947) | Tournaments: StraSmash #24
+  Tournaments by impact (most -> least):
+    - StraSmash #24: 0-1 (w=0.00-0.75) | Tot ≈ -0.710 (W ≈ 0.000, L ≈ -0.710)
+
+Tournament summary (by absolute impact):
+  - StraSmash #24: 2-2 (w=1.50-1.50) | Abs ≈ 1.094 | Signed ≈ -0.729
+  - The Great Office Onslaught - Domenica: 2-2 (w=3.00-3.00) | Abs ≈ 0.824 | Signed ≈ 0.730
+Total sets across tournaments: 8 | Total signed impact ≈ 0.001 | Total abs impact ≈ 1.918
+
+Tournaments by signed impact (best -> worst):
+  - The Great Office Onslaught - Domenica: 2-2 | Signed ≈ 0.730 | Abs ≈ 0.824
+  - StraSmash #24: 2-2 | Signed ≈ -0.729 | Abs ≈ 1.094
+
+Quick summary:
+  - Most impactful (by Abs): StraSmash #24.csv -> 2-2 | Abs ≈ 1.094 | Signed ≈ -0.729
+  - Best tournament (by Signed): The Great Office Onslaught - Domenica.csv -> 2-2 | Signed ≈ 0.730 | Abs ≈ 0.824
+  - Worst tournament (by Signed): StraSmash #24.csv -> 2-2 | Signed ≈ -0.729 | Abs ≈ 1.094

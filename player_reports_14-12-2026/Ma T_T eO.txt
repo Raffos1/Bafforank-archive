@@ -1,0 +1,45 @@
+Report per Ma T_T eO (#146)
+Ability: 4.6699
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 1-2 (33.3%)
+Record vs Tutti: 8-8 (50.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Omega                     (#24) | 1-1 (w=0.75-0.75) | Loss ≈ 3.371 | Vitt Tot ≈ 0.742 (Med ≈ 0.989) | Sconf Tot ≈ -0.008 (Med ≈ -0.011) | Tot ≈ 0.733 (Med ≈ 0.489) | Tournaments: StraSmash #24
+  Tournaments by impact (most -> least):
+    - StraSmash #24: 1-1 (w=0.75-0.75) | Tot ≈ 0.733 (W ≈ 0.742, L ≈ -0.008)
+vs Trenitalia                (#215) | 1-0 (w=1.00-0.00) | Loss ≈ 0.058 | Vitt Tot ≈ 0.057 (Med ≈ 0.057) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.057 (Med ≈ 0.057) | Tournaments: StraSmash #21
+  Tournaments by impact (most -> least):
+    - StraSmash #21: 1-0 (w=1.00-0.00) | Tot ≈ 0.057 (W ≈ 0.057, L ≈ -0.000)
+vs JB                        (#451) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: StraSmash #24
+  Tournaments by impact (most -> least):
+    - StraSmash #24: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs GANDIX                    (#6) | 0-1 (w=0.00-1.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.001) | Tot ≈ -0.001 (Med ≈ -0.001) | Tournaments: StraSmash #21
+  Tournaments by impact (most -> least):
+    - StraSmash #21: 0-1 (w=0.00-1.00) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
+vs Orochix                   (#71) | 0-1 (w=0.00-0.75) | Loss ≈ 0.074 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.070 (Med ≈ -0.094) | Tot ≈ -0.070 (Med ≈ -0.094) | Tournaments: StraSmash #24
+  Tournaments by impact (most -> least):
+    - StraSmash #24: 0-1 (w=0.00-0.75) | Tot ≈ -0.070 (W ≈ 0.000, L ≈ -0.070)
+vs StillEx                   (#183) | 1-1 (w=0.75-1.00) | Loss ≈ 1.954 | Vitt Tot ≈ 0.121 (Med ≈ 0.162) | Sconf Tot ≈ -0.838 (Med ≈ -0.838) | Tot ≈ -0.717 (Med ≈ -0.410) | Tournaments: StraSmash #21, StraSmash #24
+  Tournaments by impact (most -> least):
+    - StraSmash #24: 1-0 (w=0.75-0.00) | Tot ≈ 0.121 (W ≈ 0.121, L ≈ -0.000)
+    - StraSmash #21: 0-1 (w=0.00-1.00) | Tot ≈ -0.838 (W ≈ 0.000, L ≈ -0.838)
+
+Tournament summary (by absolute impact):
+  - StraSmash #24: 3-2 (w=2.25-1.50) | Abs ≈ 0.925 | Signed ≈ 0.784
+  - StraSmash #21: 1-2 (w=1.00-2.00) | Abs ≈ 0.896 | Signed ≈ -0.783
+Total sets across tournaments: 8 | Total signed impact ≈ 0.001 | Total abs impact ≈ 1.821
+
+Tournaments by signed impact (best -> worst):
+  - StraSmash #24: 3-2 | Signed ≈ 0.784 | Abs ≈ 0.925
+  - StraSmash #21: 1-2 | Signed ≈ -0.783 | Abs ≈ 0.896
+
+Quick summary:
+  - Most impactful (by Abs): StraSmash #24.csv -> 3-2 | Abs ≈ 0.925 | Signed ≈ 0.784
+  - Best tournament (by Signed): StraSmash #24.csv -> 3-2 | Signed ≈ 0.784 | Abs ≈ 0.925
+  - Worst tournament (by Signed): StraSmash #21.csv -> 1-2 | Signed ≈ -0.783 | Abs ≈ 0.896

@@ -1,0 +1,39 @@
+Report per DaSquid (#60)
+Ability: 7.7343
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 1-2 (33.3%)
+Record vs Tutti: 6-4 (60.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Bafio                     (#50) | 1-0 (w=1.50-0.00) | Loss ≈ 0.785 | Vitt Tot ≈ 0.611 (Med ≈ 0.407) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.611 (Med ≈ 0.407) | Tournaments: SUP#34 Spicy Ultimate Party
+  Tournaments by impact (most -> least):
+    - SUP#34 Spicy Ultimate Party: 1-0 (w=1.50-0.00) | Tot ≈ 0.611 (W ≈ 0.611, L ≈ -0.000)
+vs ARTIC                     (#108) | 1-0 (w=1.50-0.00) | Loss ≈ 0.186 | Vitt Tot ≈ 0.175 (Med ≈ 0.116) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.175 (Med ≈ 0.116) | Tournaments: SUP#34 Spicy Ultimate Party
+  Tournaments by impact (most -> least):
+    - SUP#34 Spicy Ultimate Party: 1-0 (w=1.50-0.00) | Tot ≈ 0.175 (W ≈ 0.175, L ≈ -0.000)
+vs Prodepon                  (#216) | 1-0 (w=1.50-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.002) | Tournaments: SUP#34 Spicy Ultimate Party
+  Tournaments by impact (most -> least):
+    - SUP#34 Spicy Ultimate Party: 1-0 (w=1.50-0.00) | Tot ≈ 0.003 (W ≈ 0.003, L ≈ -0.000)
+vs GANDIX                    (#6) | 0-1 (w=0.00-1.50) | Loss ≈ 0.057 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.056 (Med ≈ -0.037) | Tot ≈ -0.056 (Med ≈ -0.037) | Tournaments: SUP#34 Spicy Ultimate Party
+  Tournaments by impact (most -> least):
+    - SUP#34 Spicy Ultimate Party: 0-1 (w=0.00-1.50) | Tot ≈ -0.056 (W ≈ 0.000, L ≈ -0.056)
+vs MVarmata                  (#43) | 0-1 (w=0.00-1.50) | Loss ≈ 1.002 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.731 (Med ≈ -0.487) | Tot ≈ -0.731 (Med ≈ -0.487) | Tournaments: SUP#34 Spicy Ultimate Party
+  Tournaments by impact (most -> least):
+    - SUP#34 Spicy Ultimate Party: 0-1 (w=0.00-1.50) | Tot ≈ -0.731 (W ≈ 0.000, L ≈ -0.731)
+
+Tournament summary (by absolute impact):
+  - SUP#34 Spicy Ultimate Party: 3-2 (w=4.50-3.00) | Abs ≈ 1.575 | Signed ≈ 0.002
+Total sets across tournaments: 5 | Total signed impact ≈ 0.002 | Total abs impact ≈ 1.575
+
+Tournaments by signed impact (best -> worst):
+  - SUP#34 Spicy Ultimate Party: 3-2 | Signed ≈ 0.002 | Abs ≈ 1.575
+
+Quick summary:
+  - Most impactful (by Abs): SUP#34 Spicy Ultimate Party.csv -> 3-2 | Abs ≈ 1.575 | Signed ≈ 0.002
+  - Best tournament (by Signed): SUP#34 Spicy Ultimate Party.csv -> 3-2 | Signed ≈ 0.002 | Abs ≈ 1.575
+  - Worst tournament (by Signed): SUP#34 Spicy Ultimate Party.csv -> 3-2 | Signed ≈ 0.002 | Abs ≈ 1.575

@@ -1,0 +1,62 @@
+Report per lazycomet (#220)
+Ability: 1.7328
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 0-1 (0.0%)
+Record vs Tutti: 12-12 (50.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs neeedle                   (#213) | 1-0 (w=1.50-0.00) | Loss ≈ 1.346 | Vitt Tot ≈ 0.888 (Med ≈ 0.592) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.888 (Med ≈ 0.592) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.888 (W ≈ 0.888, L ≈ -0.000)
+vs Ryusei                    (#219) | 1-0 (w=1.00-0.00) | Loss ≈ 0.739 | Vitt Tot ≈ 0.522 (Med ≈ 0.522) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.522 (Med ≈ 0.522) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.522 (W ≈ 0.522, L ≈ -0.000)
+vs Wertyu                    (#274) | 1-0 (w=1.50-0.00) | Loss ≈ 0.178 | Vitt Tot ≈ 0.168 (Med ≈ 0.112) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.168 (Med ≈ 0.112) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.168 (W ≈ 0.168, L ≈ -0.000)
+vs Marco 17                  (#303) | 1-0 (w=1.50-0.00) | Loss ≈ 0.042 | Vitt Tot ≈ 0.042 (Med ≈ 0.028) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.042 (Med ≈ 0.028) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.042 (W ≈ 0.042, L ≈ -0.000)
+vs Tinda                     (#494) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Alucard_                  (#495) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs firstbones                (#13) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Genarog                   (#134) | 0-1 (w=0.00-1.00) | Loss ≈ 0.033 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.032 (Med ≈ -0.032) | Tot ≈ -0.032 (Med ≈ -0.032) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.032 (W ≈ 0.000, L ≈ -0.032)
+vs Suor Genoveffa            (#127) | 0-1 (w=0.00-1.50) | Loss ≈ 0.037 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.036 (Med ≈ -0.024) | Tot ≈ -0.036 (Med ≈ -0.024) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.036 (W ≈ 0.000, L ≈ -0.036)
+vs NatuCliff                 (#133) | 0-1 (w=0.00-1.50) | Loss ≈ 0.044 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.043 (Med ≈ -0.029) | Tot ≈ -0.043 (Med ≈ -0.029) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.043 (W ≈ 0.000, L ≈ -0.043)
+vs Kappa.                    (#205) | 0-1 (w=0.00-1.50) | Loss ≈ 0.600 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.495 (Med ≈ -0.330) | Tot ≈ -0.495 (Med ≈ -0.330) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.495 (W ≈ 0.000, L ≈ -0.495)
+vs Picchiatore Rapagnetta    (#238) | 0-1 (w=0.00-1.50) | Loss ≈ 1.689 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.013 (Med ≈ -0.676) | Tot ≈ -1.013 (Med ≈ -0.676) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -1.013 (W ≈ 0.000, L ≈ -1.013)
+
+Tournament summary (by absolute impact):
+  - Boja Taunt! 1: 5-4 (w=7.50-6.00) | Abs ≈ 2.686 | Signed ≈ -0.489
+  - Ducato Binding Blade: 1-2 (w=1.00-2.00) | Abs ≈ 0.555 | Signed ≈ 0.490
+Total sets across tournaments: 12 | Total signed impact ≈ 0.000 | Total abs impact ≈ 3.241
+
+Tournaments by signed impact (best -> worst):
+  - Ducato Binding Blade: 1-2 | Signed ≈ 0.490 | Abs ≈ 0.555
+  - Boja Taunt! 1: 5-4 | Signed ≈ -0.489 | Abs ≈ 2.686
+
+Quick summary:
+  - Most impactful (by Abs): Boja Taunt! 1.csv -> 5-4 | Abs ≈ 2.686 | Signed ≈ -0.489
+  - Best tournament (by Signed): Ducato Binding Blade.csv -> 1-2 | Signed ≈ 0.490 | Abs ≈ 0.555
+  - Worst tournament (by Signed): Boja Taunt! 1.csv -> 5-4 | Signed ≈ -0.489 | Abs ≈ 2.686

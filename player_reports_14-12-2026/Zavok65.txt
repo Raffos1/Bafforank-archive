@@ -1,0 +1,36 @@
+Report per Zavok65 (#506)
+Ability: -12.5149
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 4-4 (50.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Coree                     (#521) | 1-0 (w=0.75-0.00) | Loss ≈ 0.018 | Vitt Tot ≈ 0.018 (Med ≈ 0.023) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.018 (Med ≈ 0.023) | Tournaments: Cariddi Smash Reboot A Volte Ritornano
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot A Volte Ritornano: 1-0 (w=0.75-0.00) | Tot ≈ 0.018 (W ≈ 0.018, L ≈ -0.000)
+vs Hikari                    (#524) | 1-0 (w=0.75-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Cariddi Smash Reboot A Volte Ritornano
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot A Volte Ritornano: 1-0 (w=0.75-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs Malex                     (#65) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Cariddi Smash Reboot A Volte Ritornano
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot A Volte Ritornano: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs WoodlandCharlie           (#480) | 0-1 (w=0.00-0.75) | Loss ≈ 0.022 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.021 (Med ≈ -0.028) | Tot ≈ -0.021 (Med ≈ -0.028) | Tournaments: Cariddi Smash Reboot A Volte Ritornano
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot A Volte Ritornano: 0-1 (w=0.00-0.75) | Tot ≈ -0.021 (W ≈ 0.000, L ≈ -0.021)
+
+Tournament summary (by absolute impact):
+  - Cariddi Smash Reboot A Volte Ritornano: 2-2 (w=1.50-1.50) | Abs ≈ 0.040 | Signed ≈ -0.003
+Total sets across tournaments: 4 | Total signed impact ≈ -0.003 | Total abs impact ≈ 0.040
+
+Tournaments by signed impact (best -> worst):
+  - Cariddi Smash Reboot A Volte Ritornano: 2-2 | Signed ≈ -0.003 | Abs ≈ 0.040
+
+Quick summary:
+  - Most impactful (by Abs): Cariddi Smash Reboot A Volte Ritornano.csv -> 2-2 | Abs ≈ 0.040 | Signed ≈ -0.003
+  - Best tournament (by Signed): Cariddi Smash Reboot A Volte Ritornano.csv -> 2-2 | Signed ≈ -0.003 | Abs ≈ 0.040
+  - Worst tournament (by Signed): Cariddi Smash Reboot A Volte Ritornano.csv -> 2-2 | Signed ≈ -0.003 | Abs ≈ 0.040

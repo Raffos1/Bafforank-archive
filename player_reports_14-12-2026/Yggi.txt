@@ -1,0 +1,98 @@
+Report per Yggi (#120) (#84)
+Ability: 5.4641
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-2 (0.0%)
+Record vs Top 50 ITA: 0-4 (0.0%)
+Record vs Tutti: 24-20 (54.5%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Arima                     (#101) | 1-0 (w=2.50-0.00) | Loss ≈ 2.378 | Vitt Tot ≈ 1.534 (Med ≈ 0.614) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.534 (Med ≈ 0.614) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 1.534 (W ≈ 1.534, L ≈ -0.000)
+vs Jungle                    (#129) | 1-0 (w=1.70-0.00) | Loss ≈ 0.849 | Vitt Tot ≈ 0.668 (Med ≈ 0.393) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.668 (Med ≈ 0.393) | Tournaments: Smash Class 62
+  Tournaments by impact (most -> least):
+    - Smash Class 62: 1-0 (w=1.70-0.00) | Tot ≈ 0.668 (W ≈ 0.668, L ≈ -0.000)
+vs Draglen                   (#139) | 1-0 (w=1.00-0.00) | Loss ≈ 0.425 | Vitt Tot ≈ 0.346 (Med ≈ 0.346) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.346 (Med ≈ 0.346) | Tournaments: Victory Road 44
+  Tournaments by impact (most -> least):
+    - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.346 (W ≈ 0.346, L ≈ -0.000)
+vs DDDStroyer                (#191) | 1-0 (w=2.50-0.00) | Loss ≈ 0.173 | Vitt Tot ≈ 0.167 (Med ≈ 0.067) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.167 (Med ≈ 0.067) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.167 (W ≈ 0.167, L ≈ -0.000)
+vs Harmonia                  (#231) | 1-0 (w=1.00-0.00) | Loss ≈ 0.012 | Vitt Tot ≈ 0.012 (Med ≈ 0.012) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.012 (Med ≈ 0.012) | Tournaments: Victory Road 44
+  Tournaments by impact (most -> least):
+    - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.012 (W ≈ 0.012, L ≈ -0.000)
+vs Nicklu                    (#251) | 1-0 (w=1.00-0.00) | Loss ≈ 0.007 | Vitt Tot ≈ 0.007 (Med ≈ 0.007) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.007 (Med ≈ 0.007) | Tournaments: Victory Road 44
+  Tournaments by impact (most -> least):
+    - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.007 (W ≈ 0.007, L ≈ -0.000)
+vs Kermit                    (#261) | 1-0 (w=1.00-0.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.005 (Med ≈ 0.005) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.005 (Med ≈ 0.005) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.005 (W ≈ 0.005, L ≈ -0.000)
+vs Ducknboat                 (#297) | 1-0 (w=1.70-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Smash Class 61
+  Tournaments by impact (most -> least):
+    - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs Kayser95 (BR)             (#346.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Victory Road 44
+  Tournaments by impact (most -> least):
+    - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs BlueRB                    (#369) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 61
+  Tournaments by impact (most -> least):
+    - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs pollice                   (#372) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 61
+  Tournaments by impact (most -> least):
+    - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs TOM                       (#436) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 62
+  Tournaments by impact (most -> least):
+    - Smash Class 62: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Forze                     (#5) | 0-1 (w=0.00-1.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.002 (Med ≈ -0.002) | Tot ≈ -0.002 (Med ≈ -0.002) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.002 (W ≈ 0.000, L ≈ -0.002)
+vs RawBean                   (#15) | 0-1 (w=0.00-1.70) | Loss ≈ 0.019 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.019 (Med ≈ -0.011) | Tot ≈ -0.019 (Med ≈ -0.011) | Tournaments: Smash Class 62
+  Tournaments by impact (most -> least):
+    - Smash Class 62: 0-1 (w=0.00-1.70) | Tot ≈ -0.019 (W ≈ 0.000, L ≈ -0.019)
+vs Mettyu                    (#62) | 0-1 (w=0.00-1.00) | Loss ≈ 0.074 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.071 (Med ≈ -0.071) | Tot ≈ -0.071 (Med ≈ -0.071) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.071 (W ≈ 0.000, L ≈ -0.071)
+vs MVarmata                  (#43) | 0-1 (w=0.00-1.70) | Loss ≈ 0.097 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.094 (Med ≈ -0.055) | Tot ≈ -0.094 (Med ≈ -0.055) | Tournaments: Smash Class 61
+  Tournaments by impact (most -> least):
+    - Smash Class 61: 0-1 (w=0.00-1.70) | Tot ≈ -0.094 (W ≈ 0.000, L ≈ -0.094)
+vs Diragon                   (#56) | 0-1 (w=0.00-2.50) | Loss ≈ 0.279 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.264 (Med ≈ -0.106) | Tot ≈ -0.264 (Med ≈ -0.106) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.264 (W ≈ 0.000, L ≈ -0.264)
+vs ProMeteor                 (#79) | 0-1 (w=0.00-1.70) | Loss ≈ 0.416 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.369 (Med ≈ -0.217) | Tot ≈ -0.369 (Med ≈ -0.217) | Tournaments: Smash Class 61
+  Tournaments by impact (most -> least):
+    - Smash Class 61: 0-1 (w=0.00-1.70) | Tot ≈ -0.369 (W ≈ 0.000, L ≈ -0.369)
+vs Olaf                      (#114) | 0-1 (w=0.00-1.00) | Loss ≈ 0.566 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.432 (Med ≈ -0.432) | Tot ≈ -0.432 (Med ≈ -0.432) | Tournaments: Victory Road 44
+  Tournaments by impact (most -> least):
+    - Victory Road 44: 0-1 (w=0.00-1.00) | Tot ≈ -0.432 (W ≈ 0.000, L ≈ -0.432)
+vs Climax                    (#83) | 0-1 (w=0.00-2.50) | Loss ≈ 0.475 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.433 (Med ≈ -0.173) | Tot ≈ -0.433 (Med ≈ -0.173) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.433 (W ≈ 0.000, L ≈ -0.433)
+vs Yazbat                    (#95) | 0-1 (w=0.00-1.70) | Loss ≈ 0.566 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.482 (Med ≈ -0.283) | Tot ≈ -0.482 (Med ≈ -0.283) | Tournaments: Smash Class 62
+  Tournaments by impact (most -> least):
+    - Smash Class 62: 0-1 (w=0.00-1.70) | Tot ≈ -0.482 (W ≈ 0.000, L ≈ -0.482)
+vs geno2205                     (#131) | 0-1 (w=0.00-1.00) | Loss ≈ 0.855 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.575 (Med ≈ -0.575) | Tot ≈ -0.575 (Med ≈ -0.575) | Tournaments: Victory Road 44
+  Tournaments by impact (most -> least):
+    - Victory Road 44: 0-1 (w=0.00-1.00) | Tot ≈ -0.575 (W ≈ 0.000, L ≈ -0.575)
+
+Tournament summary (by absolute impact):
+  - Smash Masterclass 6: 2-2 (w=5.00-5.00) | Abs ≈ 2.398 | Signed ≈ 1.004
+  - Victory Road 44: 4-2 (w=4.00-2.00) | Abs ≈ 1.372 | Signed ≈ -0.641
+  - Smash Class 62: 2-2 (w=3.40-3.40) | Abs ≈ 1.169 | Signed ≈ 0.168
+  - Smash Class 61: 3-2 (w=5.10-3.40) | Abs ≈ 0.465 | Signed ≈ -0.461
+  - Ducato Binding Blade: 1-2 (w=1.00-2.00) | Abs ≈ 0.078 | Signed ≈ -0.068
+Total sets across tournaments: 22 | Total signed impact ≈ 0.001 | Total abs impact ≈ 5.482
+
+Tournaments by signed impact (best -> worst):
+  - Smash Masterclass 6: 2-2 | Signed ≈ 1.004 | Abs ≈ 2.398
+  - Smash Class 62: 2-2 | Signed ≈ 0.168 | Abs ≈ 1.169
+  - Ducato Binding Blade: 1-2 | Signed ≈ -0.068 | Abs ≈ 0.078
+  - Smash Class 61: 3-2 | Signed ≈ -0.461 | Abs ≈ 0.465
+  - Victory Road 44: 4-2 | Signed ≈ -0.641 | Abs ≈ 1.372
+
+Quick summary:
+  - Most impactful (by Abs): Smash Masterclass 6.csv -> 2-2 | Abs ≈ 2.398 | Signed ≈ 1.004
+  - Best tournament (by Signed): Smash Masterclass 6.csv -> 2-2 | Signed ≈ 1.004 | Abs ≈ 2.398
+  - Worst tournament (by Signed): Victory Road 44.csv -> 4-2 | Signed ≈ -0.641 | Abs ≈ 1.372

@@ -1,0 +1,33 @@
+Report per 99 (#254)
+Ability: 0.5153
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-1 (0.0%)
+Record vs Tutti: 2-4 (33.3%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs ToasterDani               (#283) | 1-0 (w=1.00-0.00) | Loss ≈ 0.307 | Vitt Tot ≈ 0.265 (Med ≈ 0.265) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.265 (Med ≈ 0.265) | Tournaments: Path to Glory 24
+  Tournaments by impact (most -> least):
+    - Path to Glory 24: 1-0 (w=1.00-0.00) | Tot ≈ 0.265 (W ≈ 0.265, L ≈ -0.000)
+vs Leagh                     (#34) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Path to Glory 24
+  Tournaments by impact (most -> least):
+    - Path to Glory 24: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Manhattan                 (#226) | 0-1 (w=0.00-1.00) | Loss ≈ 0.307 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.264 (Med ≈ -0.264) | Tot ≈ -0.264 (Med ≈ -0.264) | Tournaments: Path to Glory 24
+  Tournaments by impact (most -> least):
+    - Path to Glory 24: 0-1 (w=0.00-1.00) | Tot ≈ -0.264 (W ≈ 0.000, L ≈ -0.264)
+
+Tournament summary (by absolute impact):
+  - Path to Glory 24: 1-2 (w=1.00-2.00) | Abs ≈ 0.529 | Signed ≈ 0.000
+Total sets across tournaments: 3 | Total signed impact ≈ 0.000 | Total abs impact ≈ 0.529
+
+Tournaments by signed impact (best -> worst):
+  - Path to Glory 24: 1-2 | Signed ≈ 0.000 | Abs ≈ 0.529
+
+Quick summary:
+  - Most impactful (by Abs): Path to Glory 24.csv -> 1-2 | Abs ≈ 0.529 | Signed ≈ 0.000
+  - Best tournament (by Signed): Path to Glory 24.csv -> 1-2 | Signed ≈ 0.000 | Abs ≈ 0.529
+  - Worst tournament (by Signed): Path to Glory 24.csv -> 1-2 | Signed ≈ 0.000 | Abs ≈ 0.529

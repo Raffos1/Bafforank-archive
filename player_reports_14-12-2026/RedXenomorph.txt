@@ -1,0 +1,65 @@
+Report per RedXenomorph (#199) (#133)
+Ability: 2.5187
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 0-4 (0.0%)
+Record vs Tutti: 10-16 (38.5%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Ikki                      (#189) | 1-0 (w=1.50-0.00) | Loss ≈ 1.508 | Vitt Tot ≈ 0.951 (Med ≈ 0.634) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.951 (Med ≈ 0.634) | Tournaments: Winds of Piracy 21
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 21: 1-0 (w=1.50-0.00) | Tot ≈ 0.951 (W ≈ 0.951, L ≈ -0.000)
+vs Lynx                      (#222) | 1-0 (w=1.50-0.00) | Loss ≈ 0.532 | Vitt Tot ≈ 0.448 (Med ≈ 0.299) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.448 (Med ≈ 0.299) | Tournaments: Winds of Piracy 19
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 19: 1-0 (w=1.50-0.00) | Tot ≈ 0.448 (W ≈ 0.448, L ≈ -0.000)
+vs Emerillion                (#207) | 1-0 (w=1.00-0.00) | Loss ≈ 0.562 | Vitt Tot ≈ 0.430 (Med ≈ 0.430) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.430 (Med ≈ 0.430) | Tournaments: Winds of Piracy 22
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.430 (W ≈ 0.430, L ≈ -0.000)
+vs Toon11                    (#449) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Winds of Piracy 22
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs BAF                       (#465) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Winds of Piracy 21
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 21: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Porké                     (#14) | 0-1 (w=0.00-1.50) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.000) | Tot ≈ -0.001 (Med ≈ -0.000) | Tournaments: Winds of Piracy 21
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 21: 0-1 (w=0.00-1.50) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
+vs Lore                      (#53) | 0-1 (w=0.00-1.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.005 (Med ≈ -0.005) | Tot ≈ -0.005 (Med ≈ -0.005) | Tournaments: Winds of Piracy 22
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 22: 0-1 (w=0.00-1.00) | Tot ≈ -0.005 (W ≈ 0.000, L ≈ -0.005)
+vs BigEma                    (#44) | 0-2 (w=0.00-2.50) | Loss ≈ 0.007 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.007 (Med ≈ -0.003) | Tot ≈ -0.007 (Med ≈ -0.003) | Tournaments: Winds of Piracy 19, Winds of Piracy 22
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 22: 0-1 (w=0.00-1.00) | Tot ≈ -0.003 (W ≈ 0.000, L ≈ -0.003)
+    - Winds of Piracy 19: 0-1 (w=0.00-1.50) | Tot ≈ -0.004 (W ≈ 0.000, L ≈ -0.004)
+vs Zio Al                    (#82) | 0-1 (w=0.00-1.50) | Loss ≈ 0.013 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.013 (Med ≈ -0.008) | Tot ≈ -0.013 (Med ≈ -0.008) | Tournaments: Winds of Piracy 20
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 20: 0-1 (w=0.00-1.50) | Tot ≈ -0.013 (W ≈ 0.000, L ≈ -0.013)
+vs Arima                     (#101) | 0-1 (w=0.00-1.50) | Loss ≈ 0.044 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.044 (Med ≈ -0.029) | Tot ≈ -0.044 (Med ≈ -0.029) | Tournaments: Winds of Piracy 21
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 21: 0-1 (w=0.00-1.50) | Tot ≈ -0.044 (W ≈ 0.000, L ≈ -0.044)
+vs ZioJanny                  (#209) | 0-2 (w=0.00-3.00) | Loss ≈ 2.648 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.759 (Med ≈ -0.586) | Tot ≈ -1.759 (Med ≈ -0.586) | Tournaments: Winds of Piracy 19, Winds of Piracy 20
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 19: 0-1 (w=0.00-1.50) | Tot ≈ -0.880 (W ≈ 0.000, L ≈ -0.880)
+    - Winds of Piracy 20: 0-1 (w=0.00-1.50) | Tot ≈ -0.880 (W ≈ 0.000, L ≈ -0.880)
+
+Tournament summary (by absolute impact):
+  - Winds of Piracy 19: 1-2 (w=1.50-3.00) | Abs ≈ 1.332 | Signed ≈ -0.436
+  - Winds of Piracy 21: 2-2 (w=3.00-3.00) | Abs ≈ 0.995 | Signed ≈ 0.907
+  - Winds of Piracy 20: 0-2 (w=0.00-3.00) | Abs ≈ 0.892 | Signed ≈ -0.892
+  - Winds of Piracy 22: 2-2 (w=2.00-2.00) | Abs ≈ 0.438 | Signed ≈ 0.422
+Total sets across tournaments: 13 | Total signed impact ≈ 0.001 | Total abs impact ≈ 3.657
+
+Tournaments by signed impact (best -> worst):
+  - Winds of Piracy 21: 2-2 | Signed ≈ 0.907 | Abs ≈ 0.995
+  - Winds of Piracy 22: 2-2 | Signed ≈ 0.422 | Abs ≈ 0.438
+  - Winds of Piracy 19: 1-2 | Signed ≈ -0.436 | Abs ≈ 1.332
+  - Winds of Piracy 20: 0-2 | Signed ≈ -0.892 | Abs ≈ 0.892
+
+Quick summary:
+  - Most impactful (by Abs): Winds of Piracy 19.csv -> 1-2 | Abs ≈ 1.332 | Signed ≈ -0.436
+  - Best tournament (by Signed): Winds of Piracy 21.csv -> 2-2 | Signed ≈ 0.907 | Abs ≈ 0.995
+  - Worst tournament (by Signed): Winds of Piracy 20.csv -> 0-2 | Signed ≈ -0.892 | Abs ≈ 0.892

@@ -1,0 +1,39 @@
+Report per Magri96 (#93)
+Ability: 6.3968
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 1-1 (50.0%)
+Record vs Tutti: 6-4 (60.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Loewe                     (#55) | 1-0 (w=1.00-0.00) | Loss ≈ 1.195 | Vitt Tot ≈ 0.697 (Med ≈ 0.697) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.697 (Med ≈ 0.697) | Tournaments: Victory Road 43
+  Tournaments by impact (most -> least):
+    - Victory Road 43: 1-0 (w=1.00-0.00) | Tot ≈ 0.697 (W ≈ 0.697, L ≈ -0.000)
+vs Draglen                   (#139) | 1-0 (w=1.00-0.00) | Loss ≈ 0.132 | Vitt Tot ≈ 0.124 (Med ≈ 0.124) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.124 (Med ≈ 0.124) | Tournaments: Victory Road 43
+  Tournaments by impact (most -> least):
+    - Victory Road 43: 1-0 (w=1.00-0.00) | Tot ≈ 0.124 (W ≈ 0.124, L ≈ -0.000)
+vs bingus                    (#381) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Victory Road 43
+  Tournaments by impact (most -> least):
+    - Victory Road 43: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs firstbones                (#13) | 0-1 (w=0.00-1.00) | Loss ≈ 0.024 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.024 (Med ≈ -0.024) | Tot ≈ -0.024 (Med ≈ -0.024) | Tournaments: Victory Road 43
+  Tournaments by impact (most -> least):
+    - Victory Road 43: 0-1 (w=0.00-1.00) | Tot ≈ -0.024 (W ≈ 0.000, L ≈ -0.024)
+vs MisterVreo                (#128) | 0-1 (w=0.00-1.00) | Loss ≈ 1.587 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.796 (Med ≈ -0.796) | Tot ≈ -0.796 (Med ≈ -0.796) | Tournaments: Victory Road 43
+  Tournaments by impact (most -> least):
+    - Victory Road 43: 0-1 (w=0.00-1.00) | Tot ≈ -0.796 (W ≈ 0.000, L ≈ -0.796)
+
+Tournament summary (by absolute impact):
+  - Victory Road 43: 3-2 (w=3.00-2.00) | Abs ≈ 1.640 | Signed ≈ 0.001
+Total sets across tournaments: 5 | Total signed impact ≈ 0.001 | Total abs impact ≈ 1.640
+
+Tournaments by signed impact (best -> worst):
+  - Victory Road 43: 3-2 | Signed ≈ 0.001 | Abs ≈ 1.640
+
+Quick summary:
+  - Most impactful (by Abs): Victory Road 43.csv -> 3-2 | Abs ≈ 1.640 | Signed ≈ 0.001
+  - Best tournament (by Signed): Victory Road 43.csv -> 3-2 | Signed ≈ 0.001 | Abs ≈ 1.640
+  - Worst tournament (by Signed): Victory Road 43.csv -> 3-2 | Signed ≈ 0.001 | Abs ≈ 1.640

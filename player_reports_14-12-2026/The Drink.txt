@@ -1,0 +1,50 @@
+Report per The Drink (#273) (#170)
+Ability: -0.1732
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 4-12 (25.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs AlanFir3                  (#248) | 1-0 (w=0.75-0.00) | Loss ≈ 0.976 | Vitt Tot ≈ 0.546 (Med ≈ 0.728) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.546 (Med ≈ 0.728) | Tournaments: Victory Road 42
+  Tournaments by impact (most -> least):
+    - Victory Road 42: 1-0 (w=0.75-0.00) | Tot ≈ 0.546 (W ≈ 0.546, L ≈ -0.000)
+vs Shizu                     (#433) | 1-0 (w=1.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Victory Road 41
+  Tournaments by impact (most -> least):
+    - Victory Road 41: 1-0 (w=1.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs Macho                     (#104) | 0-1 (w=0.00-0.75) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.002) | Tot ≈ -0.001 (Med ≈ -0.002) | Tournaments: Victory Road 42
+  Tournaments by impact (most -> least):
+    - Victory Road 42: 0-1 (w=0.00-0.75) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
+vs Draglen                   (#139) | 0-1 (w=0.00-1.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.005 (Med ≈ -0.005) | Tot ≈ -0.005 (Med ≈ -0.005) | Tournaments: Victory Road 41
+  Tournaments by impact (most -> least):
+    - Victory Road 41: 0-1 (w=0.00-1.00) | Tot ≈ -0.005 (W ≈ 0.000, L ≈ -0.005)
+vs Sparkyy                   (#142) | 0-2 (w=0.00-1.75) | Loss ≈ 0.009 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.009 (Med ≈ -0.005) | Tot ≈ -0.009 (Med ≈ -0.005) | Tournaments: Victory Road 41, Victory Road 42
+  Tournaments by impact (most -> least):
+    - Victory Road 42: 0-1 (w=0.00-0.75) | Tot ≈ -0.004 (W ≈ 0.000, L ≈ -0.004)
+    - Victory Road 41: 0-1 (w=0.00-1.00) | Tot ≈ -0.005 (W ≈ 0.000, L ≈ -0.005)
+vs AeroPancake               (#149) | 0-1 (w=0.00-1.50) | Loss ≈ 0.010 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.010 (Med ≈ -0.007) | Tot ≈ -0.010 (Med ≈ -0.007) | Tournaments: Next Level - Chapter 5
+  Tournaments by impact (most -> least):
+    - Next Level - Chapter 5: 0-1 (w=0.00-1.50) | Tot ≈ -0.010 (W ≈ 0.000, L ≈ -0.010)
+vs Synterface                (#257) | 0-1 (w=0.00-1.50) | Loss ≈ 0.640 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.521 (Med ≈ -0.348) | Tot ≈ -0.521 (Med ≈ -0.348) | Tournaments: Next Level - Chapter 5
+  Tournaments by impact (most -> least):
+    - Next Level - Chapter 5: 0-1 (w=0.00-1.50) | Tot ≈ -0.521 (W ≈ 0.000, L ≈ -0.521)
+
+Tournament summary (by absolute impact):
+  - Victory Road 42: 1-2 (w=0.75-1.50) | Abs ≈ 0.551 | Signed ≈ 0.541
+  - Next Level - Chapter 5: 0-2 (w=0.00-3.00) | Abs ≈ 0.531 | Signed ≈ -0.531
+  - Victory Road 41: 1-2 (w=1.00-2.00) | Abs ≈ 0.011 | Signed ≈ -0.009
+Total sets across tournaments: 8 | Total signed impact ≈ -0.000 | Total abs impact ≈ 1.094
+
+Tournaments by signed impact (best -> worst):
+  - Victory Road 42: 1-2 | Signed ≈ 0.541 | Abs ≈ 0.551
+  - Victory Road 41: 1-2 | Signed ≈ -0.009 | Abs ≈ 0.011
+  - Next Level - Chapter 5: 0-2 | Signed ≈ -0.531 | Abs ≈ 0.531
+
+Quick summary:
+  - Most impactful (by Abs): Victory Road 42.csv -> 1-2 | Abs ≈ 0.551 | Signed ≈ 0.541
+  - Best tournament (by Signed): Victory Road 42.csv -> 1-2 | Signed ≈ 0.541 | Abs ≈ 0.551
+  - Worst tournament (by Signed): Next Level - Chapter 5.csv -> 0-2 | Signed ≈ -0.531 | Abs ≈ 0.531

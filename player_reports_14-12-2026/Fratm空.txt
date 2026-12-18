@@ -1,0 +1,73 @@
+Report per Fratm空 (#224) (#144)
+Ability: 1.6079
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-3 (0.0%)
+Record vs Tutti: 20-16 (55.6%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Ryusei                    (#219) | 2-1 (w=1.75-0.75) | Loss ≈ 1.883 | Vitt Tot ≈ 0.987 (Med ≈ 0.564) | Sconf Tot ≈ -0.327 (Med ≈ -0.436) | Tot ≈ 0.660 (Med ≈ 0.264) | Tournaments: Toucan's Fight Club 29, Toucan's Fight Club 31
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 31: 1-0 (w=1.00-0.00) | Tot ≈ 0.564 (W ≈ 0.564, L ≈ -0.000)
+    - Toucan's Fight Club 29: 1-1 (w=0.75-0.75) | Tot ≈ 0.096 (W ≈ 0.423, L ≈ -0.327)
+vs Marius                    (#246) | 2-0 (w=1.75-0.00) | Loss ≈ 0.655 | Vitt Tot ≈ 0.546 (Med ≈ 0.312) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.546 (Med ≈ 0.312) | Tournaments: Toucan's Fight Club 29, Toucan's Fight Club 31
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 31: 1-0 (w=1.00-0.00) | Tot ≈ 0.312 (W ≈ 0.312, L ≈ -0.000)
+    - Toucan's Fight Club 29: 1-0 (w=0.75-0.00) | Tot ≈ 0.234 (W ≈ 0.234, L ≈ -0.000)
+vs ErenSans99                (#282) | 2-0 (w=1.75-0.00) | Loss ≈ 0.201 | Vitt Tot ≈ 0.190 (Med ≈ 0.108) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.190 (Med ≈ 0.108) | Tournaments: Toucan's Fight Club 29, Toucan's Fight Club 30
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 30: 1-0 (w=1.00-0.00) | Tot ≈ 0.108 (W ≈ 0.108, L ≈ -0.000)
+    - Toucan's Fight Club 29: 1-0 (w=0.75-0.00) | Tot ≈ 0.081 (W ≈ 0.081, L ≈ -0.000)
+vs SNK                       (#278) | 1-0 (w=1.00-0.00) | Loss ≈ 0.135 | Vitt Tot ≈ 0.126 (Med ≈ 0.126) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.126 (Med ≈ 0.126) | Tournaments: Toucan's Fight Club 31
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 31: 1-0 (w=1.00-0.00) | Tot ≈ 0.126 (W ≈ 0.126, L ≈ -0.000)
+vs Fwerix                    (#411) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 29
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 29: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Jojo (Campania)           (#518) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 32
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Otrebor                   (#31) | 0-1 (w=0.00-1.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.001) | Tot ≈ -0.001 (Med ≈ -0.001) | Tournaments: Toucan's Fight Club 31
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 31: 0-1 (w=0.00-1.00) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
+vs Raicuta                   (#41) | 0-1 (w=0.00-0.75) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.001) | Tot ≈ -0.001 (Med ≈ -0.001) | Tournaments: Toucan's Fight Club 29
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 29: 0-1 (w=0.00-0.75) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
+vs Diragon                   (#56) | 0-1 (w=0.00-1.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.002 (Med ≈ -0.002) | Tot ≈ -0.002 (Med ≈ -0.002) | Tournaments: Toucan's Fight Club 31
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 31: 0-1 (w=0.00-1.00) | Tot ≈ -0.002 (W ≈ 0.000, L ≈ -0.002)
+vs Alby                      (#78) | 0-1 (w=0.00-1.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.003 (Med ≈ -0.003) | Tot ≈ -0.003 (Med ≈ -0.003) | Tournaments: Toucan's Fight Club 30
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 30: 0-1 (w=0.00-1.00) | Tot ≈ -0.003 (W ≈ 0.000, L ≈ -0.003)
+vs Shadey                    (#180) | 0-1 (w=0.00-1.00) | Loss ≈ 0.156 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.144 (Med ≈ -0.144) | Tot ≈ -0.144 (Med ≈ -0.144) | Tournaments: Toucan's Fight Club 32
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 32: 0-1 (w=0.00-1.00) | Tot ≈ -0.144 (W ≈ 0.000, L ≈ -0.144)
+vs X (Campania)              (#235) | 0-1 (w=0.00-1.00) | Loss ≈ 0.942 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.610 (Med ≈ -0.610) | Tot ≈ -0.610 (Med ≈ -0.610) | Tournaments: Toucan's Fight Club 30
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 30: 0-1 (w=0.00-1.00) | Tot ≈ -0.610 (W ≈ 0.000, L ≈ -0.610)
+vs DKSB84                    (#272) | 1-1 (w=0.75-1.00) | Loss ≈ 2.104 | Vitt Tot ≈ 0.102 (Med ≈ 0.136) | Sconf Tot ≈ -0.864 (Med ≈ -0.864) | Tot ≈ -0.762 (Med ≈ -0.435) | Tournaments: Toucan's Fight Club 29, Toucan's Fight Club 32
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 29: 1-0 (w=0.75-0.00) | Tot ≈ 0.102 (W ≈ 0.102, L ≈ -0.000)
+    - Toucan's Fight Club 32: 0-1 (w=0.00-1.00) | Tot ≈ -0.864 (W ≈ 0.000, L ≈ -0.864)
+
+Tournament summary (by absolute impact):
+  - Toucan's Fight Club 32: 1-2 (w=1.00-2.00) | Abs ≈ 1.008 | Signed ≈ -1.008
+  - Toucan's Fight Club 31: 3-2 (w=3.00-2.00) | Abs ≈ 1.005 | Signed ≈ 1.000
+  - Toucan's Fight Club 30: 1-2 (w=1.00-2.00) | Abs ≈ 0.722 | Signed ≈ -0.505
+  - Toucan's Fight Club 29: 5-2 (w=3.75-1.50) | Abs ≈ 0.515 | Signed ≈ 0.513
+Total sets across tournaments: 18 | Total signed impact ≈ 0.000 | Total abs impact ≈ 3.250
+
+Tournaments by signed impact (best -> worst):
+  - Toucan's Fight Club 31: 3-2 | Signed ≈ 1.000 | Abs ≈ 1.005
+  - Toucan's Fight Club 29: 5-2 | Signed ≈ 0.513 | Abs ≈ 0.515
+  - Toucan's Fight Club 30: 1-2 | Signed ≈ -0.505 | Abs ≈ 0.722
+  - Toucan's Fight Club 32: 1-2 | Signed ≈ -1.008 | Abs ≈ 1.008
+
+Quick summary:
+  - Most impactful (by Abs): Toucan's Fight Club 32.csv -> 1-2 | Abs ≈ 1.008 | Signed ≈ -1.008
+  - Best tournament (by Signed): Toucan's Fight Club 31.csv -> 3-2 | Signed ≈ 1.000 | Abs ≈ 1.005
+  - Worst tournament (by Signed): Toucan's Fight Club 32.csv -> 1-2 | Signed ≈ -1.008 | Abs ≈ 1.008

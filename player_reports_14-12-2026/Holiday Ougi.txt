@@ -1,0 +1,121 @@
+Report per Holiday Ougi (#121) (#85)
+Ability: 5.4239
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 0-6 (0.0%)
+Record vs Tutti: 30-32 (48.4%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Climax                    (#83) | 1-1 (w=1.00-1.00) | Loss ≈ 1.971 | Vitt Tot ≈ 0.833 (Med ≈ 0.833) | Sconf Tot ≈ -0.167 (Med ≈ -0.167) | Tot ≈ 0.666 (Med ≈ 0.333) | Tournaments: Dehscension XLV, Dehscension XLVII
+  Tournaments by impact (most -> least):
+    - Dehscension XLVII: 1-0 (w=1.00-0.00) | Tot ≈ 0.833 (W ≈ 0.833, L ≈ -0.000)
+    - Dehscension XLV: 0-1 (w=0.00-1.00) | Tot ≈ -0.167 (W ≈ 0.000, L ≈ -0.167)
+vs Claude                    (#84) | 1-0 (w=0.75-0.00) | Loss ≈ 1.447 | Vitt Tot ≈ 0.641 (Med ≈ 0.855) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.641 (Med ≈ 0.855) | Tournaments: Puglia FGC - Round 14
+  Tournaments by impact (most -> least):
+    - Puglia FGC - Round 14: 1-0 (w=0.75-0.00) | Tot ≈ 0.641 (W ≈ 0.641, L ≈ -0.000)
+vs Hell shake                (#122) | 1-0 (w=1.00-0.00) | Loss ≈ 0.721 | Vitt Tot ≈ 0.514 (Med ≈ 0.514) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.514 (Med ≈ 0.514) | Tournaments: Dehtour III
+  Tournaments by impact (most -> least):
+    - Dehtour III: 1-0 (w=1.00-0.00) | Tot ≈ 0.514 (W ≈ 0.514, L ≈ -0.000)
+vs Ndrept                    (#161) | 2-0 (w=1.75-0.00) | Loss ≈ 0.427 | Vitt Tot ≈ 0.379 (Med ≈ 0.217) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.379 (Med ≈ 0.217) | Tournaments: Dehscension XLVI, Dehscension XLVII
+  Tournaments by impact (most -> least):
+    - Dehscension XLVII: 1-0 (w=1.00-0.00) | Tot ≈ 0.217 (W ≈ 0.217, L ≈ -0.000)
+    - Dehscension XLVI: 1-0 (w=0.75-0.00) | Tot ≈ 0.163 (W ≈ 0.163, L ≈ -0.000)
+vs Xentor                    (#173) | 1-0 (w=1.50-0.00) | Loss ≈ 0.218 | Vitt Tot ≈ 0.203 (Med ≈ 0.135) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.203 (Med ≈ 0.135) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.203 (W ≈ 0.203, L ≈ -0.000)
+vs Kappa.                    (#205) | 1-0 (w=1.50-0.00) | Loss ≈ 0.067 | Vitt Tot ≈ 0.066 (Med ≈ 0.044) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.066 (Med ≈ 0.044) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.066 (W ≈ 0.066, L ≈ -0.000)
+vs Fede64                    (#118) | 1-1 (w=1.00-1.00) | Loss ≈ 1.389 | Vitt Tot ≈ 0.527 (Med ≈ 0.527) | Sconf Tot ≈ -0.473 (Med ≈ -0.473) | Tot ≈ 0.054 (Med ≈ 0.027) | Tournaments: Dehscension XLVII, Dehtour III
+  Tournaments by impact (most -> least):
+    - Dehscension XLVII: 1-0 (w=1.00-0.00) | Tot ≈ 0.527 (W ≈ 0.527, L ≈ -0.000)
+    - Dehtour III: 0-1 (w=0.00-1.00) | Tot ≈ -0.473 (W ≈ 0.000, L ≈ -0.473)
+vs Spettrofotometro          (#245) | 2-0 (w=3.25-0.00) | Loss ≈ 0.029 | Vitt Tot ≈ 0.029 (Med ≈ 0.009) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.029 (Med ≈ 0.009) | Tournaments: Dehscension XLVI, Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.022 (W ≈ 0.022, L ≈ -0.000)
+    - Dehscension XLVI: 1-0 (w=0.75-0.00) | Tot ≈ 0.007 (W ≈ 0.007, L ≈ -0.000)
+vs Paciurio                  (#316) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Dehscension XLVI
+  Tournaments by impact (most -> least):
+    - Dehscension XLVI: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Merula                   (#322) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Dehscension XLVI
+  Tournaments by impact (most -> least):
+    - Dehscension XLVI: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Martsuki                  (#460) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Dehscension XLV
+  Tournaments by impact (most -> least):
+    - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Alucard_                  (#495) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs KurooSakura               (#501) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Puglia FGC - Round 14
+  Tournaments by impact (most -> least):
+    - Puglia FGC - Round 14: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Siron                     (#12) | 0-1 (w=0.00-1.50) | Loss ≈ 0.009 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.009 (Med ≈ -0.006) | Tot ≈ -0.009 (Med ≈ -0.006) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.009 (W ≈ 0.000, L ≈ -0.009)
+vs Zhab                      (#39) | 0-1 (w=0.00-0.75) | Loss ≈ 0.038 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.037 (Med ≈ -0.050) | Tot ≈ -0.037 (Med ≈ -0.050) | Tournaments: Puglia FGC - Round 14
+  Tournaments by impact (most -> least):
+    - Puglia FGC - Round 14: 0-1 (w=0.00-0.75) | Tot ≈ -0.037 (W ≈ 0.000, L ≈ -0.037)
+vs Oshawott2206              (#29) | 0-2 (w=0.00-1.75) | Loss ≈ 0.043 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.043 (Med ≈ -0.024) | Tot ≈ -0.043 (Med ≈ -0.024) | Tournaments: Dehscension XLVI, Dehtour III
+  Tournaments by impact (most -> least):
+    - Dehscension XLVI: 0-1 (w=0.00-0.75) | Tot ≈ -0.018 (W ≈ 0.000, L ≈ -0.018)
+    - Dehtour III: 0-1 (w=0.00-1.00) | Tot ≈ -0.024 (W ≈ 0.000, L ≈ -0.024)
+vs reverseZ                  (#61) | 0-1 (w=0.00-0.75) | Loss ≈ 0.067 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.064 (Med ≈ -0.086) | Tot ≈ -0.064 (Med ≈ -0.086) | Tournaments: Puglia FGC - Round 14
+  Tournaments by impact (most -> least):
+    - Puglia FGC - Round 14: 0-1 (w=0.00-0.75) | Tot ≈ -0.064 (W ≈ 0.000, L ≈ -0.064)
+vs Diragon                   (#56) | 0-1 (w=0.00-0.75) | Loss ≈ 0.081 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.076 (Med ≈ -0.102) | Tot ≈ -0.076 (Med ≈ -0.102) | Tournaments: Dehscension XLVI
+  Tournaments by impact (most -> least):
+    - Dehscension XLVI: 0-1 (w=0.00-0.75) | Tot ≈ -0.076 (W ≈ 0.000, L ≈ -0.076)
+vs TunaLink                  (#38) | 0-1 (w=0.00-2.50) | Loss ≈ 0.101 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.099 (Med ≈ -0.039) | Tot ≈ -0.099 (Med ≈ -0.039) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.099 (W ≈ 0.000, L ≈ -0.099)
+vs Fyze                      (#64) | 0-1 (w=0.00-1.00) | Loss ≈ 0.129 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.121 (Med ≈ -0.121) | Tot ≈ -0.121 (Med ≈ -0.121) | Tournaments: Dehscension XLVII
+  Tournaments by impact (most -> least):
+    - Dehscension XLVII: 0-1 (w=0.00-1.00) | Tot ≈ -0.121 (W ≈ 0.000, L ≈ -0.121)
+vs MIG                       (#69) | 0-1 (w=0.00-1.00) | Loss ≈ 0.133 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.124 (Med ≈ -0.124) | Tot ≈ -0.124 (Med ≈ -0.124) | Tournaments: Dehscension XLVII
+  Tournaments by impact (most -> least):
+    - Dehscension XLVII: 0-1 (w=0.00-1.00) | Tot ≈ -0.124 (W ≈ 0.000, L ≈ -0.124)
+vs Tenma                     (#92) | 0-1 (w=0.00-1.00) | Loss ≈ 0.246 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.218 (Med ≈ -0.218) | Tot ≈ -0.218 (Med ≈ -0.218) | Tournaments: Dehscension XLV
+  Tournaments by impact (most -> least):
+    - Dehscension XLV: 0-1 (w=0.00-1.00) | Tot ≈ -0.218 (W ≈ 0.000, L ≈ -0.218)
+vs Carlo Conti                   (#75) | 0-1 (w=0.00-2.00) | Loss ≈ 0.238 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.224 (Med ≈ -0.112) | Tot ≈ -0.224 (Med ≈ -0.112) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.224 (W ≈ 0.000, L ≈ -0.224)
+vs EdgyKing                  (#72) | 0-1 (w=0.00-2.50) | Loss ≈ 0.321 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.301 (Med ≈ -0.120) | Tot ≈ -0.301 (Med ≈ -0.120) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.301 (W ≈ 0.000, L ≈ -0.301)
+vs SnakeAckerman             (#98) | 0-1 (w=0.00-2.00) | Loss ≈ 0.508 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.448 (Med ≈ -0.224) | Tot ≈ -0.448 (Med ≈ -0.224) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.448 (W ≈ 0.000, L ≈ -0.448)
+vs Suor Genoveffa            (#127) | 0-1 (w=0.00-1.50) | Loss ≈ 1.115 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.787 (Med ≈ -0.524) | Tot ≈ -0.787 (Med ≈ -0.524) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.787 (W ≈ 0.000, L ≈ -0.787)
+
+Tournament summary (by absolute impact):
+  - Dehscension XLVII: 3-2 (w=3.00-2.00) | Abs ≈ 1.822 | Signed ≈ 1.331
+  - Boja Taunt! 1: 3-2 (w=4.50-3.00) | Abs ≈ 1.064 | Signed ≈ -0.527
+  - Dehtour III: 1-2 (w=1.00-2.00) | Abs ≈ 1.011 | Signed ≈ 0.016
+  - Puglia FGC - Round 14: 2-2 (w=1.50-1.50) | Abs ≈ 0.743 | Signed ≈ 0.540
+  - Red Carpet 2026: 0-2 (w=0.00-4.00) | Abs ≈ 0.672 | Signed ≈ -0.672
+  - Smash Masterclass 6: 1-2 (w=2.50-5.00) | Abs ≈ 0.422 | Signed ≈ -0.377
+  - Dehscension XLV: 1-2 (w=1.00-2.00) | Abs ≈ 0.385 | Signed ≈ -0.385
+  - Dehscension XLVI: 4-2 (w=3.00-1.50) | Abs ≈ 0.265 | Signed ≈ 0.075
+Total sets across tournaments: 31 | Total signed impact ≈ 0.001 | Total abs impact ≈ 6.383
+
+Tournaments by signed impact (best -> worst):
+  - Dehscension XLVII: 3-2 | Signed ≈ 1.331 | Abs ≈ 1.822
+  - Puglia FGC - Round 14: 2-2 | Signed ≈ 0.540 | Abs ≈ 0.743
+  - Dehscension XLVI: 4-2 | Signed ≈ 0.075 | Abs ≈ 0.265
+  - Dehtour III: 1-2 | Signed ≈ 0.016 | Abs ≈ 1.011
+  - Smash Masterclass 6: 1-2 | Signed ≈ -0.377 | Abs ≈ 0.422
+  - Dehscension XLV: 1-2 | Signed ≈ -0.385 | Abs ≈ 0.385
+  - Boja Taunt! 1: 3-2 | Signed ≈ -0.527 | Abs ≈ 1.064
+  - Red Carpet 2026: 0-2 | Signed ≈ -0.672 | Abs ≈ 0.672
+
+Quick summary:
+  - Most impactful (by Abs): Dehscension XLVII.csv -> 3-2 | Abs ≈ 1.822 | Signed ≈ 1.331
+  - Best tournament (by Signed): Dehscension XLVII.csv -> 3-2 | Signed ≈ 1.331 | Abs ≈ 1.822
+  - Worst tournament (by Signed): Red Carpet 2026.csv -> 0-2 | Signed ≈ -0.672 | Abs ≈ 0.672

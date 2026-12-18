@@ -1,0 +1,39 @@
+Report per CalQ (#144)
+Ability: 4.7311
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 0-1 (0.0%)
+Record vs Tutti: 6-4 (60.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Foxelby                   (#167) | 1-0 (w=1.50-0.00) | Loss ≈ 0.435 | Vitt Tot ≈ 0.378 (Med ≈ 0.252) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.378 (Med ≈ 0.252) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.378 (W ≈ 0.378, L ≈ -0.000)
+vs Señor Murder              (#239) | 1-0 (w=1.50-0.00) | Loss ≈ 0.024 | Vitt Tot ≈ 0.024 (Med ≈ 0.016) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.024 (Med ≈ 0.016) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.024 (W ≈ 0.024, L ≈ -0.000)
+vs Just_Andy                 (#353) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs y0lT                      (#4) | 0-1 (w=0.00-1.50) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.000) | Tot ≈ -0.001 (Med ≈ -0.000) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
+vs Voix                      (#107) | 0-1 (w=0.00-1.50) | Loss ≈ 0.465 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.400 (Med ≈ -0.266) | Tot ≈ -0.400 (Med ≈ -0.266) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.400 (W ≈ 0.000, L ≈ -0.400)
+
+Tournament summary (by absolute impact):
+  - Boja Taunt! 1: 3-2 (w=4.50-3.00) | Abs ≈ 0.802 | Signed ≈ 0.001
+Total sets across tournaments: 5 | Total signed impact ≈ 0.001 | Total abs impact ≈ 0.802
+
+Tournaments by signed impact (best -> worst):
+  - Boja Taunt! 1: 3-2 | Signed ≈ 0.001 | Abs ≈ 0.802
+
+Quick summary:
+  - Most impactful (by Abs): Boja Taunt! 1.csv -> 3-2 | Abs ≈ 0.802 | Signed ≈ 0.001
+  - Best tournament (by Signed): Boja Taunt! 1.csv -> 3-2 | Signed ≈ 0.001 | Abs ≈ 0.802
+  - Worst tournament (by Signed): Boja Taunt! 1.csv -> 3-2 | Signed ≈ 0.001 | Abs ≈ 0.802

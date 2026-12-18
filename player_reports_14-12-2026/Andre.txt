@@ -1,0 +1,56 @@
+Report per Andre (#73)
+Ability: 7.2172
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 0-1 (0.0%)
+Record vs Tutti: 12-8 (60.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Tamenko                   (#70) | 1-0 (w=2.50-0.00) | Loss ≈ 1.229 | Vitt Tot ≈ 0.971 (Med ≈ 0.388) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.971 (Med ≈ 0.388) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.971 (W ≈ 0.971, L ≈ -0.000)
+vs Syren                     (#97) | 1-0 (w=2.50-0.00) | Loss ≈ 0.669 | Vitt Tot ≈ 0.587 (Med ≈ 0.235) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.587 (Med ≈ 0.235) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.587 (W ≈ 0.587, L ≈ -0.000)
+vs Extrick                   (#86) | 1-0 (w=1.50-0.00) | Loss ≈ 0.457 | Vitt Tot ≈ 0.394 (Med ≈ 0.263) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.394 (Med ≈ 0.263) | Tournaments: Milano Smash District - XXXV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXV: 1-0 (w=1.50-0.00) | Tot ≈ 0.394 (W ≈ 0.394, L ≈ -0.000)
+vs Rio-ST                    (#157) | 1-0 (w=2.50-0.00) | Loss ≈ 0.107 | Vitt Tot ≈ 0.105 (Med ≈ 0.042) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.105 (Med ≈ 0.042) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.105 (W ≈ 0.105, L ≈ -0.000)
+vs Kermit                    (#261) | 1-0 (w=1.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Milano Smash District - XXXV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXV: 1-0 (w=1.50-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs kubzon                    (#355) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Milano Smash District - XXXV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXV: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Sasyzza                   (#19) | 0-1 (w=0.00-2.50) | Loss ≈ 0.265 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.252 (Med ≈ -0.101) | Tot ≈ -0.252 (Med ≈ -0.101) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.252 (W ≈ 0.000, L ≈ -0.252)
+vs Nigio (AT)                (#38.5) | 0-1 (w=0.00-2.50) | Loss ≈ 0.367 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.341 (Med ≈ -0.136) | Tot ≈ -0.341 (Med ≈ -0.136) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.341 (W ≈ 0.000, L ≈ -0.341)
+vs Mettyu                    (#62) | 0-1 (w=0.00-1.50) | Loss ≈ 0.706 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.563 (Med ≈ -0.375) | Tot ≈ -0.563 (Med ≈ -0.375) | Tournaments: Milano Smash District - XXXV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXV: 0-1 (w=0.00-1.50) | Tot ≈ -0.563 (W ≈ 0.000, L ≈ -0.563)
+vs IDK                       (#68) | 0-1 (w=0.00-1.50) | Loss ≈ 1.375 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.900 (Med ≈ -0.600) | Tot ≈ -0.900 (Med ≈ -0.600) | Tournaments: Milano Smash District - XXXV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXV: 0-1 (w=0.00-1.50) | Tot ≈ -0.900 (W ≈ 0.000, L ≈ -0.900)
+
+Tournament summary (by absolute impact):
+  - Smash Masterclass 6: 3-2 (w=7.50-5.00) | Abs ≈ 2.255 | Signed ≈ 1.070
+  - Milano Smash District - XXXV: 3-2 (w=4.50-3.00) | Abs ≈ 1.858 | Signed ≈ -1.069
+Total sets across tournaments: 10 | Total signed impact ≈ 0.002 | Total abs impact ≈ 4.113
+
+Tournaments by signed impact (best -> worst):
+  - Smash Masterclass 6: 3-2 | Signed ≈ 1.070 | Abs ≈ 2.255
+  - Milano Smash District - XXXV: 3-2 | Signed ≈ -1.069 | Abs ≈ 1.858
+
+Quick summary:
+  - Most impactful (by Abs): Smash Masterclass 6.csv -> 3-2 | Abs ≈ 2.255 | Signed ≈ 1.070
+  - Best tournament (by Signed): Smash Masterclass 6.csv -> 3-2 | Signed ≈ 1.070 | Abs ≈ 2.255
+  - Worst tournament (by Signed): Milano Smash District - XXXV.csv -> 3-2 | Signed ≈ -1.069 | Abs ≈ 1.858

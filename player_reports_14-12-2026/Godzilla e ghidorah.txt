@@ -1,0 +1,30 @@
+Report per Godzilla e ghidorah (#522)
+Ability: -16.9145
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 0-4 (0.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs bennett                   (#327) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: StraSmash #23
+  Tournaments by impact (most -> least):
+    - StraSmash #23: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs spiderdeus                (#504) | 0-1 (w=0.00-1.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.004 (Med ≈ -0.004) | Tot ≈ -0.004 (Med ≈ -0.004) | Tournaments: StraSmash #23
+  Tournaments by impact (most -> least):
+    - StraSmash #23: 0-1 (w=0.00-1.00) | Tot ≈ -0.004 (W ≈ 0.000, L ≈ -0.004)
+
+Tournament summary (by absolute impact):
+  - StraSmash #23: 0-2 (w=0.00-2.00) | Abs ≈ 0.004 | Signed ≈ -0.004
+Total sets across tournaments: 2 | Total signed impact ≈ -0.004 | Total abs impact ≈ 0.004
+
+Tournaments by signed impact (best -> worst):
+  - StraSmash #23: 0-2 | Signed ≈ -0.004 | Abs ≈ 0.004
+
+Quick summary:
+  - Most impactful (by Abs): StraSmash #23.csv -> 0-2 | Abs ≈ 0.004 | Signed ≈ -0.004
+  - Best tournament (by Signed): StraSmash #23.csv -> 0-2 | Signed ≈ -0.004 | Abs ≈ 0.004
+  - Worst tournament (by Signed): StraSmash #23.csv -> 0-2 | Signed ≈ -0.004 | Abs ≈ 0.004

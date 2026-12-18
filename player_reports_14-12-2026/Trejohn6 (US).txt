@@ -1,0 +1,53 @@
+Report per Trejohn6 (US) (#19.5)
+Ability: 9.9237
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 0-0 (0.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs RawBean                   (#15) | 1-0 (w=2.00-0.00) | Loss ≈ 0.968 | Vitt Tot ≈ 0.767 (Med ≈ 0.384) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.767 (Med ≈ 0.384) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.767 (W ≈ 0.767, L ≈ -0.000)
+vs burzum                    (#59) | 1-0 (w=2.00-0.00) | Loss ≈ 0.156 | Vitt Tot ≈ 0.150 (Med ≈ 0.075) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.150 (Med ≈ 0.075) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.150 (W ≈ 0.150, L ≈ -0.000)
+vs Azz                       (#52) | 1-0 (w=2.00-0.00) | Loss ≈ 0.129 | Vitt Tot ≈ 0.125 (Med ≈ 0.062) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.125 (Med ≈ 0.062) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.125 (W ≈ 0.125, L ≈ -0.000)
+vs reverseZ                  (#61) | 2-0 (w=1.50-0.00) | Loss ≈ 0.104 | Vitt Tot ≈ 0.100 (Med ≈ 0.067) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.100 (Med ≈ 0.067) | Tournaments: Puglia FGC - Round 13
+  Tournaments by impact (most -> least):
+    - Puglia FGC - Round 13: 2-0 (w=1.50-0.00) | Tot ≈ 0.100 (W ≈ 0.100, L ≈ -0.000)
+vs ToasterDani               (#283) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs metasaint                 (#299) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Puglia FGC - Round 13
+  Tournaments by impact (most -> least):
+    - Puglia FGC - Round 13: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Lulu_Yuyu                 (#443) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Puglia FGC - Round 13
+  Tournaments by impact (most -> least):
+    - Puglia FGC - Round 13: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs y0lT                      (#4) | 0-1 (w=0.00-2.00) | Loss ≈ 0.221 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.209 (Med ≈ -0.104) | Tot ≈ -0.209 (Med ≈ -0.104) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.209 (W ≈ 0.000, L ≈ -0.209)
+vs Siron                     (#12) | 0-1 (w=0.00-2.00) | Loss ≈ 1.253 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.931 (Med ≈ -0.466) | Tot ≈ -0.931 (Med ≈ -0.466) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.931 (W ≈ 0.000, L ≈ -0.931)
+
+Tournament summary (by absolute impact):
+  - Red Carpet 2026: 4-2 (w=8.00-4.00) | Abs ≈ 2.182 | Signed ≈ -0.098
+  - Puglia FGC - Round 13: 4-0 (w=3.00-0.00) | Abs ≈ 0.100 | Signed ≈ 0.100
+Total sets across tournaments: 10 | Total signed impact ≈ 0.002 | Total abs impact ≈ 2.282
+
+Tournaments by signed impact (best -> worst):
+  - Puglia FGC - Round 13: 4-0 | Signed ≈ 0.100 | Abs ≈ 0.100
+  - Red Carpet 2026: 4-2 | Signed ≈ -0.098 | Abs ≈ 2.182
+
+Quick summary:
+  - Most impactful (by Abs): Red Carpet 2026.csv -> 4-2 | Abs ≈ 2.182 | Signed ≈ -0.098
+  - Best tournament (by Signed): Puglia FGC - Round 13.csv -> 4-0 | Signed ≈ 0.100 | Abs ≈ 0.100
+  - Worst tournament (by Signed): Red Carpet 2026.csv -> 4-2 | Signed ≈ -0.098 | Abs ≈ 2.182

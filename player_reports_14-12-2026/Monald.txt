@@ -1,0 +1,33 @@
+Report per Monald (#137)
+Ability: 4.9182
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-1 (0.0%)
+Record vs Tutti: 2-4 (33.3%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Ligrefet                  (#171) | 1-0 (w=1.50-0.00) | Loss ≈ 0.324 | Vitt Tot ≈ 0.292 (Med ≈ 0.194) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.292 (Med ≈ 0.194) | Tournaments: The Great Office Onslaught - Domenica
+  Tournaments by impact (most -> least):
+    - The Great Office Onslaught - Domenica: 1-0 (w=1.50-0.00) | Tot ≈ 0.292 (W ≈ 0.292, L ≈ -0.000)
+vs Bafio                     (#50) | 0-1 (w=0.00-1.50) | Loss ≈ 0.096 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.093 (Med ≈ -0.062) | Tot ≈ -0.093 (Med ≈ -0.062) | Tournaments: The Great Office Onslaught - Domenica
+  Tournaments by impact (most -> least):
+    - The Great Office Onslaught - Domenica: 0-1 (w=0.00-1.50) | Tot ≈ -0.093 (W ≈ 0.000, L ≈ -0.093)
+vs Orochix                   (#71) | 0-1 (w=0.00-1.50) | Loss ≈ 0.211 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.197 (Med ≈ -0.131) | Tot ≈ -0.197 (Med ≈ -0.131) | Tournaments: The Great Office Onslaught - Domenica
+  Tournaments by impact (most -> least):
+    - The Great Office Onslaught - Domenica: 0-1 (w=0.00-1.50) | Tot ≈ -0.197 (W ≈ 0.000, L ≈ -0.197)
+
+Tournament summary (by absolute impact):
+  - The Great Office Onslaught - Domenica: 1-2 (w=1.50-3.00) | Abs ≈ 0.582 | Signed ≈ 0.001
+Total sets across tournaments: 3 | Total signed impact ≈ 0.001 | Total abs impact ≈ 0.582
+
+Tournaments by signed impact (best -> worst):
+  - The Great Office Onslaught - Domenica: 1-2 | Signed ≈ 0.001 | Abs ≈ 0.582
+
+Quick summary:
+  - Most impactful (by Abs): The Great Office Onslaught - Domenica.csv -> 1-2 | Abs ≈ 0.582 | Signed ≈ 0.001
+  - Best tournament (by Signed): The Great Office Onslaught - Domenica.csv -> 1-2 | Signed ≈ 0.001 | Abs ≈ 0.582
+  - Worst tournament (by Signed): The Great Office Onslaught - Domenica.csv -> 1-2 | Signed ≈ 0.001 | Abs ≈ 0.582

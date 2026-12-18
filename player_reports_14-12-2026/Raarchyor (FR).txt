@@ -1,0 +1,30 @@
+Report per Raarchyor (FR) (#1.5)
+Ability: 17.8673
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 0-0 (0.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Soud03 (ES)               (#1.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.031 | Vitt Tot ≈ 0.031 (Med ≈ 0.031) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.031 (Med ≈ 0.031) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 1-0 (w=1.00-0.00) | Tot ≈ 0.031 (W ≈ 0.031, L ≈ -0.000)
+vs SOLO (NL)                 (#1.5) | 0-1 (w=0.00-1.00) | Loss ≈ 0.027 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.027 (Med ≈ -0.027) | Tot ≈ -0.027 (Med ≈ -0.027) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 0-1 (w=0.00-1.00) | Tot ≈ -0.027 (W ≈ 0.000, L ≈ -0.027)
+
+Tournament summary (by absolute impact):
+  - Trifulca Tropical 5: 1-1 (w=1.00-1.00) | Abs ≈ 0.058 | Signed ≈ 0.004
+Total sets across tournaments: 2 | Total signed impact ≈ 0.004 | Total abs impact ≈ 0.058
+
+Tournaments by signed impact (best -> worst):
+  - Trifulca Tropical 5: 1-1 | Signed ≈ 0.004 | Abs ≈ 0.058
+
+Quick summary:
+  - Most impactful (by Abs): Trifulca Tropical 5.csv -> 1-1 | Abs ≈ 0.058 | Signed ≈ 0.004
+  - Best tournament (by Signed): Trifulca Tropical 5.csv -> 1-1 | Signed ≈ 0.004 | Abs ≈ 0.058
+  - Worst tournament (by Signed): Trifulca Tropical 5.csv -> 1-1 | Signed ≈ 0.004 | Abs ≈ 0.058

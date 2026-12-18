@@ -1,0 +1,33 @@
+Report per Jarre Blanche (FR) (#188.5)
+Ability: 3.0182
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 0-0 (0.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs LoSciista                 (#198) | 1-0 (w=1.00-0.00) | Loss ≈ 0.418 | Vitt Tot ≈ 0.342 (Med ≈ 0.342) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.342 (Med ≈ 0.342) | Tournaments: The Great Office Onslaught - Sabato
+  Tournaments by impact (most -> least):
+    - The Great Office Onslaught - Sabato: 1-0 (w=1.00-0.00) | Tot ≈ 0.342 (W ≈ 0.342, L ≈ -0.000)
+vs Ryng                      (#11) | 0-1 (w=0.00-1.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.001) | Tot ≈ -0.001 (Med ≈ -0.001) | Tournaments: The Great Office Onslaught - Sabato
+  Tournaments by impact (most -> least):
+    - The Great Office Onslaught - Sabato: 0-1 (w=0.00-1.00) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
+vs Ligrefet                  (#171) | 0-1 (w=0.00-1.00) | Loss ≈ 0.416 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.340 (Med ≈ -0.340) | Tot ≈ -0.340 (Med ≈ -0.340) | Tournaments: The Great Office Onslaught - Sabato
+  Tournaments by impact (most -> least):
+    - The Great Office Onslaught - Sabato: 0-1 (w=0.00-1.00) | Tot ≈ -0.340 (W ≈ 0.000, L ≈ -0.340)
+
+Tournament summary (by absolute impact):
+  - The Great Office Onslaught - Sabato: 1-2 (w=1.00-2.00) | Abs ≈ 0.683 | Signed ≈ 0.001
+Total sets across tournaments: 3 | Total signed impact ≈ 0.001 | Total abs impact ≈ 0.683
+
+Tournaments by signed impact (best -> worst):
+  - The Great Office Onslaught - Sabato: 1-2 | Signed ≈ 0.001 | Abs ≈ 0.683
+
+Quick summary:
+  - Most impactful (by Abs): The Great Office Onslaught - Sabato.csv -> 1-2 | Abs ≈ 0.683 | Signed ≈ 0.001
+  - Best tournament (by Signed): The Great Office Onslaught - Sabato.csv -> 1-2 | Signed ≈ 0.001 | Abs ≈ 0.683
+  - Worst tournament (by Signed): The Great Office Onslaught - Sabato.csv -> 1-2 | Signed ≈ 0.001 | Abs ≈ 0.683

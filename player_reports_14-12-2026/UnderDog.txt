@@ -1,0 +1,48 @@
+Report per UnderDog (#204)
+Ability: 2.4664
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 12-4 (75.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Gory                      (#249) | 1-0 (w=0.75-0.00) | Loss ≈ 0.100 | Vitt Tot ≈ 0.094 (Med ≈ 0.125) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.094 (Med ≈ 0.125) | Tournaments: Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.094 (W ≈ 0.094, L ≈ -0.000)
+vs MurdererFight             (#253) | 1-0 (w=0.75-0.00) | Loss ≈ 0.082 | Vitt Tot ≈ 0.078 (Med ≈ 0.104) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.078 (Med ≈ 0.104) | Tournaments: Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.078 (W ≈ 0.078, L ≈ -0.000)
+vs Gobby                     (#284) | 1-0 (w=0.75-0.00) | Loss ≈ 0.031 | Vitt Tot ≈ 0.030 (Med ≈ 0.040) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.030 (Med ≈ 0.040) | Tournaments: Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.030 (W ≈ 0.030, L ≈ -0.000)
+vs Alaric                    (#293) | 1-0 (w=0.75-0.00) | Loss ≈ 0.016 | Vitt Tot ≈ 0.015 (Med ≈ 0.021) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.015 (Med ≈ 0.021) | Tournaments: Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.015 (W ≈ 0.015, L ≈ -0.000)
+vs Drain                     (#340) | 1-0 (w=0.75-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.004) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.004) | Tournaments: Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.003 (W ≈ 0.003, L ≈ -0.000)
+vs Ciccio_6P                 (#464) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Wavelight                 (#124) | 0-1 (w=0.00-0.75) | Loss ≈ 0.037 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.036 (Med ≈ -0.048) | Tot ≈ -0.036 (Med ≈ -0.048) | Tournaments: Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club: 0-1 (w=0.00-0.75) | Tot ≈ -0.036 (W ≈ 0.000, L ≈ -0.036)
+vs Commander Spinach         (#178) | 0-1 (w=0.00-0.75) | Loss ≈ 0.211 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.184 (Med ≈ -0.245) | Tot ≈ -0.184 (Med ≈ -0.245) | Tournaments: Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club: 0-1 (w=0.00-0.75) | Tot ≈ -0.184 (W ≈ 0.000, L ≈ -0.184)
+
+Tournament summary (by absolute impact):
+  - Super Smash Brothers Club: 6-2 (w=4.50-1.50) | Abs ≈ 0.440 | Signed ≈ 0.001
+Total sets across tournaments: 8 | Total signed impact ≈ 0.001 | Total abs impact ≈ 0.440
+
+Tournaments by signed impact (best -> worst):
+  - Super Smash Brothers Club: 6-2 | Signed ≈ 0.001 | Abs ≈ 0.440
+
+Quick summary:
+  - Most impactful (by Abs): Super Smash Brothers Club.csv -> 6-2 | Abs ≈ 0.440 | Signed ≈ 0.001
+  - Best tournament (by Signed): Super Smash Brothers Club.csv -> 6-2 | Signed ≈ 0.001 | Abs ≈ 0.440
+  - Worst tournament (by Signed): Super Smash Brothers Club.csv -> 6-2 | Signed ≈ 0.001 | Abs ≈ 0.440

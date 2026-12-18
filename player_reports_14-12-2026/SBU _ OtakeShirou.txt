@@ -1,0 +1,36 @@
+Report per SBU | OtakeShirou (#115)
+Ability: 5.6743
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 4-4 (50.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Draglen                   (#139) | 1-0 (w=2.50-0.00) | Loss ≈ 0.678 | Vitt Tot ≈ 0.594 (Med ≈ 0.237) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.594 (Med ≈ 0.237) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.594 (W ≈ 0.594, L ≈ -0.000)
+vs Obaf                      (#302) | 1-0 (w=2.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs SOLO (NL)                 (#1.5) | 0-1 (w=0.00-2.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Jix                       (#67) | 0-1 (w=0.00-2.50) | Loss ≈ 0.677 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.593 (Med ≈ -0.237) | Tot ≈ -0.593 (Med ≈ -0.237) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.593 (W ≈ 0.000, L ≈ -0.593)
+
+Tournament summary (by absolute impact):
+  - Smash Masterclass 6: 2-2 (w=5.00-5.00) | Abs ≈ 1.188 | Signed ≈ 0.001
+Total sets across tournaments: 4 | Total signed impact ≈ 0.001 | Total abs impact ≈ 1.188
+
+Tournaments by signed impact (best -> worst):
+  - Smash Masterclass 6: 2-2 | Signed ≈ 0.001 | Abs ≈ 1.188
+
+Quick summary:
+  - Most impactful (by Abs): Smash Masterclass 6.csv -> 2-2 | Abs ≈ 1.188 | Signed ≈ 0.001
+  - Best tournament (by Signed): Smash Masterclass 6.csv -> 2-2 | Signed ≈ 0.001 | Abs ≈ 1.188
+  - Worst tournament (by Signed): Smash Masterclass 6.csv -> 2-2 | Signed ≈ 0.001 | Abs ≈ 1.188

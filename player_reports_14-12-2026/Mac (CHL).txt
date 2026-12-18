@@ -1,0 +1,41 @@
+Report per Mac (CHL) (#223.5)
+Ability: 1.6380
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 0-0 (0.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Señor Murder              (#239) | 1-0 (w=1.70-0.00) | Loss ≈ 0.680 | Vitt Tot ≈ 0.561 (Med ≈ 0.330) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.561 (Med ≈ 0.330) | Tournaments: Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.561 (W ≈ 0.561, L ≈ -0.000)
+vs Siron                     (#12) | 0-1 (w=0.00-1.70) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVI: 0-1 (w=0.00-1.70) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Macho                     (#104) | 0-1 (w=0.00-1.70) | Loss ≈ 0.020 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.020 (Med ≈ -0.012) | Tot ≈ -0.020 (Med ≈ -0.012) | Tournaments: Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVI: 0-1 (w=0.00-1.70) | Tot ≈ -0.020 (W ≈ 0.000, L ≈ -0.020)
+vs Suor Genoveffa            (#127) | 0-1 (w=0.00-1.50) | Loss ≈ 0.033 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.033 (Med ≈ -0.022) | Tot ≈ -0.033 (Med ≈ -0.022) | Tournaments: Milano Smash District - XXXVII
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVII: 0-1 (w=0.00-1.50) | Tot ≈ -0.033 (W ≈ 0.000, L ≈ -0.033)
+vs RADU                      (#206) | 0-1 (w=0.00-1.50) | Loss ≈ 0.619 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.507 (Med ≈ -0.338) | Tot ≈ -0.507 (Med ≈ -0.338) | Tournaments: Milano Smash District - XXXVII
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVII: 0-1 (w=0.00-1.50) | Tot ≈ -0.507 (W ≈ 0.000, L ≈ -0.507)
+
+Tournament summary (by absolute impact):
+  - Milano Smash District - XXXVI: 1-2 (w=1.70-3.40) | Abs ≈ 0.581 | Signed ≈ 0.540
+  - Milano Smash District - XXXVII: 0-2 (w=0.00-3.00) | Abs ≈ 0.540 | Signed ≈ -0.540
+Total sets across tournaments: 5 | Total signed impact ≈ 0.000 | Total abs impact ≈ 1.121
+
+Tournaments by signed impact (best -> worst):
+  - Milano Smash District - XXXVI: 1-2 | Signed ≈ 0.540 | Abs ≈ 0.581
+  - Milano Smash District - XXXVII: 0-2 | Signed ≈ -0.540 | Abs ≈ 0.540
+
+Quick summary:
+  - Most impactful (by Abs): Milano Smash District - XXXVI.csv -> 1-2 | Abs ≈ 0.581 | Signed ≈ 0.540
+  - Best tournament (by Signed): Milano Smash District - XXXVI.csv -> 1-2 | Signed ≈ 0.540 | Abs ≈ 0.581
+  - Worst tournament (by Signed): Milano Smash District - XXXVII.csv -> 0-2 | Signed ≈ -0.540 | Abs ≈ 0.540

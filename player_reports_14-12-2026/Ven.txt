@@ -1,0 +1,70 @@
+Report per Ven (#48) (#42)
+Ability: 8.1248
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-2 (0.0%)
+Record vs Top 50 ITA: 3-4 (42.9%)
+Record vs Tutti: 18-12 (60.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs DpAndrew                  (#36) | 1-0 (w=1.70-0.00) | Loss ≈ 1.460 | Vitt Tot ≈ 0.980 (Med ≈ 0.576) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.980 (Med ≈ 0.576) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.980 (W ≈ 0.980, L ≈ -0.000)
+vs Pato                      (#40) | 1-0 (w=1.70-0.00) | Loss ≈ 1.268 | Vitt Tot ≈ 0.894 (Med ≈ 0.526) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.894 (Med ≈ 0.526) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.894 (W ≈ 0.894, L ≈ -0.000)
+vs D.I.B.L.                  (#54) | 1-0 (w=1.70-0.00) | Loss ≈ 0.947 | Vitt Tot ≈ 0.726 (Med ≈ 0.427) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.726 (Med ≈ 0.427) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.726 (W ≈ 0.726, L ≈ -0.000)
+vs Carlo Conti                   (#75) | 1-0 (w=2.00-0.00) | Loss ≈ 0.673 | Vitt Tot ≈ 0.571 (Med ≈ 0.286) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.571 (Med ≈ 0.286) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.571 (W ≈ 0.571, L ≈ -0.000)
+vs Yazbat                    (#95) | 1-0 (w=1.70-0.00) | Loss ≈ 0.212 | Vitt Tot ≈ 0.200 (Med ≈ 0.117) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.200 (Med ≈ 0.117) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.200 (W ≈ 0.200, L ≈ -0.000)
+vs Señor Murder              (#239) | 1-0 (w=1.70-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs Rezer                     (#262) | 1-0 (w=2.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs Franchecc0                (#405) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs San_balamo52              (#463) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Shad                      (#9) | 0-2 (w=0.00-3.40) | Loss ≈ 0.178 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.173 (Med ≈ -0.051) | Tot ≈ -0.173 (Med ≈ -0.051) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 0-2 (w=0.00-3.40) | Tot ≈ -0.173 (W ≈ 0.000, L ≈ -0.173)
+vs Midoriss                  (#25) | 0-1 (w=0.00-2.00) | Loss ≈ 0.734 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.615 (Med ≈ -0.307) | Tot ≈ -0.615 (Med ≈ -0.307) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.615 (W ≈ 0.000, L ≈ -0.615)
+vs Oshawott2206              (#29) | 0-1 (w=0.00-2.00) | Loss ≈ 0.804 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.662 (Med ≈ -0.331) | Tot ≈ -0.662 (Med ≈ -0.331) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.662 (W ≈ 0.000, L ≈ -0.662)
+vs Macho                     (#104) | 0-1 (w=0.00-1.00) | Loss ≈ 2.537 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.921 (Med ≈ -0.921) | Tot ≈ -0.921 (Med ≈ -0.921) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.921 (W ≈ 0.000, L ≈ -0.921)
+vs LionelBell                (#370) | 0-1 (w=0.00-1.00) | Loss ≈ 12.975 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.000 (Med ≈ -1.000) | Tot ≈ -1.000 (Med ≈ -1.000) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -1.000 (W ≈ 0.000, L ≈ -1.000)
+
+Tournament summary (by absolute impact):
+  - Genova Summer Gauntlet: 5-2 (w=8.50-3.40) | Abs ≈ 2.974 | Signed ≈ 2.627
+  - Ducato Binding Blade: 1-2 (w=1.00-2.00) | Abs ≈ 1.921 | Signed ≈ -1.921
+  - Red Carpet 2026: 3-2 (w=6.00-4.00) | Abs ≈ 1.849 | Signed ≈ -0.705
+Total sets across tournaments: 15 | Total signed impact ≈ 0.002 | Total abs impact ≈ 6.743
+
+Tournaments by signed impact (best -> worst):
+  - Genova Summer Gauntlet: 5-2 | Signed ≈ 2.627 | Abs ≈ 2.974
+  - Red Carpet 2026: 3-2 | Signed ≈ -0.705 | Abs ≈ 1.849
+  - Ducato Binding Blade: 1-2 | Signed ≈ -1.921 | Abs ≈ 1.921
+
+Quick summary:
+  - Most impactful (by Abs): Genova Summer Gauntlet.csv -> 5-2 | Abs ≈ 2.974 | Signed ≈ 2.627
+  - Best tournament (by Signed): Genova Summer Gauntlet.csv -> 5-2 | Signed ≈ 2.627 | Abs ≈ 2.974
+  - Worst tournament (by Signed): Ducato Binding Blade.csv -> 1-2 | Signed ≈ -1.921 | Abs ≈ 1.921

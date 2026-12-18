@@ -1,0 +1,49 @@
+Report per Toon Meth (#343) (#191)
+Ability: -2.7774
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-1 (0.0%)
+Record vs Tutti: 2-12 (14.3%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Martsuki                  (#460) | 1-0 (w=1.00-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.002) | Tournaments: Dehscension XLV
+  Tournaments by impact (most -> least):
+    - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
+vs Siggi (AT)                (#5.5) | 0-1 (w=0.00-2.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Picio                     (#28) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Dehscension XLV
+  Tournaments by impact (most -> least):
+    - Dehscension XLV: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Yazbat                    (#95) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs MAGNUS                    (#156) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Rio-ST                    (#157) | 0-1 (w=0.00-1.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.001) | Tot ≈ -0.001 (Med ≈ -0.001) | Tournaments: Dehscension XLV
+  Tournaments by impact (most -> least):
+    - Dehscension XLV: 0-1 (w=0.00-1.00) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
+vs TheSunTitan               (#158) | 0-1 (w=0.00-2.50) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.001) | Tot ≈ -0.001 (Med ≈ -0.001) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
+
+Tournament summary (by absolute impact):
+  - Dehscension XLV: 1-2 (w=1.00-2.00) | Abs ≈ 0.002 | Signed ≈ 0.001
+  - Smash Masterclass 6: 0-2 (w=0.00-5.00) | Abs ≈ 0.001 | Signed ≈ -0.001
+  - Ducato Binding Blade: 0-2 (w=0.00-2.00) | Abs ≈ 0.001 | Signed ≈ -0.001
+Total sets across tournaments: 7 | Total signed impact ≈ -0.001 | Total abs impact ≈ 0.004
+
+Tournaments by signed impact (best -> worst):
+  - Dehscension XLV: 1-2 | Signed ≈ 0.001 | Abs ≈ 0.002
+  - Ducato Binding Blade: 0-2 | Signed ≈ -0.001 | Abs ≈ 0.001
+  - Smash Masterclass 6: 0-2 | Signed ≈ -0.001 | Abs ≈ 0.001
+
+Quick summary:
+  - Most impactful (by Abs): Dehscension XLV.csv -> 1-2 | Abs ≈ 0.002 | Signed ≈ 0.001
+  - Best tournament (by Signed): Dehscension XLV.csv -> 1-2 | Signed ≈ 0.001 | Abs ≈ 0.002
+  - Worst tournament (by Signed): Smash Masterclass 6.csv -> 0-2 | Signed ≈ -0.001 | Abs ≈ 0.001

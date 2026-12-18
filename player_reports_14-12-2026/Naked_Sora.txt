@@ -1,0 +1,39 @@
+Report per Naked_Sora (#112)
+Ability: 5.7557
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 0-2 (0.0%)
+Record vs Tutti: 6-4 (60.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Ligrefet                  (#171) | 1-0 (w=1.00-0.00) | Loss ≈ 0.092 | Vitt Tot ≈ 0.088 (Med ≈ 0.088) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.088 (Med ≈ 0.088) | Tournaments: StraSmash #21
+  Tournaments by impact (most -> least):
+    - StraSmash #21: 1-0 (w=1.00-0.00) | Tot ≈ 0.088 (W ≈ 0.088, L ≈ -0.000)
+vs StillEx                   (#183) | 1-0 (w=1.00-0.00) | Loss ≈ 0.051 | Vitt Tot ≈ 0.050 (Med ≈ 0.050) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.050 (Med ≈ 0.050) | Tournaments: StraSmash #21
+  Tournaments by impact (most -> least):
+    - StraSmash #21: 1-0 (w=1.00-0.00) | Tot ≈ 0.050 (W ≈ 0.050, L ≈ -0.000)
+vs Trenitalia                (#215) | 1-0 (w=1.00-0.00) | Loss ≈ 0.016 | Vitt Tot ≈ 0.016 (Med ≈ 0.016) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.016 (Med ≈ 0.016) | Tournaments: StraSmash #21
+  Tournaments by impact (most -> least):
+    - StraSmash #21: 1-0 (w=1.00-0.00) | Tot ≈ 0.016 (W ≈ 0.016, L ≈ -0.000)
+vs Ryng                      (#11) | 0-1 (w=0.00-1.00) | Loss ≈ 0.010 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.010 (Med ≈ -0.010) | Tot ≈ -0.010 (Med ≈ -0.010) | Tournaments: StraSmash #21
+  Tournaments by impact (most -> least):
+    - StraSmash #21: 0-1 (w=0.00-1.00) | Tot ≈ -0.010 (W ≈ 0.000, L ≈ -0.010)
+vs Bafio                     (#50) | 0-1 (w=0.00-1.00) | Loss ≈ 0.154 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.142 (Med ≈ -0.142) | Tot ≈ -0.142 (Med ≈ -0.142) | Tournaments: StraSmash #21
+  Tournaments by impact (most -> least):
+    - StraSmash #21: 0-1 (w=0.00-1.00) | Tot ≈ -0.142 (W ≈ 0.000, L ≈ -0.142)
+
+Tournament summary (by absolute impact):
+  - StraSmash #21: 3-2 (w=3.00-2.00) | Abs ≈ 0.307 | Signed ≈ 0.001
+Total sets across tournaments: 5 | Total signed impact ≈ 0.001 | Total abs impact ≈ 0.307
+
+Tournaments by signed impact (best -> worst):
+  - StraSmash #21: 3-2 | Signed ≈ 0.001 | Abs ≈ 0.307
+
+Quick summary:
+  - Most impactful (by Abs): StraSmash #21.csv -> 3-2 | Abs ≈ 0.307 | Signed ≈ 0.001
+  - Best tournament (by Signed): StraSmash #21.csv -> 3-2 | Signed ≈ 0.001 | Abs ≈ 0.307
+  - Worst tournament (by Signed): StraSmash #21.csv -> 3-2 | Signed ≈ 0.001 | Abs ≈ 0.307

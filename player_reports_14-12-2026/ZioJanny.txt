@@ -1,0 +1,61 @@
+Report per ZioJanny (#209) (#137)
+Ability: 2.1870
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 0-4 (0.0%)
+Record vs Tutti: 6-16 (27.3%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs RedXenomorph              (#199) | 2-0 (w=3.00-0.00) | Loss ≈ 2.648 | Vitt Tot ≈ 1.759 (Med ≈ 0.586) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.759 (Med ≈ 0.586) | Tournaments: Winds of Piracy 19, Winds of Piracy 20
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 19: 1-0 (w=1.50-0.00) | Tot ≈ 0.880 (W ≈ 0.880, L ≈ -0.000)
+    - Winds of Piracy 20: 1-0 (w=1.50-0.00) | Tot ≈ 0.880 (W ≈ 0.880, L ≈ -0.000)
+vs Meltedheart               (#270) | 1-0 (w=2.00-0.00) | Loss ≈ 0.171 | Vitt Tot ≈ 0.164 (Med ≈ 0.082) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.164 (Med ≈ 0.082) | Tournaments: L'Arena Dei Pupi
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.164 (W ≈ 0.164, L ≈ -0.000)
+vs Porké                     (#14) | 0-1 (w=0.00-1.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Winds of Piracy 19
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 19: 0-1 (w=0.00-1.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs DpAndrew                  (#36) | 0-1 (w=0.00-1.50) | Loss ≈ 0.002 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.002 (Med ≈ -0.001) | Tot ≈ -0.002 (Med ≈ -0.001) | Tournaments: Winds of Piracy 20
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 20: 0-1 (w=0.00-1.50) | Tot ≈ -0.002 (W ≈ 0.000, L ≈ -0.002)
+vs Otrebor                   (#31) | 0-1 (w=0.00-2.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.002 (Med ≈ -0.001) | Tot ≈ -0.002 (Med ≈ -0.001) | Tournaments: L'Arena Dei Pupi
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.002 (W ≈ 0.000, L ≈ -0.002)
+vs Lore                      (#53) | 0-1 (w=0.00-1.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.004 (Med ≈ -0.004) | Tot ≈ -0.004 (Med ≈ -0.004) | Tournaments: Winds of Piracy 22
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 22: 0-1 (w=0.00-1.00) | Tot ≈ -0.004 (W ≈ 0.000, L ≈ -0.004)
+vs Vingé                     (#77) | 0-1 (w=0.00-2.00) | Loss ≈ 0.016 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.016 (Med ≈ -0.008) | Tot ≈ -0.016 (Med ≈ -0.008) | Tournaments: L'Arena Dei Pupi
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.016 (W ≈ 0.000, L ≈ -0.016)
+vs Fabio_CHD                 (#163) | 0-1 (w=0.00-1.00) | Loss ≈ 0.112 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.106 (Med ≈ -0.106) | Tot ≈ -0.106 (Med ≈ -0.106) | Tournaments: Winds of Piracy 22
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 22: 0-1 (w=0.00-1.00) | Tot ≈ -0.106 (W ≈ 0.000, L ≈ -0.106)
+vs Retribis                  (#201) | 0-1 (w=0.00-1.50) | Loss ≈ 0.805 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.623 (Med ≈ -0.415) | Tot ≈ -0.623 (Med ≈ -0.415) | Tournaments: Winds of Piracy 20
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 20: 0-1 (w=0.00-1.50) | Tot ≈ -0.623 (W ≈ 0.000, L ≈ -0.623)
+vs Cashew                    (#240) | 0-1 (w=0.00-1.50) | Loss ≈ 2.270 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.170 (Med ≈ -0.780) | Tot ≈ -1.170 (Med ≈ -0.780) | Tournaments: Winds of Piracy 19
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 19: 0-1 (w=0.00-1.50) | Tot ≈ -1.170 (W ≈ 0.000, L ≈ -1.170)
+
+Tournament summary (by absolute impact):
+  - Winds of Piracy 19: 1-2 (w=1.50-3.00) | Abs ≈ 2.050 | Signed ≈ -0.291
+  - Winds of Piracy 20: 1-2 (w=1.50-3.00) | Abs ≈ 1.504 | Signed ≈ 0.255
+  - L'Arena Dei Pupi: 1-2 (w=2.00-4.00) | Abs ≈ 0.182 | Signed ≈ 0.146
+  - Winds of Piracy 22: 0-2 (w=0.00-2.00) | Abs ≈ 0.109 | Signed ≈ -0.109
+Total sets across tournaments: 11 | Total signed impact ≈ 0.000 | Total abs impact ≈ 3.846
+
+Tournaments by signed impact (best -> worst):
+  - Winds of Piracy 20: 1-2 | Signed ≈ 0.255 | Abs ≈ 1.504
+  - L'Arena Dei Pupi: 1-2 | Signed ≈ 0.146 | Abs ≈ 0.182
+  - Winds of Piracy 22: 0-2 | Signed ≈ -0.109 | Abs ≈ 0.109
+  - Winds of Piracy 19: 1-2 | Signed ≈ -0.291 | Abs ≈ 2.050
+
+Quick summary:
+  - Most impactful (by Abs): Winds of Piracy 19.csv -> 1-2 | Abs ≈ 2.050 | Signed ≈ -0.291
+  - Best tournament (by Signed): Winds of Piracy 20.csv -> 1-2 | Signed ≈ 0.255 | Abs ≈ 1.504
+  - Worst tournament (by Signed): Winds of Piracy 19.csv -> 1-2 | Signed ≈ -0.291 | Abs ≈ 2.050

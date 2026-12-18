@@ -1,0 +1,94 @@
+Report per Fede64 (#118) (#83)
+Ability: 5.5277
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-3 (0.0%)
+Record vs Tutti: 26-26 (50.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Suor Genoveffa            (#127) | 1-0 (w=1.70-0.00) | Loss ≈ 1.012 | Vitt Tot ≈ 0.763 (Med ≈ 0.449) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.763 (Med ≈ 0.449) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.763 (W ≈ 0.763, L ≈ -0.000)
+vs Climax                    (#83) | 1-2 (w=1.00-2.00) | Loss ≈ 2.103 | Vitt Tot ≈ 0.817 (Med ≈ 0.817) | Sconf Tot ≈ -0.366 (Med ≈ -0.183) | Tot ≈ 0.452 (Med ≈ 0.151) | Tournaments: Dehscension XLV, Dehtour III
+  Tournaments by impact (most -> least):
+    - Dehtour III: 1-1 (w=1.00-1.00) | Tot ≈ 0.634 (W ≈ 0.817, L ≈ -0.183)
+    - Dehscension XLV: 0-1 (w=0.00-1.00) | Tot ≈ -0.183 (W ≈ 0.000, L ≈ -0.183)
+vs Dannykrueger              (#132) | 1-0 (w=0.75-0.00) | Loss ≈ 0.415 | Vitt Tot ≈ 0.319 (Med ≈ 0.425) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.319 (Med ≈ 0.425) | Tournaments: Dehscension XLVI
+  Tournaments by impact (most -> least):
+    - Dehscension XLVI: 1-0 (w=0.75-0.00) | Tot ≈ 0.319 (W ≈ 0.319, L ≈ -0.000)
+vs ForzaPanino               (#172) | 1-0 (w=1.00-0.00) | Loss ≈ 0.156 | Vitt Tot ≈ 0.145 (Med ≈ 0.145) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.145 (Med ≈ 0.145) | Tournaments: Dehscension XLV
+  Tournaments by impact (most -> least):
+    - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.145 (W ≈ 0.145, L ≈ -0.000)
+vs DxK                       (#210) | 1-0 (w=0.75-0.00) | Loss ≈ 0.024 | Vitt Tot ≈ 0.023 (Med ≈ 0.031) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.023 (Med ≈ 0.031) | Tournaments: Dehscension XLIV
+  Tournaments by impact (most -> least):
+    - Dehscension XLIV: 1-0 (w=0.75-0.00) | Tot ≈ 0.023 (W ≈ 0.023, L ≈ -0.000)
+vs Spettrofotometro          (#245) | 2-0 (w=1.75-0.00) | Loss ≈ 0.014 | Vitt Tot ≈ 0.014 (Med ≈ 0.008) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.014 (Med ≈ 0.008) | Tournaments: Dehscension XLV, Dehscension XLVI
+  Tournaments by impact (most -> least):
+    - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.008 (W ≈ 0.008, L ≈ -0.000)
+    - Dehscension XLVI: 1-0 (w=0.75-0.00) | Tot ≈ 0.006 (W ≈ 0.006, L ≈ -0.000)
+vs Paciurio                  (#316) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Dehscension XLVII
+  Tournaments by impact (most -> least):
+    - Dehscension XLVII: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Kid Caos                  (#335) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Dehscension XLIV
+  Tournaments by impact (most -> least):
+    - Dehscension XLIV: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Monikka                   (#446) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Dehtour III
+  Tournaments by impact (most -> least):
+    - Dehtour III: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Ixumy                     (#475) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Holiday Ougi              (#121) | 1-1 (w=1.00-1.00) | Loss ≈ 1.389 | Vitt Tot ≈ 0.473 (Med ≈ 0.473) | Sconf Tot ≈ -0.527 (Med ≈ -0.527) | Tot ≈ -0.054 (Med ≈ -0.027) | Tournaments: Dehscension XLVII, Dehtour III
+  Tournaments by impact (most -> least):
+    - Dehtour III: 1-0 (w=1.00-0.00) | Tot ≈ 0.473 (W ≈ 0.473, L ≈ -0.000)
+    - Dehscension XLVII: 0-1 (w=0.00-1.00) | Tot ≈ -0.527 (W ≈ 0.000, L ≈ -0.527)
+vs Diragon                   (#56) | 0-1 (w=0.00-0.75) | Loss ≈ 0.089 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.084 (Med ≈ -0.112) | Tot ≈ -0.084 (Med ≈ -0.112) | Tournaments: Dehscension XLVI
+  Tournaments by impact (most -> least):
+    - Dehscension XLVI: 0-1 (w=0.00-0.75) | Tot ≈ -0.084 (W ≈ 0.000, L ≈ -0.084)
+vs MIG                       (#69) | 0-1 (w=0.00-0.75) | Loss ≈ 0.110 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.102 (Med ≈ -0.137) | Tot ≈ -0.102 (Med ≈ -0.137) | Tournaments: Dehscension XLVI
+  Tournaments by impact (most -> least):
+    - Dehscension XLVI: 0-1 (w=0.00-0.75) | Tot ≈ -0.102 (W ≈ 0.000, L ≈ -0.102)
+vs D.I.B.L.                  (#54) | 0-1 (w=0.00-1.70) | Loss ≈ 0.124 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.119 (Med ≈ -0.070) | Tot ≈ -0.119 (Med ≈ -0.070) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.119 (W ≈ 0.000, L ≈ -0.119)
+vs Loewe                     (#55) | 0-1 (w=0.00-1.70) | Loss ≈ 0.198 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.187 (Med ≈ -0.110) | Tot ≈ -0.187 (Med ≈ -0.110) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.187 (W ≈ 0.000, L ≈ -0.187)
+vs Fyze                      (#64) | 0-2 (w=0.00-2.00) | Loss ≈ 0.285 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.265 (Med ≈ -0.133) | Tot ≈ -0.265 (Med ≈ -0.133) | Tournaments: Dehscension XLV, Dehtour III
+  Tournaments by impact (most -> least):
+    - Dehscension XLV: 0-1 (w=0.00-1.00) | Tot ≈ -0.133 (W ≈ 0.000, L ≈ -0.133)
+    - Dehtour III: 0-1 (w=0.00-1.00) | Tot ≈ -0.133 (W ≈ 0.000, L ≈ -0.133)
+vs Hell shake                (#122) | 0-1 (w=0.00-0.75) | Loss ≈ 0.540 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.385 (Med ≈ -0.513) | Tot ≈ -0.385 (Med ≈ -0.513) | Tournaments: Dehscension XLIV
+  Tournaments by impact (most -> least):
+    - Dehscension XLIV: 0-1 (w=0.00-0.75) | Tot ≈ -0.385 (W ≈ 0.000, L ≈ -0.385)
+vs Phoenix                   (#110) | 1-3 (w=1.00-2.50) | Loss ≈ 2.257 | Vitt Tot ≈ 0.566 (Med ≈ 0.566) | Sconf Tot ≈ -1.084 (Med ≈ -0.434) | Tot ≈ -0.517 (Med ≈ -0.148) | Tournaments: Dehscension XLIV, Dehscension XLVII, Dehtour III
+  Tournaments by impact (most -> least):
+    - Dehtour III: 1-0 (w=1.00-0.00) | Tot ≈ 0.566 (W ≈ 0.566, L ≈ -0.000)
+    - Dehscension XLVII: 0-1 (w=0.00-1.00) | Tot ≈ -0.434 (W ≈ 0.000, L ≈ -0.434)
+    - Dehscension XLIV: 0-2 (w=0.00-1.50) | Tot ≈ -0.650 (W ≈ 0.000, L ≈ -0.650)
+
+Tournament summary (by absolute impact):
+  - Dehtour III: 4-2 (w=4.00-2.00) | Abs ≈ 1.807 | Signed ≈ 1.541
+  - Genova Summer Gauntlet: 2-2 (w=3.40-3.40) | Abs ≈ 1.069 | Signed ≈ 0.456
+  - Dehscension XLIV: 2-3 (w=1.50-2.25) | Abs ≈ 1.059 | Signed ≈ -1.012
+  - Dehscension XLVII: 1-2 (w=1.00-2.00) | Abs ≈ 0.961 | Signed ≈ -0.960
+  - Dehscension XLVI: 2-2 (w=1.50-1.50) | Abs ≈ 0.512 | Signed ≈ 0.139
+  - Dehscension XLV: 2-2 (w=2.00-2.00) | Abs ≈ 0.468 | Signed ≈ -0.163
+Total sets across tournaments: 26 | Total signed impact ≈ 0.001 | Total abs impact ≈ 5.875
+
+Tournaments by signed impact (best -> worst):
+  - Dehtour III: 4-2 | Signed ≈ 1.541 | Abs ≈ 1.807
+  - Genova Summer Gauntlet: 2-2 | Signed ≈ 0.456 | Abs ≈ 1.069
+  - Dehscension XLVI: 2-2 | Signed ≈ 0.139 | Abs ≈ 0.512
+  - Dehscension XLV: 2-2 | Signed ≈ -0.163 | Abs ≈ 0.468
+  - Dehscension XLVII: 1-2 | Signed ≈ -0.960 | Abs ≈ 0.961
+  - Dehscension XLIV: 2-3 | Signed ≈ -1.012 | Abs ≈ 1.059
+
+Quick summary:
+  - Most impactful (by Abs): Dehtour III.csv -> 4-2 | Abs ≈ 1.807 | Signed ≈ 1.541
+  - Best tournament (by Signed): Dehtour III.csv -> 4-2 | Signed ≈ 1.541 | Abs ≈ 1.807
+  - Worst tournament (by Signed): Dehscension XLIV.csv -> 2-3 | Signed ≈ -1.012 | Abs ≈ 1.059

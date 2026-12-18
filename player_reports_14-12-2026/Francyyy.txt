@@ -1,0 +1,105 @@
+Report per Francyyy (#42) (#39)
+Ability: 8.5448
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 2-7 (22.2%)
+Record vs Top 50 ITA: 3-9 (25.0%)
+Record vs Tutti: 32-22 (59.3%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Siron                     (#12) | 2-0 (w=3.00-0.00) | Loss ≈ 7.051 | Vitt Tot ≈ 2.714 (Med ≈ 0.905) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 2.714 (Med ≈ 0.905) | Tournaments: Milano Smash District - XXXVII
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVII: 2-0 (w=3.00-0.00) | Tot ≈ 2.714 (W ≈ 2.714, L ≈ -0.000)
+vs TunaLink                  (#38) | 1-0 (w=1.50-0.00) | Loss ≈ 1.280 | Vitt Tot ≈ 0.861 (Med ≈ 0.574) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.861 (Med ≈ 0.574) | Tournaments: Milano Smash District - XXXVII
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVII: 1-0 (w=1.50-0.00) | Tot ≈ 0.861 (W ≈ 0.861, L ≈ -0.000)
+vs IDK                       (#68) | 1-0 (w=1.70-0.00) | Loss ≈ 0.447 | Vitt Tot ≈ 0.393 (Med ≈ 0.231) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.393 (Med ≈ 0.231) | Tournaments: Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.393 (W ≈ 0.393, L ≈ -0.000)
+vs Tamenko                   (#70) | 1-0 (w=1.70-0.00) | Loss ≈ 0.429 | Vitt Tot ≈ 0.379 (Med ≈ 0.223) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.379 (Med ≈ 0.223) | Tournaments: Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.379 (W ≈ 0.379, L ≈ -0.000)
+vs SpikyGordo                (#111) | 2-0 (w=4.20-0.00) | Loss ≈ 0.360 | Vitt Tot ≈ 0.345 (Med ≈ 0.082) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.345 (Med ≈ 0.082) | Tournaments: Milano Smash District - XXXVI, Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.205 (W ≈ 0.205, L ≈ -0.000)
+    - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.139 (W ≈ 0.139, L ≈ -0.000)
+vs Voix                      (#107) | 1-0 (w=2.50-0.00) | Loss ≈ 0.229 | Vitt Tot ≈ 0.219 (Med ≈ 0.087) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.219 (Med ≈ 0.087) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.219 (W ≈ 0.219, L ≈ -0.000)
+vs Liuk Lemon                (#100) | 1-0 (w=1.50-0.00) | Loss ≈ 0.203 | Vitt Tot ≈ 0.190 (Med ≈ 0.127) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.190 (Med ≈ 0.127) | Tournaments: Next Level - Chapter 5
+  Tournaments by impact (most -> least):
+    - Next Level - Chapter 5: 1-0 (w=1.50-0.00) | Tot ≈ 0.190 (W ≈ 0.190, L ≈ -0.000)
+vs Macho                     (#104) | 1-0 (w=1.70-0.00) | Loss ≈ 0.153 | Vitt Tot ≈ 0.146 (Med ≈ 0.086) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.146 (Med ≈ 0.086) | Tournaments: Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.146 (W ≈ 0.146, L ≈ -0.000)
+vs geno2205                     (#131) | 1-0 (w=1.50-0.00) | Loss ≈ 0.063 | Vitt Tot ≈ 0.061 (Med ≈ 0.041) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.061 (Med ≈ 0.041) | Tournaments: Milano Smash District - XXXVII
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVII: 1-0 (w=1.50-0.00) | Tot ≈ 0.061 (W ≈ 0.061, L ≈ -0.000)
+vs PigoPreacher              (#155) | 1-0 (w=2.00-0.00) | Loss ≈ 0.051 | Vitt Tot ≈ 0.050 (Med ≈ 0.025) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.050 (Med ≈ 0.025) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.050 (W ≈ 0.050, L ≈ -0.000)
+vs AeroPancake               (#149) | 1-0 (w=1.50-0.00) | Loss ≈ 0.035 | Vitt Tot ≈ 0.035 (Med ≈ 0.023) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.035 (Med ≈ 0.023) | Tournaments: Next Level - Chapter 5
+  Tournaments by impact (most -> least):
+    - Next Level - Chapter 5: 1-0 (w=1.50-0.00) | Tot ≈ 0.035 (W ≈ 0.035, L ≈ -0.000)
+vs Zante                     (#148) | 1-0 (w=1.50-0.00) | Loss ≈ 0.035 | Vitt Tot ≈ 0.035 (Med ≈ 0.023) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.035 (Med ≈ 0.023) | Tournaments: Next Level - Chapter 5
+  Tournaments by impact (most -> least):
+    - Next Level - Chapter 5: 1-0 (w=1.50-0.00) | Tot ≈ 0.035 (W ≈ 0.035, L ≈ -0.000)
+vs Alienh                    (#263) | 1-0 (w=2.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs Smeezy                    (#267) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs y0lT                      (#4) | 0-2 (w=0.00-3.00) | Loss ≈ 0.042 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.042 (Med ≈ -0.014) | Tot ≈ -0.042 (Med ≈ -0.014) | Tournaments: Milano Smash District - XXXVII
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVII: 0-2 (w=0.00-3.00) | Tot ≈ -0.042 (W ≈ 0.000, L ≈ -0.042)
+vs Bosco                     (#22) | 0-1 (w=0.00-1.50) | Loss ≈ 0.358 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.318 (Med ≈ -0.212) | Tot ≈ -0.318 (Med ≈ -0.212) | Tournaments: Next Level - Chapter 5
+  Tournaments by impact (most -> least):
+    - Next Level - Chapter 5: 0-1 (w=0.00-1.50) | Tot ≈ -0.318 (W ≈ 0.000, L ≈ -0.318)
+vs RawBean                   (#15) | 0-1 (w=0.00-2.00) | Loss ≈ 0.355 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.325 (Med ≈ -0.163) | Tot ≈ -0.325 (Med ≈ -0.163) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.325 (W ≈ 0.000, L ≈ -0.325)
+vs firstbones                (#13) | 0-2 (w=0.00-4.00) | Loss ≈ 0.428 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.406 (Med ≈ -0.102) | Tot ≈ -0.406 (Med ≈ -0.102) | Tournaments: Next Level - Chapter 5, Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Next Level - Chapter 5: 0-1 (w=0.00-1.50) | Tot ≈ -0.152 (W ≈ 0.000, L ≈ -0.152)
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.254 (W ≈ 0.000, L ≈ -0.254)
+vs Drapion                   (#21) | 0-1 (w=0.00-2.00) | Loss ≈ 0.464 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.414 (Med ≈ -0.207) | Tot ≈ -0.414 (Med ≈ -0.207) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.414 (W ≈ 0.000, L ≈ -0.414)
+vs Final Mix                 (#23) | 0-1 (w=0.00-1.70) | Loss ≈ 0.526 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.452 (Med ≈ -0.266) | Tot ≈ -0.452 (Med ≈ -0.266) | Tournaments: Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVI: 0-1 (w=0.00-1.70) | Tot ≈ -0.452 (W ≈ 0.000, L ≈ -0.452)
+vs Zhab                      (#39) | 0-1 (w=0.00-1.70) | Loss ≈ 1.130 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.825 (Med ≈ -0.486) | Tot ≈ -0.825 (Med ≈ -0.486) | Tournaments: Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVI: 0-1 (w=0.00-1.70) | Tot ≈ -0.825 (W ≈ 0.000, L ≈ -0.825)
+vs ? (US)                    (#49) | 0-1 (w=0.00-2.50) | Loss ≈ 1.538 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.149 (Med ≈ -0.460) | Tot ≈ -1.149 (Med ≈ -0.460) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -1.149 (W ≈ 0.000, L ≈ -1.149)
+vs ArrobAbgius               (#193) | 0-1 (w=0.00-1.50) | Loss ≈ 8.428 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.495 (Med ≈ -0.996) | Tot ≈ -1.495 (Med ≈ -0.996) | Tournaments: Judikes Brawl VIII
+  Tournaments by impact (most -> least):
+    - Judikes Brawl VIII: 0-1 (w=0.00-1.50) | Tot ≈ -1.495 (W ≈ 0.000, L ≈ -1.495)
+
+Tournament summary (by absolute impact):
+  - Milano Smash District - XXXVII: 4-2 (w=6.00-3.00) | Abs ≈ 3.678 | Signed ≈ 3.595
+  - Milano Smash District - XXXVI: 4-2 (w=6.80-3.40) | Abs ≈ 2.336 | Signed ≈ -0.220
+  - Smash Masterclass 6: 2-2 (w=5.00-5.00) | Abs ≈ 1.826 | Signed ≈ -0.979
+  - Judikes Brawl VIII: 0-1 (w=0.00-1.50) | Abs ≈ 1.495 | Signed ≈ -1.495
+  - Red Carpet 2026: 3-2 (w=6.00-4.00) | Abs ≈ 0.790 | Signed ≈ -0.688
+  - Next Level - Chapter 5: 3-2 (w=4.50-3.00) | Abs ≈ 0.730 | Signed ≈ -0.211
+Total sets across tournaments: 27 | Total signed impact ≈ 0.002 | Total abs impact ≈ 10.855
+
+Tournaments by signed impact (best -> worst):
+  - Milano Smash District - XXXVII: 4-2 | Signed ≈ 3.595 | Abs ≈ 3.678
+  - Next Level - Chapter 5: 3-2 | Signed ≈ -0.211 | Abs ≈ 0.730
+  - Milano Smash District - XXXVI: 4-2 | Signed ≈ -0.220 | Abs ≈ 2.336
+  - Red Carpet 2026: 3-2 | Signed ≈ -0.688 | Abs ≈ 0.790
+  - Smash Masterclass 6: 2-2 | Signed ≈ -0.979 | Abs ≈ 1.826
+  - Judikes Brawl VIII: 0-1 | Signed ≈ -1.495 | Abs ≈ 1.495
+
+Quick summary:
+  - Most impactful (by Abs): Milano Smash District - XXXVII.csv -> 4-2 | Abs ≈ 3.678 | Signed ≈ 3.595
+  - Best tournament (by Signed): Milano Smash District - XXXVII.csv -> 4-2 | Signed ≈ 3.595 | Abs ≈ 3.678
+  - Worst tournament (by Signed): Judikes Brawl VIII.csv -> 0-1 | Signed ≈ -1.495 | Abs ≈ 1.495

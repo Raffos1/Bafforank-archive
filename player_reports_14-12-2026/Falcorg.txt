@@ -1,0 +1,33 @@
+Report per Falcorg (#304)
+Ability: -1.7188
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 0-1 (0.0%)
+Record vs Tutti: 2-4 (33.3%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Andrea                    (#456) | 1-0 (w=1.70-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: Smash Class 62
+  Tournaments by impact (most -> least):
+    - Smash Class 62: 1-0 (w=1.70-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
+vs NFL                       (#2) | 0-1 (w=0.00-1.70) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Smash Class 62
+  Tournaments by impact (most -> least):
+    - Smash Class 62: 0-1 (w=0.00-1.70) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Zante                     (#148) | 0-1 (w=0.00-1.70) | Loss ≈ 0.002 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.002 (Med ≈ -0.001) | Tot ≈ -0.002 (Med ≈ -0.001) | Tournaments: Smash Class 62
+  Tournaments by impact (most -> least):
+    - Smash Class 62: 0-1 (w=0.00-1.70) | Tot ≈ -0.002 (W ≈ 0.000, L ≈ -0.002)
+
+Tournament summary (by absolute impact):
+  - Smash Class 62: 1-2 (w=1.70-3.40) | Abs ≈ 0.004 | Signed ≈ -0.000
+Total sets across tournaments: 3 | Total signed impact ≈ -0.000 | Total abs impact ≈ 0.004
+
+Tournaments by signed impact (best -> worst):
+  - Smash Class 62: 1-2 | Signed ≈ -0.000 | Abs ≈ 0.004
+
+Quick summary:
+  - Most impactful (by Abs): Smash Class 62.csv -> 1-2 | Abs ≈ 0.004 | Signed ≈ -0.000
+  - Best tournament (by Signed): Smash Class 62.csv -> 1-2 | Signed ≈ -0.000 | Abs ≈ 0.004
+  - Worst tournament (by Signed): Smash Class 62.csv -> 1-2 | Signed ≈ -0.000 | Abs ≈ 0.004

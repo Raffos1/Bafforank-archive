@@ -1,0 +1,39 @@
+Report per Spazio (#45)
+Ability: 8.4275
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 1-2 (33.3%)
+Record vs Tutti: 6-4 (60.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs DAIQUIRI<3                   (#26) | 1-0 (w=1.70-0.00) | Loss ≈ 1.317 | Vitt Tot ≈ 0.917 (Med ≈ 0.539) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.917 (Med ≈ 0.539) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.917 (W ≈ 0.917, L ≈ -0.000)
+vs Tamenko                   (#70) | 1-0 (w=1.70-0.00) | Loss ≈ 0.227 | Vitt Tot ≈ 0.213 (Med ≈ 0.125) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.213 (Med ≈ 0.125) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.213 (W ≈ 0.213, L ≈ -0.000)
+vs Crazy Stranger            (#416) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Shad                      (#9) | 0-1 (w=0.00-1.70) | Loss ≈ 0.159 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.152 (Med ≈ -0.089) | Tot ≈ -0.152 (Med ≈ -0.089) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.152 (W ≈ 0.000, L ≈ -0.152)
+vs DpAndrew                  (#36) | 0-1 (w=0.00-1.70) | Loss ≈ 1.450 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.975 (Med ≈ -0.574) | Tot ≈ -0.975 (Med ≈ -0.574) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.975 (W ≈ 0.000, L ≈ -0.975)
+
+Tournament summary (by absolute impact):
+  - Genova Summer Gauntlet: 3-2 (w=5.10-3.40) | Abs ≈ 2.257 | Signed ≈ 0.002
+Total sets across tournaments: 5 | Total signed impact ≈ 0.002 | Total abs impact ≈ 2.257
+
+Tournaments by signed impact (best -> worst):
+  - Genova Summer Gauntlet: 3-2 | Signed ≈ 0.002 | Abs ≈ 2.257
+
+Quick summary:
+  - Most impactful (by Abs): Genova Summer Gauntlet.csv -> 3-2 | Abs ≈ 2.257 | Signed ≈ 0.002
+  - Best tournament (by Signed): Genova Summer Gauntlet.csv -> 3-2 | Signed ≈ 0.002 | Abs ≈ 2.257
+  - Worst tournament (by Signed): Genova Summer Gauntlet.csv -> 3-2 | Signed ≈ 0.002 | Abs ≈ 2.257

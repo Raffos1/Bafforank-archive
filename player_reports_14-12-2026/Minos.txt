@@ -1,0 +1,47 @@
+Report per Minos (#192)
+Ability: 2.8329
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-1 (0.0%)
+Record vs Tutti: 6-8 (42.9%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs psyvern                   (#197) | 1-0 (w=1.50-0.00) | Loss ≈ 0.872 | Vitt Tot ≈ 0.661 (Med ≈ 0.441) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.661 (Med ≈ 0.441) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.661 (W ≈ 0.661, L ≈ -0.000)
+vs Giu                       (#358) | 1-0 (w=1.50-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
+vs ILoveBJs                  (#371) | 1-0 (w=1.70-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs Picio                     (#28) | 0-1 (w=0.00-1.70) | Loss ≈ 0.003 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.003 (Med ≈ -0.002) | Tot ≈ -0.003 (Med ≈ -0.002) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.003 (W ≈ 0.000, L ≈ -0.003)
+vs Voix                      (#107) | 0-1 (w=0.00-1.50) | Loss ≈ 0.062 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.061 (Med ≈ -0.041) | Tot ≈ -0.061 (Med ≈ -0.041) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.061 (W ≈ 0.000, L ≈ -0.061)
+vs geno2205                     (#131) | 0-1 (w=0.00-1.50) | Loss ≈ 0.137 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.131 (Med ≈ -0.087) | Tot ≈ -0.131 (Med ≈ -0.087) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.131 (W ≈ 0.000, L ≈ -0.131)
+vs LilSeba                   (#169) | 0-1 (w=0.00-1.70) | Loss ≈ 0.548 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.468 (Med ≈ -0.275) | Tot ≈ -0.468 (Med ≈ -0.275) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.468 (W ≈ 0.000, L ≈ -0.468)
+
+Tournament summary (by absolute impact):
+  - Boja Taunt! 1: 2-2 (w=3.00-3.00) | Abs ≈ 0.855 | Signed ≈ 0.471
+  - Genova Summer Gauntlet: 1-2 (w=1.70-3.40) | Abs ≈ 0.472 | Signed ≈ -0.470
+Total sets across tournaments: 7 | Total signed impact ≈ 0.001 | Total abs impact ≈ 1.327
+
+Tournaments by signed impact (best -> worst):
+  - Boja Taunt! 1: 2-2 | Signed ≈ 0.471 | Abs ≈ 0.855
+  - Genova Summer Gauntlet: 1-2 | Signed ≈ -0.470 | Abs ≈ 0.472
+
+Quick summary:
+  - Most impactful (by Abs): Boja Taunt! 1.csv -> 2-2 | Abs ≈ 0.855 | Signed ≈ 0.471
+  - Best tournament (by Signed): Boja Taunt! 1.csv -> 2-2 | Signed ≈ 0.471 | Abs ≈ 0.855
+  - Worst tournament (by Signed): Genova Summer Gauntlet.csv -> 1-2 | Signed ≈ -0.470 | Abs ≈ 0.472

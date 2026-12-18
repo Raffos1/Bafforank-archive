@@ -1,0 +1,168 @@
+Report per Siron (#12) (#11)
+Ability: 10.7948
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 4-12 (25.0%)
+Record vs Top 50 ITA: 13-16 (44.8%)
+Record vs Tutti: 72-36 (66.7%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs RaffoBaffo                (#10) | 2-0 (w=3.00-0.00) | Loss ≈ 3.026 | Vitt Tot ≈ 1.906 (Med ≈ 0.635) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.906 (Med ≈ 0.635) | Tournaments: Milano Smash District - XXXIV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXIV: 2-0 (w=3.00-0.00) | Tot ≈ 1.906 (W ≈ 1.906, L ≈ -0.000)
+vs Meercko                   (#3) | 1-1 (w=1.70-1.70) | Loss ≈ 3.989 | Vitt Tot ≈ 1.518 (Med ≈ 0.893) | Sconf Tot ≈ -0.182 (Med ≈ -0.107) | Tot ≈ 1.336 (Med ≈ 0.393) | Tournaments: Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVI: 1-1 (w=1.70-1.70) | Tot ≈ 1.336 (W ≈ 1.518, L ≈ -0.182)
+vs Porké                     (#14) | 1-0 (w=2.50-0.00) | Loss ≈ 1.300 | Vitt Tot ≈ 1.013 (Med ≈ 0.405) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.013 (Med ≈ 0.405) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 1.013 (W ≈ 1.013, L ≈ -0.000)
+vs Trejohn6 (US)             (#19.5) | 1-0 (w=2.00-0.00) | Loss ≈ 1.253 | Vitt Tot ≈ 0.931 (Med ≈ 0.466) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.931 (Med ≈ 0.466) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.931 (W ≈ 0.931, L ≈ -0.000)
+vs DAIQUIRI<3                   (#26) | 2-0 (w=3.00-0.00) | Loss ≈ 0.663 | Vitt Tot ≈ 0.595 (Med ≈ 0.198) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.595 (Med ≈ 0.198) | Tournaments: Milano Smash District - XXXV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXV: 2-0 (w=3.00-0.00) | Tot ≈ 0.595 (W ≈ 0.595, L ≈ -0.000)
+vs Nigio (AT)                (#38.5) | 1-0 (w=2.50-0.00) | Loss ≈ 0.659 | Vitt Tot ≈ 0.579 (Med ≈ 0.232) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.579 (Med ≈ 0.232) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.579 (W ≈ 0.579, L ≈ -0.000)
+vs Midoriss                  (#25) | 1-0 (w=2.00-0.00) | Loss ≈ 0.463 | Vitt Tot ≈ 0.413 (Med ≈ 0.207) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.413 (Med ≈ 0.207) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.413 (W ≈ 0.413, L ≈ -0.000)
+vs Oshawott2206              (#29) | 1-0 (w=2.00-0.00) | Loss ≈ 0.420 | Vitt Tot ≈ 0.378 (Med ≈ 0.189) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.378 (Med ≈ 0.189) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.378 (W ≈ 0.378, L ≈ -0.000)
+vs Otrebor                   (#31) | 1-0 (w=1.00-0.00) | Loss ≈ 0.182 | Vitt Tot ≈ 0.167 (Med ≈ 0.167) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.167 (Med ≈ 0.167) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.167 (W ≈ 0.167, L ≈ -0.000)
+vs ? (US)                    (#49) | 1-0 (w=1.50-0.00) | Loss ≈ 0.175 | Vitt Tot ≈ 0.165 (Med ≈ 0.110) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.165 (Med ≈ 0.110) | Tournaments: Milano Smash District - XXXVII
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVII: 1-0 (w=1.50-0.00) | Tot ≈ 0.165 (W ≈ 0.165, L ≈ -0.000)
+vs MVarmata                  (#43) | 1-0 (w=1.70-0.00) | Loss ≈ 0.168 | Vitt Tot ≈ 0.160 (Med ≈ 0.094) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.160 (Med ≈ 0.094) | Tournaments: Smash Class 61
+  Tournaments by impact (most -> least):
+    - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 0.160 (W ≈ 0.160, L ≈ -0.000)
+vs IDK                       (#68) | 3-0 (w=4.50-0.00) | Loss ≈ 0.141 | Vitt Tot ≈ 0.138 (Med ≈ 0.031) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.138 (Med ≈ 0.031) | Tournaments: Boja Taunt! 1, Milano Smash District - XXXIV, Milano Smash District - XXXVII
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.046 (W ≈ 0.046, L ≈ -0.000)
+    - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.046 (W ≈ 0.046, L ≈ -0.000)
+    - Milano Smash District - XXXVII: 1-0 (w=1.50-0.00) | Tot ≈ 0.046 (W ≈ 0.046, L ≈ -0.000)
+vs Loewe                     (#55) | 1-0 (w=1.70-0.00) | Loss ≈ 0.087 | Vitt Tot ≈ 0.085 (Med ≈ 0.050) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.085 (Med ≈ 0.050) | Tournaments: Smash Class 61
+  Tournaments by impact (most -> least):
+    - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 0.085 (W ≈ 0.085, L ≈ -0.000)
+vs Jix                       (#67) | 1-0 (w=2.50-0.00) | Loss ≈ 0.082 | Vitt Tot ≈ 0.080 (Med ≈ 0.032) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.080 (Med ≈ 0.032) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.080 (W ≈ 0.080, L ≈ -0.000)
+vs Tamenko                   (#70) | 1-0 (w=1.70-0.00) | Loss ≈ 0.051 | Vitt Tot ≈ 0.050 (Med ≈ 0.029) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.050 (Med ≈ 0.029) | Tournaments: Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.050 (W ≈ 0.050, L ≈ -0.000)
+vs Mattroid                  (#80) | 1-0 (w=1.50-0.00) | Loss ≈ 0.046 | Vitt Tot ≈ 0.045 (Med ≈ 0.030) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.045 (Med ≈ 0.030) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.045 (W ≈ 0.045, L ≈ -0.000)
+vs CIMOLIX                   (#109) | 1-0 (w=1.70-0.00) | Loss ≈ 0.021 | Vitt Tot ≈ 0.021 (Med ≈ 0.012) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.021 (Med ≈ 0.012) | Tournaments: Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.021 (W ≈ 0.021, L ≈ -0.000)
+vs Voix                      (#107) | 1-0 (w=1.00-0.00) | Loss ≈ 0.010 | Vitt Tot ≈ 0.010 (Med ≈ 0.010) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.010 (Med ≈ 0.010) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.010 (W ≈ 0.010, L ≈ -0.000)
+vs Holiday Ougi              (#121) | 1-0 (w=1.50-0.00) | Loss ≈ 0.009 | Vitt Tot ≈ 0.009 (Med ≈ 0.006) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.009 (Med ≈ 0.006) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.009 (W ≈ 0.009, L ≈ -0.000)
+vs geno2205                     (#131) | 1-0 (w=1.50-0.00) | Loss ≈ 0.007 | Vitt Tot ≈ 0.007 (Med ≈ 0.004) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.007 (Med ≈ 0.004) | Tournaments: Milano Smash District - XXXV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXV: 1-0 (w=1.50-0.00) | Tot ≈ 0.007 (W ≈ 0.007, L ≈ -0.000)
+vs QK (SLV)                  (#140.5) | 1-0 (w=1.50-0.00) | Loss ≈ 0.006 | Vitt Tot ≈ 0.005 (Med ≈ 0.004) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.005 (Med ≈ 0.004) | Tournaments: Milano Smash District - XXXVII
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVII: 1-0 (w=1.50-0.00) | Tot ≈ 0.005 (W ≈ 0.005, L ≈ -0.000)
+vs Draglen                   (#139) | 1-0 (w=1.70-0.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.005 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.005 (Med ≈ 0.003) | Tournaments: Smash Class 61
+  Tournaments by impact (most -> least):
+    - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 0.005 (W ≈ 0.005, L ≈ -0.000)
+vs B.Garry                   (#147) | 1-0 (w=2.00-0.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.004 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.004 (Med ≈ 0.002) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.004 (W ≈ 0.004, L ≈ -0.000)
+vs MAGNUS                    (#156) | 1-0 (w=1.50-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.002) | Tournaments: Milano Smash District - XXXIV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.003 (W ≈ 0.003, L ≈ -0.000)
+vs neeedle                   (#213) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 61
+  Tournaments by impact (most -> least):
+    - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Mac (CHL)                 (#223.5) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Synterface                (#257) | 1-0 (w=2.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs SuperPizza                (#258) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Milano Smash District - XXXIV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Giolti                    (#345) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Pi314                     (#459) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs M4E                       (#1) | 0-1 (w=0.00-1.70) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVI: 0-1 (w=0.00-1.70) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs SOLO (NL)                 (#1.5) | 0-1 (w=0.00-2.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Final Mix                 (#23) | 2-1 (w=3.00-1.00) | Loss ≈ 2.256 | Vitt Tot ≈ 0.676 (Med ≈ 0.225) | Sconf Tot ≈ -0.775 (Med ≈ -0.775) | Tot ≈ -0.099 (Med ≈ -0.025) | Tournaments: Ducato Binding Blade, Milano Smash District - XXXV, Milano Smash District - XXXVII
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXV: 1-0 (w=1.50-0.00) | Tot ≈ 0.338 (W ≈ 0.338, L ≈ -0.000)
+    - Milano Smash District - XXXVII: 1-0 (w=1.50-0.00) | Tot ≈ 0.338 (W ≈ 0.338, L ≈ -0.000)
+    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.775 (W ≈ 0.000, L ≈ -0.775)
+vs NFL                       (#2) | 0-2 (w=0.00-3.70) | Loss ≈ 0.250 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.241 (Med ≈ -0.065) | Tot ≈ -0.241 (Med ≈ -0.065) | Tournaments: Red Carpet 2026, Smash Class 61
+  Tournaments by impact (most -> least):
+    - Smash Class 61: 0-1 (w=0.00-1.70) | Tot ≈ -0.111 (W ≈ 0.000, L ≈ -0.111)
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.130 (W ≈ 0.000, L ≈ -0.130)
+vs Jigglypoly                (#16) | 0-1 (w=0.00-1.00) | Loss ≈ 1.055 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.652 (Med ≈ -0.652) | Tot ≈ -0.652 (Med ≈ -0.652) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.652 (W ≈ 0.000, L ≈ -0.652)
+vs firstbones                (#13) | 0-1 (w=0.00-1.70) | Loss ≈ 1.238 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.880 (Med ≈ -0.517) | Tot ≈ -0.880 (Med ≈ -0.517) | Tournaments: Smash Class 61
+  Tournaments by impact (most -> least):
+    - Smash Class 61: 0-1 (w=0.00-1.70) | Tot ≈ -0.880 (W ≈ 0.000, L ≈ -0.880)
+vs y0lT                      (#4) | 0-5 (w=0.00-7.50) | Loss ≈ 0.942 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.886 (Med ≈ -0.118) | Tot ≈ -0.886 (Med ≈ -0.118) | Tournaments: Boja Taunt! 1, Milano Smash District - XXXIV, Milano Smash District - XXXV
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.177 (W ≈ 0.000, L ≈ -0.177)
+    - Milano Smash District - XXXIV: 0-2 (w=0.00-3.00) | Tot ≈ -0.354 (W ≈ 0.000, L ≈ -0.354)
+    - Milano Smash District - XXXV: 0-2 (w=0.00-3.00) | Tot ≈ -0.354 (W ≈ 0.000, L ≈ -0.354)
+vs Picio                     (#28) | 0-1 (w=0.00-1.50) | Loss ≈ 2.450 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.207 (Med ≈ -0.805) | Tot ≈ -1.207 (Med ≈ -0.805) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -1.207 (W ≈ 0.000, L ≈ -1.207)
+vs Shad                      (#9) | 0-2 (w=0.00-4.50) | Loss ≈ 1.718 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.428 (Med ≈ -0.317) | Tot ≈ -1.428 (Med ≈ -0.317) | Tournaments: Red Carpet 2026, Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.635 (W ≈ 0.000, L ≈ -0.635)
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.793 (W ≈ 0.000, L ≈ -0.793)
+vs Francyyy                  (#42) | 0-2 (w=0.00-3.00) | Loss ≈ 7.051 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -2.714 (Med ≈ -0.905) | Tot ≈ -2.714 (Med ≈ -0.905) | Tournaments: Milano Smash District - XXXVII
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVII: 0-2 (w=0.00-3.00) | Tot ≈ -2.714 (W ≈ 0.000, L ≈ -2.714)
+
+Tournament summary (by absolute impact):
+  - Milano Smash District - XXXVII: 4-2 (w=6.00-3.00) | Abs ≈ 3.269 | Signed ≈ -2.159
+  - Red Carpet 2026: 5-2 (w=10.00-4.00) | Abs ≈ 2.492 | Signed ≈ 0.962
+  - Smash Masterclass 6: 4-2 (w=10.00-5.00) | Abs ≈ 2.466 | Signed ≈ 0.880
+  - Milano Smash District - XXXIV: 5-2 (w=7.50-3.00) | Abs ≈ 2.310 | Signed ≈ 1.601
+  - Ducato Binding Blade: 2-2 (w=2.00-2.00) | Abs ≈ 1.603 | Signed ≈ -1.250
+  - Boja Taunt! 1: 4-2 (w=6.00-3.00) | Abs ≈ 1.484 | Signed ≈ -1.284
+  - Milano Smash District - XXXVI: 4-2 (w=6.80-3.40) | Abs ≈ 1.407 | Signed ≈ 1.407
+  - Milano Smash District - XXXV: 4-2 (w=6.00-3.00) | Abs ≈ 1.294 | Signed ≈ 0.585
+  - Smash Class 61: 4-2 (w=6.80-3.40) | Abs ≈ 1.241 | Signed ≈ -0.740
+Total sets across tournaments: 54 | Total signed impact ≈ 0.002 | Total abs impact ≈ 17.567
+
+Tournaments by signed impact (best -> worst):
+  - Milano Smash District - XXXIV: 5-2 | Signed ≈ 1.601 | Abs ≈ 2.310
+  - Milano Smash District - XXXVI: 4-2 | Signed ≈ 1.407 | Abs ≈ 1.407
+  - Red Carpet 2026: 5-2 | Signed ≈ 0.962 | Abs ≈ 2.492
+  - Smash Masterclass 6: 4-2 | Signed ≈ 0.880 | Abs ≈ 2.466
+  - Milano Smash District - XXXV: 4-2 | Signed ≈ 0.585 | Abs ≈ 1.294
+  - Smash Class 61: 4-2 | Signed ≈ -0.740 | Abs ≈ 1.241
+  - Ducato Binding Blade: 2-2 | Signed ≈ -1.250 | Abs ≈ 1.603
+  - Boja Taunt! 1: 4-2 | Signed ≈ -1.284 | Abs ≈ 1.484
+  - Milano Smash District - XXXVII: 4-2 | Signed ≈ -2.159 | Abs ≈ 3.269
+
+Quick summary:
+  - Most impactful (by Abs): Milano Smash District - XXXVII.csv -> 4-2 | Abs ≈ 3.269 | Signed ≈ -2.159
+  - Best tournament (by Signed): Milano Smash District - XXXIV.csv -> 5-2 | Signed ≈ 1.601 | Abs ≈ 2.310
+  - Worst tournament (by Signed): Milano Smash District - XXXVII.csv -> 4-2 | Signed ≈ -2.159 | Abs ≈ 3.269

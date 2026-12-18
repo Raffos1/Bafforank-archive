@@ -1,0 +1,44 @@
+Report per hiro (#324)
+Ability: -2.1409
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-1 (0.0%)
+Record vs Tutti: 4-8 (33.3%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs MrLogic                   (#310) | 1-0 (w=0.75-0.00) | Loss ≈ 0.651 | Vitt Tot ≈ 0.435 (Med ≈ 0.580) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.435 (Med ≈ 0.580) | Tournaments: Super Smash Brothers Club 3rd Edition
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club 3rd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.435 (W ≈ 0.435, L ≈ -0.000)
+vs KingSmash                 (#523) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Super Smash Brothers Club 3rd Edition
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club 3rd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs One O'Seven               (#37) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Super Smash Brothers Club 3rd Edition
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club 3rd Edition: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Gory                      (#249) | 0-1 (w=0.00-0.75) | Loss ≈ 0.034 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.034 (Med ≈ -0.045) | Tot ≈ -0.034 (Med ≈ -0.045) | Tournaments: Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club: 0-1 (w=0.00-0.75) | Tot ≈ -0.034 (W ≈ 0.000, L ≈ -0.034)
+vs BomberGG                  (#268) | 0-1 (w=0.00-0.75) | Loss ≈ 0.076 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.072 (Med ≈ -0.096) | Tot ≈ -0.072 (Med ≈ -0.096) | Tournaments: Super Smash Brothers Club 3rd Edition
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club 3rd Edition: 0-1 (w=0.00-0.75) | Tot ≈ -0.072 (W ≈ 0.000, L ≈ -0.072)
+vs ollesipier                (#314) | 0-1 (w=0.00-0.75) | Loss ≈ 0.435 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.330 (Med ≈ -0.440) | Tot ≈ -0.330 (Med ≈ -0.440) | Tournaments: Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club: 0-1 (w=0.00-0.75) | Tot ≈ -0.330 (W ≈ 0.000, L ≈ -0.330)
+
+Tournament summary (by absolute impact):
+  - Super Smash Brothers Club 3rd Edition: 2-2 (w=1.50-1.50) | Abs ≈ 0.507 | Signed ≈ 0.363
+  - Super Smash Brothers Club: 0-2 (w=0.00-1.50) | Abs ≈ 0.364 | Signed ≈ -0.364
+Total sets across tournaments: 6 | Total signed impact ≈ -0.000 | Total abs impact ≈ 0.871
+
+Tournaments by signed impact (best -> worst):
+  - Super Smash Brothers Club 3rd Edition: 2-2 | Signed ≈ 0.363 | Abs ≈ 0.507
+  - Super Smash Brothers Club: 0-2 | Signed ≈ -0.364 | Abs ≈ 0.364
+
+Quick summary:
+  - Most impactful (by Abs): Super Smash Brothers Club 3rd Edition.csv -> 2-2 | Abs ≈ 0.507 | Signed ≈ 0.363
+  - Best tournament (by Signed): Super Smash Brothers Club 3rd Edition.csv -> 2-2 | Signed ≈ 0.363 | Abs ≈ 0.507
+  - Worst tournament (by Signed): Super Smash Brothers Club.csv -> 0-2 | Signed ≈ -0.364 | Abs ≈ 0.364

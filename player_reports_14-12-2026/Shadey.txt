@@ -1,0 +1,73 @@
+Report per Shadey (#180) (#124)
+Ability: 3.2679
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 0-3 (0.0%)
+Record vs Tutti: 18-12 (60.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Fratm空                    (#224) | 1-0 (w=1.00-0.00) | Loss ≈ 0.156 | Vitt Tot ≈ 0.144 (Med ≈ 0.144) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.144 (Med ≈ 0.144) | Tournaments: Toucan's Fight Club 32
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.144 (W ≈ 0.144, L ≈ -0.000)
+vs Manhattan                 (#226) | 1-0 (w=1.00-0.00) | Loss ≈ 0.141 | Vitt Tot ≈ 0.132 (Med ≈ 0.132) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.132 (Med ≈ 0.132) | Tournaments: Path to Glory 22
+  Tournaments by impact (most -> least):
+    - Path to Glory 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.132 (W ≈ 0.132, L ≈ -0.000)
+vs Smeezy                    (#267) | 1-0 (w=1.00-0.00) | Loss ≈ 0.030 | Vitt Tot ≈ 0.029 (Med ≈ 0.029) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.029 (Med ≈ 0.029) | Tournaments: Toucan's Fight Club 32
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.029 (W ≈ 0.029, L ≈ -0.000)
+vs Lucas (Campania)          (#275) | 1-0 (w=1.00-0.00) | Loss ≈ 0.025 | Vitt Tot ≈ 0.024 (Med ≈ 0.024) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.024 (Med ≈ 0.024) | Tournaments: Toucan's Fight Club 32
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.024 (W ≈ 0.024, L ≈ -0.000)
+vs SNK                       (#278) | 1-0 (w=1.00-0.00) | Loss ≈ 0.024 | Vitt Tot ≈ 0.024 (Med ≈ 0.024) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.024 (Med ≈ 0.024) | Tournaments: Toucan's Fight Club 32
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.024 (W ≈ 0.024, L ≈ -0.000)
+vs Matterhorn                (#298) | 1-0 (w=1.00-0.00) | Loss ≈ 0.008 | Vitt Tot ≈ 0.008 (Med ≈ 0.008) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.008 (Med ≈ 0.008) | Tournaments: Path to Glory 23
+  Tournaments by impact (most -> least):
+    - Path to Glory 23: 1-0 (w=1.00-0.00) | Tot ≈ 0.008 (W ≈ 0.008, L ≈ -0.000)
+vs Emans                     (#326) | 1-0 (w=1.00-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.003) | Tournaments: Path to Glory 22
+  Tournaments by impact (most -> least):
+    - Path to Glory 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.003 (W ≈ 0.003, L ≈ -0.000)
+vs Lorian                    (#442) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Path to Glory 23
+  Tournaments by impact (most -> least):
+    - Path to Glory 23: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs San_balamo52              (#463) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Path to Glory 23
+  Tournaments by impact (most -> least):
+    - Path to Glory 23: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Jigglypoly                (#16) | 0-1 (w=0.00-1.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.001) | Tot ≈ -0.001 (Med ≈ -0.001) | Tournaments: Toucan's Fight Club 32
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 32: 0-1 (w=0.00-1.00) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
+vs Hale_17                   (#27) | 0-1 (w=0.00-1.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.002 (Med ≈ -0.002) | Tot ≈ -0.002 (Med ≈ -0.002) | Tournaments: Path to Glory 22
+  Tournaments by impact (most -> least):
+    - Path to Glory 22: 0-1 (w=0.00-1.00) | Tot ≈ -0.002 (W ≈ 0.000, L ≈ -0.002)
+vs burzum                    (#59) | 0-1 (w=0.00-1.00) | Loss ≈ 0.009 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.009 (Med ≈ -0.009) | Tot ≈ -0.009 (Med ≈ -0.009) | Tournaments: Path to Glory 22
+  Tournaments by impact (most -> least):
+    - Path to Glory 22: 0-1 (w=0.00-1.00) | Tot ≈ -0.009 (W ≈ 0.000, L ≈ -0.009)
+vs Pal                       (#88) | 0-1 (w=0.00-1.00) | Loss ≈ 0.040 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.039 (Med ≈ -0.039) | Tot ≈ -0.039 (Med ≈ -0.039) | Tournaments: Path to Glory 23
+  Tournaments by impact (most -> least):
+    - Path to Glory 23: 0-1 (w=0.00-1.00) | Tot ≈ -0.039 (W ≈ 0.000, L ≈ -0.039)
+vs Bless                     (#126) | 0-1 (w=0.00-1.00) | Loss ≈ 0.099 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.094 (Med ≈ -0.094) | Tot ≈ -0.094 (Med ≈ -0.094) | Tournaments: Toucan's Fight Club 32
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 32: 0-1 (w=0.00-1.00) | Tot ≈ -0.094 (W ≈ 0.000, L ≈ -0.094)
+vs Adlo                      (#153) | 0-1 (w=0.00-1.00) | Loss ≈ 0.244 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.217 (Med ≈ -0.217) | Tot ≈ -0.217 (Med ≈ -0.217) | Tournaments: Path to Glory 23
+  Tournaments by impact (most -> least):
+    - Path to Glory 23: 0-1 (w=0.00-1.00) | Tot ≈ -0.217 (W ≈ 0.000, L ≈ -0.217)
+
+Tournament summary (by absolute impact):
+  - Toucan's Fight Club 32: 4-2 (w=4.00-2.00) | Abs ≈ 0.317 | Signed ≈ 0.126
+  - Path to Glory 23: 3-2 (w=3.00-2.00) | Abs ≈ 0.264 | Signed ≈ -0.248
+  - Path to Glory 22: 2-2 (w=2.00-2.00) | Abs ≈ 0.147 | Signed ≈ 0.123
+Total sets across tournaments: 15 | Total signed impact ≈ 0.001 | Total abs impact ≈ 0.727
+
+Tournaments by signed impact (best -> worst):
+  - Toucan's Fight Club 32: 4-2 | Signed ≈ 0.126 | Abs ≈ 0.317
+  - Path to Glory 22: 2-2 | Signed ≈ 0.123 | Abs ≈ 0.147
+  - Path to Glory 23: 3-2 | Signed ≈ -0.248 | Abs ≈ 0.264
+
+Quick summary:
+  - Most impactful (by Abs): Toucan's Fight Club 32.csv -> 4-2 | Abs ≈ 0.317 | Signed ≈ 0.126
+  - Best tournament (by Signed): Toucan's Fight Club 32.csv -> 4-2 | Signed ≈ 0.126 | Abs ≈ 0.317
+  - Worst tournament (by Signed): Path to Glory 23.csv -> 3-2 | Signed ≈ -0.248 | Abs ≈ 0.264

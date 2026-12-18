@@ -1,0 +1,58 @@
+Report per Alienh (#263) (#165)
+Ability: 0.2498
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 0-4 (0.0%)
+Record vs Tutti: 8-12 (40.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs ErenSans99                (#282) | 1-0 (w=1.00-0.00) | Loss ≈ 0.410 | Vitt Tot ≈ 0.336 (Med ≈ 0.336) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.336 (Med ≈ 0.336) | Tournaments: Toucan's Fight Club 32
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.336 (W ≈ 0.336, L ≈ -0.000)
+vs TheCrimsonKing            (#317) | 1-0 (w=1.00-0.00) | Loss ≈ 0.089 | Vitt Tot ≈ 0.085 (Med ≈ 0.085) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.085 (Med ≈ 0.085) | Tournaments: Toucan's Fight Club 32
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.085 (W ≈ 0.085, L ≈ -0.000)
+vs Peace                     (#404) | 1-0 (w=2.50-0.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.004 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.004 (Med ≈ 0.002) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.004 (W ≈ 0.004, L ≈ -0.000)
+vs Skele                     (#417) | 1-0 (w=1.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Toucan's Fight Club 32
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs Ben97                     (#17) | 0-1 (w=0.00-2.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Raffaele                   (#58) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Toucan's Fight Club 32
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 32: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs DpAndrew                  (#36) | 0-1 (w=0.00-2.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Francyyy                  (#42) | 0-1 (w=0.00-2.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.000) | Tot ≈ -0.001 (Med ≈ -0.000) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
+vs Bless                     (#126) | 0-1 (w=0.00-1.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.004 (Med ≈ -0.004) | Tot ≈ -0.004 (Med ≈ -0.004) | Tournaments: Toucan's Fight Club 32
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 32: 0-1 (w=0.00-1.00) | Tot ≈ -0.004 (W ≈ 0.000, L ≈ -0.004)
+vs Manhattan                 (#226) | 0-1 (w=0.00-2.00) | Loss ≈ 0.472 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.420 (Med ≈ -0.210) | Tot ≈ -0.420 (Med ≈ -0.210) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.420 (W ≈ 0.000, L ≈ -0.420)
+
+Tournament summary (by absolute impact):
+  - Toucan's Fight Club 32: 3-2 (w=3.00-2.00) | Abs ≈ 0.427 | Signed ≈ 0.418
+  - Red Carpet 2026: 0-2 (w=0.00-4.00) | Abs ≈ 0.421 | Signed ≈ -0.421
+  - Smash Masterclass 6: 1-2 (w=2.50-5.00) | Abs ≈ 0.004 | Signed ≈ 0.003
+Total sets across tournaments: 10 | Total signed impact ≈ 0.000 | Total abs impact ≈ 0.852
+
+Tournaments by signed impact (best -> worst):
+  - Toucan's Fight Club 32: 3-2 | Signed ≈ 0.418 | Abs ≈ 0.427
+  - Smash Masterclass 6: 1-2 | Signed ≈ 0.003 | Abs ≈ 0.004
+  - Red Carpet 2026: 0-2 | Signed ≈ -0.421 | Abs ≈ 0.421
+
+Quick summary:
+  - Most impactful (by Abs): Toucan's Fight Club 32.csv -> 3-2 | Abs ≈ 0.427 | Signed ≈ 0.418
+  - Best tournament (by Signed): Toucan's Fight Club 32.csv -> 3-2 | Signed ≈ 0.418 | Abs ≈ 0.427
+  - Worst tournament (by Signed): Red Carpet 2026.csv -> 0-2 | Signed ≈ -0.421 | Abs ≈ 0.421

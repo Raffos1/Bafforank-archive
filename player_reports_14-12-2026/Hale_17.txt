@@ -1,0 +1,80 @@
+Report per Hale_17 (#27) (#25)
+Ability: 9.3973
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 1-3 (25.0%)
+Record vs Top 50 ITA: 7-5 (58.3%)
+Record vs Tutti: 32-12 (72.7%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Otrebor                   (#31) | 3-0 (w=4.00-0.00) | Loss ≈ 2.206 | Vitt Tot ≈ 1.696 (Med ≈ 0.424) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.696 (Med ≈ 0.424) | Tournaments: Path to Glory 22, Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Path to Glory 22: 2-0 (w=2.00-0.00) | Tot ≈ 0.848 (W ≈ 0.848, L ≈ -0.000)
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.848 (W ≈ 0.848, L ≈ -0.000)
+vs MVarmata                  (#43) | 1-0 (w=2.00-0.00) | Loss ≈ 0.648 | Vitt Tot ≈ 0.554 (Med ≈ 0.277) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.554 (Med ≈ 0.277) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.554 (W ≈ 0.554, L ≈ -0.000)
+vs burzum                    (#59) | 1-0 (w=1.00-0.00) | Loss ≈ 0.231 | Vitt Tot ≈ 0.206 (Med ≈ 0.206) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.206 (Med ≈ 0.206) | Tournaments: Path to Glory 23
+  Tournaments by impact (most -> least):
+    - Path to Glory 23: 1-0 (w=1.00-0.00) | Tot ≈ 0.206 (W ≈ 0.206, L ≈ -0.000)
+vs Bless                     (#126) | 1-0 (w=1.00-0.00) | Loss ≈ 0.023 | Vitt Tot ≈ 0.023 (Med ≈ 0.023) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.023 (Med ≈ 0.023) | Tournaments: Path to Glory 24
+  Tournaments by impact (most -> least):
+    - Path to Glory 24: 1-0 (w=1.00-0.00) | Tot ≈ 0.023 (W ≈ 0.023, L ≈ -0.000)
+vs B.Garry                   (#147) | 1-0 (w=1.00-0.00) | Loss ≈ 0.008 | Vitt Tot ≈ 0.008 (Med ≈ 0.008) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.008 (Med ≈ 0.008) | Tournaments: Path to Glory 23
+  Tournaments by impact (most -> least):
+    - Path to Glory 23: 1-0 (w=1.00-0.00) | Tot ≈ 0.008 (W ≈ 0.008, L ≈ -0.000)
+vs Shadey                    (#180) | 1-0 (w=1.00-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.002) | Tournaments: Path to Glory 22
+  Tournaments by impact (most -> least):
+    - Path to Glory 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
+vs rolly                     (#259) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs ToasterDani               (#283) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Path to Glory 22
+  Tournaments by impact (most -> least):
+    - Path to Glory 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Azel                      (#300) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Path to Glory 24
+  Tournaments by impact (most -> least):
+    - Path to Glory 24: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Yadagarasu                (#305) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Path to Glory 24
+  Tournaments by impact (most -> least):
+    - Path to Glory 24: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Trav                      (#321) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Path to Glory 23
+  Tournaments by impact (most -> least):
+    - Path to Glory 23: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Meercko                   (#3) | 0-1 (w=0.00-2.00) | Loss ≈ 0.064 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.063 (Med ≈ -0.032) | Tot ≈ -0.063 (Med ≈ -0.032) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.063 (W ≈ 0.000, L ≈ -0.063)
+vs Drapion                   (#21) | 1-2 (w=1.00-2.00) | Loss ≈ 1.940 | Vitt Tot ≈ 0.598 (Med ≈ 0.598) | Sconf Tot ≈ -0.805 (Med ≈ -0.402) | Tot ≈ -0.207 (Med ≈ -0.069) | Tournaments: Path to Glory 22, Path to Glory 23, Path to Glory 24
+  Tournaments by impact (most -> least):
+    - Path to Glory 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.598 (W ≈ 0.598, L ≈ -0.000)
+    - Path to Glory 23: 0-1 (w=0.00-1.00) | Tot ≈ -0.402 (W ≈ 0.000, L ≈ -0.402)
+    - Path to Glory 24: 0-1 (w=0.00-1.00) | Tot ≈ -0.402 (W ≈ 0.000, L ≈ -0.402)
+vs Pal                       (#88) | 1-1 (w=1.00-1.00) | Loss ≈ 2.937 | Vitt Tot ≈ 0.056 (Med ≈ 0.056) | Sconf Tot ≈ -0.944 (Med ≈ -0.944) | Tot ≈ -0.888 (Med ≈ -0.444) | Tournaments: Path to Glory 23, Path to Glory 24
+  Tournaments by impact (most -> least):
+    - Path to Glory 23: 1-0 (w=1.00-0.00) | Tot ≈ 0.056 (W ≈ 0.056, L ≈ -0.000)
+    - Path to Glory 24: 0-1 (w=0.00-1.00) | Tot ≈ -0.944 (W ≈ 0.000, L ≈ -0.944)
+vs Leagh                     (#34) | 1-2 (w=1.00-3.00) | Loss ≈ 3.159 | Vitt Tot ≈ 0.418 (Med ≈ 0.418) | Sconf Tot ≈ -1.747 (Med ≈ -0.582) | Tot ≈ -1.329 (Med ≈ -0.332) | Tournaments: Path to Glory 23, Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Path to Glory 23: 1-1 (w=1.00-1.00) | Tot ≈ -0.164 (W ≈ 0.418, L ≈ -0.582)
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -1.164 (W ≈ 0.000, L ≈ -1.164)
+
+Tournament summary (by absolute impact):
+  - Red Carpet 2026: 3-2 (w=6.00-4.00) | Abs ≈ 2.629 | Signed ≈ 0.174
+  - Path to Glory 22: 5-0 (w=5.00-0.00) | Abs ≈ 1.448 | Signed ≈ 1.448
+  - Path to Glory 24: 3-2 (w=3.00-2.00) | Abs ≈ 1.369 | Signed ≈ -1.323
+  - Path to Glory 23: 5-2 (w=5.00-2.00) | Abs ≈ 0.837 | Signed ≈ -0.297
+Total sets across tournaments: 22 | Total signed impact ≈ 0.002 | Total abs impact ≈ 6.283
+
+Tournaments by signed impact (best -> worst):
+  - Path to Glory 22: 5-0 | Signed ≈ 1.448 | Abs ≈ 1.448
+  - Red Carpet 2026: 3-2 | Signed ≈ 0.174 | Abs ≈ 2.629
+  - Path to Glory 23: 5-2 | Signed ≈ -0.297 | Abs ≈ 0.837
+  - Path to Glory 24: 3-2 | Signed ≈ -1.323 | Abs ≈ 1.369
+
+Quick summary:
+  - Most impactful (by Abs): Red Carpet 2026.csv -> 3-2 | Abs ≈ 2.629 | Signed ≈ 0.174
+  - Best tournament (by Signed): Path to Glory 22.csv -> 5-0 | Signed ≈ 1.448 | Abs ≈ 1.448
+  - Worst tournament (by Signed): Path to Glory 24.csv -> 3-2 | Signed ≈ -1.323 | Abs ≈ 1.369

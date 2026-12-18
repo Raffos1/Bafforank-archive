@@ -1,0 +1,39 @@
+Report per ollesipier (#314)
+Ability: -1.8777
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 6-4 (60.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs hiro                      (#324) | 1-0 (w=0.75-0.00) | Loss ≈ 0.435 | Vitt Tot ≈ 0.330 (Med ≈ 0.440) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.330 (Med ≈ 0.440) | Tournaments: Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.330 (W ≈ 0.330, L ≈ -0.000)
+vs Parapeppe                 (#344) | 1-0 (w=0.75-0.00) | Loss ≈ 0.265 | Vitt Tot ≈ 0.223 (Med ≈ 0.298) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.223 (Med ≈ 0.298) | Tournaments: Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.223 (W ≈ 0.223, L ≈ -0.000)
+vs Pino (Catania)            (#453) | 1-0 (w=0.75-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.002) | Tournaments: Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs Gobby                     (#284) | 0-1 (w=0.00-0.75) | Loss ≈ 0.140 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.128 (Med ≈ -0.170) | Tot ≈ -0.128 (Med ≈ -0.170) | Tournaments: Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club: 0-1 (w=0.00-0.75) | Tot ≈ -0.128 (W ≈ 0.000, L ≈ -0.128)
+vs Alex Emp                  (#330) | 0-1 (w=0.00-0.75) | Loss ≈ 0.633 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.428 (Med ≈ -0.570) | Tot ≈ -0.428 (Med ≈ -0.570) | Tournaments: Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club: 0-1 (w=0.00-0.75) | Tot ≈ -0.428 (W ≈ 0.000, L ≈ -0.428)
+
+Tournament summary (by absolute impact):
+  - Super Smash Brothers Club: 3-2 (w=2.25-1.50) | Abs ≈ 1.110 | Signed ≈ -0.000
+Total sets across tournaments: 5 | Total signed impact ≈ -0.000 | Total abs impact ≈ 1.110
+
+Tournaments by signed impact (best -> worst):
+  - Super Smash Brothers Club: 3-2 | Signed ≈ -0.000 | Abs ≈ 1.110
+
+Quick summary:
+  - Most impactful (by Abs): Super Smash Brothers Club.csv -> 3-2 | Abs ≈ 1.110 | Signed ≈ -0.000
+  - Best tournament (by Signed): Super Smash Brothers Club.csv -> 3-2 | Signed ≈ -0.000 | Abs ≈ 1.110
+  - Worst tournament (by Signed): Super Smash Brothers Club.csv -> 3-2 | Signed ≈ -0.000 | Abs ≈ 1.110

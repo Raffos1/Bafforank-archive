@@ -1,0 +1,178 @@
+Report per y0lT (#4) (#3)
+Ability: 12.8054
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 17-5 (77.3%)
+Record vs Top 50 ITA: 31-6 (83.8%)
+Record vs Tutti: 100-16 (86.2%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Shad                      (#9) | 4-0 (w=6.40-0.00) | Loss ≈ 1.620 | Vitt Tot ≈ 1.431 (Med ≈ 0.224) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.431 (Med ≈ 0.224) | Tournaments: Ducato Binding Blade, Genova Summer Gauntlet, Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 2-0 (w=3.40-0.00) | Tot ≈ 0.760 (W ≈ 0.760, L ≈ -0.000)
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.447 (W ≈ 0.447, L ≈ -0.000)
+    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.224 (W ≈ 0.224, L ≈ -0.000)
+vs Siggi (AT)                (#5.5) | 1-0 (w=2.50-0.00) | Loss ≈ 1.854 | Vitt Tot ≈ 1.309 (Med ≈ 0.524) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.309 (Med ≈ 0.524) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 1.309 (W ≈ 1.309, L ≈ -0.000)
+vs Siron                     (#12) | 5-0 (w=7.50-0.00) | Loss ≈ 0.942 | Vitt Tot ≈ 0.886 (Med ≈ 0.118) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.886 (Med ≈ 0.118) | Tournaments: Boja Taunt! 1, Milano Smash District - XXXIV, Milano Smash District - XXXV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXIV: 2-0 (w=3.00-0.00) | Tot ≈ 0.354 (W ≈ 0.354, L ≈ -0.000)
+    - Milano Smash District - XXXV: 2-0 (w=3.00-0.00) | Tot ≈ 0.354 (W ≈ 0.354, L ≈ -0.000)
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.177 (W ≈ 0.177, L ≈ -0.000)
+vs GANDIX                    (#6) | 1-0 (w=2.50-0.00) | Loss ≈ 0.735 | Vitt Tot ≈ 0.637 (Med ≈ 0.255) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.637 (Med ≈ 0.255) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.637 (W ≈ 0.637, L ≈ -0.000)
+vs Paky                      (#8) | 1-0 (w=2.00-0.00) | Loss ≈ 0.618 | Vitt Tot ≈ 0.532 (Med ≈ 0.266) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.532 (Med ≈ 0.266) | Tournaments: L'Arena Dei Pupi
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.532 (W ≈ 0.532, L ≈ -0.000)
+vs Signor_Lei                (#7) | 1-0 (w=1.00-0.00) | Loss ≈ 0.293 | Vitt Tot ≈ 0.254 (Med ≈ 0.254) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.254 (Med ≈ 0.254) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.254 (W ≈ 0.254, L ≈ -0.000)
+vs Ryng                      (#11) | 1-0 (w=2.00-0.00) | Loss ≈ 0.269 | Vitt Tot ≈ 0.252 (Med ≈ 0.126) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.252 (Med ≈ 0.126) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.252 (W ≈ 0.252, L ≈ -0.000)
+vs firstbones                (#13) | 1-0 (w=2.00-0.00) | Loss ≈ 0.235 | Vitt Tot ≈ 0.222 (Med ≈ 0.111) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.222 (Med ≈ 0.111) | Tournaments: L'Arena Dei Pupi
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.222 (W ≈ 0.222, L ≈ -0.000)
+vs Trejohn6 (US)             (#19.5) | 1-0 (w=2.00-0.00) | Loss ≈ 0.221 | Vitt Tot ≈ 0.209 (Med ≈ 0.104) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.209 (Med ≈ 0.104) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.209 (W ≈ 0.209, L ≈ -0.000)
+vs Jigglypoly                (#16) | 1-0 (w=2.50-0.00) | Loss ≈ 0.173 | Vitt Tot ≈ 0.167 (Med ≈ 0.067) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.167 (Med ≈ 0.067) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.167 (W ≈ 0.167, L ≈ -0.000)
+vs Picio                     (#28) | 2-0 (w=3.00-0.00) | Loss ≈ 0.096 | Vitt Tot ≈ 0.094 (Med ≈ 0.031) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.094 (Med ≈ 0.031) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 2-0 (w=3.00-0.00) | Tot ≈ 0.094 (W ≈ 0.094, L ≈ -0.000)
+vs Final Mix                 (#23) | 2-0 (w=2.50-0.00) | Loss ≈ 0.095 | Vitt Tot ≈ 0.094 (Med ≈ 0.037) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.094 (Med ≈ 0.037) | Tournaments: Ducato Binding Blade, Milano Smash District - XXXVII
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVII: 1-0 (w=1.50-0.00) | Tot ≈ 0.056 (W ≈ 0.056, L ≈ -0.000)
+    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.037 (W ≈ 0.037, L ≈ -0.000)
+vs DpAndrew                  (#36) | 2-0 (w=3.50-0.00) | Loss ≈ 0.073 | Vitt Tot ≈ 0.072 (Med ≈ 0.021) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.072 (Med ≈ 0.021) | Tournaments: L'Arena Dei Pupi, Milano Smash District - XXXV
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.041 (W ≈ 0.041, L ≈ -0.000)
+    - Milano Smash District - XXXV: 1-0 (w=1.50-0.00) | Tot ≈ 0.031 (W ≈ 0.031, L ≈ -0.000)
+vs Sadler                    (#32) | 1-0 (w=2.50-0.00) | Loss ≈ 0.069 | Vitt Tot ≈ 0.068 (Med ≈ 0.027) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.068 (Med ≈ 0.027) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.068 (W ≈ 0.068, L ≈ -0.000)
+vs Oshawott2206              (#29) | 1-0 (w=2.00-0.00) | Loss ≈ 0.062 | Vitt Tot ≈ 0.061 (Med ≈ 0.030) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.061 (Med ≈ 0.030) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.061 (W ≈ 0.061, L ≈ -0.000)
+vs Francyyy                  (#42) | 2-0 (w=3.00-0.00) | Loss ≈ 0.042 | Vitt Tot ≈ 0.042 (Med ≈ 0.014) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.042 (Med ≈ 0.014) | Tournaments: Milano Smash District - XXXVII
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVII: 2-0 (w=3.00-0.00) | Tot ≈ 0.042 (W ≈ 0.042, L ≈ -0.000)
+vs Pato                      (#40) | 1-0 (w=1.70-0.00) | Loss ≈ 0.029 | Vitt Tot ≈ 0.029 (Med ≈ 0.017) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.029 (Med ≈ 0.017) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.029 (W ≈ 0.029, L ≈ -0.000)
+vs Zhab                      (#39) | 1-0 (w=1.50-0.00) | Loss ≈ 0.022 | Vitt Tot ≈ 0.022 (Med ≈ 0.015) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.022 (Med ≈ 0.015) | Tournaments: Milano Smash District - XXXIV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.022 (W ≈ 0.022, L ≈ -0.000)
+vs D.I.B.L.                  (#54) | 1-0 (w=1.70-0.00) | Loss ≈ 0.019 | Vitt Tot ≈ 0.019 (Med ≈ 0.011) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.019 (Med ≈ 0.011) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.019 (W ≈ 0.019, L ≈ -0.000)
+vs Mettyu                    (#62) | 1-0 (w=1.50-0.00) | Loss ≈ 0.016 | Vitt Tot ≈ 0.016 (Med ≈ 0.010) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.016 (Med ≈ 0.010) | Tournaments: Milano Smash District - XXXV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXV: 1-0 (w=1.50-0.00) | Tot ≈ 0.016 (W ≈ 0.016, L ≈ -0.000)
+vs Loewe                     (#55) | 1-0 (w=1.70-0.00) | Loss ≈ 0.012 | Vitt Tot ≈ 0.012 (Med ≈ 0.007) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.012 (Med ≈ 0.007) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.012 (W ≈ 0.012, L ≈ -0.000)
+vs Deerd333                  (#76) | 1-0 (w=1.50-0.00) | Loss ≈ 0.010 | Vitt Tot ≈ 0.010 (Med ≈ 0.007) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.010 (Med ≈ 0.007) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.010 (W ≈ 0.010, L ≈ -0.000)
+vs IDK                       (#68) | 1-0 (w=1.50-0.00) | Loss ≈ 0.006 | Vitt Tot ≈ 0.006 (Med ≈ 0.004) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.006 (Med ≈ 0.004) | Tournaments: Milano Smash District - XXXVII
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVII: 1-0 (w=1.50-0.00) | Tot ≈ 0.006 (W ≈ 0.006, L ≈ -0.000)
+vs Pal                       (#88) | 1-0 (w=2.00-0.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.004 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.004 (Med ≈ 0.002) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.004 (W ≈ 0.004, L ≈ -0.000)
+vs Extrick                   (#86) | 1-0 (w=1.50-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.002) | Tournaments: Milano Smash District - XXXIV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.003 (W ≈ 0.003, L ≈ -0.000)
+vs Arima                     (#101) | 1-0 (w=2.50-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.001) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.003 (W ≈ 0.003, L ≈ -0.000)
+vs BRZ_Bald                  (#99) | 1-0 (w=1.50-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.002) | Tournaments: Milano Smash District - XXXV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXV: 1-0 (w=1.50-0.00) | Tot ≈ 0.003 (W ≈ 0.003, L ≈ -0.000)
+vs Olaf                      (#114) | 1-0 (w=1.50-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: Milano Smash District - XXXIV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
+vs CalQ                      (#144) | 1-0 (w=1.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs Ikleos                    (#152) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Milano Smash District - XXXVII
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVII: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs LilSeba                   (#169) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: L'Arena Dei Pupi
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs MAGNUS                    (#156) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Dr. Ivo                   (#241) | 1-0 (w=2.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs rolly                     (#259) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Kermit                    (#261) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Milano Smash District - XXXIV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs blufigo                   (#336) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Coree                     (#521) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: L'Arena Dei Pupi
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs M4E                       (#1) | 0-1 (w=0.00-2.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Forze                     (#5) | 2-1 (w=2.00-2.00) | Loss ≈ 3.031 | Vitt Tot ≈ 0.652 (Med ≈ 0.326) | Sconf Tot ≈ -1.348 (Med ≈ -0.674) | Tot ≈ -0.697 (Med ≈ -0.174) | Tournaments: Ducato Binding Blade, L'Arena Dei Pupi
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 2-0 (w=2.00-0.00) | Tot ≈ 0.652 (W ≈ 0.652, L ≈ -0.000)
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -1.348 (W ≈ 0.000, L ≈ -1.348)
+vs Joni (AT)                 (#14.5) | 0-1 (w=0.00-1.00) | Loss ≈ 1.849 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.843 (Med ≈ -0.843) | Tot ≈ -0.843 (Med ≈ -0.843) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.843 (W ≈ 0.000, L ≈ -0.843)
+vs Meercko                   (#3) | 0-2 (w=0.00-3.00) | Loss ≈ 1.920 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.418 (Med ≈ -0.473) | Tot ≈ -1.418 (Med ≈ -0.473) | Tournaments: Ducato Binding Blade, Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.473 (W ≈ 0.000, L ≈ -0.473)
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.946 (W ≈ 0.000, L ≈ -0.946)
+vs NFL                       (#2) | 0-2 (w=0.00-4.50) | Loss ≈ 1.888 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.542 (Med ≈ -0.343) | Tot ≈ -1.542 (Med ≈ -0.343) | Tournaments: Red Carpet 2026, Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.685 (W ≈ 0.000, L ≈ -0.685)
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.856 (W ≈ 0.000, L ≈ -0.856)
+vs Ludo                      (#35) | 0-1 (w=0.00-2.00) | Loss ≈ 7.730 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.958 (Med ≈ -0.979) | Tot ≈ -1.958 (Med ≈ -0.979) | Tournaments: L'Arena Dei Pupi
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -1.958 (W ≈ 0.000, L ≈ -1.958)
+
+Tournament summary (by absolute impact):
+  - L'Arena Dei Pupi: 5-2 (w=10.00-4.00) | Abs ≈ 4.102 | Signed ≈ -2.511
+  - Smash Masterclass 6: 6-2 (w=15.00-5.00) | Abs ≈ 3.041 | Signed ≈ 1.328
+  - Red Carpet 2026: 5-2 (w=10.00-4.00) | Abs ≈ 2.604 | Signed ≈ -0.657
+  - Ducato Binding Blade: 6-2 (w=6.00-2.00) | Abs ≈ 2.482 | Signed ≈ -0.149
+  - Genova Summer Gauntlet: 6-0 (w=10.20-0.00) | Abs ≈ 0.820 | Signed ≈ 0.820
+  - Milano Smash District - XXXV: 5-0 (w=7.50-0.00) | Abs ≈ 0.403 | Signed ≈ 0.403
+  - Milano Smash District - XXXIV: 6-0 (w=9.00-0.00) | Abs ≈ 0.381 | Signed ≈ 0.381
+  - Boja Taunt! 1: 6-0 (w=9.00-0.00) | Abs ≈ 0.282 | Signed ≈ 0.282
+  - Milano Smash District - XXXVII: 5-0 (w=7.50-0.00) | Abs ≈ 0.105 | Signed ≈ 0.105
+Total sets across tournaments: 58 | Total signed impact ≈ 0.003 | Total abs impact ≈ 14.221
+
+Tournaments by signed impact (best -> worst):
+  - Smash Masterclass 6: 6-2 | Signed ≈ 1.328 | Abs ≈ 3.041
+  - Genova Summer Gauntlet: 6-0 | Signed ≈ 0.820 | Abs ≈ 0.820
+  - Milano Smash District - XXXV: 5-0 | Signed ≈ 0.403 | Abs ≈ 0.403
+  - Milano Smash District - XXXIV: 6-0 | Signed ≈ 0.381 | Abs ≈ 0.381
+  - Boja Taunt! 1: 6-0 | Signed ≈ 0.282 | Abs ≈ 0.282
+  - Milano Smash District - XXXVII: 5-0 | Signed ≈ 0.105 | Abs ≈ 0.105
+  - Ducato Binding Blade: 6-2 | Signed ≈ -0.149 | Abs ≈ 2.482
+  - Red Carpet 2026: 5-2 | Signed ≈ -0.657 | Abs ≈ 2.604
+  - L'Arena Dei Pupi: 5-2 | Signed ≈ -2.511 | Abs ≈ 4.102
+
+Quick summary:
+  - Most impactful (by Abs): L'Arena Dei Pupi.csv -> 5-2 | Abs ≈ 4.102 | Signed ≈ -2.511
+  - Best tournament (by Signed): Smash Masterclass 6.csv -> 6-2 | Signed ≈ 1.328 | Abs ≈ 3.041
+  - Worst tournament (by Signed): L'Arena Dei Pupi.csv -> 5-2 | Signed ≈ -2.511 | Abs ≈ 4.102

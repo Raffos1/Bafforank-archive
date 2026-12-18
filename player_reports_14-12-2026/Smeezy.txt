@@ -1,0 +1,122 @@
+Report per Smeezy (#267) (#167)
+Ability: -0.0316
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 0-4 (0.0%)
+Record vs Tutti: 24-36 (40.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Kermit                    (#261) | 1-0 (w=2.00-0.00) | Loss ≈ 1.844 | Vitt Tot ≈ 1.205 (Med ≈ 0.602) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.205 (Med ≈ 0.602) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 1.205 (W ≈ 1.205, L ≈ -0.000)
+vs Marius                    (#246) | 2-1 (w=1.75-1.00) | Loss ≈ 2.547 | Vitt Tot ≈ 1.257 (Med ≈ 0.718) | Sconf Tot ≈ -0.282 (Med ≈ -0.282) | Tot ≈ 0.975 (Med ≈ 0.354) | Tournaments: Toucan's Fight Club 27 - 2, Toucan's Fight Club 30, Toucan's Fight Club 32
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.718 (W ≈ 0.718, L ≈ -0.000)
+    - Toucan's Fight Club 27 - 2: 1-0 (w=0.75-0.00) | Tot ≈ 0.539 (W ≈ 0.539, L ≈ -0.000)
+    - Toucan's Fight Club 30: 0-1 (w=0.00-1.00) | Tot ≈ -0.282 (W ≈ 0.000, L ≈ -0.282)
+vs Tbird530                  (#277) | 1-0 (w=1.00-0.00) | Loss ≈ 0.595 | Vitt Tot ≈ 0.449 (Med ≈ 0.449) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.449 (Med ≈ 0.449) | Tournaments: Path to Glory 22
+  Tournaments by impact (most -> least):
+    - Path to Glory 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.449 (W ≈ 0.449, L ≈ -0.000)
+vs TheCrimsonKing            (#317) | 2-0 (w=1.75-0.00) | Loss ≈ 0.207 | Vitt Tot ≈ 0.195 (Med ≈ 0.111) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.195 (Med ≈ 0.111) | Tournaments: Toucan's Fight Club 32, Toucan's Fight Club 33
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.111 (W ≈ 0.111, L ≈ -0.000)
+    - Toucan's Fight Club 33: 1-0 (w=0.75-0.00) | Tot ≈ 0.084 (W ≈ 0.084, L ≈ -0.000)
+vs Yadagarasu                (#305) | 1-0 (w=1.00-0.00) | Loss ≈ 0.148 | Vitt Tot ≈ 0.138 (Med ≈ 0.138) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.138 (Med ≈ 0.138) | Tournaments: Path to Glory 22
+  Tournaments by impact (most -> least):
+    - Path to Glory 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.138 (W ≈ 0.138, L ≈ -0.000)
+vs DeniSmash                 (#325) | 1-0 (w=1.00-0.00) | Loss ≈ 0.094 | Vitt Tot ≈ 0.090 (Med ≈ 0.090) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.090 (Med ≈ 0.090) | Tournaments: Path to Glory 23
+  Tournaments by impact (most -> least):
+    - Path to Glory 23: 1-0 (w=1.00-0.00) | Tot ≈ 0.090 (W ≈ 0.090, L ≈ -0.000)
+vs AleZ                      (#409) | 1-0 (w=0.75-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.002) | Tournaments: Toucan's Fight Club 27 - 2
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 27 - 2: 1-0 (w=0.75-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs Tanuzzo                   (#428) | 1-0 (w=1.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Path to Glory 23
+  Tournaments by impact (most -> least):
+    - Path to Glory 23: 1-0 (w=1.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs Cubrick                   (#489) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 28
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 28: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Drapion                   (#21) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Path to Glory 23
+  Tournaments by impact (most -> least):
+    - Path to Glory 23: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Otrebor                   (#31) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Toucan's Fight Club 30
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 30: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs wally raccoon             (#47) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Path to Glory 22
+  Tournaments by impact (most -> least):
+    - Path to Glory 22: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs burzum                    (#59) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Path to Glory 22
+  Tournaments by impact (most -> least):
+    - Path to Glory 22: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs ggentlemenn               (#66) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Toucan's Fight Club 32
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 32: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Francyyy                  (#42) | 0-1 (w=0.00-2.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Pal                       (#88) | 0-1 (w=0.00-1.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.001) | Tot ≈ -0.001 (Med ≈ -0.001) | Tournaments: Path to Glory 23
+  Tournaments by impact (most -> least):
+    - Path to Glory 23: 0-1 (w=0.00-1.00) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
+vs B.Garry                   (#147) | 0-1 (w=0.00-1.00) | Loss ≈ 0.010 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.010 (Med ≈ -0.010) | Tot ≈ -0.010 (Med ≈ -0.010) | Tournaments: Path to Glory 24
+  Tournaments by impact (most -> least):
+    - Path to Glory 24: 0-1 (w=0.00-1.00) | Tot ≈ -0.010 (W ≈ 0.000, L ≈ -0.010)
+vs Shadey                    (#180) | 0-1 (w=0.00-1.00) | Loss ≈ 0.030 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.029 (Med ≈ -0.029) | Tot ≈ -0.029 (Med ≈ -0.029) | Tournaments: Toucan's Fight Club 32
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 32: 0-1 (w=0.00-1.00) | Tot ≈ -0.029 (W ≈ 0.000, L ≈ -0.029)
+vs DKSB84                    (#272) | 1-1 (w=1.00-1.00) | Loss ≈ 1.390 | Vitt Tot ≈ 0.469 (Med ≈ 0.469) | Sconf Tot ≈ -0.531 (Med ≈ -0.531) | Tot ≈ -0.062 (Med ≈ -0.031) | Tournaments: Toucan's Fight Club 28, Toucan's Fight Club 30
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 30: 1-0 (w=1.00-0.00) | Tot ≈ 0.469 (W ≈ 0.469, L ≈ -0.000)
+    - Toucan's Fight Club 28: 0-1 (w=0.00-1.00) | Tot ≈ -0.531 (W ≈ 0.000, L ≈ -0.531)
+vs Chardz                    (#247) | 0-1 (w=0.00-1.00) | Loss ≈ 0.355 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.299 (Med ≈ -0.299) | Tot ≈ -0.299 (Med ≈ -0.299) | Tournaments: Toucan's Fight Club 28
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 28: 0-1 (w=0.00-1.00) | Tot ≈ -0.299 (W ≈ 0.000, L ≈ -0.299)
+vs Manhattan                 (#226) | 0-1 (w=0.00-2.00) | Loss ≈ 0.360 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.330 (Med ≈ -0.165) | Tot ≈ -0.330 (Med ≈ -0.165) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.330 (W ≈ 0.000, L ≈ -0.330)
+vs Margi                     (#266) | 0-1 (w=0.00-0.75) | Loss ≈ 0.479 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.354 (Med ≈ -0.472) | Tot ≈ -0.354 (Med ≈ -0.472) | Tournaments: Toucan's Fight Club 27 - 2
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 27 - 2: 0-1 (w=0.00-0.75) | Tot ≈ -0.354 (W ≈ 0.000, L ≈ -0.354)
+vs SNK                       (#278) | 0-1 (w=0.00-0.75) | Loss ≈ 0.603 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.414 (Med ≈ -0.552) | Tot ≈ -0.414 (Med ≈ -0.552) | Tournaments: Toucan's Fight Club 27 - 2
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 27 - 2: 0-1 (w=0.00-0.75) | Tot ≈ -0.414 (W ≈ 0.000, L ≈ -0.414)
+vs ErenSans99                (#282) | 0-1 (w=0.00-0.75) | Loss ≈ 0.677 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.446 (Med ≈ -0.594) | Tot ≈ -0.446 (Med ≈ -0.594) | Tournaments: Toucan's Fight Club 33
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 33: 0-1 (w=0.00-0.75) | Tot ≈ -0.446 (W ≈ 0.000, L ≈ -0.446)
+vs Kereven                   (#288) | 0-1 (w=0.00-0.75) | Loss ≈ 0.829 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.502 (Med ≈ -0.669) | Tot ≈ -0.502 (Med ≈ -0.669) | Tournaments: Toucan's Fight Club 33
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 33: 0-1 (w=0.00-0.75) | Tot ≈ -0.502 (W ≈ 0.000, L ≈ -0.502)
+vs ToasterDani               (#283) | 0-1 (w=0.00-1.00) | Loss ≈ 0.928 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.605 (Med ≈ -0.605) | Tot ≈ -0.605 (Med ≈ -0.605) | Tournaments: Path to Glory 24
+  Tournaments by impact (most -> least):
+    - Path to Glory 24: 0-1 (w=0.00-1.00) | Tot ≈ -0.605 (W ≈ 0.000, L ≈ -0.605)
+
+Tournament summary (by absolute impact):
+  - Red Carpet 2026: 1-2 (w=2.00-4.00) | Abs ≈ 1.535 | Signed ≈ 0.874
+  - Toucan's Fight Club 27 - 2: 2-2 (w=1.50-1.50) | Abs ≈ 1.308 | Signed ≈ -0.229
+  - Toucan's Fight Club 33: 1-2 (w=0.75-1.50) | Abs ≈ 1.031 | Signed ≈ -0.864
+  - Toucan's Fight Club 32: 2-2 (w=2.00-2.00) | Abs ≈ 0.859 | Signed ≈ 0.800
+  - Toucan's Fight Club 28: 1-2 (w=1.00-2.00) | Abs ≈ 0.830 | Signed ≈ -0.830
+  - Toucan's Fight Club 30: 1-2 (w=1.00-2.00) | Abs ≈ 0.751 | Signed ≈ 0.187
+  - Path to Glory 24: 0-2 (w=0.00-2.00) | Abs ≈ 0.614 | Signed ≈ -0.614
+  - Path to Glory 22: 2-2 (w=2.00-2.00) | Abs ≈ 0.587 | Signed ≈ 0.586
+  - Path to Glory 23: 2-2 (w=2.00-2.00) | Abs ≈ 0.091 | Signed ≈ 0.089
+Total sets across tournaments: 30 | Total signed impact ≈ -0.000 | Total abs impact ≈ 7.606
+
+Tournaments by signed impact (best -> worst):
+  - Red Carpet 2026: 1-2 | Signed ≈ 0.874 | Abs ≈ 1.535
+  - Toucan's Fight Club 32: 2-2 | Signed ≈ 0.800 | Abs ≈ 0.859
+  - Path to Glory 22: 2-2 | Signed ≈ 0.586 | Abs ≈ 0.587
+  - Toucan's Fight Club 30: 1-2 | Signed ≈ 0.187 | Abs ≈ 0.751
+  - Path to Glory 23: 2-2 | Signed ≈ 0.089 | Abs ≈ 0.091
+  - Toucan's Fight Club 27 - 2: 2-2 | Signed ≈ -0.229 | Abs ≈ 1.308
+  - Path to Glory 24: 0-2 | Signed ≈ -0.614 | Abs ≈ 0.614
+  - Toucan's Fight Club 28: 1-2 | Signed ≈ -0.830 | Abs ≈ 0.830
+  - Toucan's Fight Club 33: 1-2 | Signed ≈ -0.864 | Abs ≈ 1.031
+
+Quick summary:
+  - Most impactful (by Abs): Red Carpet 2026.csv -> 1-2 | Abs ≈ 1.535 | Signed ≈ 0.874
+  - Best tournament (by Signed): Red Carpet 2026.csv -> 1-2 | Signed ≈ 0.874 | Abs ≈ 1.535
+  - Worst tournament (by Signed): Toucan's Fight Club 33.csv -> 1-2 | Signed ≈ -0.864 | Abs ≈ 1.031

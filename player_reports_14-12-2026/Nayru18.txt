@@ -1,0 +1,44 @@
+Report per Nayru18 (#376)
+Ability: -4.3999
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 4-8 (33.3%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs bl3nk                     (#382) | 1-0 (w=0.75-0.00) | Loss ≈ 0.396 | Vitt Tot ≈ 0.307 (Med ≈ 0.410) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.307 (Med ≈ 0.410) | Tournaments: Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.307 (W ≈ 0.307, L ≈ -0.000)
+vs Oro (Catania)             (#479) | 1-0 (w=0.75-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.003) | Tournaments: Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
+vs MurdererFight             (#253) | 0-1 (w=0.00-0.75) | Loss ≈ 0.004 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.004 (Med ≈ -0.005) | Tot ≈ -0.004 (Med ≈ -0.005) | Tournaments: Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club: 0-1 (w=0.00-0.75) | Tot ≈ -0.004 (W ≈ 0.000, L ≈ -0.004)
+vs Alex Emp                  (#330) | 0-1 (w=0.00-0.75) | Loss ≈ 0.066 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.063 (Med ≈ -0.084) | Tot ≈ -0.063 (Med ≈ -0.084) | Tournaments: Super Smash Brothers Club 2nd Edition
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club 2nd Edition: 0-1 (w=0.00-0.75) | Tot ≈ -0.063 (W ≈ 0.000, L ≈ -0.063)
+vs Drain                     (#340) | 0-1 (w=0.00-0.75) | Loss ≈ 0.105 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.098 (Med ≈ -0.130) | Tot ≈ -0.098 (Med ≈ -0.130) | Tournaments: Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club: 0-1 (w=0.00-0.75) | Tot ≈ -0.098 (W ≈ 0.000, L ≈ -0.098)
+vs Porroboy44                (#350) | 0-1 (w=0.00-0.75) | Loss ≈ 0.162 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.146 (Med ≈ -0.194) | Tot ≈ -0.146 (Med ≈ -0.194) | Tournaments: Super Smash Brothers Club 2nd Edition
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club 2nd Edition: 0-1 (w=0.00-0.75) | Tot ≈ -0.146 (W ≈ 0.000, L ≈ -0.146)
+
+Tournament summary (by absolute impact):
+  - Super Smash Brothers Club: 2-2 (w=1.50-1.50) | Abs ≈ 0.411 | Signed ≈ 0.208
+  - Super Smash Brothers Club 2nd Edition: 0-2 (w=0.00-1.50) | Abs ≈ 0.209 | Signed ≈ -0.209
+Total sets across tournaments: 6 | Total signed impact ≈ -0.001 | Total abs impact ≈ 0.620
+
+Tournaments by signed impact (best -> worst):
+  - Super Smash Brothers Club: 2-2 | Signed ≈ 0.208 | Abs ≈ 0.411
+  - Super Smash Brothers Club 2nd Edition: 0-2 | Signed ≈ -0.209 | Abs ≈ 0.209
+
+Quick summary:
+  - Most impactful (by Abs): Super Smash Brothers Club.csv -> 2-2 | Abs ≈ 0.411 | Signed ≈ 0.208
+  - Best tournament (by Signed): Super Smash Brothers Club.csv -> 2-2 | Signed ≈ 0.208 | Abs ≈ 0.411
+  - Worst tournament (by Signed): Super Smash Brothers Club 2nd Edition.csv -> 0-2 | Signed ≈ -0.209 | Abs ≈ 0.209

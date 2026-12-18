@@ -1,0 +1,82 @@
+Report per Fra Wish (#130) (#93)
+Ability: 5.1939
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 1-4 (20.0%)
+Record vs Tutti: 22-20 (52.4%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Loewe                     (#55) | 1-0 (w=1.50-0.00) | Loss ≈ 3.782 | Vitt Tot ≈ 1.380 (Med ≈ 0.920) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.380 (Med ≈ 0.920) | Tournaments: Judikes Brawl VIII
+  Tournaments by impact (most -> least):
+    - Judikes Brawl VIII: 1-0 (w=1.50-0.00) | Tot ≈ 1.380 (W ≈ 1.380, L ≈ -0.000)
+vs Pol                       (#113) | 2-1 (w=1.50-1.50) | Loss ≈ 2.195 | Vitt Tot ≈ 0.954 (Med ≈ 0.636) | Sconf Tot ≈ -0.546 (Med ≈ -0.364) | Tot ≈ 0.409 (Med ≈ 0.136) | Tournaments: Judikes Brawl VII, Judikes Brawl VIII, Judikes Brawl X
+  Tournaments by impact (most -> least):
+    - Judikes Brawl VII: 1-0 (w=0.75-0.00) | Tot ≈ 0.477 (W ≈ 0.477, L ≈ -0.000)
+    - Judikes Brawl X: 1-0 (w=0.75-0.00) | Tot ≈ 0.477 (W ≈ 0.477, L ≈ -0.000)
+    - Judikes Brawl VIII: 0-1 (w=0.00-1.50) | Tot ≈ -0.546 (W ≈ 0.000, L ≈ -0.546)
+vs KLead                     (#160) | 1-0 (w=0.75-0.00) | Loss ≈ 0.233 | Vitt Tot ≈ 0.201 (Med ≈ 0.267) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.201 (Med ≈ 0.267) | Tournaments: Judikes Brawl VII
+  Tournaments by impact (most -> least):
+    - Judikes Brawl VII: 1-0 (w=0.75-0.00) | Tot ≈ 0.201 (W ≈ 0.201, L ≈ -0.000)
+vs Syren                     (#97) | 1-2 (w=0.75-1.75) | Loss ≈ 1.551 | Vitt Tot ≈ 0.571 (Med ≈ 0.761) | Sconf Tot ≈ -0.418 (Med ≈ -0.239) | Tot ≈ 0.153 (Med ≈ 0.061) | Tournaments: Judikes Brawl IX, Judikes Brawl VII, Judikes Brawl X
+  Tournaments by impact (most -> least):
+    - Judikes Brawl VII: 1-0 (w=0.75-0.00) | Tot ≈ 0.571 (W ≈ 0.571, L ≈ -0.000)
+    - Judikes Brawl X: 0-1 (w=0.00-0.75) | Tot ≈ -0.179 (W ≈ 0.000, L ≈ -0.179)
+    - Judikes Brawl IX: 0-1 (w=0.00-1.00) | Tot ≈ -0.239 (W ≈ 0.000, L ≈ -0.239)
+vs Ale Deidda                (#196) | 2-0 (w=1.75-0.00) | Loss ≈ 0.134 | Vitt Tot ≈ 0.129 (Med ≈ 0.074) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.129 (Med ≈ 0.074) | Tournaments: Judikes Brawl IX, Judikes Brawl VII
+  Tournaments by impact (most -> least):
+    - Judikes Brawl IX: 1-0 (w=1.00-0.00) | Tot ≈ 0.074 (W ≈ 0.074, L ≈ -0.000)
+    - Judikes Brawl VII: 1-0 (w=0.75-0.00) | Tot ≈ 0.055 (W ≈ 0.055, L ≈ -0.000)
+vs Imper                     (#186) | 1-0 (w=1.00-0.00) | Loss ≈ 0.121 | Vitt Tot ≈ 0.114 (Med ≈ 0.114) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.114 (Med ≈ 0.114) | Tournaments: Judikes Brawl XI
+  Tournaments by impact (most -> least):
+    - Judikes Brawl XI: 1-0 (w=1.00-0.00) | Tot ≈ 0.114 (W ≈ 0.114, L ≈ -0.000)
+vs Phantom_D                 (#185) | 1-0 (w=0.75-0.00) | Loss ≈ 0.089 | Vitt Tot ≈ 0.084 (Med ≈ 0.111) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.084 (Med ≈ 0.111) | Tournaments: Judikes Brawl X
+  Tournaments by impact (most -> least):
+    - Judikes Brawl X: 1-0 (w=0.75-0.00) | Tot ≈ 0.084 (W ≈ 0.084, L ≈ -0.000)
+vs ArrobAbgius               (#193) | 1-0 (w=0.75-0.00) | Loss ≈ 0.060 | Vitt Tot ≈ 0.058 (Med ≈ 0.077) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.058 (Med ≈ 0.077) | Tournaments: Judikes Brawl X
+  Tournaments by impact (most -> least):
+    - Judikes Brawl X: 1-0 (w=0.75-0.00) | Tot ≈ 0.058 (W ≈ 0.058, L ≈ -0.000)
+vs Skydago                   (#364) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Judikes Brawl VII
+  Tournaments by impact (most -> least):
+    - Judikes Brawl VII: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Kartina                   (#30) | 0-1 (w=0.00-0.75) | Loss ≈ 0.016 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.016 (Med ≈ -0.021) | Tot ≈ -0.016 (Med ≈ -0.021) | Tournaments: Judikes Brawl X
+  Tournaments by impact (most -> least):
+    - Judikes Brawl X: 0-1 (w=0.00-0.75) | Tot ≈ -0.016 (W ≈ 0.000, L ≈ -0.016)
+vs Sadler                    (#32) | 0-1 (w=0.00-1.00) | Loss ≈ 0.022 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.021 (Med ≈ -0.021) | Tot ≈ -0.021 (Med ≈ -0.021) | Tournaments: Judikes Brawl XI
+  Tournaments by impact (most -> least):
+    - Judikes Brawl XI: 0-1 (w=0.00-1.00) | Tot ≈ -0.021 (W ≈ 0.000, L ≈ -0.021)
+vs Azz                       (#52) | 0-2 (w=0.00-1.50) | Loss ≈ 0.114 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.110 (Med ≈ -0.073) | Tot ≈ -0.110 (Med ≈ -0.073) | Tournaments: Judikes Brawl VII
+  Tournaments by impact (most -> least):
+    - Judikes Brawl VII: 0-2 (w=0.00-1.50) | Tot ≈ -0.110 (W ≈ 0.000, L ≈ -0.110)
+vs Ginseng                   (#151) | 0-1 (w=0.00-1.00) | Loss ≈ 1.038 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.646 (Med ≈ -0.646) | Tot ≈ -0.646 (Med ≈ -0.646) | Tournaments: Judikes Brawl XI
+  Tournaments by impact (most -> least):
+    - Judikes Brawl XI: 0-1 (w=0.00-1.00) | Tot ≈ -0.646 (W ≈ 0.000, L ≈ -0.646)
+vs Efisio                    (#168) | 0-1 (w=0.00-1.00) | Loss ≈ 1.588 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.796 (Med ≈ -0.796) | Tot ≈ -0.796 (Med ≈ -0.796) | Tournaments: Judikes Brawl IX
+  Tournaments by impact (most -> least):
+    - Judikes Brawl IX: 0-1 (w=0.00-1.00) | Tot ≈ -0.796 (W ≈ 0.000, L ≈ -0.796)
+vs Yesuz                     (#154) | 0-1 (w=0.00-1.50) | Loss ≈ 1.469 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.936 (Med ≈ -0.624) | Tot ≈ -0.936 (Med ≈ -0.624) | Tournaments: Judikes Brawl VIII
+  Tournaments by impact (most -> least):
+    - Judikes Brawl VIII: 0-1 (w=0.00-1.50) | Tot ≈ -0.936 (W ≈ 0.000, L ≈ -0.936)
+
+Tournament summary (by absolute impact):
+  - Judikes Brawl VIII: 1-2 (w=1.50-3.00) | Abs ≈ 2.862 | Signed ≈ -0.103
+  - Judikes Brawl VII: 5-2 (w=3.75-1.50) | Abs ≈ 1.414 | Signed ≈ 1.194
+  - Judikes Brawl IX: 1-2 (w=1.00-2.00) | Abs ≈ 1.108 | Signed ≈ -0.961
+  - Judikes Brawl X: 3-2 (w=2.25-1.50) | Abs ≈ 0.814 | Signed ≈ 0.424
+  - Judikes Brawl XI: 1-2 (w=1.00-2.00) | Abs ≈ 0.781 | Signed ≈ -0.553
+Total sets across tournaments: 21 | Total signed impact ≈ 0.001 | Total abs impact ≈ 6.979
+
+Tournaments by signed impact (best -> worst):
+  - Judikes Brawl VII: 5-2 | Signed ≈ 1.194 | Abs ≈ 1.414
+  - Judikes Brawl X: 3-2 | Signed ≈ 0.424 | Abs ≈ 0.814
+  - Judikes Brawl VIII: 1-2 | Signed ≈ -0.103 | Abs ≈ 2.862
+  - Judikes Brawl XI: 1-2 | Signed ≈ -0.553 | Abs ≈ 0.781
+  - Judikes Brawl IX: 1-2 | Signed ≈ -0.961 | Abs ≈ 1.108
+
+Quick summary:
+  - Most impactful (by Abs): Judikes Brawl VIII.csv -> 1-2 | Abs ≈ 2.862 | Signed ≈ -0.103
+  - Best tournament (by Signed): Judikes Brawl VII.csv -> 5-2 | Signed ≈ 1.194 | Abs ≈ 1.414
+  - Worst tournament (by Signed): Judikes Brawl IX.csv -> 1-2 | Signed ≈ -0.961 | Abs ≈ 1.108

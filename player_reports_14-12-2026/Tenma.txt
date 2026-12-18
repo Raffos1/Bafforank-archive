@@ -1,0 +1,44 @@
+Report per Tenma (#92)
+Ability: 6.4505
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-1 (0.0%)
+Record vs Tutti: 6-8 (42.9%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Fyze                      (#64) | 1-0 (w=1.00-0.00) | Loss ≈ 1.109 | Vitt Tot ≈ 0.670 (Med ≈ 0.670) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.670 (Med ≈ 0.670) | Tournaments: Dehscension XLV
+  Tournaments by impact (most -> least):
+    - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.670 (W ≈ 0.670, L ≈ -0.000)
+vs Phoenix                   (#110) | 1-0 (w=1.00-0.00) | Loss ≈ 0.341 | Vitt Tot ≈ 0.289 (Med ≈ 0.289) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.289 (Med ≈ 0.289) | Tournaments: Dehscension XLV
+  Tournaments by impact (most -> least):
+    - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.289 (W ≈ 0.289, L ≈ -0.000)
+vs Holiday Ougi              (#121) | 1-0 (w=1.00-0.00) | Loss ≈ 0.246 | Vitt Tot ≈ 0.218 (Med ≈ 0.218) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.218 (Med ≈ 0.218) | Tournaments: Dehscension XLV
+  Tournaments by impact (most -> least):
+    - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.218 (W ≈ 0.218, L ≈ -0.000)
+vs Oshawott2206              (#29) | 0-1 (w=0.00-1.00) | Loss ≈ 0.086 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.082 (Med ≈ -0.082) | Tot ≈ -0.082 (Med ≈ -0.082) | Tournaments: Dehtour III
+  Tournaments by impact (most -> least):
+    - Dehtour III: 0-1 (w=0.00-1.00) | Tot ≈ -0.082 (W ≈ 0.000, L ≈ -0.082)
+vs Climax                    (#83) | 0-1 (w=0.00-1.00) | Loss ≈ 0.542 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.419 (Med ≈ -0.419) | Tot ≈ -0.419 (Med ≈ -0.419) | Tournaments: Dehtour III
+  Tournaments by impact (most -> least):
+    - Dehtour III: 0-1 (w=0.00-1.00) | Tot ≈ -0.419 (W ≈ 0.000, L ≈ -0.419)
+vs MIG                       (#69) | 0-2 (w=0.00-2.00) | Loss ≈ 0.823 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.675 (Med ≈ -0.337) | Tot ≈ -0.675 (Med ≈ -0.337) | Tournaments: Dehscension XLV
+  Tournaments by impact (most -> least):
+    - Dehscension XLV: 0-2 (w=0.00-2.00) | Tot ≈ -0.675 (W ≈ 0.000, L ≈ -0.675)
+
+Tournament summary (by absolute impact):
+  - Dehscension XLV: 3-2 (w=3.00-2.00) | Abs ≈ 1.851 | Signed ≈ 0.502
+  - Dehtour III: 0-2 (w=0.00-2.00) | Abs ≈ 0.501 | Signed ≈ -0.501
+Total sets across tournaments: 7 | Total signed impact ≈ 0.001 | Total abs impact ≈ 2.352
+
+Tournaments by signed impact (best -> worst):
+  - Dehscension XLV: 3-2 | Signed ≈ 0.502 | Abs ≈ 1.851
+  - Dehtour III: 0-2 | Signed ≈ -0.501 | Abs ≈ 0.501
+
+Quick summary:
+  - Most impactful (by Abs): Dehscension XLV.csv -> 3-2 | Abs ≈ 1.851 | Signed ≈ 0.502
+  - Best tournament (by Signed): Dehscension XLV.csv -> 3-2 | Signed ≈ 0.502 | Abs ≈ 1.851
+  - Worst tournament (by Signed): Dehtour III.csv -> 0-2 | Signed ≈ -0.501 | Abs ≈ 0.501

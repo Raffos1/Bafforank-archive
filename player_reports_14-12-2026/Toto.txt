@@ -1,0 +1,33 @@
+Report per Toto (#306)
+Ability: -1.7862
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 0-1 (0.0%)
+Record vs Tutti: 2-4 (33.3%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs JB                        (#451) | 1-0 (w=1.00-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.002) | Tournaments: The Great Office Onslaught - Sabato
+  Tournaments by impact (most -> least):
+    - The Great Office Onslaught - Sabato: 1-0 (w=1.00-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
+vs RaffoBaffo                (#10) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: The Great Office Onslaught - Sabato
+  Tournaments by impact (most -> least):
+    - The Great Office Onslaught - Sabato: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Ligrefet                  (#171) | 0-1 (w=0.00-1.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.003 (Med ≈ -0.003) | Tot ≈ -0.003 (Med ≈ -0.003) | Tournaments: The Great Office Onslaught - Sabato
+  Tournaments by impact (most -> least):
+    - The Great Office Onslaught - Sabato: 0-1 (w=0.00-1.00) | Tot ≈ -0.003 (W ≈ 0.000, L ≈ -0.003)
+
+Tournament summary (by absolute impact):
+  - The Great Office Onslaught - Sabato: 1-2 (w=1.00-2.00) | Abs ≈ 0.005 | Signed ≈ -0.000
+Total sets across tournaments: 3 | Total signed impact ≈ -0.000 | Total abs impact ≈ 0.005
+
+Tournaments by signed impact (best -> worst):
+  - The Great Office Onslaught - Sabato: 1-2 | Signed ≈ -0.000 | Abs ≈ 0.005
+
+Quick summary:
+  - Most impactful (by Abs): The Great Office Onslaught - Sabato.csv -> 1-2 | Abs ≈ 0.005 | Signed ≈ -0.000
+  - Best tournament (by Signed): The Great Office Onslaught - Sabato.csv -> 1-2 | Signed ≈ -0.000 | Abs ≈ 0.005
+  - Worst tournament (by Signed): The Great Office Onslaught - Sabato.csv -> 1-2 | Signed ≈ -0.000 | Abs ≈ 0.005

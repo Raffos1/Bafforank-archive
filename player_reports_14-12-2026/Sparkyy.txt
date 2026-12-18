@@ -1,0 +1,65 @@
+Report per Sparkyy (#142) (#100)
+Ability: 4.8005
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-2 (0.0%)
+Record vs Top 50 ITA: 0-2 (0.0%)
+Record vs Tutti: 14-12 (53.8%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs MisterVreo                (#128) | 1-0 (w=1.00-0.00) | Loss ≈ 1.007 | Vitt Tot ≈ 0.635 (Med ≈ 0.635) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.635 (Med ≈ 0.635) | Tournaments: Victory Road 43
+  Tournaments by impact (most -> least):
+    - Victory Road 43: 1-0 (w=1.00-0.00) | Tot ≈ 0.635 (W ≈ 0.635, L ≈ -0.000)
+vs Xentor                    (#173) | 1-0 (w=1.00-0.00) | Loss ≈ 0.239 | Vitt Tot ≈ 0.213 (Med ≈ 0.213) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.213 (Med ≈ 0.213) | Tournaments: Victory Road 41
+  Tournaments by impact (most -> least):
+    - Victory Road 41: 1-0 (w=1.00-0.00) | Tot ≈ 0.213 (W ≈ 0.213, L ≈ -0.000)
+vs Foxelby                   (#167) | 1-0 (w=0.75-0.00) | Loss ≈ 0.234 | Vitt Tot ≈ 0.201 (Med ≈ 0.268) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.201 (Med ≈ 0.268) | Tournaments: Victory Road 42
+  Tournaments by impact (most -> least):
+    - Victory Road 42: 1-0 (w=0.75-0.00) | Tot ≈ 0.201 (W ≈ 0.201, L ≈ -0.000)
+vs The Drink                 (#273) | 2-0 (w=1.75-0.00) | Loss ≈ 0.009 | Vitt Tot ≈ 0.009 (Med ≈ 0.005) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.009 (Med ≈ 0.005) | Tournaments: Victory Road 41, Victory Road 42
+  Tournaments by impact (most -> least):
+    - Victory Road 41: 1-0 (w=1.00-0.00) | Tot ≈ 0.005 (W ≈ 0.005, L ≈ -0.000)
+    - Victory Road 42: 1-0 (w=0.75-0.00) | Tot ≈ 0.004 (W ≈ 0.004, L ≈ -0.000)
+vs Marco 17                  (#303) | 1-0 (w=0.75-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Victory Road 42
+  Tournaments by impact (most -> least):
+    - Victory Road 42: 1-0 (w=0.75-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs Coree                     (#521) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Victory Road 43
+  Tournaments by impact (most -> least):
+    - Victory Road 43: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs firstbones                (#13) | 0-1 (w=0.00-1.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.004 (Med ≈ -0.004) | Tot ≈ -0.004 (Med ≈ -0.004) | Tournaments: Victory Road 43
+  Tournaments by impact (most -> least):
+    - Victory Road 43: 0-1 (w=0.00-1.00) | Tot ≈ -0.004 (W ≈ 0.000, L ≈ -0.004)
+vs Bosco                     (#22) | 0-1 (w=0.00-1.00) | Loss ≈ 0.009 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.009 (Med ≈ -0.009) | Tot ≈ -0.009 (Med ≈ -0.009) | Tournaments: Victory Road 41
+  Tournaments by impact (most -> least):
+    - Victory Road 41: 0-1 (w=0.00-1.00) | Tot ≈ -0.009 (W ≈ 0.000, L ≈ -0.009)
+vs BRZ_Bald                  (#99) | 0-1 (w=0.00-0.75) | Loss ≈ 0.178 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.158 (Med ≈ -0.211) | Tot ≈ -0.158 (Med ≈ -0.211) | Tournaments: Victory Road 42
+  Tournaments by impact (most -> least):
+    - Victory Road 42: 0-1 (w=0.00-0.75) | Tot ≈ -0.158 (W ≈ 0.000, L ≈ -0.158)
+vs Olaf                      (#114) | 0-1 (w=0.00-0.75) | Loss ≈ 0.264 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.223 (Med ≈ -0.297) | Tot ≈ -0.223 (Med ≈ -0.297) | Tournaments: Victory Road 42
+  Tournaments by impact (most -> least):
+    - Victory Road 42: 0-1 (w=0.00-0.75) | Tot ≈ -0.223 (W ≈ 0.000, L ≈ -0.223)
+vs LorenzoMS                 (#116) | 0-1 (w=0.00-1.00) | Loss ≈ 0.369 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.309 (Med ≈ -0.309) | Tot ≈ -0.309 (Med ≈ -0.309) | Tournaments: Victory Road 41
+  Tournaments by impact (most -> least):
+    - Victory Road 41: 0-1 (w=0.00-1.00) | Tot ≈ -0.309 (W ≈ 0.000, L ≈ -0.309)
+vs Roxas2305                 (#125) | 0-1 (w=0.00-1.00) | Loss ≈ 0.439 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.355 (Med ≈ -0.355) | Tot ≈ -0.355 (Med ≈ -0.355) | Tournaments: Victory Road 43
+  Tournaments by impact (most -> least):
+    - Victory Road 43: 0-1 (w=0.00-1.00) | Tot ≈ -0.355 (W ≈ 0.000, L ≈ -0.355)
+
+Tournament summary (by absolute impact):
+  - Victory Road 43: 2-2 (w=2.00-2.00) | Abs ≈ 0.994 | Signed ≈ 0.276
+  - Victory Road 42: 3-2 (w=2.25-1.50) | Abs ≈ 0.587 | Signed ≈ -0.175
+  - Victory Road 41: 2-2 (w=2.00-2.00) | Abs ≈ 0.535 | Signed ≈ -0.100
+Total sets across tournaments: 13 | Total signed impact ≈ 0.001 | Total abs impact ≈ 2.115
+
+Tournaments by signed impact (best -> worst):
+  - Victory Road 43: 2-2 | Signed ≈ 0.276 | Abs ≈ 0.994
+  - Victory Road 41: 2-2 | Signed ≈ -0.100 | Abs ≈ 0.535
+  - Victory Road 42: 3-2 | Signed ≈ -0.175 | Abs ≈ 0.587
+
+Quick summary:
+  - Most impactful (by Abs): Victory Road 43.csv -> 2-2 | Abs ≈ 0.994 | Signed ≈ 0.276
+  - Best tournament (by Signed): Victory Road 43.csv -> 2-2 | Signed ≈ 0.276 | Abs ≈ 0.994
+  - Worst tournament (by Signed): Victory Road 42.csv -> 3-2 | Signed ≈ -0.175 | Abs ≈ 0.587

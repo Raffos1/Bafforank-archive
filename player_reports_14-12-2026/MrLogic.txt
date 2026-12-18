@@ -1,0 +1,51 @@
+Report per MrLogic (#310)
+Ability: -1.8395
+Data head-to-head: 14-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 10-8 (55.6%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Alex Emp                  (#330) | 1-0 (w=0.75-0.00) | Loss ≈ 0.395 | Vitt Tot ≈ 0.307 (Med ≈ 0.410) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.307 (Med ≈ 0.410) | Tournaments: Super Smash Brothers Club 2nd Edition
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club 2nd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.307 (W ≈ 0.307, L ≈ -0.000)
+vs Parapeppe                 (#344) | 1-0 (w=0.75-0.00) | Loss ≈ 0.247 | Vitt Tot ≈ 0.211 (Med ≈ 0.281) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.211 (Med ≈ 0.281) | Tournaments: Super Smash Brothers Club 3rd Edition
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club 3rd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.211 (W ≈ 0.211, L ≈ -0.000)
+vs Edino                     (#401) | 1-0 (w=0.75-0.00) | Loss ≈ 0.012 | Vitt Tot ≈ 0.012 (Med ≈ 0.015) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.012 (Med ≈ 0.015) | Tournaments: Super Smash Brothers Club 2nd Edition
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club 2nd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.012 (W ≈ 0.012, L ≈ -0.000)
+vs Delta                     (#473) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Super Smash Brothers Club 3rd Edition
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club 3rd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Tommax                    (#499) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Super Smash Brothers Club 3rd Edition
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club 3rd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Gory                      (#249) | 0-1 (w=0.00-0.75) | Loss ≈ 0.047 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.046 (Med ≈ -0.061) | Tot ≈ -0.046 (Med ≈ -0.061) | Tournaments: Super Smash Brothers Club 2nd Edition
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club 2nd Edition: 0-1 (w=0.00-0.75) | Tot ≈ -0.046 (W ≈ 0.000, L ≈ -0.046)
+vs diegorz                   (#230) | 0-2 (w=0.00-1.50) | Loss ≈ 0.050 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.049 (Med ≈ -0.033) | Tot ≈ -0.049 (Med ≈ -0.033) | Tournaments: Super Smash Brothers Club 2nd Edition, Super Smash Brothers Club 3rd Edition
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club 2nd Edition: 0-1 (w=0.00-0.75) | Tot ≈ -0.025 (W ≈ 0.000, L ≈ -0.025)
+    - Super Smash Brothers Club 3rd Edition: 0-1 (w=0.00-0.75) | Tot ≈ -0.025 (W ≈ 0.000, L ≈ -0.025)
+vs hiro                      (#324) | 0-1 (w=0.00-0.75) | Loss ≈ 0.651 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.435 (Med ≈ -0.580) | Tot ≈ -0.435 (Med ≈ -0.580) | Tournaments: Super Smash Brothers Club 3rd Edition
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club 3rd Edition: 0-1 (w=0.00-0.75) | Tot ≈ -0.435 (W ≈ 0.000, L ≈ -0.435)
+
+Tournament summary (by absolute impact):
+  - Super Smash Brothers Club 3rd Edition: 3-2 (w=2.25-1.50) | Abs ≈ 0.671 | Signed ≈ -0.249
+  - Super Smash Brothers Club 2nd Edition: 2-2 (w=1.50-1.50) | Abs ≈ 0.389 | Signed ≈ 0.248
+Total sets across tournaments: 9 | Total signed impact ≈ -0.000 | Total abs impact ≈ 1.060
+
+Tournaments by signed impact (best -> worst):
+  - Super Smash Brothers Club 2nd Edition: 2-2 | Signed ≈ 0.248 | Abs ≈ 0.389
+  - Super Smash Brothers Club 3rd Edition: 3-2 | Signed ≈ -0.249 | Abs ≈ 0.671
+
+Quick summary:
+  - Most impactful (by Abs): Super Smash Brothers Club 3rd Edition.csv -> 3-2 | Abs ≈ 0.671 | Signed ≈ -0.249
+  - Best tournament (by Signed): Super Smash Brothers Club 2nd Edition.csv -> 2-2 | Signed ≈ 0.248 | Abs ≈ 0.389
+  - Worst tournament (by Signed): Super Smash Brothers Club 3rd Edition.csv -> 3-2 | Signed ≈ -0.249 | Abs ≈ 0.671
