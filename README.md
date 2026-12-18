@@ -15,9 +15,12 @@ Open <http://127.0.0.1:8000>. The `docs/` folder is generated locally and is
 not committed; GitHub Actions builds and deploys it automatically on pushes to
 `main`. The build includes player profiles and linked tournament standings
 pages, with player names linking back to available profiles.
+Player profiles also include each matching historical placement from
+`progetto modifica psd/prev ranking.txt`, including honorable mentions.
 
 ## GitHub Pages
 
 In the repository settings, set **Pages → Build and deployment → Source** to
 **GitHub Actions**. The workflow in `.github/workflows/pages.yml` builds the
-static pages from the rankings, player reports, standings, and image assets.
+static pages from the rankings, historical rankings, player reports, standings,
+and image assets.

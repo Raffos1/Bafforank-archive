@@ -20,6 +20,7 @@ CHARACTER_ICON_DIR = Path(__file__).with_name("characters")
 REGION_ICON_DIR = Path(__file__).with_name("progetto modifica psd") / "regioni"
 TOURNAMENT_ICON_DIR = Path(__file__).with_name("progetto modifica psd") / "icone"
 STANDINGS_DIR = Path(__file__).with_name("progetto modifica psd") / "standings"
+PREVIOUS_RANKING_FILE = Path(__file__).with_name("progetto modifica psd") / "prev ranking.txt"
 MAJOR_TOURNAMENTS = (
 	("S", "Smash Masterclass 6"),
 	("A+", "Ducato Binding Blade"),
@@ -242,6 +243,75 @@ def standing_name_keys(name):
 			if alias_key not in keys:
 				keys.append(alias_key)
 	return keys
+
+
+PREVIOUS_RANKING_ALIAS_GROUPS = (
+	("Oshawott2206", "Oshwott2206"),
+	("Vingé", "Vingè"),
+)
+PREVIOUS_RANKING_ALIAS_KEYS = {}
+for alias_group in PREVIOUS_RANKING_ALIAS_GROUPS:
+	alias_keys = tuple(dict.fromkeys(player_key(alias) for alias in alias_group))
+	for alias_key in alias_keys:
+		PREVIOUS_RANKING_ALIAS_KEYS[alias_key] = alias_keys
+
+
+def previous_ranking_name_keys(name):
+	keys = standing_name_keys(name)
+	for key in tuple(keys):
+		for alias_key in PREVIOUS_RANKING_ALIAS_KEYS.get(key, ()):
+			if alias_key not in keys:
+				keys.append(alias_key)
+	return keys
+
+
+@lru_cache(maxsize=1)
+def load_previous_rankings():
+	rankings = {}
+	period = None
+	order = 0
+	for line in PREVIOUS_RANKING_FILE.read_text(encoding="utf-8-sig").splitlines():
+		line = line.strip()
+		if not line:
+			continue
+		period_match = re.match(r"^Periodo:\s*(.+)$", line, re.IGNORECASE)
+		if period_match:
+			period = period_match.group(1).strip()
+			continue
+		if not period:
+			continue
+		honorable_match = re.match(r"^(?:Honorable mentions|HM):\s*(.*)$", line, re.IGNORECASE)
+		if honorable_match:
+			entries = (
+				("HM", name.strip())
+				for name in re.split(r",\s*", honorable_match.group(1))
+				if name.strip()
+			)
+		else:
+			placing, separator, name = line.partition("|")
+			if not separator or not placing.strip().isdigit() or not name.strip():
+				continue
+			entries = ((placing.strip(), name.strip()),)
+		for place, name in entries:
+			record = {
+				"period": period,
+				"place": place,
+				"name": name,
+				"order": order,
+			}
+			order += 1
+			for key in previous_ranking_name_keys(name):
+				rankings.setdefault(key, []).append(record)
+	return rankings
+
+
+def previous_rankings_for_player(name):
+	matches = {}
+	rankings = load_previous_rankings()
+	for key in previous_ranking_name_keys(name):
+		for entry in rankings.get(key, ()):
+			matches[entry["order"]] = entry
+	return sorted(matches.values(), key=lambda entry: entry["order"])
 
 
 def load_standings_file(path):
@@ -688,6 +758,30 @@ def tournament_rows_html(tournaments, player_name):
 	return "".join(rows) or '<tr><td colspan="6" class="muted">Nessun torneo registrato.</td></tr>'
 
 
+def previous_rankings_markup(player_name):
+	rankings = previous_rankings_for_player(player_name)
+	if not rankings:
+		return "", ""
+	cards = []
+	for entry in rankings:
+		placement = "HM" if entry["place"] == "HM" else f'#{entry["place"]}'
+		placement_class = "previous-honorable" if entry["place"] == "HM" else ""
+		cards.append(
+			'<article class="previous-ranking-card">'
+			f'<span>{html.escape(entry["period"])}</span>'
+			f'<strong class="{placement_class}">{placement}</strong></article>'
+		)
+	cards_html = "".join(cards)
+	section = (
+		'<section class="panel" id="previous-rankings"><header class="section-heading">'
+		'<div><div class="eyebrow">Historical placements</div>'
+		'<h2>Classifiche precedenti</h2></div>'
+		f'<p>{len(rankings)} risultati</p></header>'
+		f'<div class="previous-ranking-grid">{cards_html}</div></section>'
+	)
+	return '<a href="#previous-rankings">Classifiche precedenti</a>', section
+
+
 def render_player_page(player, report_text):
 	profile_name = player["name"]
 	profile_country_code = player.get("country_code", "")
@@ -696,6 +790,7 @@ def render_player_page(player, report_text):
 		profile_name, suffix_country_code, suffix_flag = player_name_and_country(profile_name)
 		profile_country_code = profile_country_code or suffix_country_code
 		profile_flag = profile_flag or suffix_flag
+	previous_rankings_nav, previous_rankings_html = previous_rankings_markup(profile_name)
 	escaped_name = html.escape(profile_name)
 	major_results = major_results_html(profile_name)
 	tournament_results = parse_tournament_summary(report_text)
@@ -841,6 +936,8 @@ def render_player_page(player, report_text):
 	replacements = {
 		"__PLAYER_AVATAR__": f'{region_html}{character_html}',
 		"__PLAYER_TITLE__": player_title,
+		"__PREVIOUS_RANKINGS_NAV__": previous_rankings_nav,
+		"__PREVIOUS_RANKINGS__": previous_rankings_html,
 		"__PLAYER_RANK__": rank_label,
 		"__PLAYER_RATING__": html.escape(str(player["rating"])),
 		"__PLAYER_RATING_MARKER__": rating_marker,
@@ -856,7 +953,7 @@ def render_player_page(player, report_text):
 		"__FULL_REPORT__": escaped_report,
 	}
 	page = re.sub(
-		r"__(?:PLAYER_AVATAR|PLAYER_TITLE|PLAYER_RANK|PLAYER_RATING|PLAYER_RATING_MARKER|PLAYER_STATS|AGGREGATE_CARDS|BEST_WINS|WORST_LOSSES|MAJOR_RESULTS|TOURNAMENT_HIGHLIGHTS|TOURNAMENT_COUNT|TOURNAMENT_SIGNED_ROWS|TOURNAMENT_ABS_ROWS|FULL_REPORT)__",
+		r"__(?:PLAYER_AVATAR|PLAYER_TITLE|PREVIOUS_RANKINGS_NAV|PREVIOUS_RANKINGS|PLAYER_RANK|PLAYER_RATING|PLAYER_RATING_MARKER|PLAYER_STATS|AGGREGATE_CARDS|BEST_WINS|WORST_LOSSES|MAJOR_RESULTS|TOURNAMENT_HIGHLIGHTS|TOURNAMENT_COUNT|TOURNAMENT_SIGNED_ROWS|TOURNAMENT_ABS_ROWS|FULL_REPORT)__",
 		lambda match: replacements[match.group(0)],
 		PLAYER_PAGE,
 	)
@@ -961,6 +1058,11 @@ body{margin:0;background:radial-gradient(ellipse at 50% -18%,#20303b 0,transpare
 .section-heading{display:flex;align-items:end;justify-content:space-between;gap:12px;margin-bottom:16px}
 .section-heading h2{margin:3px 0 0;font-size:19px;letter-spacing:-.02em}
 .section-heading p{margin:0;color:var(--muted);font-size:11px}
+.previous-ranking-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:9px}
+.previous-ranking-card{display:flex;align-items:center;justify-content:space-between;gap:12px;min-width:0;padding:12px;border:1px solid #ffffff0b;border-radius:10px;background:#0b1118}
+.previous-ranking-card span{color:var(--muted);font-size:11px;line-height:1.35}
+.previous-ranking-card strong{flex:none;padding:5px 8px;border-radius:7px;background:#18222c;color:var(--accent);font-size:13px}
+.previous-ranking-card strong.previous-honorable{color:#d5b6ff}
 .metric-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
 .metric-card{min-width:0;padding:14px;border:1px solid #ffffff0b;border-radius:11px;background:#0b1118}
 .metric-card span,.record-card span,.highlight span{display:block;color:var(--muted);font-size:9px;font-weight:750;letter-spacing:.11em;text-transform:uppercase}
@@ -1038,8 +1140,9 @@ body{margin:0;background:radial-gradient(ellipse at 50% -18%,#20303b 0,transpare
 <div class="identity"><div class="player-avatar">__PLAYER_AVATAR__</div><div class="identity-copy"><div class="eyebrow">Player profile · 14 dicembre 2026</div><h1 class="profile-title">__PLAYER_TITLE__</h1></div></div>
 <div class="hero-side"><div class="rank-chip"><span>Placement</span><strong>__PLAYER_RANK__</strong></div><div class="score-card"><span>Rating</span><strong>__PLAYER_RATING____PLAYER_RATING_MARKER__</strong></div></div>
 </section>
-<nav class="section-nav" aria-label="Sezioni profilo"><a href="#overview">Overview</a><a href="#wins">Vittorie</a><a href="#losses">Sconfitte</a><a href="#majors">Major</a><a href="#tournaments">Tornei</a><a href="#full-report">Report completo</a></nav>
+<nav class="section-nav" aria-label="Sezioni profilo"><a href="#overview">Overview</a>__PREVIOUS_RANKINGS_NAV__<a href="#wins">Vittorie</a><a href="#losses">Sconfitte</a><a href="#majors">Major</a><a href="#tournaments">Tornei</a><a href="#full-report">Report completo</a></nav>
 <section class="panel" id="overview"><header class="section-heading"><div><div class="eyebrow">Season performance</div><h2>Panoramica</h2></div></header><div class="metric-grid">__PLAYER_STATS__</div><div class="records-heading"><h3>Record per fascia avversari</h3></div><div class="record-grid">__AGGREGATE_CARDS__</div></section>
+__PREVIOUS_RANKINGS__
 <section class="panel" id="wins"><header class="section-heading"><div><div class="eyebrow">Head-to-head</div><h2>Tutte le vittorie</h2></div><p>Ordinate per impatto positivo</p></header><div class="table-scroll"><table class="result-table"><thead><tr><th>Avversario</th><th>Record</th><th>Tornei</th><th>Impatto vittorie</th><th>Impatto totale</th></tr></thead><tbody>__BEST_WINS__</tbody></table></div></section>
 <section class="panel" id="losses"><header class="section-heading"><div><div class="eyebrow">Head-to-head</div><h2>Tutte le sconfitte</h2></div><p>Le più pesanti in cima</p></header><div class="table-scroll"><table class="result-table"><thead><tr><th>Avversario</th><th>Record</th><th>Tornei</th><th>Impatto sconfitte</th><th>Impatto totale</th></tr></thead><tbody>__WORST_LOSSES__</tbody></table></div></section>
 <section class="panel" id="majors"><header class="section-heading"><div><div class="eyebrow">Premier &amp; major events</div><h2>Piazzamenti nei major</h2></div><p></p></header><div class="major-results">__MAJOR_RESULTS__</div></section>
