@@ -96,19 +96,21 @@ def country_flag_svg(country_code):
 	return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 30 20">{content}</svg>'
 
 
-def country_flag_markup(country_code, class_name, fallback=""):
+def country_flag_markup(country_code, class_name, fallback="", fallback_class_name=None):
 	if country_code in COUNTRY_FLAG_SVGS:
 		return (
 			f'<img class="{class_name}" src="/flags/{country_code}.svg" '
 			f'alt="{country_code} flag" title="{country_code}" loading="lazy">'
 		)
 	if fallback:
-		return f'<span class="{class_name}" title="{country_code}">{html.escape(fallback)}</span>'
+		fallback_class_name = fallback_class_name or class_name
+		return f'<span class="{fallback_class_name}" title="{country_code}">{html.escape(fallback)}</span>'
 	return ""
 
 
 CHARACTER_MAP = load_character_map()
 CHARACTER_MAP_BY_PLAYER = {player_key(name): data for name, data in CHARACTER_MAP.items()}
+CHARACTER_MAP_NAME_BY_PLAYER = {player_key(name): name for name in CHARACTER_MAP}
 CHARACTER_ICON_ALIASES = {
 	"Mii Brawler.png": "ZZ.png",
 	"Mii Gunner.png": "ZZZ.png",
@@ -188,7 +190,7 @@ def tournament_icon_for(name):
 
 
 STANDING_NAME_ALIAS_GROUPS = (
-	("AeroPancake", "Giovanni Muciaccia"),
+	("AeroPancake", "Giovanni Muciaccia", "UNCosauro", "JOHN SBITTCG"),
 	("DAIQUIRI<3", "Ghendai"),
 	("Cacca Dura", "Katai Unko", "硬いうんこ Katai Unko", "硬いうんこ"),
 	("StillEx", "Ex_IlLeone", "Ex_Castagnaro"),
@@ -201,6 +203,7 @@ STANDING_NAME_ALIAS_GROUPS = (
 	("Mattyus", "Carlo Conti"),
 	("Rekiroth", "Reki"),
 	("Skydago", "Bad Dreams"),
+	("Tamenko", "Diddyblud"),
 	("LionelBell", "Lionel Bell"),
 	("Jigglypoly", "Poly"),
 	("Naive", "CloudGigaPoppe"),
@@ -328,6 +331,15 @@ def placing_css_class(rank):
 	}.get(rank, "")
 
 
+def tournament_detail_href(tournament_name, player_name=None):
+	if tournament_key(tournament_name) not in load_tournament_standings():
+		return None
+	query = f"name={quote(tournament_name, safe='')}"
+	if player_name:
+		query += f"&player={quote(player_name, safe='')}"
+	return f"/tournament?{query}"
+
+
 def major_results_html(player_name):
 	standings = load_major_standings()
 	cards = []
@@ -341,10 +353,18 @@ def major_results_html(player_name):
 		)
 		place = ordinal_place(result["rank"]) if result else "—"
 		place_class = placing_css_class(result["rank"]) if result else ""
+		tournament_href = tournament_detail_href(tournament_name, player_name)
+		tournament_name_html = html.escape(tournament_name)
+		if tournament_href:
+			tournament_href = html.escape(tournament_href, quote=True)
+			tournament_name_html = (
+				f'<a class="tournament-link" href="{tournament_href}">'
+				f'{tournament_name_html}</a>'
+			)
 		cards.append(
 			f'<article class="major-result-card"><div class="major-logo">{icon_html}'
 			f'<span class="major-tier">{tier}</span></div>'
-			f'<div class="major-event-name">{html.escape(tournament_name)}</div>'
+			f'<div class="major-event-name">{tournament_name_html}</div>'
 			f'<div class="major-place {place_class}">{place}</div></article>'
 		)
 	return "".join(cards)
@@ -407,18 +427,52 @@ def opponent_icon_markup(name):
 	icons = []
 	region_icon = region_for_player(name)
 	if region_icon:
+		region_label = html.escape(Path(region_icon).stem.replace("_", " ").title())
 		icons.append(
-			f'<img class="opponent-region-icon" src="/region-icons/{quote(region_icon, safe="")}" alt="" loading="lazy">'
+			f'<img class="opponent-region-icon" src="/region-icons/{quote(region_icon, safe="")}" '
+			f'alt="{region_label}" title="Regione: {region_label}" loading="lazy">'
 		)
 	character_icon = character_for_player(name)
 	if character_icon:
 		character_label = html.escape(Path(character_icon).stem)
 		icons.append(
-			f'<img class="opponent-character-icon" src="/icons/{quote(character_icon, safe="")}" alt="" title="{character_label}" loading="lazy">'
+			f'<img class="opponent-character-icon" src="/icons/{quote(character_icon, safe="")}" '
+			f'alt="{character_label}" title="Personaggio: {character_label}" loading="lazy">'
 		)
 	if not icons:
 		return ""
 	return f'<span class="opponent-icons" aria-hidden="true">{"".join(icons)}</span>'
+
+
+def tournament_player_markup(name, report_keys):
+	display_name = re.split(r"\s+[|_]\s+", name.strip())[-1].strip()
+	lookup_name = next(
+		(
+			CHARACTER_MAP_NAME_BY_PLAYER[key]
+			for key in standing_name_keys(name)
+			if key in CHARACTER_MAP_NAME_BY_PLAYER
+		),
+		display_name,
+	)
+	player_name, country_code, flag = player_name_and_country(display_name)
+	if not country_code:
+		report_path = find_player_report(display_name)
+		if report_path:
+			_, country_code, flag = player_name_and_country(report_path.stem)
+	flag_html = country_flag_markup(
+		country_code,
+		"country-flag",
+		flag,
+		fallback_class_name="country-flag-fallback",
+	)
+	content = (
+		f'<span class="tournament-player">{opponent_icon_markup(lookup_name)}{flag_html}'
+		f'<span class="opponent">{html.escape(player_name)}</span></span>'
+	)
+	if report_name_key(player_name) not in report_keys:
+		return content
+	href = html.escape(f"/player?name={quote(player_name, safe='')}", quote=True)
+	return f'<a class="opponent-link" href="{href}">{content}</a>'
 
 
 def displayed_rating(ability, manual):
@@ -521,7 +575,12 @@ def find_player_report(name):
 
 def opponent_link_markup(name, report_keys):
 	display_name, country_code, flag = player_name_and_country(name)
-	flag_html = country_flag_markup(country_code, "opponent-flag", flag)
+	flag_html = country_flag_markup(
+		country_code,
+		"country-flag",
+		flag,
+		fallback_class_name="country-flag-fallback",
+	)
 	content = (
 		f'{opponent_icon_markup(display_name)}{flag_html}'
 		f'<span class="opponent">{html.escape(display_name)}</span>'
@@ -606,9 +665,19 @@ def tournament_rows_html(tournaments, player_name):
 		)
 		signed_impact = tournament["signed_impact"]
 		impact_class = "impact-win" if signed_impact > 0 else "impact-loss" if signed_impact < 0 else "impact-neutral"
+		tournament_href = tournament_detail_href(tournament["name"], player_name)
+		tournament_name_html = html.escape(tournament["name"])
+		if tournament_href:
+			tournament_href = html.escape(tournament_href, quote=True)
+			tournament_name_html = (
+				f'<a class="tournament-link" href="{tournament_href}">'
+				f'{icon_html}<span>{tournament_name_html}</span></a>'
+			)
+		else:
+			tournament_name_html = f'{icon_html}<span>{tournament_name_html}</span>'
 		rows.append(
 			"<tr>"
-			f'<td class="tournament-name-cell">{icon_html}<span>{html.escape(tournament["name"])}</span></td>'
+			f'<td class="tournament-name-cell">{tournament_name_html}</td>'
 			f'<td>{tournament["record"]}</td>'
 			f'<td>{tier}</td>'
 			f'<td class="{placing_class}">{placing}</td>'
@@ -655,7 +724,7 @@ def render_player_page(player, report_text):
 			f'alt="{character_label}" title="{character_label}">'
 		)
 	flag_html = country_flag_markup(profile_country_code, "player-flag", profile_flag)
-	player_title = f'{flag_html}{escaped_name}'
+	player_title = f'{flag_html}<span class="profile-name">{escaped_name}</span>'
 	aggregate_cards = []
 	for line in report_text.splitlines():
 		match = re.match(r"Record vs (Top 20 ITA|Top 50 ITA|Tutti):\s*(.+)$", line)
@@ -683,7 +752,8 @@ def render_player_page(player, report_text):
 		r"^vs\s+(.+?)\s+\(#([^)]+)\)\s+\|\s+(\d+)-(\d+).*?"
 		r"Vitt Tot ≈\s*([-+]?\d+(?:\.\d+)?).*?"
 		r"\|\s+Sconf Tot ≈\s*([-+]?\d+(?:\.\d+)?).*?"
-		r"\|\s+Tot ≈\s*([-+]?\d+(?:\.\d+)?)"
+		r"\|\s+Tot ≈\s*([-+]?\d+(?:\.\d+)?)(?:\s*\([^)]*\))?"
+		r"(?:\s*\|\s+Tournaments:\s*(.*))?\s*$"
 	)
 	for line in report_text.splitlines():
 		match = head_to_head_pattern.match(line)
@@ -696,6 +766,7 @@ def render_player_page(player, report_text):
 			"win_impact": float(match.group(5)),
 			"loss_impact": float(match.group(6)),
 			"total_impact": float(match.group(7)),
+			"tournaments": (match.group(8) or "").strip(),
 		}
 		if int(match.group(3)) > 0:
 			wins.append(entry)
@@ -705,22 +776,26 @@ def render_player_page(player, report_text):
 	losses.sort(key=lambda item: (item["loss_impact"], item["total_impact"]))
 	win_rows = "".join(
 		"<tr>"
-		f'<td>{opponent_link_markup(item["opponent"], report_keys)}<span class="rank-label">#{html.escape(item["rank"])}</span></td>'
+		f'<td><span class="opponent-summary">{opponent_link_markup(item["opponent"], report_keys)}'
+		f'<span class="rank-label">#{html.escape(item["rank"])}</span></span></td>'
 		f'<td>{item["record"]}</td>'
+		f'<td class="tournament-list-cell">{html.escape(item["tournaments"]) or "—"}</td>'
 		f'<td class="impact-win">{item["win_impact"]:.3f}</td>'
 		f'<td>{item["total_impact"]:.3f}</td>'
 		"</tr>"
 		for item in wins
-	) or '<tr><td colspan="4" class="muted">Nessuna vittoria registrata.</td></tr>'
+	) or '<tr><td colspan="5" class="muted">Nessuna vittoria registrata.</td></tr>'
 	loss_rows = "".join(
 		"<tr>"
-		f'<td>{opponent_link_markup(item["opponent"], report_keys)}<span class="rank-label">#{html.escape(item["rank"])}</span></td>'
+		f'<td><span class="opponent-summary">{opponent_link_markup(item["opponent"], report_keys)}'
+		f'<span class="rank-label">#{html.escape(item["rank"])}</span></span></td>'
 		f'<td>{item["record"]}</td>'
+		f'<td class="tournament-list-cell">{html.escape(item["tournaments"]) or "—"}</td>'
 		f'<td class="impact-loss">{item["loss_impact"]:.3f}</td>'
 		f'<td>{item["total_impact"]:.3f}</td>'
 		"</tr>"
 		for item in losses
-	) or '<tr><td colspan="4" class="muted">Nessuna sconfitta registrata.</td></tr>'
+	) or '<tr><td colspan="5" class="muted">Nessuna sconfitta registrata.</td></tr>'
 
 	tournament_highlights = []
 	for line in report_text.splitlines():
@@ -735,10 +810,18 @@ def render_player_page(player, report_text):
 				if icon_name else ""
 			)
 			result_html = f'<p class="tournament-result">{html.escape(result)}</p>' if separator else ""
+			tournament_href = tournament_detail_href(tournament_name, profile_name)
+			tournament_name_html = html.escape(tournament_name)
+			if tournament_href:
+				tournament_href = html.escape(tournament_href, quote=True)
+				tournament_name_html = (
+					f'<a class="tournament-link" href="{tournament_href}">'
+					f'{tournament_name_html}</a>'
+				)
 			tournament_highlights.append(
 				f'<article class="highlight"><div class="tournament-heading">{icon_html}'
 				f'<div class="tournament-copy"><span>{html.escape(match.group(1))}</span>'
-				f'<strong>{html.escape(tournament_name)}</strong></div></div>{result_html}</article>'
+				f'<strong>{tournament_name_html}</strong></div></div>{result_html}</article>'
 			)
 	tournament_html = "".join(tournament_highlights) or '<p class="muted">Nessun riepilogo tornei disponibile.</p>'
 	escaped_report = html.escape(report_text)
@@ -862,7 +945,8 @@ body{margin:0;background:radial-gradient(ellipse at 50% -18%,#20303b 0,transpare
 .identity-copy{min-width:0}
 .eyebrow{color:var(--accent);font-size:10px;letter-spacing:.16em;text-transform:uppercase;font-weight:800}
 .profile-title{display:flex;align-items:center;gap:9px;margin:5px 0 2px;font-size:clamp(28px,4vw,43px);line-height:1.1;letter-spacing:-.045em;overflow-wrap:anywhere}
-.player-flag{display:inline-block;width:25px;height:17px;object-fit:cover;border-radius:2px;letter-spacing:0}
+.profile-name{display:block;min-width:0;overflow-wrap:anywhere}
+.player-flag{display:inline-block;flex:0 0 20px;width:20px;height:14px;object-fit:cover;border-radius:2px;letter-spacing:0}
 .hero-side{position:relative;z-index:1;display:grid;grid-template-columns:.9fr 1.1fr;gap:9px}
 .rank-chip,.score-card{display:flex;flex-direction:column;justify-content:center;min-height:86px;padding:13px;border:1px solid #ffffff12;border-radius:12px;background:#080d13a8}
 .rank-chip span,.score-card span{color:var(--muted);font-size:9px;font-weight:750;letter-spacing:.12em;text-transform:uppercase}
@@ -896,6 +980,7 @@ body{margin:0;background:radial-gradient(ellipse at 50% -18%,#20303b 0,transpare
 .result-table tbody tr:last-child td{border-bottom:0}
 .result-table tbody tr:hover{background:#ffffff05}
 .result-table td:last-child,.result-table th:last-child{text-align:right}
+.result-table .tournament-list-cell{min-width:180px;max-width:320px;white-space:normal;line-height:1.4}
 .major-results{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
 .major-result-card{min-width:0;padding:14px;border:1px solid #ffffff0b;border-radius:11px;background:#0b1118;text-align:center}
 .major-logo{position:relative;width:72px;height:72px;margin:0 auto 4px}
@@ -910,11 +995,13 @@ body{margin:0;background:radial-gradient(ellipse at 50% -18%,#20303b 0,transpare
 .opponent-icons img{display:block;object-fit:contain}
 .opponent-region-icon{width:20px;height:20px}
 .opponent-character-icon{width:25px;height:25px}
-.opponent-flag{display:inline-block;width:20px;height:14px;margin-right:6px;object-fit:cover;border-radius:2px;vertical-align:middle}
-.opponent{font-weight:750}
-.opponent-link{display:inline-flex;align-items:center;color:inherit;text-decoration:none}
+.country-flag{display:inline-block;flex:0 0 20px;width:20px;height:14px;object-fit:cover;vertical-align:middle;margin-right:5px;border-radius:2px}
+.country-flag-fallback{margin-right:5px;font-family:"Segoe UI Emoji",sans-serif}
+.opponent-summary{display:inline-flex;align-items:center;gap:7px;min-width:0;vertical-align:middle}
+.opponent{min-width:0;font-weight:750;overflow-wrap:anywhere}
+.opponent-link{display:inline-flex;align-items:center;min-width:0;color:inherit;text-decoration:none}
 .opponent-link:hover .opponent,.opponent-link:focus-visible .opponent{color:var(--accent);text-decoration:underline}
-.rank-label{margin-left:7px;color:var(--muted);font-size:10px}
+.rank-label{flex:none;margin-left:0;color:var(--muted);font-size:10px;white-space:nowrap}
 .impact-win{color:var(--accent)!important;font-variant-numeric:tabular-nums}
 .impact-loss{color:#ff9b8e!important;font-variant-numeric:tabular-nums}
 .highlights{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px}
@@ -931,6 +1018,9 @@ body{margin:0;background:radial-gradient(ellipse at 50% -18%,#20303b 0,transpare
 .tournament-list-heading p{margin:3px 0 0;color:var(--muted);font-size:10px}
 .tournament-table .tournament-name-cell{display:flex;align-items:center;gap:8px;min-width:190px;white-space:normal}
 .tournament-row-icon{width:34px;height:34px;flex:0 0 34px;border-radius:7px;object-fit:contain}
+.tournament-table .tournament-name-cell .tournament-link{display:flex;align-items:center;gap:8px;min-width:0}
+.tournament-link{color:inherit;text-decoration:none}
+.tournament-link:hover,.tournament-link:focus-visible{color:var(--accent);text-decoration:underline}
 .muted{color:var(--muted)}
 .empty-note{margin:0;padding:14px;color:var(--muted);font-size:12px}
 .report-panel{padding:0;overflow:hidden}
@@ -950,8 +1040,8 @@ body{margin:0;background:radial-gradient(ellipse at 50% -18%,#20303b 0,transpare
 </section>
 <nav class="section-nav" aria-label="Sezioni profilo"><a href="#overview">Overview</a><a href="#wins">Vittorie</a><a href="#losses">Sconfitte</a><a href="#majors">Major</a><a href="#tournaments">Tornei</a><a href="#full-report">Report completo</a></nav>
 <section class="panel" id="overview"><header class="section-heading"><div><div class="eyebrow">Season performance</div><h2>Panoramica</h2></div></header><div class="metric-grid">__PLAYER_STATS__</div><div class="records-heading"><h3>Record per fascia avversari</h3></div><div class="record-grid">__AGGREGATE_CARDS__</div></section>
-<section class="panel" id="wins"><header class="section-heading"><div><div class="eyebrow">Head-to-head</div><h2>Tutte le vittorie</h2></div><p>Ordinate per impatto positivo</p></header><div class="table-scroll"><table class="result-table"><thead><tr><th>Avversario</th><th>Record</th><th>Impatto vittorie</th><th>Impatto totale</th></tr></thead><tbody>__BEST_WINS__</tbody></table></div></section>
-<section class="panel" id="losses"><header class="section-heading"><div><div class="eyebrow">Head-to-head</div><h2>Tutte le sconfitte</h2></div><p>Le più pesanti in cima</p></header><div class="table-scroll"><table class="result-table"><thead><tr><th>Avversario</th><th>Record</th><th>Impatto sconfitte</th><th>Impatto totale</th></tr></thead><tbody>__WORST_LOSSES__</tbody></table></div></section>
+<section class="panel" id="wins"><header class="section-heading"><div><div class="eyebrow">Head-to-head</div><h2>Tutte le vittorie</h2></div><p>Ordinate per impatto positivo</p></header><div class="table-scroll"><table class="result-table"><thead><tr><th>Avversario</th><th>Record</th><th>Tornei</th><th>Impatto vittorie</th><th>Impatto totale</th></tr></thead><tbody>__BEST_WINS__</tbody></table></div></section>
+<section class="panel" id="losses"><header class="section-heading"><div><div class="eyebrow">Head-to-head</div><h2>Tutte le sconfitte</h2></div><p>Le più pesanti in cima</p></header><div class="table-scroll"><table class="result-table"><thead><tr><th>Avversario</th><th>Record</th><th>Tornei</th><th>Impatto sconfitte</th><th>Impatto totale</th></tr></thead><tbody>__WORST_LOSSES__</tbody></table></div></section>
 <section class="panel" id="majors"><header class="section-heading"><div><div class="eyebrow">Premier &amp; major events</div><h2>Piazzamenti nei major</h2></div><p></p></header><div class="major-results">__MAJOR_RESULTS__</div></section>
 <section class="panel" id="tournaments"><header class="section-heading"><div><div class="eyebrow">Event history</div><h2>Rendimento nei tornei</h2></div><p>__TOURNAMENT_COUNT__ tornei nel report</p></header><div class="highlights">__TOURNAMENT_HIGHLIGHTS__</div><div class="tournament-lists">
 <section class="tournament-list"><header class="tournament-list-heading"><h3>Impatto firmato · dal migliore al peggiore</h3><p>Ordine per impatto netto</p></header><div class="table-scroll"><table class="result-table tournament-table"><thead><tr><th>Torneo</th><th>Record</th><th>Tier</th><th>Placing</th><th>Signed</th><th>Abs</th></tr></thead><tbody>__TOURNAMENT_SIGNED_ROWS__</tbody></table></div></section>
@@ -959,6 +1049,67 @@ body{margin:0;background:radial-gradient(ellipse at 50% -18%,#20303b 0,transpare
 </div></section>
 <details class="panel report-panel" id="full-report"><summary>Report completo <span class="muted">Dati originali</span></summary><pre>__FULL_REPORT__</pre></details>
 </main></body></html>'''
+
+
+def render_tournament_page(tournament_name, player_name=""):
+	event = load_tournament_standings().get(tournament_key(tournament_name))
+	if event is None:
+		return None
+	entries = event["entries"]
+	report_keys = {report_name_key(path.stem) for path in REPORT_DIR.glob("*.txt")}
+	rows = "".join(
+		"<tr>"
+		f'<td class="{placing_css_class(entry["rank"])}">{entry["rank"]}</td>'
+		f'<td>{tournament_player_markup(entry["name"], report_keys)}</td>'
+		f'<td>{entry["matches"]}</td>'
+		"</tr>"
+		for entry in entries
+	) or '<tr><td colspan="3" class="empty-note">Nessun piazzamento disponibile.</td></tr>'
+	title = html.escape(event["name"])
+	icon_name = tournament_icon_for(event["name"])
+	icon_html = (
+		f'<img class="tournament-event-icon" src="/tournament-icons/{quote(icon_name, safe="")}" '
+		f'alt="{html.escape(event["name"], quote=True)}" loading="lazy">'
+		if icon_name else ""
+	)
+	back_href = (
+		html.escape(f"/player?name={quote(player_name, safe='')}", quote=True)
+		if player_name else "/"
+	)
+	back_label = "Torna al profilo" if player_name else "Torna alla classifica"
+	return f'''<!doctype html><html lang="it"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Piazzamenti · {title}</title>
+<style>
+:root{{color-scheme:dark;--bg:#090d12;--panel:#111821;--line:#263340;--text:#eef3f8;--muted:#91a0b0;--accent:#c8f169}}
+*{{box-sizing:border-box}}body{{margin:0;background:var(--bg);color:var(--text);font:14px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}}
+main{{max-width:900px;margin:auto;padding:28px 20px 50px}}a{{color:inherit}}
+.back{{color:var(--muted);font-size:12px;text-decoration:none}}.back:hover{{color:var(--accent)}}
+.panel{{margin-top:20px;padding:22px;border:1px solid var(--line);border-radius:14px;background:var(--panel)}}
+.eyebrow{{color:var(--accent);font-size:10px;font-weight:800;letter-spacing:.15em;text-transform:uppercase}}
+h1{{margin:4px 0;font-size:clamp(24px,5vw,36px);letter-spacing:-.03em}}.count{{margin:0;color:var(--muted);font-size:12px}}
+.tournament-heading{{display:flex;align-items:center;gap:14px;margin-bottom:16px}}.tournament-event-icon{{width:64px;height:64px;flex:none;border-radius:10px;object-fit:contain}}
+.table-scroll{{overflow:auto;border:1px solid #ffffff0b;border-radius:10px}}table{{width:100%;border-collapse:collapse;white-space:nowrap}}
+th,td{{padding:10px 13px;border-bottom:1px solid #ffffff0b;text-align:left}}th{{background:#0d141c;color:var(--muted);font-size:9px;letter-spacing:.1em;text-transform:uppercase}}tbody tr:last-child td{{border-bottom:0}}
+.placing-gold{{color:#ffd76a}}.placing-silver{{color:#e1e8f0}}.placing-bronze{{color:#e8a174}}.empty-note{{padding:16px;color:var(--muted)}}
+.tournament-player{{display:inline-flex;align-items:center;gap:8px}}.opponent-icons{{display:inline-flex;align-items:center;gap:3px}}
+.country-flag{{display:inline-block;flex:0 0 20px;width:20px;height:14px;object-fit:cover;vertical-align:middle;margin-right:5px;border-radius:2px}}
+.country-flag-fallback{{margin-right:5px;font-family:"Segoe UI Emoji",sans-serif}}
+.opponent-region-icon{{width:20px;height:20px;object-fit:contain}}.opponent-character-icon{{width:25px;height:25px;object-fit:contain}}
+.opponent-link{{color:inherit;text-decoration:none}}.opponent-link:hover .opponent{{color:var(--accent);text-decoration:underline}}
+</style></head><body><main>
+<a class="back" id="back-link" href="{back_href}">← {back_label}</a>
+<section class="panel"><div class="tournament-heading">{icon_html}<div>
+<div class="eyebrow">Classifica torneo</div><h1>{title}</h1>
+<p class="count">{len(entries)} partecipanti</p></div></div>
+<div class="table-scroll"><table><thead><tr><th>Posizione</th><th>Giocatore</th><th>Set giocati</th></tr></thead>
+<tbody>{rows}</tbody></table></div></section></main>
+<script>
+const playerPath=new URLSearchParams(location.search).get('player');
+const profilePrefix='../players/';
+const profileFile=playerPath&&playerPath.startsWith(profilePrefix)?playerPath.slice(profilePrefix.length):'';
+if(/^[0-9]{{4}}[.]html$/.test(profileFile))document.querySelector('#back-link').href=playerPath;
+</script></body></html>'''.encode("utf-8")
 
 
 class App(BaseHTTPRequestHandler):
@@ -974,6 +1125,15 @@ class App(BaseHTTPRequestHandler):
 				source = found.name if found else "Load the rankings TXT file"
 			body = json.dumps({"players": parse_data(text), "source": source}, ensure_ascii=False).encode()
 			kind = "application/json; charset=utf-8"
+		elif path == "/tournament":
+			query = parse_qs(urlparse(self.path).query)
+			tournament_name = query.get("name", [""])[0]
+			player_name = query.get("player", [""])[0]
+			body = render_tournament_page(tournament_name, player_name)
+			if body is None:
+				self.send_error(404, "Tournament standings not found")
+				return
+			kind = "text/html; charset=utf-8"
 		elif path.startswith("/flags/"):
 			flag_name = unquote(path[len("/flags/"):])
 			if not flag_name.casefold().endswith(".svg"):

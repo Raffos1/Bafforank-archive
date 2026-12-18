@@ -13,7 +13,8 @@ py -m http.server 8000 --directory docs
 
 Open <http://127.0.0.1:8000>. The `docs/` folder is generated locally and is
 not committed; GitHub Actions builds and deploys it automatically on pushes to
-`main`.
+`main`. The build includes player profiles and linked tournament standings
+pages, with player names linking back to available profiles.
 
 ## GitHub Pages
 
