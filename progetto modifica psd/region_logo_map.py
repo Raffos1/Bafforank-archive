@@ -65,6 +65,7 @@ REGION_LOGO_MAP = {
     "choky": {"regione": "milano.png", "personaggio": "Hero 0.png"},
     "Kermit": {"regione": "milano.png", "personaggio": "Luigi 0.png"},
     "Spuraito": {"regione": "milano.png", "personaggio": "Link 0.png"},
+    "Panto": {"regione": "milano.png", "personaggio": "Falco 0.png"},
     "Ikleos": {"regione": "milano.png", "personaggio": "R.O.B. 0.png"},
     
     # Piemonte
@@ -93,6 +94,8 @@ REGION_LOGO_MAP = {
     "Giu": {"regione": "piemonte.png", "personaggio": "Joker 0.png"},
     "CalQ": {"regione": "piemonte.png", "personaggio": "Lucina 0.png"},
     "ink": {"regione": "piemonte.png", "personaggio": "Kirby 0.png"},
+    "NESS Bibi": {"regione": "piemonte.png", "personaggio": "Ness 0.png"},
+    "Kappa.": {"regione": "piemonte.png", "personaggio": "Cloud 0.png"},
     "EnergiZe": {"regione": "piemonte.png", "personaggio": "Mario 0.png"},
     "Minos": {"regione": "piemonte.png", "personaggio": "Wii Fit Trainer 0.png"},
 
@@ -167,16 +170,19 @@ REGION_LOGO_MAP = {
 	"Zero": {"regione": "veneto e friuli.png", "personaggio": "Palutena 0.png"},
 	"Shizu": {"regione": "veneto e friuli.png", "personaggio": "Lucario 0.png"},
 	"Luxr": {"regione": "veneto e friuli.png", "personaggio": "Kazuya 0.png"},
+	"Edo (Veneto)": {"regione": "veneto e friuli.png", "personaggio": "Captain Falcon 0.png"},
 	"Kapra": {"regione": "veneto e friuli.png", "personaggio": "Lucario 0.png"},
 	"Panino": {"regione": "veneto e friuli.png", "personaggio": "Ryu 0.png"},
 	"Craro": {"regione": "veneto e friuli.png", "personaggio": "Zelda 5.png"},
 	"Timmo": {"regione": "veneto e friuli.png", "personaggio": "Corrin 0.png"},
+	"Vento": {"regione": "veneto e friuli.png", "personaggio": "Kazuya 0.png"},
 	"Baldrus": {"regione": "veneto e friuli.png", "personaggio": "Dark Pit 0.png"},
+	"b00gard": {"regione": "veneto e friuli.png", "personaggio": "Terry 0.png"},
 	"Vicario": {"regione": "veneto e friuli.png", "personaggio": "Cloud 0.png"},
     
     # Emilia
     "NFL": {"regione": "emilia.png", "personaggio": "Kazuya 5.png"},
-	"bertoleo": {"regione": "emilia.png", "personaggio": "Greninja 0.png"},
+	"bertoleo": {"regione": "emilia.png", "personaggio": "Sonic 4.png"},
 	"RawBean": {"regione": "emilia.png", "personaggio": "Marth 7.png"},
 	"Nutty Professor": {"regione": "emilia.png", "personaggio": "Snake 5.png"},
 	"Armata di Allah": {"regione": "emilia.png", "personaggio": "Snake 5.png"},
@@ -214,8 +220,11 @@ REGION_LOGO_MAP = {
 	"TeenGametarg": {"regione": "emilia.png", "personaggio": "Kirby 4.png"},
 	"Carlo": {"regione": "emilia.png", "personaggio": "Kazuya 0.png"},
 	"Carlo (Emilia)": {"regione": "emilia.png", "personaggio": "Kazuya 0.png"},
+	"Poyo96": {"regione": "emilia.png", "personaggio": "Zelda 0.png"},
 	"giu (Emilia)": {"regione": "emilia.png", "personaggio": "Pyra 0.png"},
 	"giu": {"regione": "emilia.png", "personaggio": "Pyra 0.png"},
+	"Zackos": {"regione": "emilia.png", "personaggio": "Cloud 0.png"},
+	"wingdings": {"regione": "emilia.png", "personaggio": "Joker 0.png"},
 	"Alba": {"regione": "emilia.png", "personaggio": "Lucina 0.png"},
 
     # Toscana
@@ -298,7 +307,10 @@ REGION_LOGO_MAP = {
     "Darklight484": {"regione": "marche.png", "personaggio": "Isabelle 0.png"},
     "Baseballbat Charizard": {"regione": "marche.png", "personaggio": "Kazuya 0.png"},
     "MastroDucc": {"regione": "marche.png", "personaggio": "King K. Rool 0.png"},
+    "GiaOurBoy": {"regione": "marche.png", "personaggio": "Roy 0.png"},
+    "LoReZ": {"regione": "marche.png", "personaggio": "Steve 0.png"},
     "Kira": {"regione": "marche.png", "personaggio": "Joker 0.png"},
+    "Naive": {"regione": "marche.png", "personaggio": "Cloud 0.png"},
     "Giadde": {"regione": "marche.png", "personaggio": "Yoshi 0.png"},
     
     # Umbria
@@ -369,7 +381,10 @@ REGION_LOGO_MAP = {
 	"Toasterdani": {"regione": "roma2.png", "personaggio": "Mega Man 0.png"},
 	"Trav": {"regione": "roma2.png", "personaggio": "Simon 0.png"},
 	"Azel": {"regione": "roma2.png", "personaggio": "Pyra 0.png"},
+	"Yadagarasu": {"regione": "roma2.png", "personaggio": "Luigi 0.png"},
+	"King Gamer": {"regione": "roma2.png", "personaggio": "Hero 1.png"},
 	"Pazzus": {"regione": "roma2.png", "personaggio": "Snake 0.png"},
+	"Mebolo": {"regione": "roma2.png", "personaggio": "Kazuya 0.png"},
 	"Tanuzzo": {"regione": "roma2.png", "personaggio": "Link 0.png"},
     
     # Campania (Napoli)
@@ -578,10 +593,12 @@ REGION_LOGO_MAP = {
     # Sicilia (Agrigento)
     "Wavelight": {"regione": "agrigento.png", "personaggio": "Ken 0.png"},
     "Mr. Dra": {"regione": "agrigento.png", "personaggio": "Lucina 5.png"},
+    "Mr.Dra": {"regione": "agrigento.png", "personaggio": "Lucina 5.png"},
     "Greed": {"regione": "agrigento.png", "personaggio": "Diddy Kong 6.png"},
     "Fabio_CHD": {"regione": "agrigento.png", "personaggio": "Dr. Mario 5.png"},
     "NoName": {"regione": "agrigento.png", "personaggio": "Incineroar 0.png"},
     "puffcodio": {"regione": "agrigento.png", "personaggio": "Lucas 0.png"},
+    "Commander Spinach": {"regione": "agrigento.png", "personaggio": "Incineroar 0.png"},
     "SaltKeeper44": {"regione": "agrigento.png", "personaggio": "Rosalina & Luma 6.png"},
 
     
