@@ -1,0 +1,62 @@
+Report per Sprite (#400) (#211)
+Ability: -5.0571
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 0-20 (0.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs EdgyKing                  (#70) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Mattroid                  (#81) | 0-1 (w=0.00-1.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Milano Smash District - XMAS
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XMAS: 0-1 (w=0.00-1.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs SpikyGordo                (#111) | 0-1 (w=0.00-1.70) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVI: 0-1 (w=0.00-1.70) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Olaf                      (#115) | 0-1 (w=0.00-2.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs genyo                     (#143) | 0-1 (w=0.00-1.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Milano Smash District - XXXVII
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVII: 0-1 (w=0.00-1.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Draglen                   (#155) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Ikleos                    (#164) | 0-1 (w=0.00-1.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Milano Smash District - XXXVII
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVII: 0-1 (w=0.00-1.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Foxelby                   (#167) | 0-1 (w=0.00-1.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Milano Smash District - XMAS
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XMAS: 0-1 (w=0.00-1.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Stommpy                   (#180) | 0-1 (w=0.00-2.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs DonCascone                (#190) | 0-1 (w=0.00-1.70) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVI: 0-1 (w=0.00-1.70) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+
+Tournament summary (by absolute impact):
+  - Smash Masterclass 6: 0-2 (w=0.00-5.00) | Abs ≈ 0.000 | Signed ≈ -0.000
+  - Milano Smash District - XXXVI: 0-2 (w=0.00-3.40) | Abs ≈ 0.000 | Signed ≈ -0.000
+  - Milano Smash District - XXXVII: 0-2 (w=0.00-3.00) | Abs ≈ 0.000 | Signed ≈ -0.000
+  - Milano Smash District - XMAS: 0-2 (w=0.00-3.00) | Abs ≈ 0.000 | Signed ≈ -0.000
+  - Ducato Binding Blade: 0-2 (w=0.00-2.00) | Abs ≈ 0.000 | Signed ≈ -0.000
+Total sets across tournaments: 10 | Total signed impact ≈ -0.001 | Total abs impact ≈ 0.001
+
+Tournaments by signed impact (best -> worst):
+  - Ducato Binding Blade: 0-2 | Signed ≈ -0.000 | Abs ≈ 0.000
+  - Milano Smash District - XMAS: 0-2 | Signed ≈ -0.000 | Abs ≈ 0.000
+  - Milano Smash District - XXXVII: 0-2 | Signed ≈ -0.000 | Abs ≈ 0.000
+  - Milano Smash District - XXXVI: 0-2 | Signed ≈ -0.000 | Abs ≈ 0.000
+  - Smash Masterclass 6: 0-2 | Signed ≈ -0.000 | Abs ≈ 0.000
+
+Quick summary:
+  - Most impactful (by Abs): Smash Masterclass 6.csv -> 0-2 | Abs ≈ 0.000 | Signed ≈ -0.000
+  - Best tournament (by Signed): Ducato Binding Blade.csv -> 0-2 | Signed ≈ -0.000 | Abs ≈ 0.000
+  - Worst tournament (by Signed): Smash Masterclass 6.csv -> 0-2 | Signed ≈ -0.000 | Abs ≈ 0.000

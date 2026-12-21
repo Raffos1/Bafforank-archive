@@ -1,0 +1,55 @@
+Report per Minos (#275) (#175)
+Ability: 0.3061
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 0-1 (0.0%)
+Record vs Tutti: 6-12 (33.3%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs psyvern                   (#235) | 1-0 (w=1.50-0.00) | Loss ≈ 2.610 | Vitt Tot ≈ 1.237 (Med ≈ 0.824) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.237 (Med ≈ 0.824) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 1.237 (W ≈ 1.237, L ≈ -0.000)
+vs Giu                       (#364) | 1-0 (w=1.50-0.00) | Loss ≈ 0.031 | Vitt Tot ≈ 0.031 (Med ≈ 0.021) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.031 (Med ≈ 0.021) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.031 (W ≈ 0.031, L ≈ -0.000)
+vs ILoveBJs                  (#441) | 1-0 (w=1.70-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs Picio                     (#22) | 0-1 (w=0.00-1.70) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Mattroid                  (#81) | 0-1 (w=0.00-1.50) | Loss ≈ 0.002 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.002 (Med ≈ -0.002) | Tot ≈ -0.002 (Med ≈ -0.002) | Tournaments: Genova Christmas Gauntlet 2026
+  Tournaments by impact (most -> least):
+    - Genova Christmas Gauntlet 2026: 0-1 (w=0.00-1.50) | Tot ≈ -0.002 (W ≈ 0.000, L ≈ -0.002)
+vs Voix                      (#113) | 0-1 (w=0.00-1.50) | Loss ≈ 0.006 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.006 (Med ≈ -0.004) | Tot ≈ -0.006 (Med ≈ -0.004) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.006 (W ≈ 0.000, L ≈ -0.006)
+vs genyo                     (#143) | 0-1 (w=0.00-1.50) | Loss ≈ 0.013 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.013 (Med ≈ -0.009) | Tot ≈ -0.013 (Med ≈ -0.009) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.013 (W ≈ 0.000, L ≈ -0.013)
+vs LilSeba                   (#173) | 0-1 (w=0.00-1.70) | Loss ≈ 0.051 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.050 (Med ≈ -0.030) | Tot ≈ -0.050 (Med ≈ -0.030) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.050 (W ≈ 0.000, L ≈ -0.050)
+vs Ixumy                     (#309) | 0-1 (w=0.00-1.50) | Loss ≈ 2.399 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.197 (Med ≈ -0.798) | Tot ≈ -1.197 (Med ≈ -0.798) | Tournaments: Genova Christmas Gauntlet 2026
+  Tournaments by impact (most -> least):
+    - Genova Christmas Gauntlet 2026: 0-1 (w=0.00-1.50) | Tot ≈ -1.197 (W ≈ 0.000, L ≈ -1.197)
+
+Tournament summary (by absolute impact):
+  - Boja Taunt! 1: 2-2 (w=3.00-3.00) | Abs ≈ 1.287 | Signed ≈ 1.248
+  - Genova Christmas Gauntlet 2026: 0-2 (w=0.00-3.00) | Abs ≈ 1.199 | Signed ≈ -1.199
+  - Genova Summer Gauntlet: 1-2 (w=1.70-3.40) | Abs ≈ 0.052 | Signed ≈ -0.049
+Total sets across tournaments: 9 | Total signed impact ≈ 0.000 | Total abs impact ≈ 2.538
+
+Tournaments by signed impact (best -> worst):
+  - Boja Taunt! 1: 2-2 | Signed ≈ 1.248 | Abs ≈ 1.287
+  - Genova Summer Gauntlet: 1-2 | Signed ≈ -0.049 | Abs ≈ 0.052
+  - Genova Christmas Gauntlet 2026: 0-2 | Signed ≈ -1.199 | Abs ≈ 1.199
+
+Quick summary:
+  - Most impactful (by Abs): Boja Taunt! 1.csv -> 2-2 | Abs ≈ 1.287 | Signed ≈ 1.248
+  - Best tournament (by Signed): Boja Taunt! 1.csv -> 2-2 | Signed ≈ 1.248 | Abs ≈ 1.287
+  - Worst tournament (by Signed): Genova Christmas Gauntlet 2026.csv -> 0-2 | Signed ≈ -1.199 | Abs ≈ 1.199

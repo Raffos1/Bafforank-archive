@@ -22,7 +22,7 @@ def copy_png_assets(source, destination):
 		shutil.copy2(path, destination / path.name)
 
 
-def build_index(players, profile_paths):
+def build_index(players, profile_paths, rankings):
 	page = app.PAGE
 	page = page.replace('href="/bafforank-logo.png"', 'href="./bafforank-logo.png"')
 	page = page.replace(
@@ -58,7 +58,27 @@ def build_index(players, profile_paths):
 		entry["profile_url"] = f"players/{profile_path}" if profile_path else None
 		payload.append(entry)
 	page_data = json.dumps(
-		{"players": payload, "source": app.FILE_NAME},
+		{
+			"players": payload,
+			"rankings": [
+				{
+					**ranking,
+					"players": [
+						{
+							**player,
+							"profile_url": (
+								f"players/{profile_paths[app.report_name_key(player['name'])]}"
+								if app.report_name_key(player["name"]) in profile_paths
+								else None
+							),
+						}
+						for player in ranking["players"]
+					],
+				}
+				for ranking in rankings
+			],
+			"source": app.FILE_NAME,
+		},
 		ensure_ascii=False,
 		separators=(",", ":"),
 	)
@@ -125,9 +145,12 @@ def build_site():
 	PLAYER_OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 	TOURNAMENT_OUTPUT_DIR.mkdir(parents=True, exist_ok=True)
 
-	ranking_path = ROOT / app.FILE_NAME
-	ranking_text = ranking_path.read_text(encoding="utf-8-sig")
-	players = app.parse_data(ranking_text)
+	rankings = app.load_ranking_snapshots()
+	if not rankings:
+		raise ValueError("No dated player ranking files were found")
+	if rankings[-1]["source"] != app.FILE_NAME:
+		raise ValueError(f"{app.FILE_NAME} is not the latest dated ranking")
+	players = rankings[-1]["players"]
 
 	report_paths = {}
 	for path in app.REPORT_DIR.glob("*.txt"):
@@ -150,7 +173,7 @@ def build_site():
 		for index, key in enumerate(sorted(standings), start=1)
 	}
 
-	index_html, players_json = build_index(players, profile_paths)
+	index_html, players_json = build_index(players, profile_paths, rankings)
 	(OUTPUT_DIR / "index.html").write_text(index_html, encoding="utf-8")
 	(OUTPUT_DIR / "players.json").write_text(players_json, encoding="utf-8")
 

@@ -1,0 +1,39 @@
+Report per Gimuz (#331)
+Ability: -2.1964
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 6-4 (60.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Bezzo                     (#354) | 1-0 (w=1.00-0.00) | Loss ≈ 0.462 | Vitt Tot ≈ 0.370 (Med ≈ 0.370) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.370 (Med ≈ 0.370) | Tournaments: Caveja Smash XX
+  Tournaments by impact (most -> least):
+    - Caveja Smash XX: 1-0 (w=1.00-0.00) | Tot ≈ 0.370 (W ≈ 0.370, L ≈ -0.000)
+vs Ronnie Coleman            (#362) | 1-0 (w=1.00-0.00) | Loss ≈ 0.299 | Vitt Tot ≈ 0.259 (Med ≈ 0.259) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.259 (Med ≈ 0.259) | Tournaments: Caveja Smash XX
+  Tournaments by impact (most -> least):
+    - Caveja Smash XX: 1-0 (w=1.00-0.00) | Tot ≈ 0.259 (W ≈ 0.259, L ≈ -0.000)
+vs MLXV                      (#459) | 1-0 (w=1.00-0.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.004 (Med ≈ 0.004) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.004 (Med ≈ 0.004) | Tournaments: Caveja Smash XX
+  Tournaments by impact (most -> least):
+    - Caveja Smash XX: 1-0 (w=1.00-0.00) | Tot ≈ 0.004 (W ≈ 0.004, L ≈ -0.000)
+vs SBEBO                     (#206) | 0-1 (w=0.00-1.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.005 (Med ≈ -0.005) | Tot ≈ -0.005 (Med ≈ -0.005) | Tournaments: Caveja Smash XX
+  Tournaments by impact (most -> least):
+    - Caveja Smash XX: 0-1 (w=0.00-1.00) | Tot ≈ -0.005 (W ≈ 0.000, L ≈ -0.005)
+vs Paolinazzo                (#353) | 0-1 (w=0.00-1.00) | Loss ≈ 0.990 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.628 (Med ≈ -0.628) | Tot ≈ -0.628 (Med ≈ -0.628) | Tournaments: Caveja Smash XX
+  Tournaments by impact (most -> least):
+    - Caveja Smash XX: 0-1 (w=0.00-1.00) | Tot ≈ -0.628 (W ≈ 0.000, L ≈ -0.628)
+
+Tournament summary (by absolute impact):
+  - Caveja Smash XX: 3-2 (w=3.00-2.00) | Abs ≈ 1.267 | Signed ≈ -0.000
+Total sets across tournaments: 5 | Total signed impact ≈ -0.000 | Total abs impact ≈ 1.267
+
+Tournaments by signed impact (best -> worst):
+  - Caveja Smash XX: 3-2 | Signed ≈ -0.000 | Abs ≈ 1.267
+
+Quick summary:
+  - Most impactful (by Abs): Caveja Smash XX.csv -> 3-2 | Abs ≈ 1.267 | Signed ≈ -0.000
+  - Best tournament (by Signed): Caveja Smash XX.csv -> 3-2 | Signed ≈ -0.000 | Abs ≈ 1.267
+  - Worst tournament (by Signed): Caveja Smash XX.csv -> 3-2 | Signed ≈ -0.000 | Abs ≈ 1.267

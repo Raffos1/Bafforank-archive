@@ -1,0 +1,59 @@
+Report per bl3nk (#369)
+Ability: -3.4502
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 6-16 (27.3%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Tiramisumero              (#324) | 1-1 (w=0.75-0.75) | Loss ≈ 1.489 | Vitt Tot ≈ 0.627 (Med ≈ 0.836) | Sconf Tot ≈ -0.123 (Med ≈ -0.164) | Tot ≈ 0.504 (Med ≈ 0.336) | Tournaments: F-air & Balanced Mensile 1, F-air & Balanced Mensile 2
+  Tournaments by impact (most -> least):
+    - F-air & Balanced Mensile 2: 1-0 (w=0.75-0.00) | Tot ≈ 0.627 (W ≈ 0.627, L ≈ -0.000)
+    - F-air & Balanced Mensile 1: 0-1 (w=0.00-0.75) | Tot ≈ -0.123 (W ≈ 0.000, L ≈ -0.123)
+vs Gury                      (#488) | 1-0 (w=0.75-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.002) | Tournaments: Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
+vs Tommax                    (#512) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: F-air & Balanced Mensile 1
+  Tournaments by impact (most -> least):
+    - F-air & Balanced Mensile 1: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs logic                     (#168) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: F-air & Balanced Mensile 2
+  Tournaments by impact (most -> least):
+    - F-air & Balanced Mensile 2: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs yubel                     (#195) | 0-1 (w=0.00-0.75) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.001) | Tot ≈ -0.001 (Med ≈ -0.001) | Tournaments: Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club: 0-1 (w=0.00-0.75) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
+vs diegorz                   (#211) | 0-1 (w=0.00-0.75) | Loss ≈ 0.002 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.002 (Med ≈ -0.002) | Tot ≈ -0.002 (Med ≈ -0.002) | Tournaments: F-air & Balanced Mensile 2
+  Tournaments by impact (most -> least):
+    - F-air & Balanced Mensile 2: 0-1 (w=0.00-0.75) | Tot ≈ -0.002 (W ≈ 0.000, L ≈ -0.002)
+vs Alex Emp                  (#307) | 0-1 (w=0.00-0.75) | Loss ≈ 0.044 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.042 (Med ≈ -0.056) | Tot ≈ -0.042 (Med ≈ -0.056) | Tournaments: Super Smash Brothers Club 3rd Edition
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club 3rd Edition: 0-1 (w=0.00-0.75) | Tot ≈ -0.042 (W ≈ 0.000, L ≈ -0.042)
+vs Parapeppe                 (#311) | 0-2 (w=0.00-1.50) | Loss ≈ 0.139 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.132 (Med ≈ -0.088) | Tot ≈ -0.132 (Med ≈ -0.088) | Tournaments: F-air & Balanced Mensile 1, Super Smash Brothers Club 3rd Edition
+  Tournaments by impact (most -> least):
+    - F-air & Balanced Mensile 1: 0-1 (w=0.00-0.75) | Tot ≈ -0.066 (W ≈ 0.000, L ≈ -0.066)
+    - Super Smash Brothers Club 3rd Edition: 0-1 (w=0.00-0.75) | Tot ≈ -0.066 (W ≈ 0.000, L ≈ -0.066)
+vs Nayru18                   (#361) | 0-1 (w=0.00-0.75) | Loss ≈ 0.433 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.329 (Med ≈ -0.438) | Tot ≈ -0.329 (Med ≈ -0.438) | Tournaments: Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club: 0-1 (w=0.00-0.75) | Tot ≈ -0.329 (W ≈ 0.000, L ≈ -0.329)
+
+Tournament summary (by absolute impact):
+  - F-air & Balanced Mensile 2: 1-2 (w=0.75-1.50) | Abs ≈ 0.629 | Signed ≈ 0.625
+  - Super Smash Brothers Club: 1-2 (w=0.75-1.50) | Abs ≈ 0.331 | Signed ≈ -0.328
+  - F-air & Balanced Mensile 1: 1-2 (w=0.75-1.50) | Abs ≈ 0.190 | Signed ≈ -0.189
+  - Super Smash Brothers Club 3rd Edition: 0-2 (w=0.00-1.50) | Abs ≈ 0.108 | Signed ≈ -0.108
+Total sets across tournaments: 11 | Total signed impact ≈ -0.001 | Total abs impact ≈ 1.258
+
+Tournaments by signed impact (best -> worst):
+  - F-air & Balanced Mensile 2: 1-2 | Signed ≈ 0.625 | Abs ≈ 0.629
+  - Super Smash Brothers Club 3rd Edition: 0-2 | Signed ≈ -0.108 | Abs ≈ 0.108
+  - F-air & Balanced Mensile 1: 1-2 | Signed ≈ -0.189 | Abs ≈ 0.190
+  - Super Smash Brothers Club: 1-2 | Signed ≈ -0.328 | Abs ≈ 0.331
+
+Quick summary:
+  - Most impactful (by Abs): F-air & Balanced Mensile 2.csv -> 1-2 | Abs ≈ 0.629 | Signed ≈ 0.625
+  - Best tournament (by Signed): F-air & Balanced Mensile 2.csv -> 1-2 | Signed ≈ 0.625 | Abs ≈ 0.629
+  - Worst tournament (by Signed): Super Smash Brothers Club.csv -> 1-2 | Signed ≈ -0.328 | Abs ≈ 0.331

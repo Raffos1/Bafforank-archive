@@ -334,7 +334,7 @@ REGION_LOGO_MAP = {
 
     # Lazio (Roma)
 	"M4E": {"regione": "roma2.png", "personaggio": "Sephiroth 0.png"},
-	"Drapion": {"regione": "roma2.png", "personaggio": "Ridley 1.png"},
+	"Roxie": {"regione": "roma2.png", "personaggio": "Ridley 1.png"},
 	"Karma": {"regione": "roma2.png", "personaggio": "Bayonetta 0.png"},
 	"Shining Diamond": {"regione": "roma2.png", "personaggio": "Sonic 4.png"},
 	"Carlo Conti": {"regione": "roma2.png", "personaggio": "Robin 2.png"},

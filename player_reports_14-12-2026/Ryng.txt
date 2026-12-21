@@ -10,7 +10,7 @@ Record vs Tutti: 60-20 (75.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Drapion                   (#21) | 2-0 (w=4.00-0.00) | Loss ≈ 1.274 | Vitt Tot ≈ 1.091 (Med ≈ 0.273) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.091 (Med ≈ 0.273) | Tournaments: Red Carpet 2026
+vs Roxie                   (#21) | 2-0 (w=4.00-0.00) | Loss ≈ 1.274 | Vitt Tot ≈ 1.091 (Med ≈ 0.273) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.091 (Med ≈ 0.273) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
     - Red Carpet 2026: 2-0 (w=4.00-0.00) | Tot ≈ 1.091 (W ≈ 1.091, L ≈ -0.000)
 vs Omega                     (#24) | 4-0 (w=4.50-0.00) | Loss ≈ 1.008 | Vitt Tot ≈ 0.903 (Med ≈ 0.201) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.903 (Med ≈ 0.201) | Tournaments: StraSmash #21, StraSmash #22, StraSmash #23

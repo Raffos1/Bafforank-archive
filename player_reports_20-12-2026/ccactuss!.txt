@@ -1,0 +1,39 @@
+Report per ccactuss! (#107)
+Ability: 5.6632
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-2 (0.0%)
+Record vs Tutti: 6-4 (60.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs MAGNUS                    (#161) | 1-0 (w=1.00-0.00) | Loss ≈ 0.157 | Vitt Tot ≈ 0.145 (Med ≈ 0.145) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.145 (Med ≈ 0.145) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.145 (W ≈ 0.145, L ≈ -0.000)
+vs Harmonia                  (#260) | 1-0 (w=1.00-0.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.005 (Med ≈ 0.005) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.005 (Med ≈ 0.005) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.005 (W ≈ 0.005, L ≈ -0.000)
+vs Franchecc0                (#413) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Final Mix                 (#28) | 0-1 (w=0.00-1.00) | Loss ≈ 0.050 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.048 (Med ≈ -0.048) | Tot ≈ -0.048 (Med ≈ -0.048) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.048 (W ≈ 0.000, L ≈ -0.048)
+vs Zhab                      (#41) | 0-1 (w=0.00-1.00) | Loss ≈ 0.106 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.101 (Med ≈ -0.101) | Tot ≈ -0.101 (Med ≈ -0.101) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.101 (W ≈ 0.000, L ≈ -0.101)
+
+Tournament summary (by absolute impact):
+  - Ducato Binding Blade: 3-2 (w=3.00-2.00) | Abs ≈ 0.300 | Signed ≈ 0.001
+Total sets across tournaments: 5 | Total signed impact ≈ 0.001 | Total abs impact ≈ 0.300
+
+Tournaments by signed impact (best -> worst):
+  - Ducato Binding Blade: 3-2 | Signed ≈ 0.001 | Abs ≈ 0.300
+
+Quick summary:
+  - Most impactful (by Abs): Ducato Binding Blade.csv -> 3-2 | Abs ≈ 0.300 | Signed ≈ 0.001
+  - Best tournament (by Signed): Ducato Binding Blade.csv -> 3-2 | Signed ≈ 0.001 | Abs ≈ 0.300
+  - Worst tournament (by Signed): Ducato Binding Blade.csv -> 3-2 | Signed ≈ 0.001 | Abs ≈ 0.300

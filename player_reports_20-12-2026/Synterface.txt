@@ -1,0 +1,66 @@
+Report per Synterface (#280) (#178)
+Ability: 0.2801
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-2 (0.0%)
+Record vs Top 50 ITA: 0-2 (0.0%)
+Record vs Tutti: 8-16 (33.3%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs The Drink                 (#300) | 1-0 (w=1.50-0.00) | Loss ≈ 0.592 | Vitt Tot ≈ 0.489 (Med ≈ 0.326) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.489 (Med ≈ 0.326) | Tournaments: Next Level - Chapter 5
+  Tournaments by impact (most -> least):
+    - Next Level - Chapter 5: 1-0 (w=1.50-0.00) | Tot ≈ 0.489 (W ≈ 0.489, L ≈ -0.000)
+vs Fents                     (#442) | 1-0 (w=1.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Victory Road 44
+  Tournaments by impact (most -> least):
+    - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs 3rM4tt0                   (#466) | 1-0 (w=2.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs Shizu                     (#453) | 1-0 (w=1.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Victory Road 44
+  Tournaments by impact (most -> least):
+    - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs firstbones                (#13) | 0-1 (w=0.00-1.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Next Level - Chapter 5
+  Tournaments by impact (most -> least):
+    - Next Level - Chapter 5: 0-1 (w=0.00-1.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Siron                     (#12) | 0-1 (w=0.00-2.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Olaf                      (#115) | 0-1 (w=0.00-1.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.004 (Med ≈ -0.004) | Tot ≈ -0.004 (Med ≈ -0.004) | Tournaments: Victory Road 41
+  Tournaments by impact (most -> least):
+    - Victory Road 41: 0-1 (w=0.00-1.00) | Tot ≈ -0.004 (W ≈ 0.000, L ≈ -0.004)
+vs genyo                     (#143) | 0-1 (w=0.00-1.00) | Loss ≈ 0.009 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.008 (Med ≈ -0.008) | Tot ≈ -0.008 (Med ≈ -0.008) | Tournaments: Victory Road 41
+  Tournaments by impact (most -> least):
+    - Victory Road 41: 0-1 (w=0.00-1.00) | Tot ≈ -0.008 (W ≈ 0.000, L ≈ -0.008)
+vs ATLAS                     (#163) | 0-1 (w=0.00-1.00) | Loss ≈ 0.016 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.015 (Med ≈ -0.015) | Tot ≈ -0.015 (Med ≈ -0.015) | Tournaments: Victory Road 44
+  Tournaments by impact (most -> least):
+    - Victory Road 44: 0-1 (w=0.00-1.00) | Tot ≈ -0.015 (W ≈ 0.000, L ≈ -0.015)
+vs Xentor                    (#188) | 0-1 (w=0.00-1.00) | Loss ≈ 0.044 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.043 (Med ≈ -0.043) | Tot ≈ -0.043 (Med ≈ -0.043) | Tournaments: Victory Road 44
+  Tournaments by impact (most -> least):
+    - Victory Road 44: 0-1 (w=0.00-1.00) | Tot ≈ -0.043 (W ≈ 0.000, L ≈ -0.043)
+vs LilSeba                   (#173) | 0-1 (w=0.00-2.50) | Loss ≈ 0.073 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.072 (Med ≈ -0.029) | Tot ≈ -0.072 (Med ≈ -0.029) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.072 (W ≈ 0.000, L ≈ -0.072)
+vs Tatte                     (#245) | 0-1 (w=0.00-1.50) | Loss ≈ 0.396 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.348 (Med ≈ -0.232) | Tot ≈ -0.348 (Med ≈ -0.232) | Tournaments: Next Level - Chapter 5
+  Tournaments by impact (most -> least):
+    - Next Level - Chapter 5: 0-1 (w=0.00-1.50) | Tot ≈ -0.348 (W ≈ 0.000, L ≈ -0.348)
+
+Tournament summary (by absolute impact):
+  - Next Level - Chapter 5: 1-2 (w=1.50-3.00) | Abs ≈ 0.837 | Signed ≈ 0.141
+  - Smash Masterclass 6: 1-2 (w=2.50-5.00) | Abs ≈ 0.072 | Signed ≈ -0.071
+  - Victory Road 44: 2-2 (w=2.00-2.00) | Abs ≈ 0.060 | Signed ≈ -0.057
+  - Victory Road 41: 0-2 (w=0.00-2.00) | Abs ≈ 0.013 | Signed ≈ -0.013
+Total sets across tournaments: 12 | Total signed impact ≈ 0.000 | Total abs impact ≈ 0.982
+
+Tournaments by signed impact (best -> worst):
+  - Next Level - Chapter 5: 1-2 | Signed ≈ 0.141 | Abs ≈ 0.837
+  - Victory Road 41: 0-2 | Signed ≈ -0.013 | Abs ≈ 0.013
+  - Victory Road 44: 2-2 | Signed ≈ -0.057 | Abs ≈ 0.060
+  - Smash Masterclass 6: 1-2 | Signed ≈ -0.071 | Abs ≈ 0.072
+
+Quick summary:
+  - Most impactful (by Abs): Next Level - Chapter 5.csv -> 1-2 | Abs ≈ 0.837 | Signed ≈ 0.141
+  - Best tournament (by Signed): Next Level - Chapter 5.csv -> 1-2 | Signed ≈ 0.141 | Abs ≈ 0.837
+  - Worst tournament (by Signed): Smash Masterclass 6.csv -> 1-2 | Signed ≈ -0.071 | Abs ≈ 0.072

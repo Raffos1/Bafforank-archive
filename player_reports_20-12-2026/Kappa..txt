@@ -1,0 +1,48 @@
+Report per Kappa. (#201)
+Ability: 2.7392
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 8-8 (50.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Andreap                   (#171) | 1-0 (w=1.50-0.00) | Loss ≈ 1.949 | Vitt Tot ≈ 1.091 (Med ≈ 0.727) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.091 (Med ≈ 0.727) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 1.091 (W ≈ 1.091, L ≈ -0.000)
+vs lazycomet                 (#225) | 1-0 (w=1.50-0.00) | Loss ≈ 0.577 | Vitt Tot ≈ 0.479 (Med ≈ 0.320) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.479 (Med ≈ 0.320) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.479 (W ≈ 0.479, L ≈ -0.000)
+vs Catafriumt                (#391) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Luci-Belmont              (#451) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Tamenko                   (#76) | 0-1 (w=0.00-1.50) | Loss ≈ 0.028 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.027 (Med ≈ -0.018) | Tot ≈ -0.027 (Med ≈ -0.018) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.027 (W ≈ 0.000, L ≈ -0.027)
+vs Holiday Ougi              (#134) | 0-1 (w=0.00-1.50) | Loss ≈ 0.141 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.135 (Med ≈ -0.090) | Tot ≈ -0.135 (Med ≈ -0.090) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.135 (W ≈ 0.000, L ≈ -0.135)
+vs Mr. Octo                  (#184) | 0-1 (w=0.00-1.50) | Loss ≈ 0.681 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.547 (Med ≈ -0.365) | Tot ≈ -0.547 (Med ≈ -0.365) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.547 (W ≈ 0.000, L ≈ -0.547)
+vs neeedle                   (#208) | 0-1 (w=0.00-1.50) | Loss ≈ 1.280 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.861 (Med ≈ -0.574) | Tot ≈ -0.861 (Med ≈ -0.574) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.861 (W ≈ 0.000, L ≈ -0.861)
+
+Tournament summary (by absolute impact):
+  - Boja Taunt! 1: 4-4 (w=6.00-6.00) | Abs ≈ 3.141 | Signed ≈ 0.001
+Total sets across tournaments: 8 | Total signed impact ≈ 0.001 | Total abs impact ≈ 3.141
+
+Tournaments by signed impact (best -> worst):
+  - Boja Taunt! 1: 4-4 | Signed ≈ 0.001 | Abs ≈ 3.141
+
+Quick summary:
+  - Most impactful (by Abs): Boja Taunt! 1.csv -> 4-4 | Abs ≈ 3.141 | Signed ≈ 0.001
+  - Best tournament (by Signed): Boja Taunt! 1.csv -> 4-4 | Signed ≈ 0.001 | Abs ≈ 3.141
+  - Worst tournament (by Signed): Boja Taunt! 1.csv -> 4-4 | Signed ≈ 0.001 | Abs ≈ 3.141

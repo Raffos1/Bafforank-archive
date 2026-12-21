@@ -1,0 +1,58 @@
+Report per SuperPizza (#264) (#170)
+Ability: 0.7979
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 0-3 (0.0%)
+Record vs Tutti: 4-16 (20.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Panto                     (#261) | 1-0 (w=1.50-0.00) | Loss ≈ 1.080 | Vitt Tot ≈ 0.770 (Med ≈ 0.513) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.770 (Med ≈ 0.513) | Tournaments: Milano Smash District - XXXIV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.770 (W ≈ 0.770, L ≈ -0.000)
+vs Omple (USA)               (#423.5) | 1-0 (w=1.70-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs Siron                     (#12) | 0-1 (w=0.00-1.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Milano Smash District - XXXIV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXIV: 0-1 (w=0.00-1.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs TunaLink                  (#38) | 0-1 (w=0.00-1.70) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.000) | Tot ≈ -0.001 (Med ≈ -0.000) | Tournaments: Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVI: 0-1 (w=0.00-1.70) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
+vs Mettyu                    (#61) | 0-1 (w=0.00-1.50) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.001) | Tot ≈ -0.001 (Med ≈ -0.001) | Tournaments: Milano Smash District - XXXV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXV: 0-1 (w=0.00-1.50) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
+vs IDK                       (#72) | 0-2 (w=0.00-2.70) | Loss ≈ 0.005 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.005 (Med ≈ -0.002) | Tot ≈ -0.005 (Med ≈ -0.002) | Tournaments: Ducato Binding Blade, Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.002 (W ≈ 0.000, L ≈ -0.002)
+    - Milano Smash District - XXXVI: 0-1 (w=0.00-1.70) | Tot ≈ -0.003 (W ≈ 0.000, L ≈ -0.003)
+vs Voix                      (#113) | 0-1 (w=0.00-1.00) | Loss ≈ 0.007 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.007 (Med ≈ -0.007) | Tot ≈ -0.007 (Med ≈ -0.007) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.007 (W ≈ 0.000, L ≈ -0.007)
+vs Suor Genoveffa            (#135) | 0-1 (w=0.00-1.50) | Loss ≈ 0.018 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.018 (Med ≈ -0.012) | Tot ≈ -0.018 (Med ≈ -0.012) | Tournaments: Milano Smash District - XXXIV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXIV: 0-1 (w=0.00-1.50) | Tot ≈ -0.018 (W ≈ 0.000, L ≈ -0.018)
+vs Kermit                    (#262) | 0-1 (w=0.00-1.50) | Loss ≈ 1.018 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.739 (Med ≈ -0.493) | Tot ≈ -0.739 (Med ≈ -0.493) | Tournaments: Milano Smash District - XXXV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXV: 0-1 (w=0.00-1.50) | Tot ≈ -0.739 (W ≈ 0.000, L ≈ -0.739)
+
+Tournament summary (by absolute impact):
+  - Milano Smash District - XXXIV: 1-2 (w=1.50-3.00) | Abs ≈ 0.787 | Signed ≈ 0.752
+  - Milano Smash District - XXXV: 0-2 (w=0.00-3.00) | Abs ≈ 0.740 | Signed ≈ -0.740
+  - Ducato Binding Blade: 0-2 (w=0.00-2.00) | Abs ≈ 0.009 | Signed ≈ -0.009
+  - Milano Smash District - XXXVI: 1-2 (w=1.70-3.40) | Abs ≈ 0.005 | Signed ≈ -0.003
+Total sets across tournaments: 10 | Total signed impact ≈ 0.000 | Total abs impact ≈ 1.542
+
+Tournaments by signed impact (best -> worst):
+  - Milano Smash District - XXXIV: 1-2 | Signed ≈ 0.752 | Abs ≈ 0.787
+  - Milano Smash District - XXXVI: 1-2 | Signed ≈ -0.003 | Abs ≈ 0.005
+  - Ducato Binding Blade: 0-2 | Signed ≈ -0.009 | Abs ≈ 0.009
+  - Milano Smash District - XXXV: 0-2 | Signed ≈ -0.740 | Abs ≈ 0.740
+
+Quick summary:
+  - Most impactful (by Abs): Milano Smash District - XXXIV.csv -> 1-2 | Abs ≈ 0.787 | Signed ≈ 0.752
+  - Best tournament (by Signed): Milano Smash District - XXXIV.csv -> 1-2 | Signed ≈ 0.752 | Abs ≈ 0.787
+  - Worst tournament (by Signed): Milano Smash District - XXXV.csv -> 0-2 | Signed ≈ -0.740 | Abs ≈ 0.740

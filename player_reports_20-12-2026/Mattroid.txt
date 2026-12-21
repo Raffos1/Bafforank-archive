@@ -1,0 +1,104 @@
+Report per Mattroid (#81) (#66)
+Ability: 6.7834
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-4 (0.0%)
+Record vs Top 50 ITA: 2-6 (25.0%)
+Record vs Tutti: 24-24 (50.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs DpAndrew                  (#39) | 1-0 (w=1.50-0.00) | Loss ≈ 2.876 | Vitt Tot ≈ 1.279 (Med ≈ 0.853) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.279 (Med ≈ 0.853) | Tournaments: Milano Smash District - XMAS
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XMAS: 1-0 (w=1.50-0.00) | Tot ≈ 1.279 (W ≈ 1.279, L ≈ -0.000)
+vs D.I.B.L.                  (#57) | 1-1 (w=1.50-1.70) | Loss ≈ 2.718 | Vitt Tot ≈ 1.178 (Med ≈ 0.785) | Sconf Tot ≈ -0.365 (Med ≈ -0.215) | Tot ≈ 0.813 (Med ≈ 0.254) | Tournaments: Boja Taunt! 1, Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 1.178 (W ≈ 1.178, L ≈ -0.000)
+    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.365 (W ≈ 0.000, L ≈ -0.365)
+vs Extrick                   (#88) | 1-0 (w=1.50-0.00) | Loss ≈ 0.843 | Vitt Tot ≈ 0.645 (Med ≈ 0.430) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.645 (Med ≈ 0.430) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.645 (W ≈ 0.645, L ≈ -0.000)
+vs Olaf                      (#115) | 1-0 (w=2.50-0.00) | Loss ≈ 0.741 | Vitt Tot ≈ 0.641 (Med ≈ 0.256) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.641 (Med ≈ 0.256) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.641 (W ≈ 0.641, L ≈ -0.000)
+vs Voix                      (#113) | 1-0 (w=1.50-0.00) | Loss ≈ 0.482 | Vitt Tot ≈ 0.412 (Med ≈ 0.275) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.412 (Med ≈ 0.275) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.412 (W ≈ 0.412, L ≈ -0.000)
+vs Suor Genoveffa            (#135) | 1-0 (w=1.70-0.00) | Loss ≈ 0.338 | Vitt Tot ≈ 0.307 (Med ≈ 0.180) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.307 (Med ≈ 0.180) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.307 (W ≈ 0.307, L ≈ -0.000)
+vs genyo                     (#143) | 1-0 (w=1.50-0.00) | Loss ≈ 0.246 | Vitt Tot ≈ 0.227 (Med ≈ 0.151) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.227 (Med ≈ 0.151) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.227 (W ≈ 0.227, L ≈ -0.000)
+vs Rio-ST                    (#162) | 1-0 (w=1.70-0.00) | Loss ≈ 0.142 | Vitt Tot ≈ 0.137 (Med ≈ 0.080) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.137 (Med ≈ 0.080) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.137 (W ≈ 0.137, L ≈ -0.000)
+vs Mac (CHL)                 (#218.5) | 1-0 (w=1.50-0.00) | Loss ≈ 0.017 | Vitt Tot ≈ 0.017 (Med ≈ 0.011) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.017 (Med ≈ 0.011) | Tournaments: Milano Smash District - XMAS
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XMAS: 1-0 (w=1.50-0.00) | Tot ≈ 0.017 (W ≈ 0.017, L ≈ -0.000)
+vs Spettrofotometro          (#258) | 1-0 (w=1.00-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.003) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.003 (W ≈ 0.003, L ≈ -0.000)
+vs Minos                     (#275) | 1-0 (w=1.50-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.002) | Tournaments: Genova Christmas Gauntlet 2026
+  Tournaments by impact (most -> least):
+    - Genova Christmas Gauntlet 2026: 1-0 (w=1.50-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
+vs Sprite                    (#400) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Milano Smash District - XMAS
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XMAS: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs M4E                       (#1) | 0-1 (w=0.00-1.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Milano Smash District - XMAS
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XMAS: 0-1 (w=0.00-1.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs GANDIX                    (#6) | 0-1 (w=0.00-2.50) | Loss ≈ 0.021 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.021 (Med ≈ -0.008) | Tot ≈ -0.021 (Med ≈ -0.008) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.021 (W ≈ 0.000, L ≈ -0.021)
+vs Siron                     (#12) | 0-1 (w=0.00-1.50) | Loss ≈ 0.032 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.032 (Med ≈ -0.021) | Tot ≈ -0.032 (Med ≈ -0.021) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.032 (W ≈ 0.000, L ≈ -0.032)
+vs Picio                     (#22) | 0-1 (w=0.00-1.50) | Loss ≈ 0.095 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.092 (Med ≈ -0.061) | Tot ≈ -0.092 (Med ≈ -0.061) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.092 (W ≈ 0.000, L ≈ -0.092)
+vs Ben97                     (#19) | 0-1 (w=0.00-2.50) | Loss ≈ 0.118 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.115 (Med ≈ -0.046) | Tot ≈ -0.115 (Med ≈ -0.046) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.115 (W ≈ 0.000, L ≈ -0.115)
+vs ? (US)                    (#40) | 0-1 (w=0.00-1.50) | Loss ≈ 0.218 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.203 (Med ≈ -0.135) | Tot ≈ -0.203 (Med ≈ -0.135) | Tournaments: Milano Smash District - XMAS
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XMAS: 0-1 (w=0.00-1.50) | Tot ≈ -0.203 (W ≈ 0.000, L ≈ -0.203)
+vs Loewe                     (#66) | 0-1 (w=0.00-1.00) | Loss ≈ 0.447 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.361 (Med ≈ -0.361) | Tot ≈ -0.361 (Med ≈ -0.361) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.361 (W ≈ 0.000, L ≈ -0.361)
+vs Diragon                   (#65) | 0-1 (w=0.00-1.50) | Loss ≈ 0.653 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.529 (Med ≈ -0.353) | Tot ≈ -0.529 (Med ≈ -0.353) | Tournaments: Genova Christmas Gauntlet 2026
+  Tournaments by impact (most -> least):
+    - Genova Christmas Gauntlet 2026: 0-1 (w=0.00-1.50) | Tot ≈ -0.529 (W ≈ 0.000, L ≈ -0.529)
+vs Tamenko                   (#76) | 0-1 (w=0.00-1.70) | Loss ≈ 1.013 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.763 (Med ≈ -0.449) | Tot ≈ -0.763 (Med ≈ -0.449) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.763 (W ≈ 0.000, L ≈ -0.763)
+vs Foxelby                   (#167) | 0-1 (w=0.00-1.00) | Loss ≈ 2.794 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.939 (Med ≈ -0.939) | Tot ≈ -0.939 (Med ≈ -0.939) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.939 (W ≈ 0.000, L ≈ -0.939)
+vs RADU                      (#175) | 0-1 (w=0.00-1.50) | Loss ≈ 4.549 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.428 (Med ≈ -0.952) | Tot ≈ -1.428 (Med ≈ -0.952) | Tournaments: Genova Christmas Gauntlet 2026
+  Tournaments by impact (most -> least):
+    - Genova Christmas Gauntlet 2026: 0-1 (w=0.00-1.50) | Tot ≈ -1.428 (W ≈ 0.000, L ≈ -1.428)
+
+Tournament summary (by absolute impact):
+  - Boja Taunt! 1: 4-2 (w=6.00-3.00) | Abs ≈ 2.586 | Signed ≈ 2.338
+  - Genova Christmas Gauntlet 2026: 1-2 (w=1.50-3.00) | Abs ≈ 1.959 | Signed ≈ -1.955
+  - Genova Summer Gauntlet: 2-2 (w=3.40-3.40) | Abs ≈ 1.572 | Signed ≈ -0.685
+  - Milano Smash District - XMAS: 3-2 (w=4.50-3.00) | Abs ≈ 1.499 | Signed ≈ 1.094
+  - Ducato Binding Blade: 1-2 (w=1.00-2.00) | Abs ≈ 1.303 | Signed ≈ -1.297
+  - Smash Masterclass 6: 1-2 (w=2.50-5.00) | Abs ≈ 0.777 | Signed ≈ 0.505
+Total sets across tournaments: 24 | Total signed impact ≈ 0.001 | Total abs impact ≈ 9.696
+
+Tournaments by signed impact (best -> worst):
+  - Boja Taunt! 1: 4-2 | Signed ≈ 2.338 | Abs ≈ 2.586
+  - Milano Smash District - XMAS: 3-2 | Signed ≈ 1.094 | Abs ≈ 1.499
+  - Smash Masterclass 6: 1-2 | Signed ≈ 0.505 | Abs ≈ 0.777
+  - Genova Summer Gauntlet: 2-2 | Signed ≈ -0.685 | Abs ≈ 1.572
+  - Ducato Binding Blade: 1-2 | Signed ≈ -1.297 | Abs ≈ 1.303
+  - Genova Christmas Gauntlet 2026: 1-2 | Signed ≈ -1.955 | Abs ≈ 1.959
+
+Quick summary:
+  - Most impactful (by Abs): Boja Taunt! 1.csv -> 4-2 | Abs ≈ 2.586 | Signed ≈ 2.338
+  - Best tournament (by Signed): Boja Taunt! 1.csv -> 4-2 | Signed ≈ 2.338 | Abs ≈ 2.586
+  - Worst tournament (by Signed): Genova Christmas Gauntlet 2026.csv -> 1-2 | Signed ≈ -1.955 | Abs ≈ 1.959

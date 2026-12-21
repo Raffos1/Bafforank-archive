@@ -1,0 +1,106 @@
+Report per GANDIX (#6) (#5)
+Ability: 11.5646
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 8-9 (47.1%)
+Record vs Top 50 ITA: 12-9 (57.1%)
+Record vs Tutti: 52-18 (74.3%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Shad                      (#9) | 1-0 (w=2.50-0.00) | Loss ≈ 1.532 | Vitt Tot ≈ 1.145 (Med ≈ 0.458) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.145 (Med ≈ 0.458) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 1.145 (W ≈ 1.145, L ≈ -0.000)
+vs Joni (AT)                 (#22.5) | 1-0 (w=5.00-0.00) | Loss ≈ 1.146 | Vitt Tot ≈ 1.024 (Med ≈ 0.205) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.024 (Med ≈ 0.205) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=5.00-0.00) | Tot ≈ 1.024 (W ≈ 1.024, L ≈ -0.000)
+vs firstbones                (#13) | 1-0 (w=2.50-0.00) | Loss ≈ 0.778 | Vitt Tot ≈ 0.669 (Med ≈ 0.268) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.669 (Med ≈ 0.268) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.669 (W ≈ 0.669, L ≈ -0.000)
+vs Oshawott2206              (#30) | 1-0 (w=2.50-0.00) | Loss ≈ 0.199 | Vitt Tot ≈ 0.191 (Med ≈ 0.077) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.191 (Med ≈ 0.077) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.191 (W ≈ 0.191, L ≈ -0.000)
+vs Omega                     (#23) | 1-0 (w=1.50-0.00) | Loss ≈ 0.161 | Vitt Tot ≈ 0.152 (Med ≈ 0.102) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.152 (Med ≈ 0.102) | Tournaments: StraSmash #22
+  Tournaments by impact (most -> least):
+    - StraSmash #22: 1-0 (w=1.50-0.00) | Tot ≈ 0.152 (W ≈ 0.152, L ≈ -0.000)
+vs DaSquid                   (#58) | 1-0 (w=1.50-0.00) | Loss ≈ 0.058 | Vitt Tot ≈ 0.057 (Med ≈ 0.038) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.057 (Med ≈ 0.038) | Tournaments: SUP#34 Spicy Ultimate Party
+  Tournaments by impact (most -> least):
+    - SUP#34 Spicy Ultimate Party: 1-0 (w=1.50-0.00) | Tot ≈ 0.057 (W ≈ 0.057, L ≈ -0.000)
+vs Bafio                     (#49) | 2-0 (w=2.00-0.00) | Loss ≈ 0.055 | Vitt Tot ≈ 0.054 (Med ≈ 0.027) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.054 (Med ≈ 0.027) | Tournaments: StraSmash #21
+  Tournaments by impact (most -> least):
+    - StraSmash #21: 2-0 (w=2.00-0.00) | Tot ≈ 0.054 (W ≈ 0.054, L ≈ -0.000)
+vs Orochix                   (#69) | 2-0 (w=3.00-0.00) | Loss ≈ 0.038 | Vitt Tot ≈ 0.037 (Med ≈ 0.012) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.037 (Med ≈ 0.012) | Tournaments: SUP#34 Spicy Ultimate Party, The Great Office Onslaught - Domenica
+  Tournaments by impact (most -> least):
+    - SUP#34 Spicy Ultimate Party: 1-0 (w=1.50-0.00) | Tot ≈ 0.019 (W ≈ 0.019, L ≈ -0.000)
+    - The Great Office Onslaught - Domenica: 1-0 (w=1.50-0.00) | Tot ≈ 0.019 (W ≈ 0.019, L ≈ -0.000)
+vs Mattroid                  (#81) | 1-0 (w=2.50-0.00) | Loss ≈ 0.021 | Vitt Tot ≈ 0.021 (Med ≈ 0.008) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.021 (Med ≈ 0.008) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.021 (W ≈ 0.021, L ≈ -0.000)
+vs Paky                      (#8) | 1-1 (w=1.50-1.50) | Loss ≈ 2.080 | Vitt Tot ≈ 0.758 (Med ≈ 0.505) | Sconf Tot ≈ -0.742 (Med ≈ -0.495) | Tot ≈ 0.016 (Med ≈ 0.005) | Tournaments: StraSmash #22
+  Tournaments by impact (most -> least):
+    - StraSmash #22: 1-1 (w=1.50-1.50) | Tot ≈ 0.016 (W ≈ 0.758, L ≈ -0.742)
+vs Tiger                     (#144) | 1-0 (w=1.50-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: The Great Office Onslaught - Domenica
+  Tournaments by impact (most -> least):
+    - The Great Office Onslaught - Domenica: 1-0 (w=1.50-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
+vs Ma T_T eO                 (#149) | 1-0 (w=1.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: StraSmash #21
+  Tournaments by impact (most -> least):
+    - StraSmash #21: 1-0 (w=1.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs TheSunTitan               (#157) | 1-0 (w=1.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: StraSmash #22
+  Tournaments by impact (most -> least):
+    - StraSmash #22: 1-0 (w=1.50-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs TimesUp                   (#174) | 1-0 (w=1.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: The Great Office Onslaught - Domenica
+  Tournaments by impact (most -> least):
+    - The Great Office Onslaught - Domenica: 1-0 (w=1.50-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs ShiYa                     (#224) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: SUP#34 Spicy Ultimate Party
+  Tournaments by impact (most -> least):
+    - SUP#34 Spicy Ultimate Party: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Harmonia                  (#260) | 1-0 (w=2.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Leopoldo                  (#242) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: StraSmash #21
+  Tournaments by impact (most -> least):
+    - StraSmash #21: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Danren                    (#322) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: The Great Office Onslaught - Domenica
+  Tournaments by impact (most -> least):
+    - The Great Office Onslaught - Domenica: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs JB                        (#469) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: StraSmash #22
+  Tournaments by impact (most -> least):
+    - StraSmash #22: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs NFL                       (#2) | 0-1 (w=0.00-2.50) | Loss ≈ 0.420 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.387 (Med ≈ -0.155) | Tot ≈ -0.387 (Med ≈ -0.155) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.387 (W ≈ 0.000, L ≈ -0.387)
+vs Ryng                      (#11) | 2-2 (w=3.00-2.00) | Loss ≈ 3.503 | Vitt Tot ≈ 0.871 (Med ≈ 0.290) | Sconf Tot ≈ -1.419 (Med ≈ -0.710) | Tot ≈ -0.549 (Med ≈ -0.110) | Tournaments: StraSmash #21, StraSmash #22, The Great Office Onslaught - Domenica
+  Tournaments by impact (most -> least):
+    - StraSmash #22: 1-0 (w=1.50-0.00) | Tot ≈ 0.435 (W ≈ 0.435, L ≈ -0.000)
+    - The Great Office Onslaught - Domenica: 1-0 (w=1.50-0.00) | Tot ≈ 0.435 (W ≈ 0.435, L ≈ -0.000)
+    - StraSmash #21: 0-2 (w=0.00-2.00) | Tot ≈ -1.419 (W ≈ 0.000, L ≈ -1.419)
+vs y0lT                      (#4) | 0-1 (w=0.00-2.50) | Loss ≈ 0.755 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.652 (Med ≈ -0.261) | Tot ≈ -0.652 (Med ≈ -0.261) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.652 (W ≈ 0.000, L ≈ -0.652)
+vs RaffoBaffo                (#10) | 3-4 (w=4.50-6.00) | Loss ≈ 7.784 | Vitt Tot ≈ 1.807 (Med ≈ 0.402) | Sconf Tot ≈ -3.590 (Med ≈ -0.598) | Tot ≈ -1.783 (Med ≈ -0.170) | Tournaments: SUP#34 Spicy Ultimate Party, StraSmash #22, The Great Office Onslaught - Domenica
+  Tournaments by impact (most -> least):
+    - SUP#34 Spicy Ultimate Party: 2-1 (w=3.00-1.50) | Tot ≈ 0.307 (W ≈ 1.205, L ≈ -0.898)
+    - StraSmash #22: 0-1 (w=0.00-1.50) | Tot ≈ -0.898 (W ≈ 0.000, L ≈ -0.898)
+    - The Great Office Onslaught - Domenica: 1-2 (w=1.50-3.00) | Tot ≈ -1.193 (W ≈ 0.602, L ≈ -1.795)
+
+Tournament summary (by absolute impact):
+  - Smash Masterclass 6: 6-2 (w=17.50-5.00) | Abs ≈ 4.090 | Signed ≈ 2.012
+  - The Great Office Onslaught - Domenica: 6-2 (w=9.00-3.00) | Abs ≈ 1.649 | Signed ≈ -0.736
+  - StraSmash #22: 5-2 (w=7.50-3.00) | Abs ≈ 1.502 | Signed ≈ -0.293
+  - StraSmash #21: 4-2 (w=4.00-2.00) | Abs ≈ 1.475 | Signed ≈ -1.363
+  - SUP#34 Spicy Ultimate Party: 5-1 (w=7.50-1.50) | Abs ≈ 0.383 | Signed ≈ 0.383
+Total sets across tournaments: 35 | Total signed impact ≈ 0.002 | Total abs impact ≈ 9.100
+
+Tournaments by signed impact (best -> worst):
+  - Smash Masterclass 6: 6-2 | Signed ≈ 2.012 | Abs ≈ 4.090
+  - SUP#34 Spicy Ultimate Party: 5-1 | Signed ≈ 0.383 | Abs ≈ 0.383
+  - StraSmash #22: 5-2 | Signed ≈ -0.293 | Abs ≈ 1.502
+  - The Great Office Onslaught - Domenica: 6-2 | Signed ≈ -0.736 | Abs ≈ 1.649
+  - StraSmash #21: 4-2 | Signed ≈ -1.363 | Abs ≈ 1.475
+
+Quick summary:
+  - Most impactful (by Abs): Smash Masterclass 6.csv -> 6-2 | Abs ≈ 4.090 | Signed ≈ 2.012
+  - Best tournament (by Signed): Smash Masterclass 6.csv -> 6-2 | Signed ≈ 2.012 | Abs ≈ 4.090
+  - Worst tournament (by Signed): StraSmash #21.csv -> 4-2 | Signed ≈ -1.363 | Abs ≈ 1.475

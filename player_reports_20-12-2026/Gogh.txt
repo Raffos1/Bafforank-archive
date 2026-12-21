@@ -1,0 +1,36 @@
+Report per Gogh (#187)
+Ability: 3.3022
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 4-4 (50.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Señor Murder              (#231) | 1-0 (w=1.50-0.00) | Loss ≈ 0.262 | Vitt Tot ≈ 0.241 (Med ≈ 0.160) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.241 (Med ≈ 0.160) | Tournaments: Milano Smash District - XXXVII
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVII: 1-0 (w=1.50-0.00) | Tot ≈ 0.241 (W ≈ 0.241, L ≈ -0.000)
+vs Panto                     (#261) | 1-0 (w=1.50-0.00) | Loss ≈ 0.095 | Vitt Tot ≈ 0.092 (Med ≈ 0.061) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.092 (Med ≈ 0.061) | Tournaments: Milano Smash District - XXXVII
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVII: 1-0 (w=1.50-0.00) | Tot ≈ 0.092 (W ≈ 0.092, L ≈ -0.000)
+vs IDK                       (#72) | 0-1 (w=0.00-1.50) | Loss ≈ 0.045 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.044 (Med ≈ -0.029) | Tot ≈ -0.044 (Med ≈ -0.029) | Tournaments: Milano Smash District - XXXVII
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVII: 0-1 (w=0.00-1.50) | Tot ≈ -0.044 (W ≈ 0.000, L ≈ -0.044)
+vs genyo                     (#143) | 0-1 (w=0.00-1.50) | Loss ≈ 0.320 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.288 (Med ≈ -0.192) | Tot ≈ -0.288 (Med ≈ -0.192) | Tournaments: Milano Smash District - XXXVII
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVII: 0-1 (w=0.00-1.50) | Tot ≈ -0.288 (W ≈ 0.000, L ≈ -0.288)
+
+Tournament summary (by absolute impact):
+  - Milano Smash District - XXXVII: 2-2 (w=3.00-3.00) | Abs ≈ 0.664 | Signed ≈ 0.001
+Total sets across tournaments: 4 | Total signed impact ≈ 0.001 | Total abs impact ≈ 0.664
+
+Tournaments by signed impact (best -> worst):
+  - Milano Smash District - XXXVII: 2-2 | Signed ≈ 0.001 | Abs ≈ 0.664
+
+Quick summary:
+  - Most impactful (by Abs): Milano Smash District - XXXVII.csv -> 2-2 | Abs ≈ 0.664 | Signed ≈ 0.001
+  - Best tournament (by Signed): Milano Smash District - XXXVII.csv -> 2-2 | Signed ≈ 0.001 | Abs ≈ 0.664
+  - Worst tournament (by Signed): Milano Smash District - XXXVII.csv -> 2-2 | Signed ≈ 0.001 | Abs ≈ 0.664

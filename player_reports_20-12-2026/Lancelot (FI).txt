@@ -1,0 +1,30 @@
+Report per Lancelot (FI) (#0.5)
+Ability: 25.6945
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 0-0 (0.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs SOLO (NL)                 (#1.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.006 | Vitt Tot ≈ 0.006 (Med ≈ 0.006) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.006 (Med ≈ 0.006) | Tournaments: CENTER STAGE 2
+  Tournaments by impact (most -> least):
+    - CENTER STAGE 2: 1-0 (w=1.00-0.00) | Tot ≈ 0.006 (W ≈ 0.006, L ≈ -0.000)
+vs drybie (GER)              (#287.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: CENTER STAGE 2
+  Tournaments by impact (most -> least):
+    - CENTER STAGE 2: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+
+Tournament summary (by absolute impact):
+  - CENTER STAGE 2: 2-0 (w=2.00-0.00) | Abs ≈ 0.006 | Signed ≈ 0.006
+Total sets across tournaments: 2 | Total signed impact ≈ 0.006 | Total abs impact ≈ 0.006
+
+Tournaments by signed impact (best -> worst):
+  - CENTER STAGE 2: 2-0 | Signed ≈ 0.006 | Abs ≈ 0.006
+
+Quick summary:
+  - Most impactful (by Abs): CENTER STAGE 2.csv -> 2-0 | Abs ≈ 0.006 | Signed ≈ 0.006
+  - Best tournament (by Signed): CENTER STAGE 2.csv -> 2-0 | Signed ≈ 0.006 | Abs ≈ 0.006
+  - Worst tournament (by Signed): CENTER STAGE 2.csv -> 2-0 | Signed ≈ 0.006 | Abs ≈ 0.006

@@ -1,0 +1,41 @@
+Report per Andoominio (#543)
+Ability: -19.9590
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 2-8 (20.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Greg065                   (#545) | 1-0 (w=0.75-0.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.005 (Med ≈ 0.007) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.005 (Med ≈ 0.007) | Tournaments: Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 1-0 (w=0.75-0.00) | Tot ≈ 0.005 (W ≈ 0.005, L ≈ -0.000)
+vs Aether                    (#215) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Cariddi Smash Reboot A Volte Ritornano
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot A Volte Ritornano: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Meltedheart               (#273) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs WoodlandCharlie           (#495) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Coree                     (#540) | 0-1 (w=0.00-0.75) | Loss ≈ 0.010 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.010 (Med ≈ -0.013) | Tot ≈ -0.010 (Med ≈ -0.013) | Tournaments: Cariddi Smash Reboot A Volte Ritornano
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot A Volte Ritornano: 0-1 (w=0.00-0.75) | Tot ≈ -0.010 (W ≈ 0.000, L ≈ -0.010)
+
+Tournament summary (by absolute impact):
+  - Cariddi Smash Reboot A Volte Ritornano: 0-2 (w=0.00-1.50) | Abs ≈ 0.010 | Signed ≈ -0.010
+  - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 1-2 (w=0.75-1.50) | Abs ≈ 0.005 | Signed ≈ 0.005
+Total sets across tournaments: 5 | Total signed impact ≈ -0.004 | Total abs impact ≈ 0.015
+
+Tournaments by signed impact (best -> worst):
+  - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 1-2 | Signed ≈ 0.005 | Abs ≈ 0.005
+  - Cariddi Smash Reboot A Volte Ritornano: 0-2 | Signed ≈ -0.010 | Abs ≈ 0.010
+
+Quick summary:
+  - Most impactful (by Abs): Cariddi Smash Reboot A Volte Ritornano.csv -> 0-2 | Abs ≈ 0.010 | Signed ≈ -0.010
+  - Best tournament (by Signed): Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo.csv -> 1-2 | Signed ≈ 0.005 | Abs ≈ 0.005
+  - Worst tournament (by Signed): Cariddi Smash Reboot A Volte Ritornano.csv -> 0-2 | Signed ≈ -0.010 | Abs ≈ 0.010

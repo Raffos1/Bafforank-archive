@@ -1,0 +1,44 @@
+Report per Emans (#343)
+Ability: -2.4412
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 4-8 (33.3%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Azel                      (#313) | 1-0 (w=1.00-0.00) | Loss ≈ 1.374 | Vitt Tot ≈ 0.747 (Med ≈ 0.747) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.747 (Med ≈ 0.747) | Tournaments: Path to Glory 23
+  Tournaments by impact (most -> least):
+    - Path to Glory 23: 1-0 (w=1.00-0.00) | Tot ≈ 0.747 (W ≈ 0.747, L ≈ -0.000)
+vs Tanuzzo                   (#458) | 1-0 (w=1.00-0.00) | Loss ≈ 0.007 | Vitt Tot ≈ 0.007 (Med ≈ 0.007) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.007 (Med ≈ 0.007) | Tournaments: Path to Glory 23
+  Tournaments by impact (most -> least):
+    - Path to Glory 23: 1-0 (w=1.00-0.00) | Tot ≈ 0.007 (W ≈ 0.007, L ≈ -0.000)
+vs B.Garry                   (#154) | 0-1 (w=0.00-1.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.001) | Tot ≈ -0.001 (Med ≈ -0.001) | Tournaments: Path to Glory 23
+  Tournaments by impact (most -> least):
+    - Path to Glory 23: 0-1 (w=0.00-1.00) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
+vs Shadey                    (#186) | 0-1 (w=0.00-1.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.002 (Med ≈ -0.002) | Tot ≈ -0.002 (Med ≈ -0.002) | Tournaments: Path to Glory 22
+  Tournaments by impact (most -> least):
+    - Path to Glory 22: 0-1 (w=0.00-1.00) | Tot ≈ -0.002 (W ≈ 0.000, L ≈ -0.002)
+vs Matterhorn                (#326) | 0-1 (w=0.00-1.00) | Loss ≈ 0.450 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.362 (Med ≈ -0.362) | Tot ≈ -0.362 (Med ≈ -0.362) | Tournaments: Path to Glory 23
+  Tournaments by impact (most -> least):
+    - Path to Glory 23: 0-1 (w=0.00-1.00) | Tot ≈ -0.362 (W ≈ 0.000, L ≈ -0.362)
+vs Yadagarasu                (#327) | 0-1 (w=0.00-1.00) | Loss ≈ 0.492 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.389 (Med ≈ -0.389) | Tot ≈ -0.389 (Med ≈ -0.389) | Tournaments: Path to Glory 22
+  Tournaments by impact (most -> least):
+    - Path to Glory 22: 0-1 (w=0.00-1.00) | Tot ≈ -0.389 (W ≈ 0.000, L ≈ -0.389)
+
+Tournament summary (by absolute impact):
+  - Path to Glory 23: 2-2 (w=2.00-2.00) | Abs ≈ 1.117 | Signed ≈ 0.390
+  - Path to Glory 22: 0-2 (w=0.00-2.00) | Abs ≈ 0.391 | Signed ≈ -0.391
+Total sets across tournaments: 6 | Total signed impact ≈ -0.001 | Total abs impact ≈ 1.507
+
+Tournaments by signed impact (best -> worst):
+  - Path to Glory 23: 2-2 | Signed ≈ 0.390 | Abs ≈ 1.117
+  - Path to Glory 22: 0-2 | Signed ≈ -0.391 | Abs ≈ 0.391
+
+Quick summary:
+  - Most impactful (by Abs): Path to Glory 23.csv -> 2-2 | Abs ≈ 1.117 | Signed ≈ 0.390
+  - Best tournament (by Signed): Path to Glory 23.csv -> 2-2 | Signed ≈ 0.390 | Abs ≈ 1.117
+  - Worst tournament (by Signed): Path to Glory 22.csv -> 0-2 | Signed ≈ -0.391 | Abs ≈ 0.391

@@ -1,0 +1,36 @@
+Report per Drain (#315)
+Ability: -1.5347
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 4-4 (50.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Nayru18                   (#361) | 1-0 (w=0.75-0.00) | Loss ≈ 0.126 | Vitt Tot ≈ 0.116 (Med ≈ 0.155) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.116 (Med ≈ 0.155) | Tournaments: Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.116 (W ≈ 0.116, L ≈ -0.000)
+vs Gury                      (#488) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs UnderDog                  (#194) | 0-1 (w=0.00-0.75) | Loss ≈ 0.006 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.006 (Med ≈ -0.007) | Tot ≈ -0.006 (Med ≈ -0.007) | Tournaments: Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club: 0-1 (w=0.00-0.75) | Tot ≈ -0.006 (W ≈ 0.000, L ≈ -0.006)
+vs Macchina da Guerra        (#283) | 0-1 (w=0.00-0.75) | Loss ≈ 0.120 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.111 (Med ≈ -0.148) | Tot ≈ -0.111 (Med ≈ -0.148) | Tournaments: Super Smash Brothers Club
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club: 0-1 (w=0.00-0.75) | Tot ≈ -0.111 (W ≈ 0.000, L ≈ -0.111)
+
+Tournament summary (by absolute impact):
+  - Super Smash Brothers Club: 2-2 (w=1.50-1.50) | Abs ≈ 0.233 | Signed ≈ -0.000
+Total sets across tournaments: 4 | Total signed impact ≈ -0.000 | Total abs impact ≈ 0.233
+
+Tournaments by signed impact (best -> worst):
+  - Super Smash Brothers Club: 2-2 | Signed ≈ -0.000 | Abs ≈ 0.233
+
+Quick summary:
+  - Most impactful (by Abs): Super Smash Brothers Club.csv -> 2-2 | Abs ≈ 0.233 | Signed ≈ -0.000
+  - Best tournament (by Signed): Super Smash Brothers Club.csv -> 2-2 | Signed ≈ -0.000 | Abs ≈ 0.233
+  - Worst tournament (by Signed): Super Smash Brothers Club.csv -> 2-2 | Signed ≈ -0.000 | Abs ≈ 0.233

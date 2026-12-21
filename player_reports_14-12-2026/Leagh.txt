@@ -50,7 +50,7 @@ vs Ryng                      (#11) | 0-1 (w=0.00-2.00) | Loss ≈ 0.333 | Vitt T
 vs Midoriss                  (#25) | 0-1 (w=0.00-2.00) | Loss ≈ 1.118 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.857 (Med ≈ -0.428) | Tot ≈ -0.857 (Med ≈ -0.428) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
     - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.857 (W ≈ 0.000, L ≈ -0.857)
-vs Drapion                   (#21) | 0-3 (w=0.00-3.00) | Loss ≈ 1.182 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.977 (Med ≈ -0.326) | Tot ≈ -0.977 (Med ≈ -0.326) | Tournaments: Path to Glory 23, Path to Glory 24
+vs Roxie                   (#21) | 0-3 (w=0.00-3.00) | Loss ≈ 1.182 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.977 (Med ≈ -0.326) | Tot ≈ -0.977 (Med ≈ -0.326) | Tournaments: Path to Glory 23, Path to Glory 24
   Tournaments by impact (most -> least):
     - Path to Glory 23: 0-1 (w=0.00-1.00) | Tot ≈ -0.326 (W ≈ 0.000, L ≈ -0.326)
     - Path to Glory 24: 0-2 (w=0.00-2.00) | Tot ≈ -0.651 (W ≈ 0.000, L ≈ -0.651)

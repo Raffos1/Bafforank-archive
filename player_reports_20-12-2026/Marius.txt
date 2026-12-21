@@ -1,0 +1,120 @@
+Report per Marius (#253) (#161)
+Ability: 1.0672
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 0-4 (0.0%)
+Record vs Tutti: 42-32 (56.8%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Chardz                    (#256) | 2-0 (w=2.00-0.00) | Loss ≈ 1.304 | Vitt Tot ≈ 0.958 (Med ≈ 0.479) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.958 (Med ≈ 0.479) | Tournaments: Toucan's Fight Club 28, Toucan's Fight Club 31
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 28: 1-0 (w=1.00-0.00) | Tot ≈ 0.479 (W ≈ 0.479, L ≈ -0.000)
+    - Toucan's Fight Club 31: 1-0 (w=1.00-0.00) | Tot ≈ 0.479 (W ≈ 0.479, L ≈ -0.000)
+vs X (Campania)              (#248) | 1-0 (w=1.00-0.00) | Loss ≈ 0.902 | Vitt Tot ≈ 0.594 (Med ≈ 0.594) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.594 (Med ≈ 0.594) | Tournaments: Toucan's Fight Club 30
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 30: 1-0 (w=1.00-0.00) | Tot ≈ 0.594 (W ≈ 0.594, L ≈ -0.000)
+vs ErenSans99                (#293) | 3-0 (w=2.50-0.00) | Loss ≈ 0.592 | Vitt Tot ≈ 0.527 (Med ≈ 0.211) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.527 (Med ≈ 0.211) | Tournaments: Toucan's Fight Club 27 - 2, Toucan's Fight Club 31, Toucan's Fight Club 33
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 31: 1-0 (w=1.00-0.00) | Tot ≈ 0.211 (W ≈ 0.211, L ≈ -0.000)
+    - Toucan's Fight Club 27 - 2: 1-0 (w=0.75-0.00) | Tot ≈ 0.158 (W ≈ 0.158, L ≈ -0.000)
+    - Toucan's Fight Club 33: 1-0 (w=0.75-0.00) | Tot ≈ 0.158 (W ≈ 0.158, L ≈ -0.000)
+vs Lucas (Campania)          (#288) | 2-0 (w=1.75-0.00) | Loss ≈ 0.496 | Vitt Tot ≈ 0.432 (Med ≈ 0.247) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.432 (Med ≈ 0.247) | Tournaments: Toucan's Fight Club 30, Toucan's Fight Club 33
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 30: 1-0 (w=1.00-0.00) | Tot ≈ 0.247 (W ≈ 0.247, L ≈ -0.000)
+    - Toucan's Fight Club 33: 1-0 (w=0.75-0.00) | Tot ≈ 0.185 (W ≈ 0.185, L ≈ -0.000)
+vs DKSB84                    (#284) | 1-0 (w=1.00-0.00) | Loss ≈ 0.301 | Vitt Tot ≈ 0.260 (Med ≈ 0.260) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.260 (Med ≈ 0.260) | Tournaments: Toucan's Fight Club 32
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.260 (W ≈ 0.260, L ≈ -0.000)
+vs Entony                    (#310) | 1-0 (w=1.00-0.00) | Loss ≈ 0.108 | Vitt Tot ≈ 0.103 (Med ≈ 0.103) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.103 (Med ≈ 0.103) | Tournaments: Toucan's Fight Club 28
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 28: 1-0 (w=1.00-0.00) | Tot ≈ 0.103 (W ≈ 0.103, L ≈ -0.000)
+vs Skele                     (#437) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 32
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Squiddo                   (#449) | 2-0 (w=1.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 28, Toucan's Fight Club 29
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 28: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+    - Toucan's Fight Club 29: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs GiupyHD                   (#443) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 28
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 28: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs WoodlandCharlie           (#495) | 1-0 (w=2.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Pinazz                    (#482) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 32
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Nils                      (#493) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 30
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 30: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Red Tiger                 (#536) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 29
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 29: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Porké                     (#14) | 0-1 (w=0.00-2.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Raicuta                   (#43) | 0-1 (w=0.00-0.75) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.001) | Tot ≈ -0.001 (Med ≈ -0.001) | Tournaments: Toucan's Fight Club 33
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 33: 0-1 (w=0.00-0.75) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
+vs Raffaele                  (#60) | 0-2 (w=0.00-2.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.002 (Med ≈ -0.001) | Tot ≈ -0.002 (Med ≈ -0.001) | Tournaments: Toucan's Fight Club 30, Toucan's Fight Club 31
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 30: 0-1 (w=0.00-1.00) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
+    - Toucan's Fight Club 31: 0-1 (w=0.00-1.00) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
+vs Alby                      (#80) | 0-3 (w=0.00-3.00) | Loss ≈ 0.006 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.006 (Med ≈ -0.002) | Tot ≈ -0.006 (Med ≈ -0.002) | Tournaments: Toucan's Fight Club 28, Toucan's Fight Club 32
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 32: 0-1 (w=0.00-1.00) | Tot ≈ -0.002 (W ≈ 0.000, L ≈ -0.002)
+    - Toucan's Fight Club 28: 0-2 (w=0.00-2.00) | Tot ≈ -0.004 (W ≈ 0.000, L ≈ -0.004)
+vs Foxelby                   (#167) | 0-1 (w=0.00-2.50) | Loss ≈ 0.129 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.125 (Med ≈ -0.050) | Tot ≈ -0.125 (Med ≈ -0.050) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.125 (W ≈ 0.000, L ≈ -0.125)
+vs Ealot Van Zieks           (#287) | 2-1 (w=1.75-1.00) | Loss ≈ 1.891 | Vitt Tot ≈ 0.436 (Med ≈ 0.249) | Sconf Tot ≈ -0.751 (Med ≈ -0.751) | Tot ≈ -0.315 (Med ≈ -0.114) | Tournaments: Toucan's Fight Club 30, Toucan's Fight Club 32, Toucan's Fight Club 33
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.249 (W ≈ 0.249, L ≈ -0.000)
+    - Toucan's Fight Club 33: 1-0 (w=0.75-0.00) | Tot ≈ 0.187 (W ≈ 0.187, L ≈ -0.000)
+    - Toucan's Fight Club 30: 0-1 (w=0.00-1.00) | Tot ≈ -0.751 (W ≈ 0.000, L ≈ -0.751)
+vs Ryusei                    (#218) | 0-2 (w=0.00-1.50) | Loss ≈ 0.403 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.354 (Med ≈ -0.236) | Tot ≈ -0.354 (Med ≈ -0.236) | Tournaments: Toucan's Fight Club 27 - 2, Toucan's Fight Club 33
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 27 - 2: 0-1 (w=0.00-0.75) | Tot ≈ -0.177 (W ≈ 0.000, L ≈ -0.177)
+    - Toucan's Fight Club 33: 0-1 (w=0.00-0.75) | Tot ≈ -0.177 (W ≈ 0.000, L ≈ -0.177)
+vs Margi                     (#279) | 0-1 (w=0.00-0.75) | Loss ≈ 0.884 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.519 (Med ≈ -0.692) | Tot ≈ -0.519 (Med ≈ -0.692) | Tournaments: Toucan's Fight Club 29
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 29: 0-1 (w=0.00-0.75) | Tot ≈ -0.519 (W ≈ 0.000, L ≈ -0.519)
+vs Fratm空                    (#232) | 0-2 (w=0.00-1.75) | Loss ≈ 0.638 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.534 (Med ≈ -0.305) | Tot ≈ -0.534 (Med ≈ -0.305) | Tournaments: Toucan's Fight Club 29, Toucan's Fight Club 31
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 29: 0-1 (w=0.00-0.75) | Tot ≈ -0.229 (W ≈ 0.000, L ≈ -0.229)
+    - Toucan's Fight Club 31: 0-1 (w=0.00-1.00) | Tot ≈ -0.305 (W ≈ 0.000, L ≈ -0.305)
+vs Smeezy                    (#282) | 1-2 (w=1.00-1.75) | Loss ≈ 2.624 | Vitt Tot ≈ 0.266 (Med ≈ 0.266) | Sconf Tot ≈ -1.284 (Med ≈ -0.734) | Tot ≈ -1.017 (Med ≈ -0.370) | Tournaments: Toucan's Fight Club 27 - 2, Toucan's Fight Club 30, Toucan's Fight Club 32
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 30: 1-0 (w=1.00-0.00) | Tot ≈ 0.266 (W ≈ 0.266, L ≈ -0.000)
+    - Toucan's Fight Club 27 - 2: 0-1 (w=0.00-0.75) | Tot ≈ -0.550 (W ≈ 0.000, L ≈ -0.550)
+    - Toucan's Fight Club 32: 0-1 (w=0.00-1.00) | Tot ≈ -0.734 (W ≈ 0.000, L ≈ -0.734)
+
+Tournament summary (by absolute impact):
+  - Toucan's Fight Club 30: 4-2 (w=4.00-2.00) | Abs ≈ 1.859 | Signed ≈ 0.356
+  - Toucan's Fight Club 32: 4-2 (w=4.00-2.00) | Abs ≈ 1.245 | Signed ≈ -0.226
+  - Toucan's Fight Club 31: 2-2 (w=2.00-2.00) | Abs ≈ 0.996 | Signed ≈ 0.383
+  - Toucan's Fight Club 27 - 2: 1-2 (w=0.75-1.50) | Abs ≈ 0.885 | Signed ≈ -0.569
+  - Toucan's Fight Club 29: 2-2 (w=1.50-1.50) | Abs ≈ 0.749 | Signed ≈ -0.748
+  - Toucan's Fight Club 33: 3-2 (w=2.25-1.50) | Abs ≈ 0.708 | Signed ≈ 0.353
+  - Toucan's Fight Club 28: 4-2 (w=4.00-2.00) | Abs ≈ 0.586 | Signed ≈ 0.578
+  - Smash Masterclass 6: 1-2 (w=2.50-5.00) | Abs ≈ 0.126 | Signed ≈ -0.126
+Total sets across tournaments: 37 | Total signed impact ≈ 0.000 | Total abs impact ≈ 7.154
+
+Tournaments by signed impact (best -> worst):
+  - Toucan's Fight Club 28: 4-2 | Signed ≈ 0.578 | Abs ≈ 0.586
+  - Toucan's Fight Club 31: 2-2 | Signed ≈ 0.383 | Abs ≈ 0.996
+  - Toucan's Fight Club 30: 4-2 | Signed ≈ 0.356 | Abs ≈ 1.859
+  - Toucan's Fight Club 33: 3-2 | Signed ≈ 0.353 | Abs ≈ 0.708
+  - Smash Masterclass 6: 1-2 | Signed ≈ -0.126 | Abs ≈ 0.126
+  - Toucan's Fight Club 32: 4-2 | Signed ≈ -0.226 | Abs ≈ 1.245
+  - Toucan's Fight Club 27 - 2: 1-2 | Signed ≈ -0.569 | Abs ≈ 0.885
+  - Toucan's Fight Club 29: 2-2 | Signed ≈ -0.748 | Abs ≈ 0.749
+
+Quick summary:
+  - Most impactful (by Abs): Toucan's Fight Club 30.csv -> 4-2 | Abs ≈ 1.859 | Signed ≈ 0.356
+  - Best tournament (by Signed): Toucan's Fight Club 28.csv -> 4-2 | Signed ≈ 0.578 | Abs ≈ 0.586
+  - Worst tournament (by Signed): Toucan's Fight Club 29.csv -> 2-2 | Signed ≈ -0.748 | Abs ≈ 0.749

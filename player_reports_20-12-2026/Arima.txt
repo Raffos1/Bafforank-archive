@@ -1,0 +1,104 @@
+Report per Arima (#100) (#75)
+Ability: 6.0207
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-5 (0.0%)
+Record vs Top 50 ITA: 0-9 (0.0%)
+Record vs Tutti: 24-24 (50.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Zio Al                    (#83) | 1-0 (w=1.50-0.00) | Loss ≈ 2.203 | Vitt Tot ≈ 1.155 (Med ≈ 0.770) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.155 (Med ≈ 0.770) | Tournaments: Winds of Piracy 20
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 20: 1-0 (w=1.50-0.00) | Tot ≈ 1.155 (W ≈ 1.155, L ≈ -0.000)
+vs Hell shake                (#125) | 1-0 (w=2.50-0.00) | Loss ≈ 1.161 | Vitt Tot ≈ 0.929 (Med ≈ 0.372) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.929 (Med ≈ 0.372) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.929 (W ≈ 0.929, L ≈ -0.000)
+vs genyo                     (#143) | 1-0 (w=2.00-0.00) | Loss ≈ 0.647 | Vitt Tot ≈ 0.553 (Med ≈ 0.276) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.553 (Med ≈ 0.276) | Tournaments: L'Arena Dei Pupi
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.553 (W ≈ 0.553, L ≈ -0.000)
+vs Greed                     (#152) | 1-0 (w=1.00-0.00) | Loss ≈ 0.236 | Vitt Tot ≈ 0.211 (Med ≈ 0.211) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.211 (Med ≈ 0.211) | Tournaments: Winds of Piracy 23
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 23: 1-0 (w=1.00-0.00) | Tot ≈ 0.211 (W ≈ 0.211, L ≈ -0.000)
+vs RedXenomorph              (#193) | 1-0 (w=1.50-0.00) | Loss ≈ 0.081 | Vitt Tot ≈ 0.079 (Med ≈ 0.053) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.079 (Med ≈ 0.053) | Tournaments: Winds of Piracy 21
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 21: 1-0 (w=1.50-0.00) | Tot ≈ 0.079 (W ≈ 0.079, L ≈ -0.000)
+vs Emerillion                (#204) | 1-0 (w=1.50-0.00) | Loss ≈ 0.056 | Vitt Tot ≈ 0.055 (Med ≈ 0.036) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.055 (Med ≈ 0.036) | Tournaments: Winds of Piracy 20
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 20: 1-0 (w=1.50-0.00) | Tot ≈ 0.055 (W ≈ 0.055, L ≈ -0.000)
+vs Lynx                      (#216) | 1-0 (w=1.50-0.00) | Loss ≈ 0.040 | Vitt Tot ≈ 0.039 (Med ≈ 0.026) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.039 (Med ≈ 0.026) | Tournaments: Winds of Piracy 20
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 20: 1-0 (w=1.50-0.00) | Tot ≈ 0.039 (W ≈ 0.039, L ≈ -0.000)
+vs ZioJanny                  (#203) | 1-0 (w=1.00-0.00) | Loss ≈ 0.037 | Vitt Tot ≈ 0.037 (Med ≈ 0.037) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.037 (Med ≈ 0.037) | Tournaments: Winds of Piracy 23
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 23: 1-0 (w=1.00-0.00) | Tot ≈ 0.037 (W ≈ 0.037, L ≈ -0.000)
+vs Spingo                    (#238) | 1-0 (w=2.00-0.00) | Loss ≈ 0.027 | Vitt Tot ≈ 0.027 (Med ≈ 0.014) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.027 (Med ≈ 0.014) | Tournaments: L'Arena Dei Pupi
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.027 (W ≈ 0.027, L ≈ -0.000)
+vs Dr. Ivo                   (#243) | 1-0 (w=1.00-0.00) | Loss ≈ 0.011 | Vitt Tot ≈ 0.011 (Med ≈ 0.011) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.011 (Med ≈ 0.011) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.011 (W ≈ 0.011, L ≈ -0.000)
+vs Frattelino di sangue      (#426) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Winds of Piracy 21
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 21: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Shizu                     (#453) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Meercko                   (#3) | 0-1 (w=0.00-2.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.002 (Med ≈ -0.001) | Tot ≈ -0.002 (Med ≈ -0.001) | Tournaments: L'Arena Dei Pupi
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.002 (W ≈ 0.000, L ≈ -0.002)
+vs y0lT                      (#4) | 0-1 (w=0.00-2.50) | Loss ≈ 0.003 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.003 (Med ≈ -0.001) | Tot ≈ -0.003 (Med ≈ -0.001) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.003 (W ≈ 0.000, L ≈ -0.003)
+vs Forze                     (#5) | 0-1 (w=0.00-1.50) | Loss ≈ 0.004 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.004 (Med ≈ -0.003) | Tot ≈ -0.004 (Med ≈ -0.003) | Tournaments: Winds of Piracy 20
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 20: 0-1 (w=0.00-1.50) | Tot ≈ -0.004 (W ≈ 0.000, L ≈ -0.004)
+vs Porké                     (#14) | 0-1 (w=0.00-1.00) | Loss ≈ 0.016 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.016 (Med ≈ -0.016) | Tot ≈ -0.016 (Med ≈ -0.016) | Tournaments: Winds of Piracy 23
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 23: 0-1 (w=0.00-1.00) | Tot ≈ -0.016 (W ≈ 0.000, L ≈ -0.016)
+vs Sasyzza                   (#17) | 0-1 (w=0.00-1.50) | Loss ≈ 0.033 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.032 (Med ≈ -0.021) | Tot ≈ -0.032 (Med ≈ -0.021) | Tournaments: Winds of Piracy 20
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 20: 0-1 (w=0.00-1.50) | Tot ≈ -0.032 (W ≈ 0.000, L ≈ -0.032)
+vs Midoriss                  (#26) | 0-1 (w=0.00-1.00) | Loss ≈ 0.037 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.037 (Med ≈ -0.037) | Tot ≈ -0.037 (Med ≈ -0.037) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.037 (W ≈ 0.000, L ≈ -0.037)
+vs One O'Seven               (#27) | 0-1 (w=0.00-2.00) | Loss ≈ 0.078 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.077 (Med ≈ -0.038) | Tot ≈ -0.077 (Med ≈ -0.038) | Tournaments: L'Arena Dei Pupi
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.077 (W ≈ 0.000, L ≈ -0.077)
+vs BigEma                    (#44) | 0-2 (w=0.00-2.50) | Loss ≈ 0.231 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.220 (Med ≈ -0.088) | Tot ≈ -0.220 (Med ≈ -0.088) | Tournaments: Winds of Piracy 21, Winds of Piracy 23
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 23: 0-1 (w=0.00-1.00) | Tot ≈ -0.088 (W ≈ 0.000, L ≈ -0.088)
+    - Winds of Piracy 21: 0-1 (w=0.00-1.50) | Tot ≈ -0.132 (W ≈ 0.000, L ≈ -0.132)
+vs Lore                      (#63) | 0-1 (w=0.00-1.50) | Loss ≈ 0.325 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.293 (Med ≈ -0.195) | Tot ≈ -0.293 (Med ≈ -0.195) | Tournaments: Winds of Piracy 21
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 21: 0-1 (w=0.00-1.50) | Tot ≈ -0.293 (W ≈ 0.000, L ≈ -0.293)
+vs Zante                     (#147) | 0-1 (w=0.00-1.00) | Loss ≈ 1.409 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.756 (Med ≈ -0.756) | Tot ≈ -0.756 (Med ≈ -0.756) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.756 (W ≈ 0.000, L ≈ -0.756)
+vs Yggi                      (#130) | 0-1 (w=0.00-2.50) | Loss ≈ 2.708 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.654 (Med ≈ -0.661) | Tot ≈ -1.654 (Med ≈ -0.661) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -1.654 (W ≈ 0.000, L ≈ -1.654)
+
+Tournament summary (by absolute impact):
+  - Smash Masterclass 6: 1-2 (w=2.50-5.00) | Abs ≈ 2.586 | Signed ≈ -0.728
+  - Winds of Piracy 20: 3-2 (w=4.50-3.00) | Abs ≈ 1.285 | Signed ≈ 1.212
+  - Ducato Binding Blade: 2-2 (w=2.00-2.00) | Abs ≈ 0.804 | Signed ≈ -0.781
+  - L'Arena Dei Pupi: 2-2 (w=4.00-4.00) | Abs ≈ 0.659 | Signed ≈ 0.501
+  - Winds of Piracy 21: 2-2 (w=3.00-3.00) | Abs ≈ 0.504 | Signed ≈ -0.346
+  - Winds of Piracy 23: 2-2 (w=2.00-2.00) | Abs ≈ 0.351 | Signed ≈ 0.143
+Total sets across tournaments: 24 | Total signed impact ≈ 0.001 | Total abs impact ≈ 6.190
+
+Tournaments by signed impact (best -> worst):
+  - Winds of Piracy 20: 3-2 | Signed ≈ 1.212 | Abs ≈ 1.285
+  - L'Arena Dei Pupi: 2-2 | Signed ≈ 0.501 | Abs ≈ 0.659
+  - Winds of Piracy 23: 2-2 | Signed ≈ 0.143 | Abs ≈ 0.351
+  - Winds of Piracy 21: 2-2 | Signed ≈ -0.346 | Abs ≈ 0.504
+  - Smash Masterclass 6: 1-2 | Signed ≈ -0.728 | Abs ≈ 2.586
+  - Ducato Binding Blade: 2-2 | Signed ≈ -0.781 | Abs ≈ 0.804
+
+Quick summary:
+  - Most impactful (by Abs): Smash Masterclass 6.csv -> 1-2 | Abs ≈ 2.586 | Signed ≈ -0.728
+  - Best tournament (by Signed): Winds of Piracy 20.csv -> 3-2 | Signed ≈ 1.212 | Abs ≈ 1.285
+  - Worst tournament (by Signed): Ducato Binding Blade.csv -> 2-2 | Signed ≈ -0.781 | Abs ≈ 0.804

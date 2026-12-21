@@ -1,0 +1,33 @@
+Report per Paolinazzo (#353)
+Ability: -2.6751
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-1 (0.0%)
+Record vs Tutti: 2-4 (33.3%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Gimuz                     (#331) | 1-0 (w=1.00-0.00) | Loss ≈ 0.990 | Vitt Tot ≈ 0.628 (Med ≈ 0.628) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.628 (Med ≈ 0.628) | Tournaments: Caveja Smash XX
+  Tournaments by impact (most -> least):
+    - Caveja Smash XX: 1-0 (w=1.00-0.00) | Tot ≈ 0.628 (W ≈ 0.628, L ≈ -0.000)
+vs MVarmata                  (#47) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Caveja Smash XX
+  Tournaments by impact (most -> least):
+    - Caveja Smash XX: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Ronnie Coleman            (#362) | 0-1 (w=0.00-1.00) | Loss ≈ 0.991 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.629 (Med ≈ -0.629) | Tot ≈ -0.629 (Med ≈ -0.629) | Tournaments: Caveja Smash XX
+  Tournaments by impact (most -> least):
+    - Caveja Smash XX: 0-1 (w=0.00-1.00) | Tot ≈ -0.629 (W ≈ 0.000, L ≈ -0.629)
+
+Tournament summary (by absolute impact):
+  - Caveja Smash XX: 1-2 (w=1.00-2.00) | Abs ≈ 1.257 | Signed ≈ -0.001
+Total sets across tournaments: 3 | Total signed impact ≈ -0.001 | Total abs impact ≈ 1.257
+
+Tournaments by signed impact (best -> worst):
+  - Caveja Smash XX: 1-2 | Signed ≈ -0.001 | Abs ≈ 1.257
+
+Quick summary:
+  - Most impactful (by Abs): Caveja Smash XX.csv -> 1-2 | Abs ≈ 1.257 | Signed ≈ -0.001
+  - Best tournament (by Signed): Caveja Smash XX.csv -> 1-2 | Signed ≈ -0.001 | Abs ≈ 1.257
+  - Worst tournament (by Signed): Caveja Smash XX.csv -> 1-2 | Signed ≈ -0.001 | Abs ≈ 1.257

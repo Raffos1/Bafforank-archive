@@ -1,0 +1,4 @@
+,reverseZ,Loby,GenericBonk
+reverseZ,--,1 -- 0,1 -- 0
+Loby,0 -- 1,--,1 -- 0
+GenericBonk,0 -- 1,0 -- 1,--

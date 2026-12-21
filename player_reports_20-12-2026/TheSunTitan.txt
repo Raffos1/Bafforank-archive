@@ -1,0 +1,92 @@
+Report per TheSunTitan (#157) (#111)
+Ability: 4.3390
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-3 (0.0%)
+Record vs Top 50 ITA: 0-5 (0.0%)
+Record vs Tutti: 24-20 (54.5%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Orochix                   (#69) | 1-0 (w=1.00-0.00) | Loss ≈ 2.739 | Vitt Tot ≈ 0.935 (Med ≈ 0.935) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.935 (Med ≈ 0.935) | Tournaments: StraSmash #23
+  Tournaments by impact (most -> least):
+    - StraSmash #23: 1-0 (w=1.00-0.00) | Tot ≈ 0.935 (W ≈ 0.935, L ≈ -0.000)
+vs Ligrefet                  (#172) | 1-0 (w=1.00-0.00) | Loss ≈ 0.444 | Vitt Tot ≈ 0.358 (Med ≈ 0.358) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.358 (Med ≈ 0.358) | Tournaments: The Great Office Onslaught - Sabato
+  Tournaments by impact (most -> least):
+    - The Great Office Onslaught - Sabato: 1-0 (w=1.00-0.00) | Tot ≈ 0.358 (W ≈ 0.358, L ≈ -0.000)
+vs StillEx                   (#189) | 1-0 (w=1.00-0.00) | Loss ≈ 0.277 | Vitt Tot ≈ 0.242 (Med ≈ 0.242) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.242 (Med ≈ 0.242) | Tournaments: StraSmash #23
+  Tournaments by impact (most -> least):
+    - StraSmash #23: 1-0 (w=1.00-0.00) | Tot ≈ 0.242 (W ≈ 0.242, L ≈ -0.000)
+vs ShiYa                     (#224) | 2-0 (w=2.50-0.00) | Loss ≈ 0.231 | Vitt Tot ≈ 0.221 (Med ≈ 0.088) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.221 (Med ≈ 0.088) | Tournaments: StraSmash #22, The Great Office Onslaught - Sabato
+  Tournaments by impact (most -> least):
+    - StraSmash #22: 1-0 (w=1.50-0.00) | Tot ≈ 0.133 (W ≈ 0.133, L ≈ -0.000)
+    - The Great Office Onslaught - Sabato: 1-0 (w=1.00-0.00) | Tot ≈ 0.088 (W ≈ 0.088, L ≈ -0.000)
+vs LoSciista                 (#209) | 1-0 (w=1.50-0.00) | Loss ≈ 0.214 | Vitt Tot ≈ 0.200 (Med ≈ 0.133) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.200 (Med ≈ 0.133) | Tournaments: StraSmash #22
+  Tournaments by impact (most -> least):
+    - StraSmash #22: 1-0 (w=1.50-0.00) | Tot ≈ 0.200 (W ≈ 0.200, L ≈ -0.000)
+vs Tiger                     (#144) | 1-1 (w=1.00-1.00) | Loss ≈ 1.408 | Vitt Tot ≈ 0.574 (Med ≈ 0.574) | Sconf Tot ≈ -0.426 (Med ≈ -0.426) | Tot ≈ 0.147 (Med ≈ 0.074) | Tournaments: StraSmash #23, The Great Office Onslaught - Sabato
+  Tournaments by impact (most -> least):
+    - StraSmash #23: 1-0 (w=1.00-0.00) | Tot ≈ 0.574 (W ≈ 0.574, L ≈ -0.000)
+    - The Great Office Onslaught - Sabato: 0-1 (w=0.00-1.00) | Tot ≈ -0.426 (W ≈ 0.000, L ≈ -0.426)
+vs Ringo_                    (#265) | 1-0 (w=1.50-0.00) | Loss ≈ 0.036 | Vitt Tot ≈ 0.036 (Med ≈ 0.024) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.036 (Med ≈ 0.024) | Tournaments: StraSmash #22
+  Tournaments by impact (most -> least):
+    - StraSmash #22: 1-0 (w=1.50-0.00) | Tot ≈ 0.036 (W ≈ 0.036, L ≈ -0.000)
+vs franceccio                (#259) | 1-0 (w=1.00-0.00) | Loss ≈ 0.029 | Vitt Tot ≈ 0.028 (Med ≈ 0.028) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.028 (Med ≈ 0.028) | Tournaments: The Great Office Onslaught - Sabato
+  Tournaments by impact (most -> least):
+    - The Great Office Onslaught - Sabato: 1-0 (w=1.00-0.00) | Tot ≈ 0.028 (W ≈ 0.028, L ≈ -0.000)
+vs Toon Meth                 (#359) | 1-0 (w=2.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs giu (Emilia)              (#439) | 1-0 (w=2.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs JB                        (#469) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: StraSmash #23
+  Tournaments by impact (most -> least):
+    - StraSmash #23: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs GANDIX                    (#6) | 0-1 (w=0.00-1.50) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.001) | Tot ≈ -0.001 (Med ≈ -0.001) | Tournaments: StraSmash #22
+  Tournaments by impact (most -> least):
+    - StraSmash #22: 0-1 (w=0.00-1.50) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
+vs RaffoBaffo                (#10) | 0-1 (w=0.00-1.50) | Loss ≈ 0.002 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.002 (Med ≈ -0.001) | Tot ≈ -0.002 (Med ≈ -0.001) | Tournaments: StraSmash #22
+  Tournaments by impact (most -> least):
+    - StraSmash #22: 0-1 (w=0.00-1.50) | Tot ≈ -0.002 (W ≈ 0.000, L ≈ -0.002)
+vs Ryng                      (#11) | 0-1 (w=0.00-1.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.002 (Med ≈ -0.002) | Tot ≈ -0.002 (Med ≈ -0.002) | Tournaments: StraSmash #23
+  Tournaments by impact (most -> least):
+    - StraSmash #23: 0-1 (w=0.00-1.00) | Tot ≈ -0.002 (W ≈ 0.000, L ≈ -0.002)
+vs Omega                     (#23) | 0-2 (w=0.00-2.00) | Loss ≈ 0.015 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.015 (Med ≈ -0.008) | Tot ≈ -0.015 (Med ≈ -0.008) | Tournaments: StraSmash #23, The Great Office Onslaught - Sabato
+  Tournaments by impact (most -> least):
+    - StraSmash #23: 0-1 (w=0.00-1.00) | Tot ≈ -0.008 (W ≈ 0.000, L ≈ -0.008)
+    - The Great Office Onslaught - Sabato: 0-1 (w=0.00-1.00) | Tot ≈ -0.008 (W ≈ 0.000, L ≈ -0.008)
+vs wally raccoon             (#50) | 0-1 (w=0.00-2.00) | Loss ≈ 0.036 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.036 (Med ≈ -0.018) | Tot ≈ -0.036 (Med ≈ -0.018) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.036 (W ≈ 0.000, L ≈ -0.036)
+vs Ragazzo Sam               (#93) | 0-1 (w=0.00-2.50) | Loss ≈ 0.277 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.262 (Med ≈ -0.105) | Tot ≈ -0.262 (Med ≈ -0.105) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.262 (W ≈ 0.000, L ≈ -0.262)
+vs Mapiz                     (#122) | 0-1 (w=0.00-2.50) | Loss ≈ 0.608 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.540 (Med ≈ -0.216) | Tot ≈ -0.540 (Med ≈ -0.216) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.540 (W ≈ 0.000, L ≈ -0.540)
+vs KennyOrnitorinco          (#179) | 0-1 (w=0.00-2.00) | Loss ≈ 2.126 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.309 (Med ≈ -0.655) | Tot ≈ -1.309 (Med ≈ -0.655) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -1.309 (W ≈ 0.000, L ≈ -1.309)
+
+Tournament summary (by absolute impact):
+  - StraSmash #23: 4-2 (w=4.00-2.00) | Abs ≈ 1.761 | Signed ≈ 1.741
+  - Red Carpet 2026: 0-2 (w=0.00-4.00) | Abs ≈ 1.345 | Signed ≈ -1.345
+  - The Great Office Onslaught - Sabato: 3-2 (w=3.00-2.00) | Abs ≈ 0.909 | Signed ≈ 0.041
+  - Smash Masterclass 6: 2-2 (w=5.00-5.00) | Abs ≈ 0.803 | Signed ≈ -0.800
+  - StraSmash #22: 3-2 (w=4.50-3.00) | Abs ≈ 0.371 | Signed ≈ 0.365
+Total sets across tournaments: 22 | Total signed impact ≈ 0.001 | Total abs impact ≈ 5.189
+
+Tournaments by signed impact (best -> worst):
+  - StraSmash #23: 4-2 | Signed ≈ 1.741 | Abs ≈ 1.761
+  - StraSmash #22: 3-2 | Signed ≈ 0.365 | Abs ≈ 0.371
+  - The Great Office Onslaught - Sabato: 3-2 | Signed ≈ 0.041 | Abs ≈ 0.909
+  - Smash Masterclass 6: 2-2 | Signed ≈ -0.800 | Abs ≈ 0.803
+  - Red Carpet 2026: 0-2 | Signed ≈ -1.345 | Abs ≈ 1.345
+
+Quick summary:
+  - Most impactful (by Abs): StraSmash #23.csv -> 4-2 | Abs ≈ 1.761 | Signed ≈ 1.741
+  - Best tournament (by Signed): StraSmash #23.csv -> 4-2 | Signed ≈ 1.741 | Abs ≈ 1.761
+  - Worst tournament (by Signed): Red Carpet 2026.csv -> 0-2 | Signed ≈ -1.345 | Abs ≈ 1.345

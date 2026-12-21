@@ -1,0 +1,63 @@
+Report per DonCascone (#190) (#131)
+Ability: 3.1547
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 0-2 (0.0%)
+Record vs Tutti: 6-16 (27.3%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Diragon                   (#65) | 1-0 (w=2.50-0.00) | Loss ≈ 10.219 | Vitt Tot ≈ 2.458 (Med ≈ 0.983) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 2.458 (Med ≈ 0.983) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 2.458 (W ≈ 2.458, L ≈ -0.000)
+vs Giolti                    (#347) | 1-0 (w=1.50-0.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.004 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.004 (Med ≈ 0.002) | Tournaments: Milano Smash District - XXXIV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.004 (W ≈ 0.004, L ≈ -0.000)
+vs Sprite                    (#400) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Shad                      (#9) | 0-1 (w=0.00-1.70) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.000) | Tot ≈ -0.001 (Med ≈ -0.000) | Tournaments: Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVI: 0-1 (w=0.00-1.70) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
+vs Cacca Dura                (#54) | 0-1 (w=0.00-2.50) | Loss ≈ 0.031 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.031 (Med ≈ -0.013) | Tot ≈ -0.031 (Med ≈ -0.013) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.031 (W ≈ 0.000, L ≈ -0.031)
+vs IDK                       (#72) | 0-1 (w=0.00-1.50) | Loss ≈ 0.033 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.033 (Med ≈ -0.022) | Tot ≈ -0.033 (Med ≈ -0.022) | Tournaments: Milano Smash District - XXXIV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXIV: 0-1 (w=0.00-1.50) | Tot ≈ -0.033 (W ≈ 0.000, L ≈ -0.033)
+vs Genarog                   (#131) | 0-1 (w=0.00-1.50) | Loss ≈ 0.180 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.169 (Med ≈ -0.113) | Tot ≈ -0.169 (Med ≈ -0.113) | Tournaments: Milano Smash District - XMAS
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XMAS: 0-1 (w=0.00-1.50) | Tot ≈ -0.169 (W ≈ 0.000, L ≈ -0.169)
+vs genyo                     (#143) | 0-1 (w=0.00-1.70) | Loss ≈ 0.275 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.254 (Med ≈ -0.150) | Tot ≈ -0.254 (Med ≈ -0.150) | Tournaments: Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVI: 0-1 (w=0.00-1.70) | Tot ≈ -0.254 (W ≈ 0.000, L ≈ -0.254)
+vs Ikleos                    (#164) | 0-1 (w=0.00-1.50) | Loss ≈ 0.522 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.441 (Med ≈ -0.294) | Tot ≈ -0.441 (Med ≈ -0.294) | Tournaments: Milano Smash District - XXXIV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXIV: 0-1 (w=0.00-1.50) | Tot ≈ -0.441 (W ≈ 0.000, L ≈ -0.441)
+vs Mr. Octo                  (#184) | 0-1 (w=0.00-1.50) | Loss ≈ 0.871 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.661 (Med ≈ -0.441) | Tot ≈ -0.661 (Med ≈ -0.441) | Tournaments: Milano Smash District - XMAS
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XMAS: 0-1 (w=0.00-1.50) | Tot ≈ -0.661 (W ≈ 0.000, L ≈ -0.661)
+vs Totem                     (#170) | 0-1 (w=0.00-2.50) | Loss ≈ 1.072 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.872 (Med ≈ -0.349) | Tot ≈ -0.872 (Med ≈ -0.349) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.872 (W ≈ 0.000, L ≈ -0.872)
+
+Tournament summary (by absolute impact):
+  - Smash Masterclass 6: 1-2 (w=2.50-5.00) | Abs ≈ 3.361 | Signed ≈ 1.555
+  - Milano Smash District - XMAS: 0-2 (w=0.00-3.00) | Abs ≈ 0.830 | Signed ≈ -0.830
+  - Milano Smash District - XXXIV: 1-2 (w=1.50-3.00) | Abs ≈ 0.478 | Signed ≈ -0.470
+  - Milano Smash District - XXXVI: 1-2 (w=1.70-3.40) | Abs ≈ 0.255 | Signed ≈ -0.254
+Total sets across tournaments: 11 | Total signed impact ≈ 0.001 | Total abs impact ≈ 4.924
+
+Tournaments by signed impact (best -> worst):
+  - Smash Masterclass 6: 1-2 | Signed ≈ 1.555 | Abs ≈ 3.361
+  - Milano Smash District - XXXVI: 1-2 | Signed ≈ -0.254 | Abs ≈ 0.255
+  - Milano Smash District - XXXIV: 1-2 | Signed ≈ -0.470 | Abs ≈ 0.478
+  - Milano Smash District - XMAS: 0-2 | Signed ≈ -0.830 | Abs ≈ 0.830
+
+Quick summary:
+  - Most impactful (by Abs): Smash Masterclass 6.csv -> 1-2 | Abs ≈ 3.361 | Signed ≈ 1.555
+  - Best tournament (by Signed): Smash Masterclass 6.csv -> 1-2 | Signed ≈ 1.555 | Abs ≈ 3.361
+  - Worst tournament (by Signed): Milano Smash District - XMAS.csv -> 0-2 | Signed ≈ -0.830 | Abs ≈ 0.830

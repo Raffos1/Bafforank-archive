@@ -10,7 +10,7 @@ Record vs Tutti: 10-8 (55.6%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Drapion                   (#21) | 1-1 (w=1.00-1.00) | Loss ≈ 2.385 | Vitt Tot ≈ 0.897 (Med ≈ 0.897) | Sconf Tot ≈ -0.103 (Med ≈ -0.103) | Tot ≈ 0.795 (Med ≈ 0.397) | Tournaments: Path to Glory 24
+vs Roxie                   (#21) | 1-1 (w=1.00-1.00) | Loss ≈ 2.385 | Vitt Tot ≈ 0.897 (Med ≈ 0.897) | Sconf Tot ≈ -0.103 (Med ≈ -0.103) | Tot ≈ 0.795 (Med ≈ 0.397) | Tournaments: Path to Glory 24
   Tournaments by impact (most -> least):
     - Path to Glory 24: 1-1 (w=1.00-1.00) | Tot ≈ 0.795 (W ≈ 0.897, L ≈ -0.103)
 vs burzum                    (#59) | 1-0 (w=1.00-0.00) | Loss ≈ 0.928 | Vitt Tot ≈ 0.605 (Med ≈ 0.605) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.605 (Med ≈ 0.605) | Tournaments: Path to Glory 24

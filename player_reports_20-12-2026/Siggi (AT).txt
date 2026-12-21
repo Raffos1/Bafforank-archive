@@ -1,0 +1,48 @@
+Report per Siggi (AT) (#5.5)
+Ability: 11.6004
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 0-0 (0.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Paky                      (#8) | 1-0 (w=2.50-0.00) | Loss ≈ 0.697 | Vitt Tot ≈ 0.608 (Med ≈ 0.243) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.608 (Med ≈ 0.243) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.608 (W ≈ 0.608, L ≈ -0.000)
+vs Shad                      (#9) | 1-0 (w=2.50-0.00) | Loss ≈ 0.590 | Vitt Tot ≈ 0.526 (Med ≈ 0.210) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.526 (Med ≈ 0.210) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.526 (W ≈ 0.526, L ≈ -0.000)
+vs RawBean                   (#15) | 1-0 (w=2.50-0.00) | Loss ≈ 0.181 | Vitt Tot ≈ 0.175 (Med ≈ 0.070) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.175 (Med ≈ 0.070) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.175 (W ≈ 0.175, L ≈ -0.000)
+vs Loewe                     (#66) | 1-0 (w=2.50-0.00) | Loss ≈ 0.012 | Vitt Tot ≈ 0.012 (Med ≈ 0.005) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.012 (Med ≈ 0.005) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.012 (W ≈ 0.012, L ≈ -0.000)
+vs Mapiz                     (#122) | 1-0 (w=2.50-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
+vs Toon Meth                 (#359) | 1-0 (w=2.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs SOLO (NL)                 (#1.5) | 0-1 (w=0.00-2.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs y0lT                      (#4) | 0-1 (w=0.00-2.50) | Loss ≈ 1.879 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.321 (Med ≈ -0.528) | Tot ≈ -1.321 (Med ≈ -0.528) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -1.321 (W ≈ 0.000, L ≈ -1.321)
+
+Tournament summary (by absolute impact):
+  - Smash Masterclass 6: 6-2 (w=15.00-5.00) | Abs ≈ 2.644 | Signed ≈ 0.003
+Total sets across tournaments: 8 | Total signed impact ≈ 0.003 | Total abs impact ≈ 2.644
+
+Tournaments by signed impact (best -> worst):
+  - Smash Masterclass 6: 6-2 | Signed ≈ 0.003 | Abs ≈ 2.644
+
+Quick summary:
+  - Most impactful (by Abs): Smash Masterclass 6.csv -> 6-2 | Abs ≈ 2.644 | Signed ≈ 0.003
+  - Best tournament (by Signed): Smash Masterclass 6.csv -> 6-2 | Signed ≈ 0.003 | Abs ≈ 2.644
+  - Worst tournament (by Signed): Smash Masterclass 6.csv -> 6-2 | Signed ≈ 0.003 | Abs ≈ 2.644

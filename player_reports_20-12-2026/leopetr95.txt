@@ -1,0 +1,33 @@
+Report per leopetr95 (#349)
+Ability: -2.6149
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 2-4 (33.3%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Trav                      (#335) | 1-0 (w=1.00-0.00) | Loss ≈ 0.950 | Vitt Tot ≈ 0.613 (Med ≈ 0.613) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.613 (Med ≈ 0.613) | Tournaments: Path to Glory 23
+  Tournaments by impact (most -> least):
+    - Path to Glory 23: 1-0 (w=1.00-0.00) | Tot ≈ 0.613 (W ≈ 0.613, L ≈ -0.000)
+vs King Gamer                (#299) | 0-1 (w=0.00-1.00) | Loss ≈ 0.084 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.080 (Med ≈ -0.080) | Tot ≈ -0.080 (Med ≈ -0.080) | Tournaments: Path to Glory 23
+  Tournaments by impact (most -> least):
+    - Path to Glory 23: 0-1 (w=0.00-1.00) | Tot ≈ -0.080 (W ≈ 0.000, L ≈ -0.080)
+vs DeniSmash                 (#357) | 0-1 (w=0.00-1.00) | Loss ≈ 0.763 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.534 (Med ≈ -0.534) | Tot ≈ -0.534 (Med ≈ -0.534) | Tournaments: Path to Glory 23
+  Tournaments by impact (most -> least):
+    - Path to Glory 23: 0-1 (w=0.00-1.00) | Tot ≈ -0.534 (W ≈ 0.000, L ≈ -0.534)
+
+Tournament summary (by absolute impact):
+  - Path to Glory 23: 1-2 (w=1.00-2.00) | Abs ≈ 1.227 | Signed ≈ -0.001
+Total sets across tournaments: 3 | Total signed impact ≈ -0.001 | Total abs impact ≈ 1.227
+
+Tournaments by signed impact (best -> worst):
+  - Path to Glory 23: 1-2 | Signed ≈ -0.001 | Abs ≈ 1.227
+
+Quick summary:
+  - Most impactful (by Abs): Path to Glory 23.csv -> 1-2 | Abs ≈ 1.227 | Signed ≈ -0.001
+  - Best tournament (by Signed): Path to Glory 23.csv -> 1-2 | Signed ≈ -0.001 | Abs ≈ 1.227
+  - Worst tournament (by Signed): Path to Glory 23.csv -> 1-2 | Signed ≈ -0.001 | Abs ≈ 1.227

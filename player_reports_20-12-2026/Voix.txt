@@ -1,0 +1,99 @@
+Report per Voix (#113) (#81)
+Ability: 5.5810
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-2 (0.0%)
+Record vs Top 50 ITA: 0-5 (0.0%)
+Record vs Tutti: 26-20 (56.5%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs EdgyKing                  (#70) | 1-0 (w=1.00-0.00) | Loss ≈ 1.908 | Vitt Tot ≈ 0.852 (Med ≈ 0.852) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.852 (Med ≈ 0.852) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.852 (W ≈ 0.852, L ≈ -0.000)
+vs CalQ                      (#151) | 1-0 (w=1.50-0.00) | Loss ≈ 0.568 | Vitt Tot ≈ 0.473 (Med ≈ 0.315) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.473 (Med ≈ 0.315) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.473 (W ≈ 0.473, L ≈ -0.000)
+vs Jungle                    (#136) | 1-0 (w=1.50-0.00) | Loss ≈ 0.562 | Vitt Tot ≈ 0.469 (Med ≈ 0.312) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.469 (Med ≈ 0.312) | Tournaments: Milano Smash District - XXXIV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.469 (W ≈ 0.469, L ≈ -0.000)
+vs Ikleos                    (#164) | 1-0 (w=1.00-0.00) | Loss ≈ 0.181 | Vitt Tot ≈ 0.165 (Med ≈ 0.165) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.165 (Med ≈ 0.165) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.165 (W ≈ 0.165, L ≈ -0.000)
+vs Xentor                    (#188) | 1-0 (w=1.50-0.00) | Loss ≈ 0.129 | Vitt Tot ≈ 0.124 (Med ≈ 0.082) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.124 (Med ≈ 0.082) | Tournaments: Milano Smash District - XMAS
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XMAS: 1-0 (w=1.50-0.00) | Tot ≈ 0.124 (W ≈ 0.124, L ≈ -0.000)
+vs psyvern                   (#235) | 1-0 (w=1.50-0.00) | Loss ≈ 0.029 | Vitt Tot ≈ 0.029 (Med ≈ 0.019) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.029 (Med ≈ 0.019) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.029 (W ≈ 0.029, L ≈ -0.000)
+vs Kermit                    (#262) | 1-0 (w=1.50-0.00) | Loss ≈ 0.011 | Vitt Tot ≈ 0.011 (Med ≈ 0.007) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.011 (Med ≈ 0.007) | Tournaments: Milano Smash District - XXXIV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.011 (W ≈ 0.011, L ≈ -0.000)
+vs ZeroTwo                   (#274) | 1-0 (w=2.50-0.00) | Loss ≈ 0.010 | Vitt Tot ≈ 0.010 (Med ≈ 0.004) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.010 (Med ≈ 0.004) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.010 (W ≈ 0.010, L ≈ -0.000)
+vs SuperPizza                (#264) | 1-0 (w=1.00-0.00) | Loss ≈ 0.007 | Vitt Tot ≈ 0.007 (Med ≈ 0.007) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.007 (Med ≈ 0.007) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.007 (W ≈ 0.007, L ≈ -0.000)
+vs Minos                     (#275) | 1-0 (w=1.50-0.00) | Loss ≈ 0.006 | Vitt Tot ≈ 0.006 (Med ≈ 0.004) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.006 (Med ≈ 0.004) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.006 (W ≈ 0.006, L ≈ -0.000)
+vs Lil Cate                  (#294) | 1-0 (w=1.50-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.002) | Tournaments: Milano Smash District - XMAS
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XMAS: 1-0 (w=1.50-0.00) | Tot ≈ 0.003 (W ≈ 0.003, L ≈ -0.000)
+vs Ixumy                     (#309) | 1-0 (w=2.50-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.001) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.003 (W ≈ 0.003, L ≈ -0.000)
+vs catti                     (#496) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Milano Smash District - XXXIV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Siron                     (#12) | 0-1 (w=0.00-1.00) | Loss ≈ 0.008 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.008 (Med ≈ -0.008) | Tot ≈ -0.008 (Med ≈ -0.008) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.008 (W ≈ 0.000, L ≈ -0.008)
+vs Picio                     (#22) | 0-1 (w=0.00-1.50) | Loss ≈ 0.037 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.036 (Med ≈ -0.024) | Tot ≈ -0.036 (Med ≈ -0.024) | Tournaments: Milano Smash District - XMAS
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XMAS: 0-1 (w=0.00-1.50) | Tot ≈ -0.036 (W ≈ 0.000, L ≈ -0.036)
+vs D.I.B.L.                  (#57) | 0-1 (w=0.00-1.50) | Loss ≈ 0.148 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.141 (Med ≈ -0.094) | Tot ≈ -0.141 (Med ≈ -0.094) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.141 (W ≈ 0.000, L ≈ -0.141)
+vs Zhab                      (#41) | 0-1 (w=0.00-2.50) | Loss ≈ 0.182 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.175 (Med ≈ -0.070) | Tot ≈ -0.175 (Med ≈ -0.070) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.175 (W ≈ 0.000, L ≈ -0.175)
+vs Loewe                     (#66) | 0-1 (w=0.00-1.00) | Loss ≈ 0.194 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.176 (Med ≈ -0.176) | Tot ≈ -0.176 (Med ≈ -0.176) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.176 (W ≈ 0.000, L ≈ -0.176)
+vs Francyyy                  (#46) | 0-1 (w=0.00-2.50) | Loss ≈ 0.191 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.184 (Med ≈ -0.074) | Tot ≈ -0.184 (Med ≈ -0.074) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.184 (W ≈ 0.000, L ≈ -0.184)
+vs Mattroid                  (#81) | 0-1 (w=0.00-1.50) | Loss ≈ 0.482 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.412 (Med ≈ -0.275) | Tot ≈ -0.412 (Med ≈ -0.275) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.412 (W ≈ 0.000, L ≈ -0.412)
+vs Extrick                   (#88) | 0-1 (w=0.00-1.50) | Loss ≈ 0.611 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.502 (Med ≈ -0.335) | Tot ≈ -0.502 (Med ≈ -0.335) | Tournaments: Milano Smash District - XXXIV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXIV: 0-1 (w=0.00-1.50) | Tot ≈ -0.502 (W ≈ 0.000, L ≈ -0.502)
+vs Diragon                   (#65) | 0-2 (w=0.00-3.00) | Loss ≈ 0.564 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.514 (Med ≈ -0.171) | Tot ≈ -0.514 (Med ≈ -0.171) | Tournaments: Milano Smash District - XMAS, Milano Smash District - XXXIV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XMAS: 0-1 (w=0.00-1.50) | Tot ≈ -0.257 (W ≈ 0.000, L ≈ -0.257)
+    - Milano Smash District - XXXIV: 0-1 (w=0.00-1.50) | Tot ≈ -0.257 (W ≈ 0.000, L ≈ -0.257)
+
+Tournament summary (by absolute impact):
+  - Milano Smash District - XXXIV: 3-2 (w=4.50-3.00) | Abs ≈ 1.238 | Signed ≈ -0.279
+  - Ducato Binding Blade: 3-2 (w=3.00-2.00) | Abs ≈ 1.208 | Signed ≈ 0.839
+  - Boja Taunt! 1: 3-2 (w=4.50-3.00) | Abs ≈ 1.061 | Signed ≈ -0.046
+  - Milano Smash District - XMAS: 2-2 (w=3.00-3.00) | Abs ≈ 0.420 | Signed ≈ -0.166
+  - Smash Masterclass 6: 2-2 (w=5.00-5.00) | Abs ≈ 0.373 | Signed ≈ -0.347
+Total sets across tournaments: 23 | Total signed impact ≈ 0.001 | Total abs impact ≈ 4.300
+
+Tournaments by signed impact (best -> worst):
+  - Ducato Binding Blade: 3-2 | Signed ≈ 0.839 | Abs ≈ 1.208
+  - Boja Taunt! 1: 3-2 | Signed ≈ -0.046 | Abs ≈ 1.061
+  - Milano Smash District - XMAS: 2-2 | Signed ≈ -0.166 | Abs ≈ 0.420
+  - Milano Smash District - XXXIV: 3-2 | Signed ≈ -0.279 | Abs ≈ 1.238
+  - Smash Masterclass 6: 2-2 | Signed ≈ -0.347 | Abs ≈ 0.373
+
+Quick summary:
+  - Most impactful (by Abs): Milano Smash District - XXXIV.csv -> 3-2 | Abs ≈ 1.238 | Signed ≈ -0.279
+  - Best tournament (by Signed): Ducato Binding Blade.csv -> 3-2 | Signed ≈ 0.839 | Abs ≈ 1.208
+  - Worst tournament (by Signed): Smash Masterclass 6.csv -> 2-2 | Signed ≈ -0.347 | Abs ≈ 0.373

@@ -1,0 +1,5 @@
+,reverseZ,Linux,Loby,Todegemaru
+reverseZ,--,1 -- 0,1 -- 0,1 -- 0
+Linux,0 -- 1,--,1 -- 0,1 -- 0
+Loby,0 -- 1,0 -- 1,--,1 -- 0
+Todegemaru,0 -- 1,0 -- 1,0 -- 1,--

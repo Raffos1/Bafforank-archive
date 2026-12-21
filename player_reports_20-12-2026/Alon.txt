@@ -1,0 +1,39 @@
+Report per Alon (#295)
+Ability: -0.2739
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 6-4 (60.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Abrah_                    (#383) | 1-0 (w=0.75-0.00) | Loss ≈ 0.008 | Vitt Tot ≈ 0.008 (Med ≈ 0.011) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.008 (Med ≈ 0.011) | Tournaments: Caprato con la Salsa! #3
+  Tournaments by impact (most -> least):
+    - Caprato con la Salsa! #3: 1-0 (w=0.75-0.00) | Tot ≈ 0.008 (W ≈ 0.008, L ≈ -0.000)
+vs Ace                       (#489) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Caprato con la Salsa! #3
+  Tournaments by impact (most -> least):
+    - Caprato con la Salsa! #3: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Daniov54                  (#499) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Caprato con la Salsa! #3
+  Tournaments by impact (most -> least):
+    - Caprato con la Salsa! #3: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Wavelight                 (#141) | 0-1 (w=0.00-0.75) | Loss ≈ 0.003 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.003 (Med ≈ -0.004) | Tot ≈ -0.003 (Med ≈ -0.004) | Tournaments: Caprato con la Salsa! #3
+  Tournaments by impact (most -> least):
+    - Caprato con la Salsa! #3: 0-1 (w=0.00-0.75) | Tot ≈ -0.003 (W ≈ 0.000, L ≈ -0.003)
+vs Greed                     (#152) | 0-1 (w=0.00-0.75) | Loss ≈ 0.005 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.005 (Med ≈ -0.007) | Tot ≈ -0.005 (Med ≈ -0.007) | Tournaments: Caprato con la Salsa! #3
+  Tournaments by impact (most -> least):
+    - Caprato con la Salsa! #3: 0-1 (w=0.00-0.75) | Tot ≈ -0.005 (W ≈ 0.000, L ≈ -0.005)
+
+Tournament summary (by absolute impact):
+  - Caprato con la Salsa! #3: 3-2 (w=2.25-1.50) | Abs ≈ 0.016 | Signed ≈ -0.000
+Total sets across tournaments: 5 | Total signed impact ≈ -0.000 | Total abs impact ≈ 0.016
+
+Tournaments by signed impact (best -> worst):
+  - Caprato con la Salsa! #3: 3-2 | Signed ≈ -0.000 | Abs ≈ 0.016
+
+Quick summary:
+  - Most impactful (by Abs): Caprato con la Salsa! #3.csv -> 3-2 | Abs ≈ 0.016 | Signed ≈ -0.000
+  - Best tournament (by Signed): Caprato con la Salsa! #3.csv -> 3-2 | Signed ≈ -0.000 | Abs ≈ 0.016
+  - Worst tournament (by Signed): Caprato con la Salsa! #3.csv -> 3-2 | Signed ≈ -0.000 | Abs ≈ 0.016

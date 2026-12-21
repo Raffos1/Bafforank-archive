@@ -1,0 +1,55 @@
+Report per Kapra (#251) (#160)
+Ability: 1.1334
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 6-12 (33.3%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Harmonia                  (#260) | 1-0 (w=1.00-0.00) | Loss ≈ 0.585 | Vitt Tot ≈ 0.443 (Med ≈ 0.443) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.443 (Med ≈ 0.443) | Tournaments: Victory Road 44
+  Tournaments by impact (most -> least):
+    - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.443 (W ≈ 0.443, L ≈ -0.000)
+vs Kayser95 (BR)             (#376.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.005 (Med ≈ 0.005) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.005 (Med ≈ 0.005) | Tournaments: Victory Road 44
+  Tournaments by impact (most -> least):
+    - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.005 (W ≈ 0.005, L ≈ -0.000)
+vs Fents                     (#442) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Victory Road 43
+  Tournaments by impact (most -> least):
+    - Victory Road 43: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Olaf                      (#115) | 0-1 (w=0.00-1.00) | Loss ≈ 0.011 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.011 (Med ≈ -0.011) | Tot ≈ -0.011 (Med ≈ -0.011) | Tournaments: Victory Road 44
+  Tournaments by impact (most -> least):
+    - Victory Road 44: 0-1 (w=0.00-1.00) | Tot ≈ -0.011 (W ≈ 0.000, L ≈ -0.011)
+vs MisterVreo                (#128) | 0-1 (w=0.00-1.00) | Loss ≈ 0.014 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.014 (Med ≈ -0.014) | Tot ≈ -0.014 (Med ≈ -0.014) | Tournaments: Victory Road 43
+  Tournaments by impact (most -> least):
+    - Victory Road 43: 0-1 (w=0.00-1.00) | Tot ≈ -0.014 (W ≈ 0.000, L ≈ -0.014)
+vs genyo                     (#143) | 0-1 (w=0.00-1.00) | Loss ≈ 0.021 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.021 (Med ≈ -0.021) | Tot ≈ -0.021 (Med ≈ -0.021) | Tournaments: Victory Road 43
+  Tournaments by impact (most -> least):
+    - Victory Road 43: 0-1 (w=0.00-1.00) | Tot ≈ -0.021 (W ≈ 0.000, L ≈ -0.021)
+vs Foxelby                   (#167) | 0-1 (w=0.00-1.00) | Loss ≈ 0.056 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.055 (Med ≈ -0.055) | Tot ≈ -0.055 (Med ≈ -0.055) | Tournaments: Victory Road 44
+  Tournaments by impact (most -> least):
+    - Victory Road 44: 0-1 (w=0.00-1.00) | Tot ≈ -0.055 (W ≈ 0.000, L ≈ -0.055)
+vs Xentor                    (#188) | 0-1 (w=0.00-1.00) | Loss ≈ 0.105 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.100 (Med ≈ -0.100) | Tot ≈ -0.100 (Med ≈ -0.100) | Tournaments: Victory Road 45
+  Tournaments by impact (most -> least):
+    - Victory Road 45: 0-1 (w=0.00-1.00) | Tot ≈ -0.100 (W ≈ 0.000, L ≈ -0.100)
+vs b00gard                   (#220) | 0-1 (w=0.00-1.00) | Loss ≈ 0.285 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.248 (Med ≈ -0.248) | Tot ≈ -0.248 (Med ≈ -0.248) | Tournaments: Victory Road 45
+  Tournaments by impact (most -> least):
+    - Victory Road 45: 0-1 (w=0.00-1.00) | Tot ≈ -0.248 (W ≈ 0.000, L ≈ -0.248)
+
+Tournament summary (by absolute impact):
+  - Victory Road 44: 2-2 (w=2.00-2.00) | Abs ≈ 0.513 | Signed ≈ 0.382
+  - Victory Road 45: 0-2 (w=0.00-2.00) | Abs ≈ 0.348 | Signed ≈ -0.348
+  - Victory Road 43: 1-2 (w=1.00-2.00) | Abs ≈ 0.035 | Signed ≈ -0.034
+Total sets across tournaments: 9 | Total signed impact ≈ 0.000 | Total abs impact ≈ 0.896
+
+Tournaments by signed impact (best -> worst):
+  - Victory Road 44: 2-2 | Signed ≈ 0.382 | Abs ≈ 0.513
+  - Victory Road 43: 1-2 | Signed ≈ -0.034 | Abs ≈ 0.035
+  - Victory Road 45: 0-2 | Signed ≈ -0.348 | Abs ≈ 0.348
+
+Quick summary:
+  - Most impactful (by Abs): Victory Road 44.csv -> 2-2 | Abs ≈ 0.513 | Signed ≈ 0.382
+  - Best tournament (by Signed): Victory Road 44.csv -> 2-2 | Signed ≈ 0.382 | Abs ≈ 0.513
+  - Worst tournament (by Signed): Victory Road 45.csv -> 0-2 | Signed ≈ -0.348 | Abs ≈ 0.348

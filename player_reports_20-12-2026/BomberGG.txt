@@ -1,0 +1,42 @@
+Report per BomberGG (#230)
+Ability: 1.9231
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-1 (0.0%)
+Record vs Tutti: 8-4 (66.7%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs hiro                      (#247) | 1-0 (w=0.75-0.00) | Loss ≈ 0.319 | Vitt Tot ≈ 0.260 (Med ≈ 0.346) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.260 (Med ≈ 0.346) | Tournaments: Super Smash Brothers Club 3rd Edition
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club 3rd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.260 (W ≈ 0.260, L ≈ -0.000)
+vs Alex Emp                  (#307) | 1-0 (w=0.75-0.00) | Loss ≈ 0.039 | Vitt Tot ≈ 0.038 (Med ≈ 0.051) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.038 (Med ≈ 0.051) | Tournaments: Super Smash Brothers Club 3rd Edition
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club 3rd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.038 (W ≈ 0.038, L ≈ -0.000)
+vs Delta                     (#478) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Super Smash Brothers Club 3rd Edition
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club 3rd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Tommax                    (#512) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Super Smash Brothers Club 3rd Edition
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club 3rd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs BigEma                    (#44) | 0-1 (w=0.00-0.75) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.002) | Tot ≈ -0.001 (Med ≈ -0.002) | Tournaments: Super Smash Brothers Club 3rd Edition
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club 3rd Edition: 0-1 (w=0.00-0.75) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
+vs diegorz                   (#211) | 0-1 (w=0.00-0.75) | Loss ≈ 0.377 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.296 (Med ≈ -0.395) | Tot ≈ -0.296 (Med ≈ -0.395) | Tournaments: Super Smash Brothers Club 3rd Edition
+  Tournaments by impact (most -> least):
+    - Super Smash Brothers Club 3rd Edition: 0-1 (w=0.00-0.75) | Tot ≈ -0.296 (W ≈ 0.000, L ≈ -0.296)
+
+Tournament summary (by absolute impact):
+  - Super Smash Brothers Club 3rd Edition: 4-2 (w=3.00-1.50) | Abs ≈ 0.595 | Signed ≈ 0.000
+Total sets across tournaments: 6 | Total signed impact ≈ 0.000 | Total abs impact ≈ 0.595
+
+Tournaments by signed impact (best -> worst):
+  - Super Smash Brothers Club 3rd Edition: 4-2 | Signed ≈ 0.000 | Abs ≈ 0.595
+
+Quick summary:
+  - Most impactful (by Abs): Super Smash Brothers Club 3rd Edition.csv -> 4-2 | Abs ≈ 0.595 | Signed ≈ 0.000
+  - Best tournament (by Signed): Super Smash Brothers Club 3rd Edition.csv -> 4-2 | Signed ≈ 0.000 | Abs ≈ 0.595
+  - Worst tournament (by Signed): Super Smash Brothers Club 3rd Edition.csv -> 4-2 | Signed ≈ 0.000 | Abs ≈ 0.595

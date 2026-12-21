@@ -1,0 +1,33 @@
+Report per CIMOLIX (#110)
+Ability: 5.6360
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 0-1 (0.0%)
+Record vs Tutti: 2-4 (33.3%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Macho                     (#106) | 1-0 (w=1.70-0.00) | Loss ≈ 0.964 | Vitt Tot ≈ 0.736 (Med ≈ 0.433) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.736 (Med ≈ 0.433) | Tournaments: Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.736 (W ≈ 0.736, L ≈ -0.000)
+vs Siron                     (#12) | 0-1 (w=0.00-1.70) | Loss ≈ 0.020 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.020 (Med ≈ -0.012) | Tot ≈ -0.020 (Med ≈ -0.012) | Tournaments: Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVI: 0-1 (w=0.00-1.70) | Tot ≈ -0.020 (W ≈ 0.000, L ≈ -0.020)
+vs Extrick                   (#88) | 0-1 (w=0.00-1.70) | Loss ≈ 0.927 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.715 (Med ≈ -0.420) | Tot ≈ -0.715 (Med ≈ -0.420) | Tournaments: Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVI: 0-1 (w=0.00-1.70) | Tot ≈ -0.715 (W ≈ 0.000, L ≈ -0.715)
+
+Tournament summary (by absolute impact):
+  - Milano Smash District - XXXVI: 1-2 (w=1.70-3.40) | Abs ≈ 1.471 | Signed ≈ 0.001
+Total sets across tournaments: 3 | Total signed impact ≈ 0.001 | Total abs impact ≈ 1.471
+
+Tournaments by signed impact (best -> worst):
+  - Milano Smash District - XXXVI: 1-2 | Signed ≈ 0.001 | Abs ≈ 1.471
+
+Quick summary:
+  - Most impactful (by Abs): Milano Smash District - XXXVI.csv -> 1-2 | Abs ≈ 1.471 | Signed ≈ 0.001
+  - Best tournament (by Signed): Milano Smash District - XXXVI.csv -> 1-2 | Signed ≈ 0.001 | Abs ≈ 1.471
+  - Worst tournament (by Signed): Milano Smash District - XXXVI.csv -> 1-2 | Signed ≈ 0.001 | Abs ≈ 1.471

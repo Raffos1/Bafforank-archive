@@ -17,6 +17,11 @@ not committed; GitHub Actions builds and deploys it automatically on pushes to
 pages, with player names linking back to available profiles.
 Player profiles also include each matching historical placement from
 `progetto modifica psd/prev ranking.txt`, including honorable mentions.
+The homepage keeps dated `player_rankings DD MM YYYY.txt` snapshots, lets
+visitors switch between them, and shows movement against the preceding
+snapshot; the earliest available ranking has no movement indicators.
+Tournament CSVs in matrix form use their listed player order for placements,
+with played matches counted from non-zero head-to-head results.
 The Bafforank logo is used in the home and player headers and as the site
 favicon; its source image is `bafforank-logo.png`.
 

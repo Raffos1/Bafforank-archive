@@ -4,6 +4,7 @@ Run this file with Python and open http://127.0.0.1:8000.
 """
 import ast
 import csv
+from datetime import datetime
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, quote, unquote, urlparse
@@ -13,8 +14,8 @@ import json
 import os
 import re
 
-FILE_NAME = "player_rankings 14 12 2026.txt"
-REPORT_DIR = Path(__file__).with_name("player_reports_14-12-2026")
+FILE_NAME = "player_rankings 21 12 2026.txt"
+REPORT_DIR = Path(__file__).with_name("player_reports_20-12-2026")
 CHARACTER_MAP_FILE = Path(__file__).with_name("progetto modifica psd") / "region_logo_map.py"
 CHARACTER_ICON_DIR = Path(__file__).with_name("characters")
 REGION_ICON_DIR = Path(__file__).with_name("progetto modifica psd") / "regioni"
@@ -317,10 +318,48 @@ def previous_rankings_for_player(name):
 
 def load_standings_file(path):
 	with path.open(encoding="utf-8-sig", newline="") as file:
-		reader = csv.DictReader(file)
-		required_columns = {"Rank", "Player", "Matches"}
-		if not reader.fieldnames or not required_columns.issubset(reader.fieldnames):
+		rows = list(csv.reader(file))
+	if not rows:
+		return []
+
+	fieldnames = {field.strip() for field in rows[0]}
+	required_columns = {"Rank", "Player", "Matches"}
+	if not required_columns.issubset(fieldnames):
+		matrix_names = [name.strip() for name in rows[0][1:]]
+		matrix_rows = rows[1:]
+		if not rows[0] or rows[0][0].strip() or not all(matrix_names):
 			raise ValueError(f"Missing Rank, Player, or Matches columns in {path}")
+		if len(set(matrix_names)) != len(matrix_names):
+			raise ValueError(f"Duplicate player names in standings matrix {path}")
+		if len(matrix_rows) != len(matrix_names):
+			raise ValueError(f"Player row count does not match standings matrix header in {path}")
+
+		entries = []
+		for rank, (player_name, row) in enumerate(zip(matrix_names, matrix_rows), start=1):
+			if not row or row[0].strip() != player_name:
+				raise ValueError(f"Player row order does not match standings matrix header in {path}")
+			if len(row) != len(matrix_names) + 1:
+				raise ValueError(f"Invalid standings matrix row width in {path}")
+			matches_played = 0
+			for opponent_index, result in enumerate(row[1:]):
+				if opponent_index == rank - 1:
+					continue
+				match = re.fullmatch(r"\s*(\d+)\s*--\s*(\d+)\s*", result)
+				if not match:
+					raise ValueError(f"Invalid match result {result!r} in {path}")
+				if int(match.group(1)) + int(match.group(2)) > 0:
+					matches_played += 1
+			entries.append({
+				"name": player_name,
+				"rank": rank,
+				"matches": matches_played,
+				"keys": standing_name_keys(player_name),
+			})
+		# Matrix exports keep players in placement order across their header and row labels.
+		return entries
+
+	with path.open(encoding="utf-8-sig", newline="") as file:
+		reader = csv.DictReader(file)
 		entries = []
 		for row in reader:
 			player_name = (row.get("Player") or "").strip()
@@ -616,7 +655,7 @@ def parse_data(text):
 				highlights, rival = fields[12:14]
 			rating, rating_source = displayed_rating(ability, manual)
 			players.append({
-				"rank": rank, "name": name, "country_code": country_code,
+				"rank": rank, "source_order": len(players), "name": name, "country_code": country_code,
 				"flag": flag, "country_flag_svg": country_code in COUNTRY_FLAG_SVGS,
 				"character_icon": character_for_player(name),
 				"character_group": character_group_for_player(name),
@@ -660,6 +699,25 @@ def opponent_link_markup(name, report_keys):
 		return content
 	href = html.escape(f"/player?name={quote(display_name, safe='')}", quote=True)
 	return f'<a class="opponent-link" href="{href}">{content}</a>'
+
+
+def load_ranking_snapshots():
+	snapshots = []
+	for path in Path(__file__).parent.glob("player_rankings *.txt"):
+		match = re.fullmatch(r"player_rankings (\d{2} \d{2} \d{4})", path.stem)
+		if not match:
+			continue
+		ranking_date = datetime.strptime(match.group(1), "%d %m %Y").date()
+		players = parse_data(path.read_text(encoding="utf-8-sig"))
+		for player in players:
+			player["comparison_keys"] = previous_ranking_name_keys(player["name"])
+		snapshots.append({
+			"date": ranking_date.isoformat(),
+			"date_label": ranking_date.strftime("%d/%m/%Y"),
+			"source": path.name,
+			"players": players,
+		})
+	return sorted(snapshots, key=lambda snapshot: snapshot["date"])
 
 
 def parse_tournament_summary(report_text):
@@ -971,14 +1029,15 @@ PAGE = r'''<!doctype html><html lang="en"><head><meta charset="utf-8">
 .player-link{color:inherit;text-decoration:none}.player-link:hover{color:var(--accent);text-decoration:underline}.character-icon{width:30px;height:30px;object-fit:contain;vertical-align:middle;margin-right:7px}.region-icon{width:24px;height:24px;object-fit:contain;vertical-align:middle;margin-right:8px}.region-icon,.character-icon{cursor:pointer;transition:transform .15s,filter .15s}.region-icon:hover,.character-icon:hover,.region-icon:focus-visible,.character-icon:focus-visible,.region-icon.active,.character-icon.active{filter:drop-shadow(0 0 5px var(--accent));transform:scale(1.08);outline:none}.profile-character{width:72px;height:72px;object-fit:contain;vertical-align:middle;margin-right:12px}.country-flag{width:20px;height:14px;object-fit:cover;vertical-align:middle;margin-right:5px;border-radius:2px}.country-flag-fallback{margin-right:5px;font-family:"Segoe UI Emoji",sans-serif}.rating{color:var(--accent);font-weight:700}.manual-marker{margin-left:2px;color:var(--muted);font-size:.72em;vertical-align:super;cursor:help}
 .brand-home{display:flex;align-items:center;gap:10px;min-width:0;color:inherit;text-decoration:none}.brand-home:hover .brand{color:var(--accent)}.brand-logo{display:block;width:58px;height:58px;flex:none;object-fit:contain}
 @media(max-width:600px){.top{gap:10px}.brand-home{gap:8px}.brand-logo{width:44px;height:44px}.source{text-align:right;max-width:42%;overflow-wrap:anywhere}}
+.hero-controls{display:flex;align-items:end;gap:10px;flex-wrap:wrap}.ranking-date-label{display:grid;gap:4px;color:var(--muted);font-size:11px}.rank-up{color:#b9e789;font-weight:700}.rank-down{color:#ff9b8e;font-weight:700}.rank-new{color:#8eb8ff;font-size:10px;font-weight:700;text-transform:uppercase}.rank-stable{color:var(--muted)}th:nth-child(2){min-width:0}th:nth-child(3){min-width:180px;text-align:left}td:nth-child(3){text-align:left}
 </style></head><body><main class="wrap">
 <header class="top"><a class="brand-home" href="./index.html"><img class="brand-logo" src="./bafforank-logo.png" alt="Bafforank"><span class="brand">PLAYER INDEX<small>COMPETITIVE CATALOGUE</small></span></a><div class="source" id="source">Loading rankings…</div></header>
-<section class="hero"><div><div class="eyebrow">Bradley–Terry · 14 Dec 2026</div><h1>Player rankings</h1><p>Browse player abilities, results, rivalries and tournament records.</p></div><label class="upload">Load rankings TXT<input id="file" type="file" accept=".txt,text/plain"></label></section>
+<section class="hero"><div><div class="eyebrow">Bradley–Terry · player rankings</div><h1>Player rankings</h1><p>Browse player abilities, results, rivalries and tournament records.</p></div><div class="hero-controls"><label class="ranking-date-label" for="ranking-date">Ranking date<select id="ranking-date" class="control"></select></label><label class="upload">Load rankings TXT<input id="file" type="file" accept=".txt,text/plain"></label></div></section>
 <section class="stats"><div class="stat"><div class="label">Players indexed</div><div class="value" id="total">—</div><div class="sub">Ranked and invader entries</div></div><div class="stat"><div class="label">Top rating</div><div class="value" id="best">—</div><div class="sub" id="bestname">Highest rated player</div></div><div class="stat"><div class="label">Invaders</div><div class="value" id="invaders">—</div><div class="sub">International entries</div></div></section>
 <section class="box"><div class="toolbar"><input id="search" class="search" placeholder="Search players…" autocomplete="off"><select id="sort" class="control"><option value="rank">Sort: rank</option><option value="rating">Rating</option><option value="winrate">Win rate</option><option value="tournaments">Tournaments</option><option value="name">Name</option></select><select id="direction" class="control"><option value="top">Top first</option><option value="bottom">Bottom first</option></select><select id="filter" class="control"><option value="all">Any win rate</option><option value="60">60%+</option><option value="75">75%+</option><option value="low">Below 50%</option></select><span class="count" id="count"></span></div>
-<nav class="tabs"><button class="tab" data-tab="all">All players</button><button class="tab" data-tab="rankings">Ranked</button><button class="tab" data-tab="invaders">Invaders</button><button class="tab active" data-tab="qualified">Ranking Qualified</button></nav><div class="filterbar" id="filterbar" hidden></div><div class="tablewrap"><table><thead><tr><th>Rank</th><th>Player</th><th>Rating</th><th>Manual</th><th>Tournaments</th><th>S+</th><th>A</th><th>B</th><th>C</th><th>D</th><th>Sets</th><th>Opponents</th><th>Win rate</th><th>Top 20</th><th>Top 50</th></tr></thead><tbody id="rows"></tbody></table><div class="empty" id="empty" hidden>No matching players.</div></div><div class="note">Click a player for full details; click metrics, region logos or character icons to filter. Character filters include every skin of that character. The Rating column uses Manual whenever it differs from Ability; manually chosen values are marked. Ranking Qualified includes ranked players with 3+ tournaments and at least one S+/A/B/C result, excluding M4E. Use “Load rankings TXT” if your file is not beside this script.</div></section></main>
+<nav class="tabs"><button class="tab" data-tab="all">All players</button><button class="tab" data-tab="rankings">Ranked</button><button class="tab" data-tab="invaders">Invaders</button><button class="tab active" data-tab="qualified">Ranking Qualified</button></nav><div class="filterbar" id="filterbar" hidden></div><div class="tablewrap"><table><thead><tr><th>Rank</th><th>Change</th><th>Player</th><th>Rating</th><th>Manual</th><th>Tournaments</th><th>S+</th><th>A</th><th>B</th><th>C</th><th>D</th><th>Sets</th><th>Opponents</th><th>Win rate</th><th>Top 20</th><th>Top 50</th></tr></thead><tbody id="rows"></tbody></table><div class="empty" id="empty" hidden>No matching players.</div></div><div class="note">Click a player for full details; click metrics, region logos or character icons to filter. Character filters include every skin of that character. The Rating column uses Manual whenever it differs from Ability; manually chosen values are marked. Ranking Qualified includes ranked players with 3+ tournaments and at least one S+/A/B/C result, excluding M4E. The change column compares the selected ranking with the previous date.</div></section></main>
 <script>
-let data=[],tab='qualified',metricFilters={};const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),n=x=>parseFloat(String(x||'').replace(/[^\d.-]/g,''))||0,filterNames={rating:'Rating',manual:'Manual',tournaments:'Tournaments','tier-0':'S+ tier','tier-1':'A tier','tier-2':'B tier','tier-3':'C tier','tier-4':'D tier',sets:'Sets',opponents:'Opponents',winrate:'Win rate',top20:'Top 20',top50:'Top 50',region_icon:'Region icon',character_group:'Character'};
+let data=[],rankings=[],selectedRanking=0,tab='qualified',metricFilters={};const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),n=x=>parseFloat(String(x||'').replace(/[^\d.-]/g,''))||0,filterNames={rating:'Rating',manual:'Manual',tournaments:'Tournaments','tier-0':'S+ tier','tier-1':'A tier','tier-2':'B tier','tier-3':'C tier','tier-4':'D tier',sets:'Sets',opponents:'Opponents',winrate:'Win rate',top20:'Top 20',top50:'Top 50',region_icon:'Region icon',character_group:'Character'};
 function metricButton(field,value){const label=filterNames[field],selected=metricFilters[field]===String(value);return `<button type="button" class="metric-filter${selected?' active':''}" data-filter-field="${field}" data-filter-value="${esc(value)}" title="Click to filter by ${label}: ${esc(value)}">${esc(value)}</button>`}
 function filterValueLabel(field,value){return field==='region_icon'?value.replace(/\.png$/i,''):value}
 function regionMarker(p){if(!p.region_icon)return '';const active=metricFilters.region_icon===p.region_icon?' active':'';return `<img class="region-icon${active}" data-icon-filter="region_icon" data-filter-value="${esc(p.region_icon)}" src="/region-icons/${encodeURIComponent(p.region_icon)}" alt="" role="button" tabindex="0" aria-label="Filter by region logo" title="Filter by region logo" loading="lazy">`}
@@ -987,22 +1046,32 @@ function flagIcon(p){if(!p.flag)return '';return p.country_flag_svg?`<img class=
 function toggleIconFilter(icon){const{iconFilter,filterValue}=icon.dataset;if(metricFilters[iconFilter]===filterValue)delete metricFilters[iconFilter];else metricFilters[iconFilter]=filterValue;render()}
 function isQualified(p){return p.type==='rankings'&&p.name.toLowerCase()!=='m4e'&&n(p.tournaments)>=3&&p.tiers.slice(0,4).some(t=>n(t)>0)}
 function updateFilterbar(){const filters=Object.entries(metricFilters);$('#filterbar').hidden=!filters.length;$('#filterbar').innerHTML=filters.length?`Filtered by: ${filters.map(([field,value])=>`<button class="filter-chip" data-clear-filter="${field}">${filterNames[field]}: ${esc(filterValueLabel(field,value))} ×</button>`).join('')}<button class="filter-clear" data-clear-all>Clear filters</button>`:''}
-function rankMapForTab(){
- const group=tab==='qualified'?data.filter(isQualified):[...data];
- group.sort((a,b)=>n(b.rating)-n(a.rating));
+function rankMapForPlayers(players,selectedTab){
+ const group=selectedTab==='qualified'?players.filter(isQualified):[...players];
+ group.sort((a,b)=>n(b.rating)-n(a.rating)||a.source_order-b.source_order);
  const ranks=new Map();
- for(let i=0;i<group.length;){
-  let j=i+1;
-  while(j<group.length&&n(group[j].rating)===n(group[i].rating))j++;
-  const rank=(i+1+j)/2;
-  for(let k=i;k<j;k++)ranks.set(group[k],rank);
-  i=j;
+ for(let i=0;i<group.length;i++){
+  const player=group[i],rank=i+1;
+  ranks.set(player,rank);
+  for(const key of player.comparison_keys||[player.name.toLowerCase().trim()]){const comparisonKey=`${player.type}:${key}`;if(!ranks.has(comparisonKey))ranks.set(comparisonKey,rank)}
  }
  return ranks;
+}
+function rankMapForTab(){return rankMapForPlayers(data,tab)}
+function rankChangeMarkup(player,currentRank,previousRanks){
+ if(!previousRanks)return '<span class="rank-stable" title="No earlier ranking">—</span>';
+ let previousRank;
+ for(const key of player.comparison_keys||[player.name.toLowerCase().trim()]){previousRank=previousRanks.get(`${player.type}:${key}`);if(previousRank!==undefined)break}
+ if(previousRank===undefined)return '<span class="rank-new" title="Not present in the previous ranking">New</span>';
+ const change=previousRank-currentRank;
+ if(!change)return '<span class="rank-stable" title="Same position">=</span>';
+ const amount=Number.isInteger(Math.abs(change))?Math.abs(change):Number(Math.abs(change).toFixed(2));
+ return change>0?`<span class="rank-up" title="Moved up ${amount}">↑ ${amount}</span>`:`<span class="rank-down" title="Moved down ${amount}">↓ ${amount}</span>`;
 }
 function render(){
  const q=$('#search').value.toLowerCase().trim(),sort=$('#sort').value,topFirst=$('#direction').value==='top',filter=$('#filter').value;
  const rankByPlayer=rankMapForTab();
+ const previousRanks=selectedRanking>0?rankMapForPlayers(rankings[selectedRanking-1].players,tab):null;
  let a=data.filter(p=>(tab==='all'||(tab==='qualified'?isQualified(p):p.type===tab))&&(!q||`${p.name} ${p.rank} ${p.rating} ${p.manual}`.toLowerCase().includes(q)));
  if(filter==='60')a=a.filter(p=>n(p.winrate)>=60);
  if(filter==='75')a=a.filter(p=>n(p.winrate)>=75);
@@ -1011,11 +1080,13 @@ function render(){
  a.sort((x,y)=>{const direction=topFirst?1:-1;if(sort==='rank')return(rankByPlayer.get(x)-rankByPlayer.get(y))*direction;if(sort==='name')return x.name.localeCompare(y.name)*direction;return(n(x[sort])-n(y[sort]))*-direction});
  $('#count').textContent=`${a.length} player${a.length===1?'':'s'}`;
  $('#empty').hidden=!!a.length;
- $('#rows').innerHTML=a.map(p=>`<tr><td>${esc(rankByPlayer.get(p))}</td><td class="name">${regionMarker(p)}${characterIcon(p)}<a class="player-link" href="/player?name=${encodeURIComponent(p.name)}">${flagIcon(p)}${esc(p.name)}</a></td><td class="rating">${metricButton('rating',p.rating)}${p.rating_source==='Manual'?'<sup class="manual-marker" title="Manual rating selected over Ability rating" aria-label="Manual rating selected over Ability rating">*</sup>':''}</td><td>${metricButton('manual',p.manual)}</td><td>${metricButton('tournaments',p.tournaments)}</td>${p.tiers.map((t,i)=>`<td class="tier">${metricButton(`tier-${i}`,t)}</td>`).join('')}<td>${metricButton('sets',p.sets)}</td><td>${metricButton('opponents',p.opponents)}</td><td class="${n(p.winrate)>=50?'good':'bad'}">${metricButton('winrate',p.winrate)}</td><td>${metricButton('top20',p.top20)}</td><td>${metricButton('top50',p.top50)}</td></tr>`).join('');
+ $('#rows').innerHTML=a.map(p=>`<tr><td>${esc(rankByPlayer.get(p))}</td><td>${rankChangeMarkup(p,rankByPlayer.get(p),previousRanks)}</td><td class="name">${regionMarker(p)}${characterIcon(p)}<a class="player-link" href="/player?name=${encodeURIComponent(p.name)}">${flagIcon(p)}${esc(p.name)}</a></td><td class="rating">${metricButton('rating',p.rating)}${p.rating_source==='Manual'?'<sup class="manual-marker" title="Manual rating selected over Ability rating" aria-label="Manual rating selected over Ability rating">*</sup>':''}</td><td>${metricButton('manual',p.manual)}</td><td>${metricButton('tournaments',p.tournaments)}</td>${p.tiers.map((t,i)=>`<td class="tier">${metricButton(`tier-${i}`,t)}</td>`).join('')}<td>${metricButton('sets',p.sets)}</td><td>${metricButton('opponents',p.opponents)}</td><td class="${n(p.winrate)>=50?'good':'bad'}">${metricButton('winrate',p.winrate)}</td><td>${metricButton('top20',p.top20)}</td><td>${metricButton('top50',p.top50)}</td></tr>`).join('');
  updateFilterbar();
 }
 function stats(){let r=data.filter(p=>p.type==='rankings'),best=[...r].sort((a,b)=>n(b.rating)-n(a.rating))[0];$('#total').textContent=data.length.toLocaleString();$('#best').textContent=best?.rating||'—';$('#bestname').textContent=best?.name||'Highest rated player';$('#invaders').textContent=data.filter(p=>p.type==='invaders').length}
-async function load(){try{const r=await fetch('/api/players'),j=await r.json();data=j.players;$('#source').textContent=j.source;stats();render()}catch(e){$('#source').textContent='Start the local server to load rankings.'}}
+function selectRanking(index){selectedRanking=Number(index);data=rankings[selectedRanking].players;$('#source').textContent=rankings[selectedRanking].source;stats();render()}
+async function load(){try{const r=await fetch('/api/players'),j=await r.json();rankings=j.rankings?.length?j.rankings:[{date_label:j.source,source:j.source,players:j.players}];const select=$('#ranking-date');select.innerHTML=rankings.map((ranking,index)=>`<option value="${index}">${esc(ranking.date_label||ranking.source)}</option>`).join('');selectedRanking=rankings.length-1;select.value=String(selectedRanking);select.disabled=rankings.length<2;selectRanking(selectedRanking)}catch(e){$('#source').textContent='Start the local server to load rankings.'}}
+$('#ranking-date').addEventListener('change',e=>selectRanking(e.target.value));
 $('#rows').addEventListener('click',e=>{const icon=e.target.closest('img[data-icon-filter]');if(icon){e.preventDefault();toggleIconFilter(icon);return}const b=e.target.closest('button.metric-filter');if(!b)return;const{filterField,filterValue}=b.dataset;if(metricFilters[filterField]===filterValue)delete metricFilters[filterField];else metricFilters[filterField]=filterValue;render()});
 $('#rows').addEventListener('keydown',e=>{if(e.key!=='Enter'&&e.key!==' ')return;const icon=e.target.closest('img[data-icon-filter]');if(!icon)return;e.preventDefault();toggleIconFilter(icon)});
 $('#filterbar').addEventListener('click',e=>{const b=e.target.closest('[data-clear-filter]');if(b){delete metricFilters[b.dataset.clearFilter];render();return}if(e.target.closest('[data-clear-all]')){metricFilters={};render()}});
@@ -1228,11 +1299,17 @@ class App(BaseHTTPRequestHandler):
 			text = uploaded_text
 			source = "Uploaded rankings file"
 			if text is None:
-				candidates = [Path(__file__).with_name(FILE_NAME)]
-				found = next((p for p in candidates if p.is_file()), None)
-				text = found.read_text(encoding="utf-8-sig", errors="replace") if found else ""
-				source = found.name if found else "Load the rankings TXT file"
-			body = json.dumps({"players": parse_data(text), "source": source}, ensure_ascii=False).encode()
+				rankings = load_ranking_snapshots()
+				latest = rankings[-1] if rankings else {
+					"source": "Load the rankings TXT file",
+					"players": [],
+				}
+				source = latest["source"]
+				players = latest["players"]
+				response = {"players": players, "rankings": rankings, "source": source}
+			else:
+				response = {"players": parse_data(text), "source": source}
+			body = json.dumps(response, ensure_ascii=False).encode()
 			kind = "application/json; charset=utf-8"
 		elif path == "/tournament":
 			query = parse_qs(urlparse(self.path).query)

@@ -1,0 +1,73 @@
+Report per Picchiatore Rapagnetta (#250) (#159)
+Ability: 1.2632
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-2 (0.0%)
+Record vs Tutti: 14-16 (46.7%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs lazycomet                 (#225) | 1-0 (w=1.50-0.00) | Loss ≈ 1.867 | Vitt Tot ≈ 1.068 (Med ≈ 0.712) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.068 (Med ≈ 0.712) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 1.068 (W ≈ 1.068, L ≈ -0.000)
+vs Travis | Travis           (#270) | 1-0 (w=1.50-0.00) | Loss ≈ 0.545 | Vitt Tot ≈ 0.457 (Med ≈ 0.305) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.457 (Med ≈ 0.305) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.457 (W ≈ 0.457, L ≈ -0.000)
+vs Marco 17                  (#303) | 1-0 (w=1.50-0.00) | Loss ≈ 0.221 | Vitt Tot ≈ 0.205 (Med ≈ 0.137) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.205 (Med ≈ 0.137) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.205 (W ≈ 0.205, L ≈ -0.000)
+vs blufigo                   (#319) | 1-0 (w=1.50-0.00) | Loss ≈ 0.062 | Vitt Tot ≈ 0.061 (Med ≈ 0.041) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.061 (Med ≈ 0.041) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.061 (W ≈ 0.061, L ≈ -0.000)
+vs Giu                       (#364) | 1-0 (w=1.50-0.00) | Loss ≈ 0.011 | Vitt Tot ≈ 0.011 (Med ≈ 0.008) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.011 (Med ≈ 0.008) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.011 (W ≈ 0.011, L ≈ -0.000)
+vs Franchecc0                (#413) | 1-0 (w=1.70-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs dadde_tomb                (#476) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs DpAndrew                  (#39) | 0-1 (w=0.00-1.70) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.001) | Tot ≈ -0.001 (Med ≈ -0.001) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
+vs Mettyu                    (#61) | 0-1 (w=0.00-1.50) | Loss ≈ 0.002 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.002 (Med ≈ -0.001) | Tot ≈ -0.002 (Med ≈ -0.001) | Tournaments: Genova Christmas Gauntlet 2026
+  Tournaments by impact (most -> least):
+    - Genova Christmas Gauntlet 2026: 0-1 (w=0.00-1.50) | Tot ≈ -0.002 (W ≈ 0.000, L ≈ -0.002)
+vs Tamenko                   (#76) | 0-1 (w=0.00-1.70) | Loss ≈ 0.006 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.006 (Med ≈ -0.004) | Tot ≈ -0.006 (Med ≈ -0.004) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.006 (W ≈ 0.000, L ≈ -0.006)
+vs Suor Genoveffa            (#135) | 0-1 (w=0.00-1.50) | Loss ≈ 0.029 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.029 (Med ≈ -0.019) | Tot ≈ -0.029 (Med ≈ -0.019) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.029 (W ≈ 0.000, L ≈ -0.029)
+vs NatuCliff                 (#139) | 0-1 (w=0.00-1.50) | Loss ≈ 0.031 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.030 (Med ≈ -0.020) | Tot ≈ -0.030 (Med ≈ -0.020) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.030 (W ≈ 0.000, L ≈ -0.030)
+vs Mr. Octo                  (#184) | 0-1 (w=0.00-1.50) | Loss ≈ 0.155 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.148 (Med ≈ -0.098) | Tot ≈ -0.148 (Med ≈ -0.098) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.148 (W ≈ 0.000, L ≈ -0.148)
+vs Señor Murder              (#231) | 0-1 (w=0.00-1.50) | Loss ≈ 0.644 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.524 (Med ≈ -0.349) | Tot ≈ -0.524 (Med ≈ -0.349) | Tournaments: Genova Christmas Gauntlet 2026
+  Tournaments by impact (most -> least):
+    - Genova Christmas Gauntlet 2026: 0-1 (w=0.00-1.50) | Tot ≈ -0.524 (W ≈ 0.000, L ≈ -0.524)
+vs Wertyu                    (#271) | 0-1 (w=0.00-1.50) | Loss ≈ 1.854 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.064 (Med ≈ -0.710) | Tot ≈ -1.064 (Med ≈ -0.710) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -1.064 (W ≈ 0.000, L ≈ -1.064)
+
+Tournament summary (by absolute impact):
+  - Boja Taunt! 1: 6-4 (w=9.00-6.00) | Abs ≈ 3.074 | Signed ≈ 0.532
+  - Genova Christmas Gauntlet 2026: 0-2 (w=0.00-3.00) | Abs ≈ 0.526 | Signed ≈ -0.526
+  - Genova Summer Gauntlet: 1-2 (w=1.70-3.40) | Abs ≈ 0.008 | Signed ≈ -0.006
+Total sets across tournaments: 15 | Total signed impact ≈ 0.000 | Total abs impact ≈ 3.608
+
+Tournaments by signed impact (best -> worst):
+  - Boja Taunt! 1: 6-4 | Signed ≈ 0.532 | Abs ≈ 3.074
+  - Genova Summer Gauntlet: 1-2 | Signed ≈ -0.006 | Abs ≈ 0.008
+  - Genova Christmas Gauntlet 2026: 0-2 | Signed ≈ -0.526 | Abs ≈ 0.526
+
+Quick summary:
+  - Most impactful (by Abs): Boja Taunt! 1.csv -> 6-4 | Abs ≈ 3.074 | Signed ≈ 0.532
+  - Best tournament (by Signed): Boja Taunt! 1.csv -> 6-4 | Signed ≈ 0.532 | Abs ≈ 3.074
+  - Worst tournament (by Signed): Genova Christmas Gauntlet 2026.csv -> 0-2 | Signed ≈ -0.526 | Abs ≈ 0.526

@@ -1,0 +1,36 @@
+Report per 70x1c (#410)
+Ability: -5.4480
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 4-4 (50.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Supercanemagico           (#533) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Coree                     (#540) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Malex                     (#67) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Meltedheart               (#273) | 0-1 (w=0.00-0.75) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.002) | Tot ≈ -0.001 (Med ≈ -0.002) | Tournaments: Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 0-1 (w=0.00-0.75) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
+
+Tournament summary (by absolute impact):
+  - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 2-2 (w=1.50-1.50) | Abs ≈ 0.001 | Signed ≈ -0.001
+Total sets across tournaments: 4 | Total signed impact ≈ -0.001 | Total abs impact ≈ 0.001
+
+Tournaments by signed impact (best -> worst):
+  - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 2-2 | Signed ≈ -0.001 | Abs ≈ 0.001
+
+Quick summary:
+  - Most impactful (by Abs): Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo.csv -> 2-2 | Abs ≈ 0.001 | Signed ≈ -0.001
+  - Best tournament (by Signed): Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo.csv -> 2-2 | Signed ≈ -0.001 | Abs ≈ 0.001
+  - Worst tournament (by Signed): Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo.csv -> 2-2 | Signed ≈ -0.001 | Abs ≈ 0.001

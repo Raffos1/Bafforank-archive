@@ -13,7 +13,7 @@ Head-to-Head dettagliati (modello Bradley-Terry):
 vs wally raccoon             (#47) | 1-0 (w=1.00-0.00) | Loss ≈ 1.096 | Vitt Tot ≈ 0.666 (Med ≈ 0.666) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.666 (Med ≈ 0.666) | Tournaments: Path to Glory 22
   Tournaments by impact (most -> least):
     - Path to Glory 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.666 (W ≈ 0.666, L ≈ -0.000)
-vs Drapion                   (#21) | 1-2 (w=1.00-2.00) | Loss ≈ 2.227 | Vitt Tot ≈ 0.851 (Med ≈ 0.851) | Sconf Tot ≈ -0.298 (Med ≈ -0.149) | Tot ≈ 0.553 (Med ≈ 0.184) | Tournaments: Path to Glory 22, Path to Glory 23, Path to Glory 24
+vs Roxie                   (#21) | 1-2 (w=1.00-2.00) | Loss ≈ 2.227 | Vitt Tot ≈ 0.851 (Med ≈ 0.851) | Sconf Tot ≈ -0.298 (Med ≈ -0.149) | Tot ≈ 0.553 (Med ≈ 0.184) | Tournaments: Path to Glory 22, Path to Glory 23, Path to Glory 24
   Tournaments by impact (most -> least):
     - Path to Glory 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.851 (W ≈ 0.851, L ≈ -0.000)
     - Path to Glory 23: 0-1 (w=0.00-1.00) | Tot ≈ -0.149 (W ≈ 0.000, L ≈ -0.149)

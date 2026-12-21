@@ -1,0 +1,46 @@
+Report per Red Tiger (#536) (#232)
+Ability: -14.3526
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 0-12 (0.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Marius                    (#253) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Toucan's Fight Club 29
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 29: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Margi                     (#279) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Toucan's Fight Club 31
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 31: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Lucas (Campania)          (#288) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Toucan's Fight Club 30
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 30: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs SNK                       (#289) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Toucan's Fight Club 31
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 31: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs ErenSans99                (#293) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Toucan's Fight Club 30
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 30: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Nils                      (#493) | 0-1 (w=0.00-0.75) | Loss ≈ 0.003 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.003 (Med ≈ -0.004) | Tot ≈ -0.003 (Med ≈ -0.004) | Tournaments: Toucan's Fight Club 29
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 29: 0-1 (w=0.00-0.75) | Tot ≈ -0.003 (W ≈ 0.000, L ≈ -0.003)
+
+Tournament summary (by absolute impact):
+  - Toucan's Fight Club 29: 0-2 (w=0.00-1.50) | Abs ≈ 0.003 | Signed ≈ -0.003
+  - Toucan's Fight Club 30: 0-2 (w=0.00-2.00) | Abs ≈ 0.000 | Signed ≈ -0.000
+  - Toucan's Fight Club 31: 0-2 (w=0.00-2.00) | Abs ≈ 0.000 | Signed ≈ -0.000
+Total sets across tournaments: 6 | Total signed impact ≈ -0.003 | Total abs impact ≈ 0.003
+
+Tournaments by signed impact (best -> worst):
+  - Toucan's Fight Club 31: 0-2 | Signed ≈ -0.000 | Abs ≈ 0.000
+  - Toucan's Fight Club 30: 0-2 | Signed ≈ -0.000 | Abs ≈ 0.000
+  - Toucan's Fight Club 29: 0-2 | Signed ≈ -0.003 | Abs ≈ 0.003
+
+Quick summary:
+  - Most impactful (by Abs): Toucan's Fight Club 29.csv -> 0-2 | Abs ≈ 0.003 | Signed ≈ -0.003
+  - Best tournament (by Signed): Toucan's Fight Club 31.csv -> 0-2 | Signed ≈ -0.000 | Abs ≈ 0.000
+  - Worst tournament (by Signed): Toucan's Fight Club 29.csv -> 0-2 | Signed ≈ -0.003 | Abs ≈ 0.003

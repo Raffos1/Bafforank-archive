@@ -16,7 +16,7 @@ vs Matterhorn                (#298) | 1-0 (w=1.00-0.00) | Loss ≈ 0.274 | Vitt 
 vs Azel                      (#300) | 1-0 (w=1.00-0.00) | Loss ≈ 0.234 | Vitt Tot ≈ 0.209 (Med ≈ 0.209) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.209 (Med ≈ 0.209) | Tournaments: Path to Glory 22
   Tournaments by impact (most -> least):
     - Path to Glory 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.209 (W ≈ 0.209, L ≈ -0.000)
-vs Drapion                   (#21) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Path to Glory 22
+vs Roxie                   (#21) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Path to Glory 22
   Tournaments by impact (most -> least):
     - Path to Glory 22: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Smeezy                    (#267) | 0-1 (w=0.00-1.00) | Loss ≈ 0.595 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.449 (Med ≈ -0.449) | Tot ≈ -0.449 (Med ≈ -0.449) | Tournaments: Path to Glory 22

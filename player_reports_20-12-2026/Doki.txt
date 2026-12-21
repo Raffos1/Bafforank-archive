@@ -1,0 +1,39 @@
+Report per Doki (#52)
+Ability: 7.8086
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 2-2 (50.0%)
+Record vs Tutti: 6-4 (60.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Mettyu                    (#61) | 1-0 (w=1.50-0.00) | Loss ≈ 0.670 | Vitt Tot ≈ 0.540 (Med ≈ 0.360) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.540 (Med ≈ 0.360) | Tournaments: Genova Christmas Gauntlet 2026
+  Tournaments by impact (most -> least):
+    - Genova Christmas Gauntlet 2026: 1-0 (w=1.50-0.00) | Tot ≈ 0.540 (W ≈ 0.540, L ≈ -0.000)
+vs Cacca Dura                (#54) | 1-0 (w=1.50-0.00) | Loss ≈ 0.523 | Vitt Tot ≈ 0.442 (Med ≈ 0.294) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.442 (Med ≈ 0.294) | Tournaments: Genova Christmas Gauntlet 2026
+  Tournaments by impact (most -> least):
+    - Genova Christmas Gauntlet 2026: 1-0 (w=1.50-0.00) | Tot ≈ 0.442 (W ≈ 0.442, L ≈ -0.000)
+vs Frizzx00                  (#389) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Genova Christmas Gauntlet 2026
+  Tournaments by impact (most -> least):
+    - Genova Christmas Gauntlet 2026: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Picio                     (#22) | 0-1 (w=0.00-1.50) | Loss ≈ 0.491 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.419 (Med ≈ -0.279) | Tot ≈ -0.419 (Med ≈ -0.279) | Tournaments: Genova Christmas Gauntlet 2026
+  Tournaments by impact (most -> least):
+    - Genova Christmas Gauntlet 2026: 0-1 (w=0.00-1.50) | Tot ≈ -0.419 (W ≈ 0.000, L ≈ -0.419)
+vs Oshawott2206              (#30) | 0-1 (w=0.00-1.50) | Loss ≈ 0.704 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.562 (Med ≈ -0.375) | Tot ≈ -0.562 (Med ≈ -0.375) | Tournaments: Genova Christmas Gauntlet 2026
+  Tournaments by impact (most -> least):
+    - Genova Christmas Gauntlet 2026: 0-1 (w=0.00-1.50) | Tot ≈ -0.562 (W ≈ 0.000, L ≈ -0.562)
+
+Tournament summary (by absolute impact):
+  - Genova Christmas Gauntlet 2026: 3-2 (w=4.50-3.00) | Abs ≈ 1.963 | Signed ≈ 0.002
+Total sets across tournaments: 5 | Total signed impact ≈ 0.002 | Total abs impact ≈ 1.963
+
+Tournaments by signed impact (best -> worst):
+  - Genova Christmas Gauntlet 2026: 3-2 | Signed ≈ 0.002 | Abs ≈ 1.963
+
+Quick summary:
+  - Most impactful (by Abs): Genova Christmas Gauntlet 2026.csv -> 3-2 | Abs ≈ 1.963 | Signed ≈ 0.002
+  - Best tournament (by Signed): Genova Christmas Gauntlet 2026.csv -> 3-2 | Signed ≈ 0.002 | Abs ≈ 1.963
+  - Worst tournament (by Signed): Genova Christmas Gauntlet 2026.csv -> 3-2 | Signed ≈ 0.002 | Abs ≈ 1.963

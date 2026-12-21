@@ -1,0 +1,37 @@
+Report per KHS (GR) (#68.5)
+Ability: 7.2522
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 0-0 (0.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Krya patata (GR)          (#136.5) | 2-0 (w=2.00-0.00) | Loss ≈ 0.157 | Vitt Tot ≈ 0.151 (Med ≈ 0.076) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.151 (Med ≈ 0.076) | Tournaments: Big Blue 18, Limit Break 2026
+  Tournaments by impact (most -> least):
+    - Big Blue 18: 1-0 (w=1.00-0.00) | Tot ≈ 0.076 (W ≈ 0.076, L ≈ -0.000)
+    - Limit Break 2026: 1-0 (w=1.00-0.00) | Tot ≈ 0.076 (W ≈ 0.076, L ≈ -0.000)
+vs doperman (GR)             (#340.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Big Blue 18
+  Tournaments by impact (most -> least):
+    - Big Blue 18: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Cacca Dura                (#54) | 3-3 (w=3.00-3.00) | Loss ≈ 4.166 | Vitt Tot ≈ 1.425 (Med ≈ 0.475) | Sconf Tot ≈ -1.575 (Med ≈ -0.525) | Tot ≈ -0.150 (Med ≈ -0.025) | Tournaments: Big Blue 18, Limit Break 2026
+  Tournaments by impact (most -> least):
+    - Limit Break 2026: 2-1 (w=2.00-1.00) | Tot ≈ 0.425 (W ≈ 0.950, L ≈ -0.525)
+    - Big Blue 18: 1-2 (w=1.00-2.00) | Tot ≈ -0.575 (W ≈ 0.475, L ≈ -1.050)
+
+Tournament summary (by absolute impact):
+  - Big Blue 18: 3-2 (w=3.00-2.00) | Abs ≈ 0.650 | Signed ≈ -0.499
+  - Limit Break 2026: 3-1 (w=3.00-1.00) | Abs ≈ 0.501 | Signed ≈ 0.501
+Total sets across tournaments: 9 | Total signed impact ≈ 0.002 | Total abs impact ≈ 1.151
+
+Tournaments by signed impact (best -> worst):
+  - Limit Break 2026: 3-1 | Signed ≈ 0.501 | Abs ≈ 0.501
+  - Big Blue 18: 3-2 | Signed ≈ -0.499 | Abs ≈ 0.650
+
+Quick summary:
+  - Most impactful (by Abs): Big Blue 18.csv -> 3-2 | Abs ≈ 0.650 | Signed ≈ -0.499
+  - Best tournament (by Signed): Limit Break 2026.csv -> 3-1 | Signed ≈ 0.501 | Abs ≈ 0.501
+  - Worst tournament (by Signed): Big Blue 18.csv -> 3-2 | Signed ≈ -0.499 | Abs ≈ 0.650

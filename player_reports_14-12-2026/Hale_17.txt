@@ -47,7 +47,7 @@ vs Trav                      (#321) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt 
 vs Meercko                   (#3) | 0-1 (w=0.00-2.00) | Loss ≈ 0.064 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.063 (Med ≈ -0.032) | Tot ≈ -0.063 (Med ≈ -0.032) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
     - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.063 (W ≈ 0.000, L ≈ -0.063)
-vs Drapion                   (#21) | 1-2 (w=1.00-2.00) | Loss ≈ 1.940 | Vitt Tot ≈ 0.598 (Med ≈ 0.598) | Sconf Tot ≈ -0.805 (Med ≈ -0.402) | Tot ≈ -0.207 (Med ≈ -0.069) | Tournaments: Path to Glory 22, Path to Glory 23, Path to Glory 24
+vs Roxie                   (#21) | 1-2 (w=1.00-2.00) | Loss ≈ 1.940 | Vitt Tot ≈ 0.598 (Med ≈ 0.598) | Sconf Tot ≈ -0.805 (Med ≈ -0.402) | Tot ≈ -0.207 (Med ≈ -0.069) | Tournaments: Path to Glory 22, Path to Glory 23, Path to Glory 24
   Tournaments by impact (most -> least):
     - Path to Glory 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.598 (W ≈ 0.598, L ≈ -0.000)
     - Path to Glory 23: 0-1 (w=0.00-1.00) | Tot ≈ -0.402 (W ≈ 0.000, L ≈ -0.402)

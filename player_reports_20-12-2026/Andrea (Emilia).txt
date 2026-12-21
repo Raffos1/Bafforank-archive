@@ -1,0 +1,41 @@
+Report per Andrea (Emilia) (#205)
+Ability: 2.5868
+Data head-to-head: 20-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 2-8 (20.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs wingdings                 (#200) | 1-0 (w=1.50-0.00) | Loss ≈ 1.176 | Vitt Tot ≈ 0.815 (Med ≈ 0.543) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.815 (Med ≈ 0.543) | Tournaments: Smash Class 60
+  Tournaments by impact (most -> least):
+    - Smash Class 60: 1-0 (w=1.50-0.00) | Tot ≈ 0.815 (W ≈ 0.815, L ≈ -0.000)
+vs ProMeteor                 (#82) | 0-1 (w=0.00-1.50) | Loss ≈ 0.028 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.027 (Med ≈ -0.018) | Tot ≈ -0.027 (Med ≈ -0.018) | Tournaments: Smash Class 60
+  Tournaments by impact (most -> least):
+    - Smash Class 60: 0-1 (w=0.00-1.50) | Tot ≈ -0.027 (W ≈ 0.000, L ≈ -0.027)
+vs Bula Bula                 (#153) | 0-1 (w=0.00-1.70) | Loss ≈ 0.197 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.186 (Med ≈ -0.110) | Tot ≈ -0.186 (Med ≈ -0.110) | Tournaments: Smash Class 61
+  Tournaments by impact (most -> least):
+    - Smash Class 61: 0-1 (w=0.00-1.70) | Tot ≈ -0.186 (W ≈ 0.000, L ≈ -0.186)
+vs Cano                      (#148) | 0-1 (w=0.00-1.70) | Loss ≈ 0.198 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.186 (Med ≈ -0.110) | Tot ≈ -0.186 (Med ≈ -0.110) | Tournaments: Smash Class 61
+  Tournaments by impact (most -> least):
+    - Smash Class 61: 0-1 (w=0.00-1.70) | Tot ≈ -0.186 (W ≈ 0.000, L ≈ -0.186)
+vs Stommpy                   (#180) | 0-1 (w=0.00-1.50) | Loss ≈ 0.485 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.414 (Med ≈ -0.276) | Tot ≈ -0.414 (Med ≈ -0.276) | Tournaments: Smash Class 60
+  Tournaments by impact (most -> least):
+    - Smash Class 60: 0-1 (w=0.00-1.50) | Tot ≈ -0.414 (W ≈ 0.000, L ≈ -0.414)
+
+Tournament summary (by absolute impact):
+  - Smash Class 60: 1-2 (w=1.50-3.00) | Abs ≈ 1.257 | Signed ≈ 0.373
+  - Smash Class 61: 0-2 (w=0.00-3.40) | Abs ≈ 0.373 | Signed ≈ -0.373
+Total sets across tournaments: 5 | Total signed impact ≈ 0.001 | Total abs impact ≈ 1.630
+
+Tournaments by signed impact (best -> worst):
+  - Smash Class 60: 1-2 | Signed ≈ 0.373 | Abs ≈ 1.257
+  - Smash Class 61: 0-2 | Signed ≈ -0.373 | Abs ≈ 0.373
+
+Quick summary:
+  - Most impactful (by Abs): Smash Class 60.csv -> 1-2 | Abs ≈ 1.257 | Signed ≈ 0.373
+  - Best tournament (by Signed): Smash Class 60.csv -> 1-2 | Signed ≈ 0.373 | Abs ≈ 1.257
+  - Worst tournament (by Signed): Smash Class 61.csv -> 0-2 | Signed ≈ -0.373 | Abs ≈ 0.373

@@ -18,7 +18,7 @@ Placing | Player
 16 | Sasyzza
 17 | Cacca Dura
 18 | Kartina
-19 | Drapion
+19 | Roxie
 20 | bertoleo
 21 | TunaLink
 22 | MVarmata
@@ -120,7 +120,7 @@ Placing | Player
 10 | Peppino
 11 | Deception
 12 | Siron
-13 | Drapion
+13 | Roxie
 14 | Signor_Lei
 15 | Karma
 16 | wally raccoon
@@ -245,7 +245,7 @@ Placing | Player
 31 | Zhab
 32 | Alby
 33 | Oshawott2206
-34 | Drapion
+34 | Roxie
 35 | PigoPreacher
 36 | Andre
 37 | D.I.B.L.
@@ -289,7 +289,7 @@ Placing | Player
 22 | Dinamirer
 23 | ggentlemenn
 24 | Ven
-25 | Drapion
+25 | Roxie
 26 | RawBean
 27 | MVarmata
 28 | Kartina
@@ -332,7 +332,7 @@ Placing | Player
 11 | Siron
 12 | Diamond
 13 | Genarog
-14 | Drapion
+14 | Roxie
 15 | Dinamirer
 16 | Midoriss
 17 | Bosco
@@ -383,7 +383,7 @@ Placing | Player
 8 | Genarog
 9 | Siron
 10 | Diamond
-11 | Drapion
+11 | Roxie
 12 | Midoriss
 13 | Forze
 14 | firstbones
@@ -440,7 +440,7 @@ Placing | Player
 11 | Diamond
 12 | Ryng
 13 | Atlante
-14 | Drapion
+14 | Roxie
 15 | One O'Seven
 16 | Tunalink
 17 | EpatiteLosca
@@ -504,7 +504,7 @@ Placing | Player
 21 | Jix
 22 | Pato
 23 | Porké
-24 | Drapion
+24 | Roxie
 25 | Deerd333
 26 | Gallax
 27 | Andaya
