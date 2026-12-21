@@ -1,195 +1,195 @@
 Report per Otrebor (#31) (#29)
-Ability: 9.0365
-Data head-to-head: 20-12-2026
+Ability: 8.9709
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 2-7 (22.2%)
-Record vs Top 50 ITA: 14-15 (48.3%)
+Record vs Top 50 ITA: 17-15 (53.1%)
 Record vs Tutti: 92-38 (70.8%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Raicuta                   (#43) | 5-1 (w=5.50-1.00) | Loss ≈ 3.372 | Vitt Tot ≈ 1.878 (Med ≈ 0.341) | Sconf Tot ≈ -0.659 (Med ≈ -0.659) | Tot ≈ 1.219 (Med ≈ 0.188) | Tournaments: Smash Masterclass 6, Toucan's Fight Club 27 - 2, Toucan's Fight Club 29, Toucan's Fight Club 31
+vs Raicuta                   (#42) | 5-1 (w=5.50-1.00) | Loss ≈ 3.388 | Vitt Tot ≈ 1.894 (Med ≈ 0.344) | Sconf Tot ≈ -0.656 (Med ≈ -0.656) | Tot ≈ 1.239 (Med ≈ 0.191) | Tournaments: Smash Masterclass 6, Toucan's Fight Club 27 - 2, Toucan's Fight Club 29, Toucan's Fight Club 31
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.853 (W ≈ 0.853, L ≈ -0.000)
-    - Toucan's Fight Club 27 - 2: 2-0 (w=1.50-0.00) | Tot ≈ 0.512 (W ≈ 0.512, L ≈ -0.000)
-    - Toucan's Fight Club 29: 2-0 (w=1.50-0.00) | Tot ≈ 0.512 (W ≈ 0.512, L ≈ -0.000)
-    - Toucan's Fight Club 31: 0-1 (w=0.00-1.00) | Tot ≈ -0.659 (W ≈ 0.000, L ≈ -0.659)
-vs Midoriss                  (#26) | 1-0 (w=2.00-0.00) | Loss ≈ 1.651 | Vitt Tot ≈ 1.124 (Med ≈ 0.562) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.124 (Med ≈ 0.562) | Tournaments: L'Arena Dei Pupi
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.861 (W ≈ 0.861, L ≈ -0.000)
+    - Toucan's Fight Club 27 - 2: 2-0 (w=1.50-0.00) | Tot ≈ 0.517 (W ≈ 0.517, L ≈ -0.000)
+    - Toucan's Fight Club 29: 2-0 (w=1.50-0.00) | Tot ≈ 0.517 (W ≈ 0.517, L ≈ -0.000)
+    - Toucan's Fight Club 31: 0-1 (w=0.00-1.00) | Tot ≈ -0.656 (W ≈ 0.000, L ≈ -0.656)
+vs TunaLink                  (#36) | 1-0 (w=2.50-0.00) | Loss ≈ 1.482 | Vitt Tot ≈ 1.118 (Med ≈ 0.447) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.118 (Med ≈ 0.447) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 1.124 (W ≈ 1.124, L ≈ -0.000)
-vs One O'Seven               (#27) | 1-0 (w=2.00-0.00) | Loss ≈ 1.601 | Vitt Tot ≈ 1.102 (Med ≈ 0.551) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.102 (Med ≈ 0.551) | Tournaments: L'Arena Dei Pupi
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 1.118 (W ≈ 1.118, L ≈ -0.000)
+vs One O'Seven               (#27) | 1-0 (w=2.00-0.00) | Loss ≈ 1.565 | Vitt Tot ≈ 1.086 (Med ≈ 0.543) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.086 (Med ≈ 0.543) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
-    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 1.102 (W ≈ 1.102, L ≈ -0.000)
-vs TunaLink                  (#38) | 1-0 (w=2.50-0.00) | Loss ≈ 1.315 | Vitt Tot ≈ 1.023 (Med ≈ 0.409) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.023 (Med ≈ 0.409) | Tournaments: Smash Masterclass 6
+    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 1.086 (W ≈ 1.086, L ≈ -0.000)
+vs Midoriss                  (#28) | 1-0 (w=2.00-0.00) | Loss ≈ 1.461 | Vitt Tot ≈ 1.037 (Med ≈ 0.518) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.037 (Med ≈ 0.518) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 1.023 (W ≈ 1.023, L ≈ -0.000)
-vs Jigglypoly                (#16) | 2-2 (w=2.00-2.00) | Loss ≈ 3.223 | Vitt Tot ≈ 1.449 (Med ≈ 0.724) | Sconf Tot ≈ -0.551 (Med ≈ -0.276) | Tot ≈ 0.898 (Med ≈ 0.224) | Tournaments: Toucan's Fight Club 30, Toucan's Fight Club 32
+    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 1.037 (W ≈ 1.037, L ≈ -0.000)
+vs Jigglypoly                (#16) | 2-2 (w=2.00-2.00) | Loss ≈ 3.180 | Vitt Tot ≈ 1.429 (Med ≈ 0.715) | Sconf Tot ≈ -0.571 (Med ≈ -0.285) | Tot ≈ 0.859 (Med ≈ 0.215) | Tournaments: Toucan's Fight Club 30, Toucan's Fight Club 32
   Tournaments by impact (most -> least):
-    - Toucan's Fight Club 30: 2-1 (w=2.00-1.00) | Tot ≈ 1.173 (W ≈ 1.449, L ≈ -0.276)
-    - Toucan's Fight Club 32: 0-1 (w=0.00-1.00) | Tot ≈ -0.276 (W ≈ 0.000, L ≈ -0.276)
-vs Fyze                      (#64) | 2-0 (w=3.50-0.00) | Loss ≈ 0.625 | Vitt Tot ≈ 0.572 (Med ≈ 0.163) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.572 (Med ≈ 0.163) | Tournaments: Dehscension XLV, Smash Masterclass 6
+    - Toucan's Fight Club 30: 2-1 (w=2.00-1.00) | Tot ≈ 1.144 (W ≈ 1.429, L ≈ -0.285)
+    - Toucan's Fight Club 32: 0-1 (w=0.00-1.00) | Tot ≈ -0.285 (W ≈ 0.000, L ≈ -0.285)
+vs Pato                      (#50) | 1-0 (w=2.20-0.00) | Loss ≈ 0.861 | Vitt Tot ≈ 0.712 (Med ≈ 0.324) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.712 (Med ≈ 0.324) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.409 (W ≈ 0.409, L ≈ -0.000)
-    - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.163 (W ≈ 0.163, L ≈ -0.000)
-vs burzum                    (#68) | 2-0 (w=2.00-0.00) | Loss ≈ 0.452 | Vitt Tot ≈ 0.405 (Med ≈ 0.202) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.405 (Med ≈ 0.202) | Tournaments: Path to Glory 22
+    - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.712 (W ≈ 0.712, L ≈ -0.000)
+vs Fyze                      (#62) | 2-0 (w=3.50-0.00) | Loss ≈ 0.615 | Vitt Tot ≈ 0.564 (Med ≈ 0.161) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.564 (Med ≈ 0.161) | Tournaments: Dehscension XLV, Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Path to Glory 22: 2-0 (w=2.00-0.00) | Tot ≈ 0.405 (W ≈ 0.405, L ≈ -0.000)
-vs Pato                      (#45) | 1-0 (w=1.00-0.00) | Loss ≈ 0.471 | Vitt Tot ≈ 0.375 (Med ≈ 0.375) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.375 (Med ≈ 0.375) | Tournaments: Ducato Binding Blade
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.403 (W ≈ 0.403, L ≈ -0.000)
+    - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.161 (W ≈ 0.161, L ≈ -0.000)
+vs burzum                    (#66) | 2-0 (w=2.00-0.00) | Loss ≈ 0.417 | Vitt Tot ≈ 0.377 (Med ≈ 0.188) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.377 (Med ≈ 0.188) | Tournaments: Path to Glory 22
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.375 (W ≈ 0.375, L ≈ -0.000)
-vs wally raccoon             (#50) | 1-0 (w=1.00-0.00) | Loss ≈ 0.466 | Vitt Tot ≈ 0.373 (Med ≈ 0.373) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.373 (Med ≈ 0.373) | Tournaments: Path to Glory 22
+    - Path to Glory 22: 2-0 (w=2.00-0.00) | Tot ≈ 0.377 (W ≈ 0.377, L ≈ -0.000)
+vs wally raccoon             (#49) | 1-0 (w=1.00-0.00) | Loss ≈ 0.448 | Vitt Tot ≈ 0.361 (Med ≈ 0.361) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.361 (Med ≈ 0.361) | Tournaments: Path to Glory 22
   Tournaments by impact (most -> least):
-    - Path to Glory 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.373 (W ≈ 0.373, L ≈ -0.000)
-vs Lore                      (#63) | 1-0 (w=2.00-0.00) | Loss ≈ 0.368 | Vitt Tot ≈ 0.336 (Med ≈ 0.168) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.336 (Med ≈ 0.168) | Tournaments: L'Arena Dei Pupi
+    - Path to Glory 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.361 (W ≈ 0.361, L ≈ -0.000)
+vs Lore                      (#60) | 1-0 (w=2.00-0.00) | Loss ≈ 0.391 | Vitt Tot ≈ 0.355 (Med ≈ 0.178) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.355 (Med ≈ 0.178) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
-    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.336 (W ≈ 0.336, L ≈ -0.000)
-vs Alby                      (#80) | 2-0 (w=2.00-0.00) | Loss ≈ 0.315 | Vitt Tot ≈ 0.291 (Med ≈ 0.146) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.291 (Med ≈ 0.146) | Tournaments: Toucan's Fight Club 30, Toucan's Fight Club 32
+    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.355 (W ≈ 0.355, L ≈ -0.000)
+vs Alby                      (#78) | 2-0 (w=2.00-0.00) | Loss ≈ 0.311 | Vitt Tot ≈ 0.288 (Med ≈ 0.144) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.288 (Med ≈ 0.144) | Tournaments: Toucan's Fight Club 30, Toucan's Fight Club 32
   Tournaments by impact (most -> least):
-    - Toucan's Fight Club 30: 1-0 (w=1.00-0.00) | Tot ≈ 0.146 (W ≈ 0.146, L ≈ -0.000)
-    - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.146 (W ≈ 0.146, L ≈ -0.000)
-vs EdgyKing                  (#70) | 1-0 (w=1.00-0.00) | Loss ≈ 0.206 | Vitt Tot ≈ 0.186 (Med ≈ 0.186) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.186 (Med ≈ 0.186) | Tournaments: Ducato Binding Blade
+    - Toucan's Fight Club 30: 1-0 (w=1.00-0.00) | Tot ≈ 0.144 (W ≈ 0.144, L ≈ -0.000)
+    - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.144 (W ≈ 0.144, L ≈ -0.000)
+vs EdgyKing                  (#79) | 1-0 (w=2.20-0.00) | Loss ≈ 0.302 | Vitt Tot ≈ 0.282 (Med ≈ 0.128) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.282 (Med ≈ 0.128) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.186 (W ≈ 0.186, L ≈ -0.000)
-vs MIG                       (#73) | 1-0 (w=1.00-0.00) | Loss ≈ 0.167 | Vitt Tot ≈ 0.153 (Med ≈ 0.153) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.153 (Med ≈ 0.153) | Tournaments: Dehscension XLV
+    - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.282 (W ≈ 0.282, L ≈ -0.000)
+vs MIG                       (#63) | 1-0 (w=1.00-0.00) | Loss ≈ 0.174 | Vitt Tot ≈ 0.159 (Med ≈ 0.159) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.159 (Med ≈ 0.159) | Tournaments: Dehscension XLV
   Tournaments by impact (most -> least):
-    - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.153 (W ≈ 0.153, L ≈ -0.000)
-vs Climax                    (#84) | 1-0 (w=1.00-0.00) | Loss ≈ 0.122 | Vitt Tot ≈ 0.115 (Med ≈ 0.115) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.115 (Med ≈ 0.115) | Tournaments: Dehscension XLV
+    - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.159 (W ≈ 0.159, L ≈ -0.000)
+vs Climax                    (#84) | 1-0 (w=1.00-0.00) | Loss ≈ 0.119 | Vitt Tot ≈ 0.112 (Med ≈ 0.112) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.112 (Med ≈ 0.112) | Tournaments: Dehscension XLV
   Tournaments by impact (most -> least):
-    - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.115 (W ≈ 0.115, L ≈ -0.000)
-vs BRZ_Bald                  (#99) | 1-0 (w=1.70-0.00) | Loss ≈ 0.105 | Vitt Tot ≈ 0.102 (Med ≈ 0.060) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.102 (Med ≈ 0.060) | Tournaments: Milano Smash District - XXXVI
+    - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.112 (W ≈ 0.112, L ≈ -0.000)
+vs BRZ_Bald                  (#98) | 1-0 (w=1.70-0.00) | Loss ≈ 0.110 | Vitt Tot ≈ 0.106 (Med ≈ 0.063) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.106 (Med ≈ 0.063) | Tournaments: Milano Smash District - XXXVI
   Tournaments by impact (most -> least):
-    - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.102 (W ≈ 0.102, L ≈ -0.000)
-vs Adlo                      (#117) | 1-0 (w=2.00-0.00) | Loss ≈ 0.074 | Vitt Tot ≈ 0.073 (Med ≈ 0.036) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.073 (Med ≈ 0.036) | Tournaments: Red Carpet 2026
+    - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.106 (W ≈ 0.106, L ≈ -0.000)
+vs Adlo                      (#118) | 1-0 (w=2.00-0.00) | Loss ≈ 0.067 | Vitt Tot ≈ 0.066 (Med ≈ 0.033) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.066 (Med ≈ 0.033) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
-    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.073 (W ≈ 0.073, L ≈ -0.000)
-vs Bless                     (#124) | 1-0 (w=1.00-0.00) | Loss ≈ 0.032 | Vitt Tot ≈ 0.032 (Med ≈ 0.032) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.032 (Med ≈ 0.032) | Tournaments: Toucan's Fight Club 32
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.066 (W ≈ 0.066, L ≈ -0.000)
+vs Bless                     (#126) | 1-0 (w=1.00-0.00) | Loss ≈ 0.032 | Vitt Tot ≈ 0.032 (Med ≈ 0.032) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.032 (Med ≈ 0.032) | Tournaments: Toucan's Fight Club 32
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.032 (W ≈ 0.032, L ≈ -0.000)
-vs Jungle                    (#136) | 1-0 (w=1.70-0.00) | Loss ≈ 0.031 | Vitt Tot ≈ 0.030 (Med ≈ 0.018) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.030 (Med ≈ 0.018) | Tournaments: Milano Smash District - XXXVI
+vs Jungle                    (#137) | 1-0 (w=1.70-0.00) | Loss ≈ 0.030 | Vitt Tot ≈ 0.030 (Med ≈ 0.017) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.030 (Med ≈ 0.017) | Tournaments: Milano Smash District - XXXVI
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.030 (W ≈ 0.030, L ≈ -0.000)
-vs Foxelby                   (#167) | 1-0 (w=1.00-0.00) | Loss ≈ 0.007 | Vitt Tot ≈ 0.007 (Med ≈ 0.007) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.007 (Med ≈ 0.007) | Tournaments: Ducato Binding Blade
+vs Foxelby                   (#162) | 1-0 (w=2.20-0.00) | Loss ≈ 0.020 | Vitt Tot ≈ 0.020 (Med ≈ 0.009) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.020 (Med ≈ 0.009) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.007 (W ≈ 0.007, L ≈ -0.000)
+    - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.020 (W ≈ 0.020, L ≈ -0.000)
 vs Xentor                    (#188) | 1-0 (w=1.70-0.00) | Loss ≈ 0.006 | Vitt Tot ≈ 0.006 (Med ≈ 0.004) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.006 (Med ≈ 0.004) | Tournaments: Milano Smash District - XXXVI
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.006 (W ≈ 0.006, L ≈ -0.000)
-vs ggentlemenn               (#33) | 1-1 (w=1.00-1.00) | Loss ≈ 1.386 | Vitt Tot ≈ 0.503 (Med ≈ 0.503) | Sconf Tot ≈ -0.497 (Med ≈ -0.497) | Tot ≈ 0.005 (Med ≈ 0.003) | Tournaments: Toucan's Fight Club 32
-  Tournaments by impact (most -> least):
-    - Toucan's Fight Club 32: 1-1 (w=1.00-1.00) | Tot ≈ 0.005 (W ≈ 0.503, L ≈ -0.497)
-vs ZioJanny                  (#203) | 1-0 (w=2.00-0.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.004 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.004 (Med ≈ 0.002) | Tournaments: L'Arena Dei Pupi
+vs ZioJanny                  (#207) | 1-0 (w=2.00-0.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.004 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.004 (Med ≈ 0.002) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
     - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.004 (W ≈ 0.004, L ≈ -0.000)
 vs Fratm空                    (#232) | 1-0 (w=1.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Toucan's Fight Club 31
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 31: 1-0 (w=1.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs Spettrofotometro          (#258) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Dehscension XLV
+vs Spettrofotometro          (#265) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Dehscension XLV
   Tournaments by impact (most -> least):
     - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Chardz                    (#256) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 27 - 2
+vs Chardz                    (#255) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 27 - 2
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 27 - 2: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs ErenSans99                (#293) | 2-0 (w=1.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 29, Toucan's Fight Club 31
+vs ErenSans99                (#294) | 2-0 (w=1.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 29, Toucan's Fight Club 31
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 31: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
     - Toucan's Fight Club 29: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Smeezy                    (#282) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 30
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 30: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Margi                     (#279) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 29
+vs Margi                     (#273) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 29
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 29: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs SNK                       (#289) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 27 - 2
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 27 - 2: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs King Gamer                (#299) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Path to Glory 22
+vs King Gamer                (#298) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Path to Glory 22
   Tournaments by impact (most -> least):
     - Path to Glory 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Pola                      (#396) | 2-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 30, Toucan's Fight Club 32
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 30: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
     - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Pazzus                    (#415) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
+vs Pazzus                    (#421) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
     - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs AleZ                      (#421) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 27 - 2
+vs AleZ                      (#420) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 27 - 2
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 27 - 2: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Tanuzzo                   (#458) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
+vs Tanuzzo                   (#453) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
     - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs M4E                       (#1) | 0-1 (w=0.00-2.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Meercko                   (#3) | 0-1 (w=0.00-2.00) | Loss ≈ 0.050 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.049 (Med ≈ -0.025) | Tot ≈ -0.049 (Med ≈ -0.025) | Tournaments: L'Arena Dei Pupi
+vs ggentlemenn               (#34) | 1-1 (w=1.00-1.00) | Loss ≈ 1.387 | Vitt Tot ≈ 0.493 (Med ≈ 0.493) | Sconf Tot ≈ -0.507 (Med ≈ -0.507) | Tot ≈ -0.015 (Med ≈ -0.007) | Tournaments: Toucan's Fight Club 32
   Tournaments by impact (most -> least):
-    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.049 (W ≈ 0.000, L ≈ -0.049)
-vs Signor_Lei                (#7) | 0-1 (w=0.00-1.00) | Loss ≈ 0.080 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.076 (Med ≈ -0.076) | Tot ≈ -0.076 (Med ≈ -0.076) | Tournaments: Ducato Binding Blade
+    - Toucan's Fight Club 32: 1-1 (w=1.00-1.00) | Tot ≈ -0.015 (W ≈ 0.493, L ≈ -0.507)
+vs Meercko                   (#3) | 0-1 (w=0.00-2.00) | Loss ≈ 0.048 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.048 (Med ≈ -0.024) | Tot ≈ -0.048 (Med ≈ -0.024) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.076 (W ≈ 0.000, L ≈ -0.076)
-vs Siron                     (#12) | 0-1 (w=0.00-1.00) | Loss ≈ 0.189 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.172 (Med ≈ -0.172) | Tot ≈ -0.172 (Med ≈ -0.172) | Tournaments: Ducato Binding Blade
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.048 (W ≈ 0.000, L ≈ -0.048)
+vs Signor_Lei                (#8) | 0-1 (w=0.00-2.20) | Loss ≈ 0.212 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.202 (Med ≈ -0.092) | Tot ≈ -0.202 (Med ≈ -0.092) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.172 (W ≈ 0.000, L ≈ -0.172)
-vs Raffaele                  (#60) | 2-1 (w=2.00-1.00) | Loss ≈ 1.946 | Vitt Tot ≈ 0.526 (Med ≈ 0.263) | Sconf Tot ≈ -0.737 (Med ≈ -0.737) | Tot ≈ -0.211 (Med ≈ -0.070) | Tournaments: Toucan's Fight Club 30, Toucan's Fight Club 31, Toucan's Fight Club 32
+    - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -0.202 (W ≈ 0.000, L ≈ -0.202)
+vs Raffaele                  (#59) | 2-1 (w=2.00-1.00) | Loss ≈ 1.949 | Vitt Tot ≈ 0.520 (Med ≈ 0.260) | Sconf Tot ≈ -0.740 (Med ≈ -0.740) | Tot ≈ -0.220 (Med ≈ -0.073) | Tournaments: Toucan's Fight Club 30, Toucan's Fight Club 31, Toucan's Fight Club 32
   Tournaments by impact (most -> least):
-    - Toucan's Fight Club 30: 1-0 (w=1.00-0.00) | Tot ≈ 0.263 (W ≈ 0.263, L ≈ -0.000)
-    - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.263 (W ≈ 0.263, L ≈ -0.000)
-    - Toucan's Fight Club 31: 0-1 (w=0.00-1.00) | Tot ≈ -0.737 (W ≈ 0.000, L ≈ -0.737)
-vs Joni (AT)                 (#22.5) | 0-1 (w=0.00-2.50) | Loss ≈ 0.675 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.591 (Med ≈ -0.236) | Tot ≈ -0.591 (Med ≈ -0.236) | Tournaments: Smash Masterclass 6
+    - Toucan's Fight Club 30: 1-0 (w=1.00-0.00) | Tot ≈ 0.260 (W ≈ 0.260, L ≈ -0.000)
+    - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.260 (W ≈ 0.260, L ≈ -0.000)
+    - Toucan's Fight Club 31: 0-1 (w=0.00-1.00) | Tot ≈ -0.740 (W ≈ 0.000, L ≈ -0.740)
+vs Joni (AT)                 (#15.5) | 0-1 (w=0.00-2.50) | Loss ≈ 0.419 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.385 (Med ≈ -0.154) | Tot ≈ -0.385 (Med ≈ -0.154) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.591 (W ≈ 0.000, L ≈ -0.591)
-vs Picio                     (#22) | 0-2 (w=0.00-2.00) | Loss ≈ 0.967 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.767 (Med ≈ -0.383) | Tot ≈ -0.767 (Med ≈ -0.383) | Tournaments: Dehscension XLV
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.385 (W ≈ 0.000, L ≈ -0.385)
+vs Siron                     (#12) | 0-1 (w=0.00-2.20) | Loss ≈ 0.518 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.461 (Med ≈ -0.210) | Tot ≈ -0.461 (Med ≈ -0.210) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
-    - Dehscension XLV: 0-2 (w=0.00-2.00) | Tot ≈ -0.767 (W ≈ 0.000, L ≈ -0.767)
-vs Ghendai                   (#24) | 0-1 (w=0.00-2.00) | Loss ≈ 1.092 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.842 (Med ≈ -0.421) | Tot ≈ -0.842 (Med ≈ -0.421) | Tournaments: L'Arena Dei Pupi
+    - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -0.461 (W ≈ 0.000, L ≈ -0.461)
+vs Picio                     (#22) | 0-2 (w=0.00-2.00) | Loss ≈ 1.072 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.830 (Med ≈ -0.415) | Tot ≈ -0.830 (Med ≈ -0.415) | Tournaments: Dehscension XLV
   Tournaments by impact (most -> least):
-    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.842 (W ≈ 0.000, L ≈ -0.842)
-vs Zhab                      (#41) | 0-1 (w=0.00-1.70) | Loss ≈ 1.806 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.113 (Med ≈ -0.654) | Tot ≈ -1.113 (Med ≈ -0.654) | Tournaments: Milano Smash District - XXXVI
+    - Dehscension XLV: 0-2 (w=0.00-2.00) | Tot ≈ -0.830 (W ≈ 0.000, L ≈ -0.830)
+vs Ghendai                   (#25) | 0-1 (w=0.00-2.00) | Loss ≈ 1.125 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.860 (Med ≈ -0.430) | Tot ≈ -0.860 (Med ≈ -0.430) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
-    - Milano Smash District - XXXVI: 0-1 (w=0.00-1.70) | Tot ≈ -1.113 (W ≈ 0.000, L ≈ -1.113)
-vs Benzene                   (#53) | 0-1 (w=0.00-2.00) | Loss ≈ 1.918 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.233 (Med ≈ -0.617) | Tot ≈ -1.233 (Med ≈ -0.617) | Tournaments: Red Carpet 2026
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.860 (W ≈ 0.000, L ≈ -0.860)
+vs Zhab                      (#38) | 0-1 (w=0.00-1.70) | Loss ≈ 1.591 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.033 (Med ≈ -0.608) | Tot ≈ -1.033 (Med ≈ -0.608) | Tournaments: Milano Smash District - XXXVI
   Tournaments by impact (most -> least):
-    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -1.233 (W ≈ 0.000, L ≈ -1.233)
-vs Tamenko                   (#76) | 0-1 (w=0.00-1.70) | Loss ≈ 3.688 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.506 (Med ≈ -0.886) | Tot ≈ -1.506 (Med ≈ -0.886) | Tournaments: Milano Smash District - XXXVI
+    - Milano Smash District - XXXVI: 0-1 (w=0.00-1.70) | Tot ≈ -1.033 (W ≈ 0.000, L ≈ -1.033)
+vs Benzene                   (#51) | 0-1 (w=0.00-2.00) | Loss ≈ 2.042 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.279 (Med ≈ -0.640) | Tot ≈ -1.279 (Med ≈ -0.640) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
-    - Milano Smash District - XXXVI: 0-1 (w=0.00-1.70) | Tot ≈ -1.506 (W ≈ 0.000, L ≈ -1.506)
-vs Hale_17                   (#29) | 0-3 (w=0.00-4.00) | Loss ≈ 2.523 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.871 (Med ≈ -0.468) | Tot ≈ -1.871 (Med ≈ -0.468) | Tournaments: Path to Glory 22, Red Carpet 2026
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -1.279 (W ≈ 0.000, L ≈ -1.279)
+vs Tamenko                   (#77) | 0-1 (w=0.00-1.70) | Loss ≈ 3.860 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.525 (Med ≈ -0.897) | Tot ≈ -1.525 (Med ≈ -0.897) | Tournaments: Milano Smash District - XXXVI
   Tournaments by impact (most -> least):
-    - Path to Glory 22: 0-2 (w=0.00-2.00) | Tot ≈ -0.936 (W ≈ 0.000, L ≈ -0.936)
-    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.936 (W ≈ 0.000, L ≈ -0.936)
+    - Milano Smash District - XXXVI: 0-1 (w=0.00-1.70) | Tot ≈ -1.525 (W ≈ 0.000, L ≈ -1.525)
+vs Hale_17                   (#29) | 0-3 (w=0.00-4.00) | Loss ≈ 2.683 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.955 (Med ≈ -0.489) | Tot ≈ -1.955 (Med ≈ -0.489) | Tournaments: Path to Glory 22, Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Path to Glory 22: 0-2 (w=0.00-2.00) | Tot ≈ -0.977 (W ≈ 0.000, L ≈ -0.977)
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.977 (W ≈ 0.000, L ≈ -0.977)
 
 Tournament summary (by absolute impact):
-  - L'Arena Dei Pupi: 4-2 (w=8.00-4.00) | Abs ≈ 3.457 | Signed ≈ 1.675
-  - Smash Masterclass 6: 3-2 (w=7.50-5.00) | Abs ≈ 2.876 | Signed ≈ 1.694
-  - Milano Smash District - XXXVI: 3-2 (w=5.10-3.40) | Abs ≈ 2.756 | Signed ≈ -2.480
-  - Red Carpet 2026: 3-2 (w=6.00-4.00) | Abs ≈ 2.242 | Signed ≈ -2.096
-  - Path to Glory 22: 4-2 (w=4.00-2.00) | Abs ≈ 1.713 | Signed ≈ -0.158
-  - Toucan's Fight Club 30: 6-1 (w=6.00-1.00) | Abs ≈ 1.582 | Signed ≈ 1.582
-  - Toucan's Fight Club 31: 2-2 (w=2.00-2.00) | Abs ≈ 1.396 | Signed ≈ -1.395
-  - Dehscension XLV: 4-2 (w=4.00-2.00) | Abs ≈ 1.199 | Signed ≈ -0.335
-  - Ducato Binding Blade: 3-2 (w=3.00-2.00) | Abs ≈ 0.817 | Signed ≈ 0.320
-  - Toucan's Fight Club 32: 5-2 (w=5.00-2.00) | Abs ≈ 0.721 | Signed ≈ 0.170
-  - Toucan's Fight Club 27 - 2: 5-0 (w=3.75-0.00) | Abs ≈ 0.512 | Signed ≈ 0.512
-  - Toucan's Fight Club 29: 4-0 (w=3.00-0.00) | Abs ≈ 0.512 | Signed ≈ 0.512
-Total sets across tournaments: 65 | Total signed impact ≈ 0.002 | Total abs impact ≈ 19.785
+  - L'Arena Dei Pupi: 4-2 (w=8.00-4.00) | Abs ≈ 3.389 | Signed ≈ 1.573
+  - Smash Masterclass 6: 3-2 (w=7.50-5.00) | Abs ≈ 2.767 | Signed ≈ 1.997
+  - Milano Smash District - XXXVI: 3-2 (w=5.10-3.40) | Abs ≈ 2.700 | Signed ≈ -2.415
+  - Red Carpet 2026: 3-2 (w=6.00-4.00) | Abs ≈ 2.322 | Signed ≈ -2.191
+  - Path to Glory 22: 4-2 (w=4.00-2.00) | Abs ≈ 1.715 | Signed ≈ -0.239
+  - Ducato Binding Blade: 3-2 (w=6.60-4.40) | Abs ≈ 1.678 | Signed ≈ 0.351
+  - Toucan's Fight Club 30: 6-1 (w=6.00-1.00) | Abs ≈ 1.548 | Signed ≈ 1.548
+  - Toucan's Fight Club 31: 2-2 (w=2.00-2.00) | Abs ≈ 1.397 | Signed ≈ -1.395
+  - Dehscension XLV: 4-2 (w=4.00-2.00) | Abs ≈ 1.263 | Signed ≈ -0.397
+  - Toucan's Fight Club 32: 5-2 (w=5.00-2.00) | Abs ≈ 0.736 | Signed ≈ 0.136
+  - Toucan's Fight Club 27 - 2: 5-0 (w=3.75-0.00) | Abs ≈ 0.517 | Signed ≈ 0.517
+  - Toucan's Fight Club 29: 4-0 (w=3.00-0.00) | Abs ≈ 0.517 | Signed ≈ 0.517
+Total sets across tournaments: 65 | Total signed impact ≈ 0.002 | Total abs impact ≈ 20.550
 
 Tournaments by signed impact (best -> worst):
-  - Smash Masterclass 6: 3-2 | Signed ≈ 1.694 | Abs ≈ 2.876
-  - L'Arena Dei Pupi: 4-2 | Signed ≈ 1.675 | Abs ≈ 3.457
-  - Toucan's Fight Club 30: 6-1 | Signed ≈ 1.582 | Abs ≈ 1.582
-  - Toucan's Fight Club 27 - 2: 5-0 | Signed ≈ 0.512 | Abs ≈ 0.512
-  - Toucan's Fight Club 29: 4-0 | Signed ≈ 0.512 | Abs ≈ 0.512
-  - Ducato Binding Blade: 3-2 | Signed ≈ 0.320 | Abs ≈ 0.817
-  - Toucan's Fight Club 32: 5-2 | Signed ≈ 0.170 | Abs ≈ 0.721
-  - Path to Glory 22: 4-2 | Signed ≈ -0.158 | Abs ≈ 1.713
-  - Dehscension XLV: 4-2 | Signed ≈ -0.335 | Abs ≈ 1.199
-  - Toucan's Fight Club 31: 2-2 | Signed ≈ -1.395 | Abs ≈ 1.396
-  - Red Carpet 2026: 3-2 | Signed ≈ -2.096 | Abs ≈ 2.242
-  - Milano Smash District - XXXVI: 3-2 | Signed ≈ -2.480 | Abs ≈ 2.756
+  - Smash Masterclass 6: 3-2 | Signed ≈ 1.997 | Abs ≈ 2.767
+  - L'Arena Dei Pupi: 4-2 | Signed ≈ 1.573 | Abs ≈ 3.389
+  - Toucan's Fight Club 30: 6-1 | Signed ≈ 1.548 | Abs ≈ 1.548
+  - Toucan's Fight Club 27 - 2: 5-0 | Signed ≈ 0.517 | Abs ≈ 0.517
+  - Toucan's Fight Club 29: 4-0 | Signed ≈ 0.517 | Abs ≈ 0.517
+  - Ducato Binding Blade: 3-2 | Signed ≈ 0.351 | Abs ≈ 1.678
+  - Toucan's Fight Club 32: 5-2 | Signed ≈ 0.136 | Abs ≈ 0.736
+  - Path to Glory 22: 4-2 | Signed ≈ -0.239 | Abs ≈ 1.715
+  - Dehscension XLV: 4-2 | Signed ≈ -0.397 | Abs ≈ 1.263
+  - Toucan's Fight Club 31: 2-2 | Signed ≈ -1.395 | Abs ≈ 1.397
+  - Red Carpet 2026: 3-2 | Signed ≈ -2.191 | Abs ≈ 2.322
+  - Milano Smash District - XXXVI: 3-2 | Signed ≈ -2.415 | Abs ≈ 2.700
 
 Quick summary:
-  - Most impactful (by Abs): L'Arena Dei Pupi.csv -> 4-2 | Abs ≈ 3.457 | Signed ≈ 1.675
-  - Best tournament (by Signed): Smash Masterclass 6.csv -> 3-2 | Signed ≈ 1.694 | Abs ≈ 2.876
-  - Worst tournament (by Signed): Milano Smash District - XXXVI.csv -> 3-2 | Signed ≈ -2.480 | Abs ≈ 2.756
+  - Most impactful (by Abs): L'Arena Dei Pupi.csv -> 4-2 | Abs ≈ 3.389 | Signed ≈ 1.573
+  - Best tournament (by Signed): Smash Masterclass 6.csv -> 3-2 | Signed ≈ 1.997 | Abs ≈ 2.767
+  - Worst tournament (by Signed): Milano Smash District - XXXVI.csv -> 3-2 | Signed ≈ -2.415 | Abs ≈ 2.700

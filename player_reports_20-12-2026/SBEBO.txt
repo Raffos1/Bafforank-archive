@@ -1,6 +1,6 @@
-Report per SBEBO (#206)
-Ability: 2.5589
-Data head-to-head: 20-12-2026
+Report per SBEBO (#214)
+Ability: 2.3540
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -10,13 +10,13 @@ Record vs Tutti: 6-4 (60.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Gimuz                     (#331) | 1-0 (w=1.00-0.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.005 (Med ≈ 0.005) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.005 (Med ≈ 0.005) | Tournaments: Caveja Smash XX
+vs Gimuz                     (#343) | 1-0 (w=1.00-0.00) | Loss ≈ 0.006 | Vitt Tot ≈ 0.006 (Med ≈ 0.006) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.006 (Med ≈ 0.006) | Tournaments: Caveja Smash XX
   Tournaments by impact (most -> least):
-    - Caveja Smash XX: 1-0 (w=1.00-0.00) | Tot ≈ 0.005 (W ≈ 0.005, L ≈ -0.000)
-vs Bezzo                     (#354) | 1-0 (w=1.00-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.003) | Tournaments: Caveja Smash XX
+    - Caveja Smash XX: 1-0 (w=1.00-0.00) | Tot ≈ 0.006 (W ≈ 0.006, L ≈ -0.000)
+vs Bezzo                     (#358) | 1-0 (w=1.00-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.003) | Tournaments: Caveja Smash XX
   Tournaments by impact (most -> least):
     - Caveja Smash XX: 1-0 (w=1.00-0.00) | Tot ≈ 0.003 (W ≈ 0.003, L ≈ -0.000)
-vs Mattiteo                  (#487) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Caveja Smash XX
+vs Mattiteo                  (#488) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Caveja Smash XX
   Tournaments by impact (most -> least):
     - Caveja Smash XX: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs MVarmata                  (#47) | 0-2 (w=0.00-2.00) | Loss ≈ 0.008 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.008 (Med ≈ -0.004) | Tot ≈ -0.008 (Med ≈ -0.004) | Tournaments: Caveja Smash XX

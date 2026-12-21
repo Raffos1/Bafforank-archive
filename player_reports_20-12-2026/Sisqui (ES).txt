@@ -1,6 +1,6 @@
 Report per Sisqui (ES) (#0.5)
-Ability: 30.7862
-Data head-to-head: 20-12-2026
+Ability: 30.7463
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -16,7 +16,7 @@ vs Kirb0 (UK)                (#0.5) | 2-0 (w=2.00-0.00) | Loss ≈ 0.007 | Vitt 
 vs SOLO (NL)                 (#1.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Trifulca Tropical 5
   Tournaments by impact (most -> least):
     - Trifulca Tropical 5: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Midoriss                  (#26) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Trifulca Tropical 5
+vs Midoriss                  (#28) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Trifulca Tropical 5
   Tournaments by impact (most -> least):
     - Trifulca Tropical 5: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 

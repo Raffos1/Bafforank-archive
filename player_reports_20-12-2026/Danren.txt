@@ -1,6 +1,6 @@
-Report per Danren (#322)
-Ability: -1.8296
-Data head-to-head: 20-12-2026
+Report per Danren (#328)
+Ability: -1.8775
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -16,7 +16,7 @@ vs JB                        (#469) | 1-0 (w=1.50-0.00) | Loss ≈ 0.004 | Vitt 
 vs GANDIX                    (#6) | 0-1 (w=0.00-1.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: The Great Office Onslaught - Domenica
   Tournaments by impact (most -> least):
     - The Great Office Onslaught - Domenica: 0-1 (w=0.00-1.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
-vs KennyOrnitorinco          (#179) | 0-1 (w=0.00-1.50) | Loss ≈ 0.004 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.004 (Med ≈ -0.003) | Tot ≈ -0.004 (Med ≈ -0.003) | Tournaments: The Great Office Onslaught - Domenica
+vs KennyOrnitorinco          (#178) | 0-1 (w=0.00-1.50) | Loss ≈ 0.004 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.004 (Med ≈ -0.003) | Tot ≈ -0.004 (Med ≈ -0.003) | Tournaments: The Great Office Onslaught - Domenica
   Tournaments by impact (most -> least):
     - The Great Office Onslaught - Domenica: 0-1 (w=0.00-1.50) | Tot ≈ -0.004 (W ≈ 0.000, L ≈ -0.004)
 

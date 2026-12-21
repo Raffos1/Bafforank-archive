@@ -1,6 +1,6 @@
-Report per EdgyKing (#70) (#58)
-Ability: 7.1862
-Data head-to-head: 20-12-2026
+Report per EdgyKing (#79) (#65)
+Ability: 6.7030
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -10,72 +10,72 @@ Record vs Tutti: 18-16 (52.9%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Picio                     (#22) | 1-0 (w=1.70-0.00) | Loss ≈ 3.542 | Vitt Tot ≈ 1.488 (Med ≈ 0.875) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.488 (Med ≈ 0.875) | Tournaments: Smash Class 62
+vs Picio                     (#22) | 1-0 (w=1.70-0.00) | Loss ≈ 4.013 | Vitt Tot ≈ 1.540 (Med ≈ 0.906) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.540 (Med ≈ 0.906) | Tournaments: Smash Class 62
   Tournaments by impact (most -> least):
-    - Smash Class 62: 1-0 (w=1.70-0.00) | Tot ≈ 1.488 (W ≈ 1.488, L ≈ -0.000)
-vs Extrick                   (#88) | 1-0 (w=1.70-0.00) | Loss ≈ 0.506 | Vitt Tot ≈ 0.437 (Med ≈ 0.257) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.437 (Med ≈ 0.257) | Tournaments: Smash Class 62
+    - Smash Class 62: 1-0 (w=1.70-0.00) | Tot ≈ 1.540 (W ≈ 1.540, L ≈ -0.000)
+vs Extrick                   (#88) | 1-0 (w=1.70-0.00) | Loss ≈ 0.705 | Vitt Tot ≈ 0.577 (Med ≈ 0.339) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.577 (Med ≈ 0.339) | Tournaments: Smash Class 62
   Tournaments by impact (most -> least):
-    - Smash Class 62: 1-0 (w=1.70-0.00) | Tot ≈ 0.437 (W ≈ 0.437, L ≈ -0.000)
-vs Adlo                      (#117) | 1-0 (w=2.50-0.00) | Loss ≈ 0.382 | Vitt Tot ≈ 0.355 (Med ≈ 0.142) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.355 (Med ≈ 0.142) | Tournaments: Smash Masterclass 6
+    - Smash Class 62: 1-0 (w=1.70-0.00) | Tot ≈ 0.577 (W ≈ 0.577, L ≈ -0.000)
+vs Adlo                      (#118) | 1-0 (w=2.50-0.00) | Loss ≈ 0.520 | Vitt Tot ≈ 0.469 (Med ≈ 0.188) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.469 (Med ≈ 0.188) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.355 (W ≈ 0.355, L ≈ -0.000)
-vs Genarog                   (#131) | 1-0 (w=2.50-0.00) | Loss ≈ 0.268 | Vitt Tot ≈ 0.254 (Med ≈ 0.102) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.254 (Med ≈ 0.102) | Tournaments: Smash Masterclass 6
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.469 (W ≈ 0.469, L ≈ -0.000)
+vs Genarog                   (#133) | 1-0 (w=2.50-0.00) | Loss ≈ 0.396 | Vitt Tot ≈ 0.366 (Med ≈ 0.146) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.366 (Med ≈ 0.146) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.254 (W ≈ 0.254, L ≈ -0.000)
-vs Holiday Ougi              (#134) | 1-0 (w=2.50-0.00) | Loss ≈ 0.253 | Vitt Tot ≈ 0.240 (Med ≈ 0.096) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.240 (Med ≈ 0.096) | Tournaments: Smash Masterclass 6
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.366 (W ≈ 0.366, L ≈ -0.000)
+vs Holiday Ougi              (#134) | 1-0 (w=2.50-0.00) | Loss ≈ 0.368 | Vitt Tot ≈ 0.343 (Med ≈ 0.137) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.343 (Med ≈ 0.137) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.240 (W ≈ 0.240, L ≈ -0.000)
-vs Ink                       (#227) | 1-0 (w=1.00-0.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.005 (Med ≈ 0.005) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.005 (Med ≈ 0.005) | Tournaments: Ducato Binding Blade
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.343 (W ≈ 0.343, L ≈ -0.000)
+vs Ink                       (#222) | 1-0 (w=2.20-0.00) | Loss ≈ 0.019 | Vitt Tot ≈ 0.019 (Med ≈ 0.009) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.019 (Med ≈ 0.009) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.005 (W ≈ 0.005, L ≈ -0.000)
-vs Ashura                    (#268) | 1-0 (w=1.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Smash Class 59
+    - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.019 (W ≈ 0.019, L ≈ -0.000)
+vs Ashura                    (#280) | 1-0 (w=1.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Smash Class 59
   Tournaments by impact (most -> least):
     - Smash Class 59: 1-0 (w=1.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs Zackos                    (#387) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 59
+vs Sprite                    (#400) | 1-0 (w=2.20-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Zackos                    (#389) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 59
   Tournaments by impact (most -> least):
     - Smash Class 59: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Sprite                    (#400) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Ducato Binding Blade
+vs Shad                      (#9) | 0-1 (w=0.00-1.70) | Loss ≈ 0.025 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.025 (Med ≈ -0.015) | Tot ≈ -0.025 (Med ≈ -0.015) | Tournaments: Smash Class 62
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Shad                      (#9) | 0-1 (w=0.00-1.70) | Loss ≈ 0.036 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.036 (Med ≈ -0.021) | Tot ≈ -0.036 (Med ≈ -0.021) | Tournaments: Smash Class 62
+    - Smash Class 62: 0-1 (w=0.00-1.70) | Tot ≈ -0.025 (W ≈ 0.000, L ≈ -0.025)
+vs RawBean                   (#15) | 0-1 (w=0.00-1.70) | Loss ≈ 0.082 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.080 (Med ≈ -0.047) | Tot ≈ -0.080 (Med ≈ -0.047) | Tournaments: Smash Class 62
   Tournaments by impact (most -> least):
-    - Smash Class 62: 0-1 (w=0.00-1.70) | Tot ≈ -0.036 (W ≈ 0.000, L ≈ -0.036)
-vs RawBean                   (#15) | 0-1 (w=0.00-1.70) | Loss ≈ 0.125 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.121 (Med ≈ -0.071) | Tot ≈ -0.121 (Med ≈ -0.071) | Tournaments: Smash Class 62
+    - Smash Class 62: 0-1 (w=0.00-1.70) | Tot ≈ -0.080 (W ≈ 0.000, L ≈ -0.080)
+vs Bosco                     (#21) | 0-1 (w=0.00-2.50) | Loss ≈ 0.220 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.210 (Med ≈ -0.084) | Tot ≈ -0.210 (Med ≈ -0.084) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Smash Class 62: 0-1 (w=0.00-1.70) | Tot ≈ -0.121 (W ≈ 0.000, L ≈ -0.121)
-vs Otrebor                   (#31) | 0-1 (w=0.00-1.00) | Loss ≈ 0.206 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.186 (Med ≈ -0.186) | Tot ≈ -0.186 (Med ≈ -0.186) | Tournaments: Ducato Binding Blade
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.210 (W ≈ 0.000, L ≈ -0.210)
+vs MVarmata                  (#47) | 0-1 (w=0.00-1.00) | Loss ≈ 0.312 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.268 (Med ≈ -0.268) | Tot ≈ -0.268 (Med ≈ -0.268) | Tournaments: Smash Class 59
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.186 (W ≈ 0.000, L ≈ -0.186)
-vs Bosco                     (#21) | 0-1 (w=0.00-2.50) | Loss ≈ 0.303 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.286 (Med ≈ -0.114) | Tot ≈ -0.286 (Med ≈ -0.114) | Tournaments: Smash Masterclass 6
+    - Smash Class 59: 0-1 (w=0.00-1.00) | Tot ≈ -0.268 (W ≈ 0.000, L ≈ -0.268)
+vs Otrebor                   (#31) | 0-1 (w=0.00-2.20) | Loss ≈ 0.302 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.282 (Med ≈ -0.128) | Tot ≈ -0.282 (Med ≈ -0.128) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.286 (W ≈ 0.000, L ≈ -0.286)
-vs MVarmata                  (#47) | 0-1 (w=0.00-1.00) | Loss ≈ 0.385 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.319 (Med ≈ -0.319) | Tot ≈ -0.319 (Med ≈ -0.319) | Tournaments: Smash Class 59
+    - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -0.282 (W ≈ 0.000, L ≈ -0.282)
+vs Midoriss                  (#28) | 0-1 (w=0.00-2.50) | Loss ≈ 0.320 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.300 (Med ≈ -0.120) | Tot ≈ -0.300 (Med ≈ -0.120) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Smash Class 59: 0-1 (w=0.00-1.00) | Tot ≈ -0.319 (W ≈ 0.000, L ≈ -0.319)
-vs Midoriss                  (#26) | 0-1 (w=0.00-2.50) | Loss ≈ 0.410 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.378 (Med ≈ -0.151) | Tot ≈ -0.378 (Med ≈ -0.151) | Tournaments: Smash Masterclass 6
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.300 (W ≈ 0.000, L ≈ -0.300)
+vs Jix                       (#70) | 0-1 (w=0.00-1.00) | Loss ≈ 0.699 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.503 (Med ≈ -0.503) | Tot ≈ -0.503 (Med ≈ -0.503) | Tournaments: Smash Class 59
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.378 (W ≈ 0.000, L ≈ -0.378)
-vs Jix                       (#71) | 0-1 (w=0.00-1.00) | Loss ≈ 0.919 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.601 (Med ≈ -0.601) | Tot ≈ -0.601 (Med ≈ -0.601) | Tournaments: Smash Class 59
+    - Smash Class 59: 0-1 (w=0.00-1.00) | Tot ≈ -0.503 (W ≈ 0.000, L ≈ -0.503)
+vs Voix                      (#103) | 0-1 (w=0.00-2.20) | Loss ≈ 3.025 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.644 (Med ≈ -0.747) | Tot ≈ -1.644 (Med ≈ -0.747) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
-    - Smash Class 59: 0-1 (w=0.00-1.00) | Tot ≈ -0.601 (W ≈ 0.000, L ≈ -0.601)
-vs Voix                      (#113) | 0-1 (w=0.00-1.00) | Loss ≈ 1.908 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.852 (Med ≈ -0.852) | Tot ≈ -0.852 (Med ≈ -0.852) | Tournaments: Ducato Binding Blade
-  Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.852 (W ≈ 0.000, L ≈ -0.852)
+    - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -1.644 (W ≈ 0.000, L ≈ -1.644)
 
 Tournament summary (by absolute impact):
-  - Smash Class 62: 2-2 (w=3.40-3.40) | Abs ≈ 2.082 | Signed ≈ 1.769
-  - Smash Masterclass 6: 3-2 (w=7.50-5.00) | Abs ≈ 1.513 | Signed ≈ 0.185
-  - Ducato Binding Blade: 2-2 (w=2.00-2.00) | Abs ≈ 1.042 | Signed ≈ -1.033
-  - Smash Class 59: 2-2 (w=2.00-2.00) | Abs ≈ 0.921 | Signed ≈ -0.919
-Total sets across tournaments: 17 | Total signed impact ≈ 0.002 | Total abs impact ≈ 5.559
+  - Smash Class 62: 2-2 (w=3.40-3.40) | Abs ≈ 2.222 | Signed ≈ 2.011
+  - Ducato Binding Blade: 2-2 (w=4.40-4.40) | Abs ≈ 1.945 | Signed ≈ -1.907
+  - Smash Masterclass 6: 3-2 (w=7.50-5.00) | Abs ≈ 1.689 | Signed ≈ 0.667
+  - Smash Class 59: 2-2 (w=2.00-2.00) | Abs ≈ 0.772 | Signed ≈ -0.770
+Total sets across tournaments: 17 | Total signed impact ≈ 0.001 | Total abs impact ≈ 6.628
 
 Tournaments by signed impact (best -> worst):
-  - Smash Class 62: 2-2 | Signed ≈ 1.769 | Abs ≈ 2.082
-  - Smash Masterclass 6: 3-2 | Signed ≈ 0.185 | Abs ≈ 1.513
-  - Smash Class 59: 2-2 | Signed ≈ -0.919 | Abs ≈ 0.921
-  - Ducato Binding Blade: 2-2 | Signed ≈ -1.033 | Abs ≈ 1.042
+  - Smash Class 62: 2-2 | Signed ≈ 2.011 | Abs ≈ 2.222
+  - Smash Masterclass 6: 3-2 | Signed ≈ 0.667 | Abs ≈ 1.689
+  - Smash Class 59: 2-2 | Signed ≈ -0.770 | Abs ≈ 0.772
+  - Ducato Binding Blade: 2-2 | Signed ≈ -1.907 | Abs ≈ 1.945
 
 Quick summary:
-  - Most impactful (by Abs): Smash Class 62.csv -> 2-2 | Abs ≈ 2.082 | Signed ≈ 1.769
-  - Best tournament (by Signed): Smash Class 62.csv -> 2-2 | Signed ≈ 1.769 | Abs ≈ 2.082
-  - Worst tournament (by Signed): Ducato Binding Blade.csv -> 2-2 | Signed ≈ -1.033 | Abs ≈ 1.042
+  - Most impactful (by Abs): Smash Class 62.csv -> 2-2 | Abs ≈ 2.222 | Signed ≈ 2.011
+  - Best tournament (by Signed): Smash Class 62.csv -> 2-2 | Signed ≈ 2.011 | Abs ≈ 2.222
+  - Worst tournament (by Signed): Ducato Binding Blade.csv -> 2-2 | Signed ≈ -1.907 | Abs ≈ 1.945

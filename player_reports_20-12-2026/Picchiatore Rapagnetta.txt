@@ -1,73 +1,73 @@
-Report per Picchiatore Rapagnetta (#250) (#159)
-Ability: 1.2632
-Data head-to-head: 20-12-2026
+Report per Picchiatore Rapagnetta (#236) (#154)
+Ability: 1.7331
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-0 (0.0%)
-Record vs Top 50 ITA: 0-2 (0.0%)
+Record vs Top 50 ITA: 0-1 (0.0%)
 Record vs Tutti: 14-16 (46.7%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs lazycomet                 (#225) | 1-0 (w=1.50-0.00) | Loss ≈ 1.867 | Vitt Tot ≈ 1.068 (Med ≈ 0.712) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.068 (Med ≈ 0.712) | Tournaments: Boja Taunt! 1
+vs lazycomet                 (#206) | 1-0 (w=1.50-0.00) | Loss ≈ 1.857 | Vitt Tot ≈ 1.065 (Med ≈ 0.710) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.065 (Med ≈ 0.710) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
-    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 1.068 (W ≈ 1.068, L ≈ -0.000)
-vs Travis | Travis           (#270) | 1-0 (w=1.50-0.00) | Loss ≈ 0.545 | Vitt Tot ≈ 0.457 (Med ≈ 0.305) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.457 (Med ≈ 0.305) | Tournaments: Boja Taunt! 1
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 1.065 (W ≈ 1.065, L ≈ -0.000)
+vs Travis | Travis           (#263) | 1-0 (w=1.50-0.00) | Loss ≈ 0.522 | Vitt Tot ≈ 0.441 (Med ≈ 0.294) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.441 (Med ≈ 0.294) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
-    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.457 (W ≈ 0.457, L ≈ -0.000)
-vs Marco 17                  (#303) | 1-0 (w=1.50-0.00) | Loss ≈ 0.221 | Vitt Tot ≈ 0.205 (Med ≈ 0.137) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.205 (Med ≈ 0.137) | Tournaments: Boja Taunt! 1
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.441 (W ≈ 0.441, L ≈ -0.000)
+vs Marco 17                  (#288) | 1-0 (w=1.50-0.00) | Loss ≈ 0.224 | Vitt Tot ≈ 0.208 (Med ≈ 0.139) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.208 (Med ≈ 0.139) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
-    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.205 (W ≈ 0.205, L ≈ -0.000)
-vs blufigo                   (#319) | 1-0 (w=1.50-0.00) | Loss ≈ 0.062 | Vitt Tot ≈ 0.061 (Med ≈ 0.041) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.061 (Med ≈ 0.041) | Tournaments: Boja Taunt! 1
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.208 (W ≈ 0.208, L ≈ -0.000)
+vs blufigo                   (#301) | 1-0 (w=1.50-0.00) | Loss ≈ 0.151 | Vitt Tot ≈ 0.144 (Med ≈ 0.096) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.144 (Med ≈ 0.096) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
-    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.061 (W ≈ 0.061, L ≈ -0.000)
-vs Giu                       (#364) | 1-0 (w=1.50-0.00) | Loss ≈ 0.011 | Vitt Tot ≈ 0.011 (Med ≈ 0.008) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.011 (Med ≈ 0.008) | Tournaments: Boja Taunt! 1
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.144 (W ≈ 0.144, L ≈ -0.000)
+vs Giu                       (#317) | 1-0 (w=1.50-0.00) | Loss ≈ 0.046 | Vitt Tot ≈ 0.045 (Med ≈ 0.030) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.045 (Med ≈ 0.030) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
-    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.011 (W ≈ 0.011, L ≈ -0.000)
-vs Franchecc0                (#413) | 1-0 (w=1.70-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Genova Summer Gauntlet
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.045 (W ≈ 0.045, L ≈ -0.000)
+vs Franchecc0                (#401) | 1-0 (w=1.70-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
     - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
 vs dadde_tomb                (#476) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs DpAndrew                  (#39) | 0-1 (w=0.00-1.70) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.001) | Tot ≈ -0.001 (Med ≈ -0.001) | Tournaments: Genova Summer Gauntlet
+vs DpAndrew                  (#41) | 0-1 (w=0.00-1.70) | Loss ≈ 0.002 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.002 (Med ≈ -0.001) | Tot ≈ -0.002 (Med ≈ -0.001) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
-    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
-vs Mettyu                    (#61) | 0-1 (w=0.00-1.50) | Loss ≈ 0.002 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.002 (Med ≈ -0.001) | Tot ≈ -0.002 (Med ≈ -0.001) | Tournaments: Genova Christmas Gauntlet 2026
+    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.002 (W ≈ 0.000, L ≈ -0.002)
+vs Mettyu                    (#65) | 0-1 (w=0.00-1.50) | Loss ≈ 0.004 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.004 (Med ≈ -0.003) | Tot ≈ -0.004 (Med ≈ -0.003) | Tournaments: Genova Christmas Gauntlet 2026
   Tournaments by impact (most -> least):
-    - Genova Christmas Gauntlet 2026: 0-1 (w=0.00-1.50) | Tot ≈ -0.002 (W ≈ 0.000, L ≈ -0.002)
-vs Tamenko                   (#76) | 0-1 (w=0.00-1.70) | Loss ≈ 0.006 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.006 (Med ≈ -0.004) | Tot ≈ -0.006 (Med ≈ -0.004) | Tournaments: Genova Summer Gauntlet
+    - Genova Christmas Gauntlet 2026: 0-1 (w=0.00-1.50) | Tot ≈ -0.004 (W ≈ 0.000, L ≈ -0.004)
+vs Tamenko                   (#77) | 0-1 (w=0.00-1.70) | Loss ≈ 0.012 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.012 (Med ≈ -0.007) | Tot ≈ -0.012 (Med ≈ -0.007) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
-    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.006 (W ≈ 0.000, L ≈ -0.006)
-vs Suor Genoveffa            (#135) | 0-1 (w=0.00-1.50) | Loss ≈ 0.029 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.029 (Med ≈ -0.019) | Tot ≈ -0.029 (Med ≈ -0.019) | Tournaments: Boja Taunt! 1
+    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.012 (W ≈ 0.000, L ≈ -0.012)
+vs NatuCliff                 (#117) | 0-1 (w=0.00-1.50) | Loss ≈ 0.033 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.032 (Med ≈ -0.022) | Tot ≈ -0.032 (Med ≈ -0.022) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
-    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.029 (W ≈ 0.000, L ≈ -0.029)
-vs NatuCliff                 (#139) | 0-1 (w=0.00-1.50) | Loss ≈ 0.031 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.030 (Med ≈ -0.020) | Tot ≈ -0.030 (Med ≈ -0.020) | Tournaments: Boja Taunt! 1
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.032 (W ≈ 0.000, L ≈ -0.032)
+vs Suor Genoveffa            (#136) | 0-1 (w=0.00-1.50) | Loss ≈ 0.051 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.050 (Med ≈ -0.034) | Tot ≈ -0.050 (Med ≈ -0.034) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
-    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.030 (W ≈ 0.000, L ≈ -0.030)
-vs Mr. Octo                  (#184) | 0-1 (w=0.00-1.50) | Loss ≈ 0.155 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.148 (Med ≈ -0.098) | Tot ≈ -0.148 (Med ≈ -0.098) | Tournaments: Boja Taunt! 1
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.050 (W ≈ 0.000, L ≈ -0.050)
+vs Mr. Octo                  (#180) | 0-1 (w=0.00-1.50) | Loss ≈ 0.213 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.199 (Med ≈ -0.133) | Tot ≈ -0.199 (Med ≈ -0.133) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
-    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.148 (W ≈ 0.000, L ≈ -0.148)
-vs Señor Murder              (#231) | 0-1 (w=0.00-1.50) | Loss ≈ 0.644 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.524 (Med ≈ -0.349) | Tot ≈ -0.524 (Med ≈ -0.349) | Tournaments: Genova Christmas Gauntlet 2026
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.199 (W ≈ 0.000, L ≈ -0.199)
+vs Señor Murder              (#212) | 0-1 (w=0.00-1.50) | Loss ≈ 0.633 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.516 (Med ≈ -0.344) | Tot ≈ -0.516 (Med ≈ -0.344) | Tournaments: Genova Christmas Gauntlet 2026
   Tournaments by impact (most -> least):
-    - Genova Christmas Gauntlet 2026: 0-1 (w=0.00-1.50) | Tot ≈ -0.524 (W ≈ 0.000, L ≈ -0.524)
-vs Wertyu                    (#271) | 0-1 (w=0.00-1.50) | Loss ≈ 1.854 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.064 (Med ≈ -0.710) | Tot ≈ -1.064 (Med ≈ -0.710) | Tournaments: Boja Taunt! 1
+    - Genova Christmas Gauntlet 2026: 0-1 (w=0.00-1.50) | Tot ≈ -0.516 (W ≈ 0.000, L ≈ -0.516)
+vs Wertyu                    (#264) | 0-1 (w=0.00-1.50) | Loss ≈ 1.935 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.087 (Med ≈ -0.725) | Tot ≈ -1.087 (Med ≈ -0.725) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
-    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -1.064 (W ≈ 0.000, L ≈ -1.064)
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -1.087 (W ≈ 0.000, L ≈ -1.087)
 
 Tournament summary (by absolute impact):
-  - Boja Taunt! 1: 6-4 (w=9.00-6.00) | Abs ≈ 3.074 | Signed ≈ 0.532
-  - Genova Christmas Gauntlet 2026: 0-2 (w=0.00-3.00) | Abs ≈ 0.526 | Signed ≈ -0.526
-  - Genova Summer Gauntlet: 1-2 (w=1.70-3.40) | Abs ≈ 0.008 | Signed ≈ -0.006
-Total sets across tournaments: 15 | Total signed impact ≈ 0.000 | Total abs impact ≈ 3.608
+  - Boja Taunt! 1: 6-4 (w=9.00-6.00) | Abs ≈ 3.271 | Signed ≈ 0.534
+  - Genova Christmas Gauntlet 2026: 0-2 (w=0.00-3.00) | Abs ≈ 0.520 | Signed ≈ -0.520
+  - Genova Summer Gauntlet: 1-2 (w=1.70-3.40) | Abs ≈ 0.015 | Signed ≈ -0.013
+Total sets across tournaments: 15 | Total signed impact ≈ 0.000 | Total abs impact ≈ 3.807
 
 Tournaments by signed impact (best -> worst):
-  - Boja Taunt! 1: 6-4 | Signed ≈ 0.532 | Abs ≈ 3.074
-  - Genova Summer Gauntlet: 1-2 | Signed ≈ -0.006 | Abs ≈ 0.008
-  - Genova Christmas Gauntlet 2026: 0-2 | Signed ≈ -0.526 | Abs ≈ 0.526
+  - Boja Taunt! 1: 6-4 | Signed ≈ 0.534 | Abs ≈ 3.271
+  - Genova Summer Gauntlet: 1-2 | Signed ≈ -0.013 | Abs ≈ 0.015
+  - Genova Christmas Gauntlet 2026: 0-2 | Signed ≈ -0.520 | Abs ≈ 0.520
 
 Quick summary:
-  - Most impactful (by Abs): Boja Taunt! 1.csv -> 6-4 | Abs ≈ 3.074 | Signed ≈ 0.532
-  - Best tournament (by Signed): Boja Taunt! 1.csv -> 6-4 | Signed ≈ 0.532 | Abs ≈ 3.074
-  - Worst tournament (by Signed): Genova Christmas Gauntlet 2026.csv -> 0-2 | Signed ≈ -0.526 | Abs ≈ 0.526
+  - Most impactful (by Abs): Boja Taunt! 1.csv -> 6-4 | Abs ≈ 3.271 | Signed ≈ 0.534
+  - Best tournament (by Signed): Boja Taunt! 1.csv -> 6-4 | Signed ≈ 0.534 | Abs ≈ 3.271
+  - Worst tournament (by Signed): Genova Christmas Gauntlet 2026.csv -> 0-2 | Signed ≈ -0.520 | Abs ≈ 0.520

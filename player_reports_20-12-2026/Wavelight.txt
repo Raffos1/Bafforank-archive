@@ -1,6 +1,6 @@
-Report per Wavelight (#141) (#102)
-Ability: 4.8702
-Data head-to-head: 20-12-2026
+Report per Wavelight (#144) (#104)
+Ability: 4.8058
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -10,49 +10,49 @@ Record vs Tutti: 20-6 (76.9%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Greed                     (#152) | 2-0 (w=1.50-0.00) | Loss ≈ 0.724 | Vitt Tot ≈ 0.574 (Med ≈ 0.383) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.574 (Med ≈ 0.383) | Tournaments: Caprato con la Salsa! #3
+vs Greed                     (#151) | 2-0 (w=1.50-0.00) | Loss ≈ 0.708 | Vitt Tot ≈ 0.564 (Med ≈ 0.376) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.564 (Med ≈ 0.376) | Tournaments: Caprato con la Salsa! #3
   Tournaments by impact (most -> least):
-    - Caprato con la Salsa! #3: 2-0 (w=1.50-0.00) | Tot ≈ 0.574 (W ≈ 0.574, L ≈ -0.000)
-vs Commander Spinach         (#191) | 1-0 (w=0.75-0.00) | Loss ≈ 0.118 | Vitt Tot ≈ 0.109 (Med ≈ 0.146) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.109 (Med ≈ 0.146) | Tournaments: Super Smash Brothers Club
+    - Caprato con la Salsa! #3: 2-0 (w=1.50-0.00) | Tot ≈ 0.564 (W ≈ 0.564, L ≈ -0.000)
+vs Commander Spinach         (#191) | 1-0 (w=0.75-0.00) | Loss ≈ 0.116 | Vitt Tot ≈ 0.108 (Med ≈ 0.144) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.108 (Med ≈ 0.144) | Tournaments: Super Smash Brothers Club
   Tournaments by impact (most -> least):
-    - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.109 (W ≈ 0.109, L ≈ -0.000)
-vs UnderDog                  (#194) | 1-0 (w=0.75-0.00) | Loss ≈ 0.099 | Vitt Tot ≈ 0.093 (Med ≈ 0.124) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.093 (Med ≈ 0.124) | Tournaments: Super Smash Brothers Club
+    - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.108 (W ≈ 0.108, L ≈ -0.000)
+vs UnderDog                  (#196) | 1-0 (w=0.75-0.00) | Loss ≈ 0.097 | Vitt Tot ≈ 0.091 (Med ≈ 0.122) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.091 (Med ≈ 0.122) | Tournaments: Super Smash Brothers Club
   Tournaments by impact (most -> least):
-    - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.093 (W ≈ 0.093, L ≈ -0.000)
-vs Gory                      (#223) | 1-0 (w=0.75-0.00) | Loss ≈ 0.037 | Vitt Tot ≈ 0.036 (Med ≈ 0.048) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.036 (Med ≈ 0.048) | Tournaments: Super Smash Brothers Club
+    - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.091 (W ≈ 0.091, L ≈ -0.000)
+vs Gory                      (#227) | 1-0 (w=0.75-0.00) | Loss ≈ 0.036 | Vitt Tot ≈ 0.036 (Med ≈ 0.047) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.036 (Med ≈ 0.047) | Tournaments: Super Smash Brothers Club
   Tournaments by impact (most -> least):
     - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.036 (W ≈ 0.036, L ≈ -0.000)
-vs Macchina da Guerra        (#283) | 1-0 (w=0.75-0.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.005 (Med ≈ 0.006) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.005 (Med ≈ 0.006) | Tournaments: Super Smash Brothers Club
+vs Macchina da Guerra        (#291) | 1-0 (w=0.75-0.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.004 (Med ≈ 0.006) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.004 (Med ≈ 0.006) | Tournaments: Super Smash Brothers Club
   Tournaments by impact (most -> least):
-    - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.005 (W ≈ 0.005, L ≈ -0.000)
-vs Alon                      (#295) | 1-0 (w=0.75-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.004) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.004) | Tournaments: Caprato con la Salsa! #3
+    - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.004 (W ≈ 0.004, L ≈ -0.000)
+vs Alon                      (#300) | 1-0 (w=0.75-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.004) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.004) | Tournaments: Caprato con la Salsa! #3
   Tournaments by impact (most -> least):
     - Caprato con la Salsa! #3: 1-0 (w=0.75-0.00) | Tot ≈ 0.003 (W ≈ 0.003, L ≈ -0.000)
-vs Tsuki                     (#355) | 1-0 (w=2.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: L'Arena Dei Pupi
+vs Tsuki                     (#356) | 1-0 (w=2.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
     - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs One O'Seven               (#27) | 0-1 (w=0.00-2.00) | Loss ≈ 0.034 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.034 (Med ≈ -0.017) | Tot ≈ -0.034 (Med ≈ -0.017) | Tournaments: L'Arena Dei Pupi
+vs One O'Seven               (#27) | 0-1 (w=0.00-2.00) | Loss ≈ 0.035 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.035 (Med ≈ -0.017) | Tot ≈ -0.035 (Med ≈ -0.017) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
-    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.034 (W ≈ 0.000, L ≈ -0.034)
-vs Vingé                     (#78) | 0-1 (w=0.00-2.00) | Loss ≈ 0.322 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.297 (Med ≈ -0.149) | Tot ≈ -0.297 (Med ≈ -0.149) | Tournaments: L'Arena Dei Pupi
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.035 (W ≈ 0.000, L ≈ -0.035)
+vs Vingé                     (#74) | 0-1 (w=0.00-2.00) | Loss ≈ 0.300 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.279 (Med ≈ -0.139) | Tot ≈ -0.279 (Med ≈ -0.139) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
-    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.297 (W ≈ 0.000, L ≈ -0.297)
-vs yubel                     (#195) | 2-1 (w=1.50-0.75) | Loss ≈ 1.800 | Vitt Tot ≈ 0.174 (Med ≈ 0.116) | Sconf Tot ≈ -0.663 (Med ≈ -0.884) | Tot ≈ -0.489 (Med ≈ -0.217) | Tournaments: Super Smash Brothers Club
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.279 (W ≈ 0.000, L ≈ -0.279)
+vs yubel                     (#197) | 2-1 (w=1.50-0.75) | Loss ≈ 1.808 | Vitt Tot ≈ 0.172 (Med ≈ 0.114) | Sconf Tot ≈ -0.664 (Med ≈ -0.886) | Tot ≈ -0.492 (Med ≈ -0.219) | Tournaments: Super Smash Brothers Club
   Tournaments by impact (most -> least):
-    - Super Smash Brothers Club: 2-1 (w=1.50-0.75) | Tot ≈ -0.489 (W ≈ 0.174, L ≈ -0.663)
+    - Super Smash Brothers Club: 2-1 (w=1.50-0.75) | Tot ≈ -0.492 (W ≈ 0.172, L ≈ -0.664)
 
 Tournament summary (by absolute impact):
-  - Super Smash Brothers Club: 6-1 (w=4.50-0.75) | Abs ≈ 0.732 | Signed ≈ -0.246
-  - Caprato con la Salsa! #3: 3-0 (w=2.25-0.00) | Abs ≈ 0.577 | Signed ≈ 0.577
-  - L'Arena Dei Pupi: 1-2 (w=2.00-4.00) | Abs ≈ 0.331 | Signed ≈ -0.330
-Total sets across tournaments: 13 | Total signed impact ≈ 0.001 | Total abs impact ≈ 1.641
+  - Super Smash Brothers Club: 6-1 (w=4.50-0.75) | Abs ≈ 0.732 | Signed ≈ -0.253
+  - Caprato con la Salsa! #3: 3-0 (w=2.25-0.00) | Abs ≈ 0.567 | Signed ≈ 0.567
+  - L'Arena Dei Pupi: 1-2 (w=2.00-4.00) | Abs ≈ 0.314 | Signed ≈ -0.313
+Total sets across tournaments: 13 | Total signed impact ≈ 0.001 | Total abs impact ≈ 1.613
 
 Tournaments by signed impact (best -> worst):
-  - Caprato con la Salsa! #3: 3-0 | Signed ≈ 0.577 | Abs ≈ 0.577
-  - Super Smash Brothers Club: 6-1 | Signed ≈ -0.246 | Abs ≈ 0.732
-  - L'Arena Dei Pupi: 1-2 | Signed ≈ -0.330 | Abs ≈ 0.331
+  - Caprato con la Salsa! #3: 3-0 | Signed ≈ 0.567 | Abs ≈ 0.567
+  - Super Smash Brothers Club: 6-1 | Signed ≈ -0.253 | Abs ≈ 0.732
+  - L'Arena Dei Pupi: 1-2 | Signed ≈ -0.313 | Abs ≈ 0.314
 
 Quick summary:
-  - Most impactful (by Abs): Super Smash Brothers Club.csv -> 6-1 | Abs ≈ 0.732 | Signed ≈ -0.246
-  - Best tournament (by Signed): Caprato con la Salsa! #3.csv -> 3-0 | Signed ≈ 0.577 | Abs ≈ 0.577
-  - Worst tournament (by Signed): L'Arena Dei Pupi.csv -> 1-2 | Signed ≈ -0.330 | Abs ≈ 0.331
+  - Most impactful (by Abs): Super Smash Brothers Club.csv -> 6-1 | Abs ≈ 0.732 | Signed ≈ -0.253
+  - Best tournament (by Signed): Caprato con la Salsa! #3.csv -> 3-0 | Signed ≈ 0.567 | Abs ≈ 0.567
+  - Worst tournament (by Signed): L'Arena Dei Pupi.csv -> 1-2 | Signed ≈ -0.313 | Abs ≈ 0.314

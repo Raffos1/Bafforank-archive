@@ -1,78 +1,78 @@
-Report per Midoriss (#26) (#24)
-Ability: 9.2859
-Data head-to-head: 20-12-2026
+Report per Midoriss (#28) (#26)
+Ability: 9.0441
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 3-11 (21.4%)
-Record vs Top 50 ITA: 9-15 (37.5%)
+Record vs Top 50 ITA: 7-15 (31.8%)
 Record vs Tutti: 48-34 (58.5%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Picio                     (#22) | 1-0 (w=2.50-0.00) | Loss ≈ 2.031 | Vitt Tot ≈ 1.390 (Med ≈ 0.556) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.390 (Med ≈ 0.556) | Tournaments: Smash Masterclass 6
+vs Picio                     (#22) | 1-0 (w=2.50-0.00) | Loss ≈ 2.093 | Vitt Tot ≈ 1.418 (Med ≈ 0.567) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.418 (Med ≈ 0.567) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 1.390 (W ≈ 1.390, L ≈ -0.000)
-vs bertoleo                  (#20) | 2-1 (w=2.70-1.50) | Loss ≈ 3.268 | Vitt Tot ≈ 1.638 (Med ≈ 0.606) | Sconf Tot ≈ -0.590 (Med ≈ -0.394) | Tot ≈ 1.047 (Med ≈ 0.249) | Tournaments: Smash Class 59, Smash Class 60, Smash Class 62
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 1.418 (W ≈ 1.418, L ≈ -0.000)
+vs bertoleo                  (#19) | 2-1 (w=2.70-1.50) | Loss ≈ 3.359 | Vitt Tot ≈ 1.691 (Med ≈ 0.626) | Sconf Tot ≈ -0.561 (Med ≈ -0.374) | Tot ≈ 1.130 (Med ≈ 0.269) | Tournaments: Smash Class 59, Smash Class 60, Smash Class 62
   Tournaments by impact (most -> least):
-    - Smash Class 62: 1-0 (w=1.70-0.00) | Tot ≈ 1.031 (W ≈ 1.031, L ≈ -0.000)
-    - Smash Class 59: 1-0 (w=1.00-0.00) | Tot ≈ 0.606 (W ≈ 0.606, L ≈ -0.000)
-    - Smash Class 60: 0-1 (w=0.00-1.50) | Tot ≈ -0.590 (W ≈ 0.000, L ≈ -0.590)
-vs Leagh                     (#37) | 1-0 (w=2.00-0.00) | Loss ≈ 0.940 | Vitt Tot ≈ 0.750 (Med ≈ 0.375) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.750 (Med ≈ 0.375) | Tournaments: Red Carpet 2026
+    - Smash Class 62: 1-0 (w=1.70-0.00) | Tot ≈ 1.064 (W ≈ 1.064, L ≈ -0.000)
+    - Smash Class 59: 1-0 (w=1.00-0.00) | Tot ≈ 0.626 (W ≈ 0.626, L ≈ -0.000)
+    - Smash Class 60: 0-1 (w=0.00-1.50) | Tot ≈ -0.561 (W ≈ 0.000, L ≈ -0.561)
+vs Leagh                     (#39) | 1-0 (w=2.00-0.00) | Loss ≈ 0.988 | Vitt Tot ≈ 0.780 (Med ≈ 0.390) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.780 (Med ≈ 0.390) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
-    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.750 (W ≈ 0.750, L ≈ -0.000)
-vs Ven                       (#51) | 1-0 (w=2.00-0.00) | Loss ≈ 0.676 | Vitt Tot ≈ 0.574 (Med ≈ 0.287) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.574 (Med ≈ 0.287) | Tournaments: Red Carpet 2026
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.780 (W ≈ 0.780, L ≈ -0.000)
+vs DpAndrew                  (#41) | 1-0 (w=2.20-0.00) | Loss ≈ 0.906 | Vitt Tot ≈ 0.743 (Med ≈ 0.338) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.743 (Med ≈ 0.338) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
-    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.574 (W ≈ 0.574, L ≈ -0.000)
-vs Cacca Dura                (#54) | 1-0 (w=2.50-0.00) | Loss ≈ 0.461 | Vitt Tot ≈ 0.421 (Med ≈ 0.168) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.421 (Med ≈ 0.168) | Tournaments: Smash Masterclass 6
+    - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.743 (W ≈ 0.743, L ≈ -0.000)
+vs Cacca Dura                (#67) | 1-0 (w=2.50-0.00) | Loss ≈ 0.455 | Vitt Tot ≈ 0.416 (Med ≈ 0.166) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.416 (Med ≈ 0.166) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.421 (W ≈ 0.421, L ≈ -0.000)
-vs EdgyKing                  (#70) | 1-0 (w=2.50-0.00) | Loss ≈ 0.410 | Vitt Tot ≈ 0.378 (Med ≈ 0.151) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.378 (Med ≈ 0.151) | Tournaments: Smash Masterclass 6
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.416 (W ≈ 0.416, L ≈ -0.000)
+vs Ven                       (#75) | 1-0 (w=2.00-0.00) | Loss ≈ 0.330 | Vitt Tot ≈ 0.305 (Med ≈ 0.152) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.305 (Med ≈ 0.152) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.378 (W ≈ 0.378, L ≈ -0.000)
-vs DpAndrew                  (#39) | 1-0 (w=1.00-0.00) | Loss ≈ 0.389 | Vitt Tot ≈ 0.322 (Med ≈ 0.322) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.322 (Med ≈ 0.322) | Tournaments: Ducato Binding Blade
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.305 (W ≈ 0.305, L ≈ -0.000)
+vs EdgyKing                  (#79) | 1-0 (w=2.50-0.00) | Loss ≈ 0.320 | Vitt Tot ≈ 0.300 (Med ≈ 0.120) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.300 (Med ≈ 0.120) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.322 (W ≈ 0.322, L ≈ -0.000)
-vs MVarmata                  (#47) | 2-1 (w=3.70-1.00) | Loss ≈ 2.481 | Vitt Tot ≈ 1.019 (Med ≈ 0.275) | Sconf Tot ≈ -0.725 (Med ≈ -0.725) | Tot ≈ 0.294 (Med ≈ 0.063) | Tournaments: Red Carpet 2026, Smash Class 59, Smash Class 61
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.300 (W ≈ 0.300, L ≈ -0.000)
+vs MVarmata                  (#47) | 2-1 (w=3.70-1.00) | Loss ≈ 2.476 | Vitt Tot ≈ 1.004 (Med ≈ 0.271) | Sconf Tot ≈ -0.729 (Med ≈ -0.729) | Tot ≈ 0.276 (Med ≈ 0.059) | Tournaments: Red Carpet 2026, Smash Class 59, Smash Class 61
   Tournaments by impact (most -> least):
-    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.551 (W ≈ 0.551, L ≈ -0.000)
-    - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 0.468 (W ≈ 0.468, L ≈ -0.000)
-    - Smash Class 59: 0-1 (w=0.00-1.00) | Tot ≈ -0.725 (W ≈ 0.000, L ≈ -0.725)
-vs Jix                       (#71) | 1-0 (w=1.70-0.00) | Loss ≈ 0.190 | Vitt Tot ≈ 0.180 (Med ≈ 0.106) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.180 (Med ≈ 0.106) | Tournaments: Smash Class 61
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.543 (W ≈ 0.543, L ≈ -0.000)
+    - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 0.461 (W ≈ 0.461, L ≈ -0.000)
+    - Smash Class 59: 0-1 (w=0.00-1.00) | Tot ≈ -0.729 (W ≈ 0.000, L ≈ -0.729)
+vs Jix                       (#70) | 1-0 (w=1.70-0.00) | Loss ≈ 0.215 | Vitt Tot ≈ 0.202 (Med ≈ 0.119) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.202 (Med ≈ 0.119) | Tournaments: Smash Class 61
   Tournaments by impact (most -> least):
-    - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 0.180 (W ≈ 0.180, L ≈ -0.000)
-vs Yazbat                    (#96) | 1-0 (w=1.70-0.00) | Loss ≈ 0.087 | Vitt Tot ≈ 0.084 (Med ≈ 0.050) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.084 (Med ≈ 0.050) | Tournaments: Smash Class 62
+    - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 0.202 (W ≈ 0.202, L ≈ -0.000)
+vs Yazbat                    (#91) | 1-0 (w=1.70-0.00) | Loss ≈ 0.107 | Vitt Tot ≈ 0.104 (Med ≈ 0.061) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.104 (Med ≈ 0.061) | Tournaments: Smash Class 62
   Tournaments by impact (most -> least):
-    - Smash Class 62: 1-0 (w=1.70-0.00) | Tot ≈ 0.084 (W ≈ 0.084, L ≈ -0.000)
-vs Reki                      (#119) | 1-0 (w=2.00-0.00) | Loss ≈ 0.049 | Vitt Tot ≈ 0.049 (Med ≈ 0.024) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.049 (Med ≈ 0.024) | Tournaments: L'Arena Dei Pupi
+    - Smash Class 62: 1-0 (w=1.70-0.00) | Tot ≈ 0.104 (W ≈ 0.104, L ≈ -0.000)
+vs Arima                     (#104) | 1-0 (w=2.20-0.00) | Loss ≈ 0.076 | Vitt Tot ≈ 0.075 (Med ≈ 0.034) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.075 (Med ≈ 0.034) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
-    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.049 (W ≈ 0.049, L ≈ -0.000)
-vs Arima                     (#100) | 1-0 (w=1.00-0.00) | Loss ≈ 0.037 | Vitt Tot ≈ 0.037 (Med ≈ 0.037) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.037 (Med ≈ 0.037) | Tournaments: Ducato Binding Blade
+    - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.075 (W ≈ 0.075, L ≈ -0.000)
+vs Reki                      (#120) | 1-0 (w=2.00-0.00) | Loss ≈ 0.058 | Vitt Tot ≈ 0.057 (Med ≈ 0.029) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.057 (Med ≈ 0.029) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.037 (W ≈ 0.037, L ≈ -0.000)
-vs Jungle                    (#136) | 1-0 (w=1.50-0.00) | Loss ≈ 0.021 | Vitt Tot ≈ 0.021 (Med ≈ 0.014) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.021 (Med ≈ 0.014) | Tournaments: Smash Class 60
+    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.057 (W ≈ 0.057, L ≈ -0.000)
+vs Jungle                    (#137) | 1-0 (w=1.50-0.00) | Loss ≈ 0.025 | Vitt Tot ≈ 0.024 (Med ≈ 0.016) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.024 (Med ≈ 0.016) | Tournaments: Smash Class 60
   Tournaments by impact (most -> least):
-    - Smash Class 60: 1-0 (w=1.50-0.00) | Tot ≈ 0.021 (W ≈ 0.021, L ≈ -0.000)
-vs Ndrept                    (#165) | 1-0 (w=2.50-0.00) | Loss ≈ 0.015 | Vitt Tot ≈ 0.015 (Med ≈ 0.006) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.015 (Med ≈ 0.006) | Tournaments: Smash Masterclass 6
+    - Smash Class 60: 1-0 (w=1.50-0.00) | Tot ≈ 0.024 (W ≈ 0.024, L ≈ -0.000)
+vs Ndrept                    (#165) | 1-0 (w=2.50-0.00) | Loss ≈ 0.019 | Vitt Tot ≈ 0.019 (Med ≈ 0.007) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.019 (Med ≈ 0.007) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.015 (W ≈ 0.015, L ≈ -0.000)
-vs Stommpy                   (#180) | 2-0 (w=3.20-0.00) | Loss ≈ 0.012 | Vitt Tot ≈ 0.012 (Med ≈ 0.004) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.012 (Med ≈ 0.004) | Tournaments: Smash Class 60, Smash Class 61
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.019 (W ≈ 0.019, L ≈ -0.000)
+vs Stommpy                   (#176) | 2-0 (w=3.20-0.00) | Loss ≈ 0.016 | Vitt Tot ≈ 0.016 (Med ≈ 0.005) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.016 (Med ≈ 0.005) | Tournaments: Smash Class 60, Smash Class 61
   Tournaments by impact (most -> least):
-    - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 0.007 (W ≈ 0.007, L ≈ -0.000)
-    - Smash Class 60: 1-0 (w=1.50-0.00) | Tot ≈ 0.006 (W ≈ 0.006, L ≈ -0.000)
-vs Totem                     (#170) | 1-0 (w=1.00-0.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.005 (Med ≈ 0.005) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.005 (Med ≈ 0.005) | Tournaments: Smash Class 59
+    - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 0.009 (W ≈ 0.009, L ≈ -0.000)
+    - Smash Class 60: 1-0 (w=1.50-0.00) | Tot ≈ 0.008 (W ≈ 0.008, L ≈ -0.000)
+vs Totem                     (#172) | 1-0 (w=1.00-0.00) | Loss ≈ 0.006 | Vitt Tot ≈ 0.006 (Med ≈ 0.006) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.006 (Med ≈ 0.006) | Tournaments: Smash Class 59
   Tournaments by impact (most -> least):
-    - Smash Class 59: 1-0 (w=1.00-0.00) | Tot ≈ 0.005 (W ≈ 0.005, L ≈ -0.000)
-vs Ringo_                    (#265) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: L'Arena Dei Pupi
+    - Smash Class 59: 1-0 (w=1.00-0.00) | Tot ≈ 0.006 (W ≈ 0.006, L ≈ -0.000)
+vs Ringo_                    (#267) | 1-0 (w=2.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: L'Arena Dei Pupi
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs Roxas81                   (#296) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
     - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Roxas81                   (#291) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: L'Arena Dei Pupi
-  Tournaments by impact (most -> least):
-    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Ashura                    (#268) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 59
+vs Ashura                    (#280) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 59
   Tournaments by impact (most -> least):
     - Smash Class 59: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Yadagarasu                (#327) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
+vs Yadagarasu                (#329) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
     - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Alba                      (#506) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 62
@@ -84,62 +84,62 @@ vs Sisqui (ES)               (#0.5) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt 
 vs SOLO (NL)                 (#1.5) | 0-1 (w=0.00-2.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Meercko                   (#3) | 0-1 (w=0.00-1.00) | Loss ≈ 0.032 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.031 (Med ≈ -0.031) | Tot ≈ -0.031 (Med ≈ -0.031) | Tournaments: Ducato Binding Blade
+vs Meercko                   (#3) | 0-1 (w=0.00-2.20) | Loss ≈ 0.057 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.056 (Med ≈ -0.026) | Tot ≈ -0.056 (Med ≈ -0.026) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.031 (W ≈ 0.000, L ≈ -0.031)
-vs NFL                       (#2) | 0-3 (w=0.00-4.90) | Loss ≈ 0.091 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.090 (Med ≈ -0.018) | Tot ≈ -0.090 (Med ≈ -0.018) | Tournaments: Smash Class 60, Smash Class 61, Smash Class 62
+    - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -0.056 (W ≈ 0.000, L ≈ -0.056)
+vs NFL                       (#2) | 0-3 (w=0.00-4.90) | Loss ≈ 0.110 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.109 (Med ≈ -0.022) | Tot ≈ -0.109 (Med ≈ -0.022) | Tournaments: Smash Class 60, Smash Class 61, Smash Class 62
   Tournaments by impact (most -> least):
-    - Smash Class 60: 0-1 (w=0.00-1.50) | Tot ≈ -0.028 (W ≈ 0.000, L ≈ -0.028)
-    - Smash Class 61: 0-1 (w=0.00-1.70) | Tot ≈ -0.031 (W ≈ 0.000, L ≈ -0.031)
-    - Smash Class 62: 0-1 (w=0.00-1.70) | Tot ≈ -0.031 (W ≈ 0.000, L ≈ -0.031)
-vs Shad                      (#9) | 0-1 (w=0.00-1.70) | Loss ≈ 0.194 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.184 (Med ≈ -0.108) | Tot ≈ -0.184 (Med ≈ -0.108) | Tournaments: Smash Class 62
+    - Smash Class 60: 0-1 (w=0.00-1.50) | Tot ≈ -0.033 (W ≈ 0.000, L ≈ -0.033)
+    - Smash Class 61: 0-1 (w=0.00-1.70) | Tot ≈ -0.038 (W ≈ 0.000, L ≈ -0.038)
+    - Smash Class 62: 0-1 (w=0.00-1.70) | Tot ≈ -0.038 (W ≈ 0.000, L ≈ -0.038)
+vs Shad                      (#9) | 0-1 (w=0.00-1.70) | Loss ≈ 0.178 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.169 (Med ≈ -0.099) | Tot ≈ -0.169 (Med ≈ -0.099) | Tournaments: Smash Class 62
   Tournaments by impact (most -> least):
-    - Smash Class 62: 0-1 (w=0.00-1.70) | Tot ≈ -0.184 (W ≈ 0.000, L ≈ -0.184)
-vs Siron                     (#12) | 0-1 (w=0.00-2.00) | Loss ≈ 0.474 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.422 (Med ≈ -0.211) | Tot ≈ -0.422 (Med ≈ -0.211) | Tournaments: Red Carpet 2026
+    - Smash Class 62: 0-1 (w=0.00-1.70) | Tot ≈ -0.169 (W ≈ 0.000, L ≈ -0.169)
+vs Siron                     (#12) | 0-1 (w=0.00-2.00) | Loss ≈ 0.502 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.444 (Med ≈ -0.222) | Tot ≈ -0.444 (Med ≈ -0.222) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
-    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.422 (W ≈ 0.000, L ≈ -0.422)
-vs firstbones                (#13) | 0-1 (w=0.00-2.50) | Loss ≈ 0.618 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.547 (Med ≈ -0.219) | Tot ≈ -0.547 (Med ≈ -0.219) | Tournaments: Smash Masterclass 6
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.444 (W ≈ 0.000, L ≈ -0.444)
+vs firstbones                (#13) | 0-1 (w=0.00-2.50) | Loss ≈ 0.739 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.640 (Med ≈ -0.256) | Tot ≈ -0.640 (Med ≈ -0.256) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.547 (W ≈ 0.000, L ≈ -0.547)
-vs Ghendai                   (#24) | 0-1 (w=0.00-2.00) | Loss ≈ 1.317 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.965 (Med ≈ -0.482) | Tot ≈ -0.965 (Med ≈ -0.482) | Tournaments: L'Arena Dei Pupi
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.640 (W ≈ 0.000, L ≈ -0.640)
+vs Ghendai                   (#25) | 0-1 (w=0.00-2.00) | Loss ≈ 1.189 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.896 (Med ≈ -0.448) | Tot ≈ -0.896 (Med ≈ -0.448) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
-    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.965 (W ≈ 0.000, L ≈ -0.965)
-vs Oshawott2206              (#30) | 0-1 (w=0.00-2.00) | Loss ≈ 1.609 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.105 (Med ≈ -0.553) | Tot ≈ -1.105 (Med ≈ -0.553) | Tournaments: Red Carpet 2026
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.896 (W ≈ 0.000, L ≈ -0.896)
+vs Otrebor                   (#31) | 0-1 (w=0.00-2.00) | Loss ≈ 1.461 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.037 (Med ≈ -0.518) | Tot ≈ -1.037 (Med ≈ -0.518) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
-    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -1.105 (W ≈ 0.000, L ≈ -1.105)
-vs RawBean                   (#15) | 0-3 (w=0.00-3.70) | Loss ≈ 1.320 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.110 (Med ≈ -0.300) | Tot ≈ -1.110 (Med ≈ -0.300) | Tournaments: Ducato Binding Blade, Smash Class 59, Smash Class 61
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -1.037 (W ≈ 0.000, L ≈ -1.037)
+vs Oshawott2206              (#37) | 0-1 (w=0.00-2.00) | Loss ≈ 1.866 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.213 (Med ≈ -0.607) | Tot ≈ -1.213 (Med ≈ -0.607) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.300 (W ≈ 0.000, L ≈ -0.300)
-    - Smash Class 59: 0-1 (w=0.00-1.00) | Tot ≈ -0.300 (W ≈ 0.000, L ≈ -0.300)
-    - Smash Class 61: 0-1 (w=0.00-1.70) | Tot ≈ -0.510 (W ≈ 0.000, L ≈ -0.510)
-vs Otrebor                   (#31) | 0-1 (w=0.00-2.00) | Loss ≈ 1.651 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.124 (Med ≈ -0.562) | Tot ≈ -1.124 (Med ≈ -0.562) | Tournaments: L'Arena Dei Pupi
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -1.213 (W ≈ 0.000, L ≈ -1.213)
+vs RawBean                   (#15) | 0-3 (w=0.00-4.90) | Loss ≈ 1.516 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.304 (Med ≈ -0.266) | Tot ≈ -1.304 (Med ≈ -0.266) | Tournaments: Ducato Binding Blade, Smash Class 59, Smash Class 61
   Tournaments by impact (most -> least):
-    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -1.124 (W ≈ 0.000, L ≈ -1.124)
+    - Smash Class 59: 0-1 (w=0.00-1.00) | Tot ≈ -0.266 (W ≈ 0.000, L ≈ -0.266)
+    - Smash Class 61: 0-1 (w=0.00-1.70) | Tot ≈ -0.452 (W ≈ 0.000, L ≈ -0.452)
+    - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -0.586 (W ≈ 0.000, L ≈ -0.586)
 
 Tournament summary (by absolute impact):
-  - Red Carpet 2026: 4-2 (w=8.00-4.00) | Abs ≈ 3.401 | Signed ≈ 0.348
-  - Smash Masterclass 6: 4-2 (w=10.00-5.00) | Abs ≈ 2.752 | Signed ≈ 1.657
-  - L'Arena Dei Pupi: 3-2 (w=6.00-4.00) | Abs ≈ 2.138 | Signed ≈ -2.040
-  - Smash Class 59: 3-2 (w=3.00-2.00) | Abs ≈ 1.636 | Signed ≈ -0.413
-  - Smash Class 62: 3-2 (w=5.10-3.40) | Abs ≈ 1.330 | Signed ≈ 0.901
-  - Smash Class 61: 3-2 (w=5.10-3.40) | Abs ≈ 1.196 | Signed ≈ 0.113
-  - Ducato Binding Blade: 2-2 (w=2.00-2.00) | Abs ≈ 0.690 | Signed ≈ 0.028
-  - Smash Class 60: 2-2 (w=3.00-3.00) | Abs ≈ 0.645 | Signed ≈ -0.591
+  - Red Carpet 2026: 4-2 (w=8.00-4.00) | Abs ≈ 3.284 | Signed ≈ -0.030
+  - Smash Masterclass 6: 4-2 (w=10.00-5.00) | Abs ≈ 2.793 | Signed ≈ 1.513
+  - L'Arena Dei Pupi: 3-2 (w=6.00-4.00) | Abs ≈ 1.991 | Signed ≈ -1.875
+  - Smash Class 59: 3-2 (w=3.00-2.00) | Abs ≈ 1.627 | Signed ≈ -0.363
+  - Ducato Binding Blade: 2-2 (w=4.40-4.40) | Abs ≈ 1.460 | Signed ≈ 0.176
+  - Smash Class 62: 3-2 (w=5.10-3.40) | Abs ≈ 1.375 | Signed ≈ 0.961
+  - Smash Class 61: 3-2 (w=5.10-3.40) | Abs ≈ 1.162 | Signed ≈ 0.182
+  - Smash Class 60: 2-2 (w=3.00-3.00) | Abs ≈ 0.626 | Signed ≈ -0.562
   - Trifulca Tropical 5: 0-1 (w=0.00-1.00) | Abs ≈ 0.000 | Signed ≈ -0.000
-Total sets across tournaments: 41 | Total signed impact ≈ 0.002 | Total abs impact ≈ 13.789
+Total sets across tournaments: 41 | Total signed impact ≈ 0.002 | Total abs impact ≈ 14.318
 
 Tournaments by signed impact (best -> worst):
-  - Smash Masterclass 6: 4-2 | Signed ≈ 1.657 | Abs ≈ 2.752
-  - Smash Class 62: 3-2 | Signed ≈ 0.901 | Abs ≈ 1.330
-  - Red Carpet 2026: 4-2 | Signed ≈ 0.348 | Abs ≈ 3.401
-  - Smash Class 61: 3-2 | Signed ≈ 0.113 | Abs ≈ 1.196
-  - Ducato Binding Blade: 2-2 | Signed ≈ 0.028 | Abs ≈ 0.690
+  - Smash Masterclass 6: 4-2 | Signed ≈ 1.513 | Abs ≈ 2.793
+  - Smash Class 62: 3-2 | Signed ≈ 0.961 | Abs ≈ 1.375
+  - Smash Class 61: 3-2 | Signed ≈ 0.182 | Abs ≈ 1.162
+  - Ducato Binding Blade: 2-2 | Signed ≈ 0.176 | Abs ≈ 1.460
   - Trifulca Tropical 5: 0-1 | Signed ≈ -0.000 | Abs ≈ 0.000
-  - Smash Class 59: 3-2 | Signed ≈ -0.413 | Abs ≈ 1.636
-  - Smash Class 60: 2-2 | Signed ≈ -0.591 | Abs ≈ 0.645
-  - L'Arena Dei Pupi: 3-2 | Signed ≈ -2.040 | Abs ≈ 2.138
+  - Red Carpet 2026: 4-2 | Signed ≈ -0.030 | Abs ≈ 3.284
+  - Smash Class 59: 3-2 | Signed ≈ -0.363 | Abs ≈ 1.627
+  - Smash Class 60: 2-2 | Signed ≈ -0.562 | Abs ≈ 0.626
+  - L'Arena Dei Pupi: 3-2 | Signed ≈ -1.875 | Abs ≈ 1.991
 
 Quick summary:
-  - Most impactful (by Abs): Red Carpet 2026.csv -> 4-2 | Abs ≈ 3.401 | Signed ≈ 0.348
-  - Best tournament (by Signed): Smash Masterclass 6.csv -> 4-2 | Signed ≈ 1.657 | Abs ≈ 2.752
-  - Worst tournament (by Signed): L'Arena Dei Pupi.csv -> 3-2 | Signed ≈ -2.040 | Abs ≈ 2.138
+  - Most impactful (by Abs): Red Carpet 2026.csv -> 4-2 | Abs ≈ 3.284 | Signed ≈ -0.030
+  - Best tournament (by Signed): Smash Masterclass 6.csv -> 4-2 | Signed ≈ 1.513 | Abs ≈ 2.793
+  - Worst tournament (by Signed): L'Arena Dei Pupi.csv -> 3-2 | Signed ≈ -1.875 | Abs ≈ 1.991

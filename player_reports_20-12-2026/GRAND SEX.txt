@@ -1,6 +1,6 @@
-Report per GRAND SEX (#463)
-Ability: -7.3336
-Data head-to-head: 20-12-2026
+Report per GRAND SEX (#464)
+Ability: -7.3153
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -13,10 +13,10 @@ Head-to-Head dettagliati (modello Bradley-Terry):
 vs Generic Bonk              (#522) | 1-0 (w=0.75-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.004) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.004) | Tournaments: Puglia FGC - Round 13
   Tournaments by impact (most -> least):
     - Puglia FGC - Round 13: 1-0 (w=0.75-0.00) | Tot ≈ 0.003 (W ≈ 0.003, L ≈ -0.000)
-vs metasaint                 (#323) | 0-1 (w=0.00-0.75) | Loss ≈ 0.002 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.002 (Med ≈ -0.002) | Tot ≈ -0.002 (Med ≈ -0.002) | Tournaments: Puglia FGC - Round 13
+vs metasaint                 (#327) | 0-1 (w=0.00-0.75) | Loss ≈ 0.002 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.002 (Med ≈ -0.002) | Tot ≈ -0.002 (Med ≈ -0.002) | Tournaments: Puglia FGC - Round 13
   Tournaments by impact (most -> least):
     - Puglia FGC - Round 13: 0-1 (w=0.00-0.75) | Tot ≈ -0.002 (W ≈ 0.000, L ≈ -0.002)
-vs yarde                     (#332) | 0-1 (w=0.00-0.75) | Loss ≈ 0.003 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.003 (Med ≈ -0.003) | Tot ≈ -0.003 (Med ≈ -0.003) | Tournaments: Puglia FGC - Round 13
+vs yarde                     (#335) | 0-1 (w=0.00-0.75) | Loss ≈ 0.003 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.003 (Med ≈ -0.003) | Tot ≈ -0.003 (Med ≈ -0.003) | Tournaments: Puglia FGC - Round 13
   Tournaments by impact (most -> least):
     - Puglia FGC - Round 13: 0-1 (w=0.00-0.75) | Tot ≈ -0.003 (W ≈ 0.000, L ≈ -0.003)
 

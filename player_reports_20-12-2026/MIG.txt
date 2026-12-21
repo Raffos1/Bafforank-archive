@@ -1,105 +1,105 @@
-Report per MIG (#73) (#61)
-Ability: 7.0355
-Data head-to-head: 20-12-2026
+Report per MIG (#63) (#51)
+Ability: 7.3087
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 1-0 (100.0%)
-Record vs Top 50 ITA: 1-4 (20.0%)
+Record vs Top 50 ITA: 5-8 (38.5%)
 Record vs Tutti: 38-22 (63.3%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Malex                     (#67) | 1-0 (w=2.50-0.00) | Loss ≈ 2.174 | Vitt Tot ≈ 1.452 (Med ≈ 0.581) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.452 (Med ≈ 0.581) | Tournaments: Smash Masterclass 6
+vs firstbones                (#13) | 1-0 (w=2.20-0.00) | Loss ≈ 6.295 | Vitt Tot ≈ 2.074 (Med ≈ 0.943) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 2.074 (Med ≈ 0.943) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 1.452 (W ≈ 1.452, L ≈ -0.000)
-vs firstbones                (#13) | 1-0 (w=1.00-0.00) | Loss ≈ 3.268 | Vitt Tot ≈ 0.962 (Med ≈ 0.962) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.962 (Med ≈ 0.962) | Tournaments: Ducato Binding Blade
+    - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 2.074 (W ≈ 2.074, L ≈ -0.000)
+vs Malex                     (#52) | 1-0 (w=2.50-0.00) | Loss ≈ 2.701 | Vitt Tot ≈ 1.651 (Med ≈ 0.661) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.651 (Med ≈ 0.661) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.962 (W ≈ 0.962, L ≈ -0.000)
-vs Burzof                    (#95) | 1-0 (w=2.50-0.00) | Loss ≈ 0.956 | Vitt Tot ≈ 0.794 (Med ≈ 0.318) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.794 (Med ≈ 0.318) | Tournaments: Smash Masterclass 6
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 1.651 (W ≈ 1.651, L ≈ -0.000)
+vs Burzof                    (#94) | 1-0 (w=2.50-0.00) | Loss ≈ 0.979 | Vitt Tot ≈ 0.810 (Med ≈ 0.324) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.810 (Med ≈ 0.324) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.794 (W ≈ 0.794, L ≈ -0.000)
-vs Tenma                     (#94) | 2-0 (w=2.00-0.00) | Loss ≈ 0.835 | Vitt Tot ≈ 0.682 (Med ≈ 0.341) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.682 (Med ≈ 0.341) | Tournaments: Dehscension XLV
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.810 (W ≈ 0.810, L ≈ -0.000)
+vs Tenma                     (#95) | 2-0 (w=2.00-0.00) | Loss ≈ 0.804 | Vitt Tot ≈ 0.662 (Med ≈ 0.331) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.662 (Med ≈ 0.331) | Tournaments: Dehscension XLV
   Tournaments by impact (most -> least):
-    - Dehscension XLV: 2-0 (w=2.00-0.00) | Tot ≈ 0.682 (W ≈ 0.682, L ≈ -0.000)
-vs Fyze                      (#64) | 3-2 (w=2.50-1.75) | Loss ≈ 2.977 | Vitt Tot ≈ 1.297 (Med ≈ 0.519) | Sconf Tot ≈ -0.842 (Med ≈ -0.481) | Tot ≈ 0.455 (Med ≈ 0.107) | Tournaments: Dehscension XLVI, Dehscension XLVII, Dehtour III
+    - Dehscension XLV: 2-0 (w=2.00-0.00) | Tot ≈ 0.662 (W ≈ 0.662, L ≈ -0.000)
+vs Fyze                      (#62) | 3-2 (w=2.50-1.75) | Loss ≈ 2.950 | Vitt Tot ≈ 1.257 (Med ≈ 0.503) | Sconf Tot ≈ -0.870 (Med ≈ -0.497) | Tot ≈ 0.388 (Med ≈ 0.091) | Tournaments: Dehscension XLVI, Dehscension XLVII, Dehtour III
   Tournaments by impact (most -> least):
-    - Dehtour III: 1-0 (w=1.00-0.00) | Tot ≈ 0.519 (W ≈ 0.519, L ≈ -0.000)
-    - Dehscension XLVI: 2-1 (w=1.50-0.75) | Tot ≈ 0.417 (W ≈ 0.778, L ≈ -0.361)
-    - Dehscension XLVII: 0-1 (w=0.00-1.00) | Tot ≈ -0.481 (W ≈ 0.000, L ≈ -0.481)
-vs Diragon                   (#65) | 1-0 (w=0.75-0.00) | Loss ≈ 0.543 | Vitt Tot ≈ 0.386 (Med ≈ 0.515) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.386 (Med ≈ 0.515) | Tournaments: Dehscension XLVI
+    - Dehtour III: 1-0 (w=1.00-0.00) | Tot ≈ 0.503 (W ≈ 0.503, L ≈ -0.000)
+    - Dehscension XLVI: 2-1 (w=1.50-0.75) | Tot ≈ 0.382 (W ≈ 0.754, L ≈ -0.373)
+    - Dehscension XLVII: 0-1 (w=0.00-1.00) | Tot ≈ -0.497 (W ≈ 0.000, L ≈ -0.497)
+vs Diragon                   (#64) | 1-0 (w=0.75-0.00) | Loss ≈ 0.508 | Vitt Tot ≈ 0.369 (Med ≈ 0.492) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.369 (Med ≈ 0.492) | Tournaments: Dehscension XLVI
   Tournaments by impact (most -> least):
-    - Dehscension XLVI: 1-0 (w=0.75-0.00) | Tot ≈ 0.386 (W ≈ 0.386, L ≈ -0.000)
-vs Phoenix                   (#112) | 1-0 (w=1.00-0.00) | Loss ≈ 0.204 | Vitt Tot ≈ 0.185 (Med ≈ 0.185) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.185 (Med ≈ 0.185) | Tournaments: Dehtour III
+    - Dehscension XLVI: 1-0 (w=0.75-0.00) | Tot ≈ 0.369 (W ≈ 0.369, L ≈ -0.000)
+vs Suor Genoveffa            (#136) | 1-0 (w=2.20-0.00) | Loss ≈ 0.252 | Vitt Tot ≈ 0.238 (Med ≈ 0.108) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.238 (Med ≈ 0.108) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
-    - Dehtour III: 1-0 (w=1.00-0.00) | Tot ≈ 0.185 (W ≈ 0.185, L ≈ -0.000)
-vs Holiday Ougi              (#134) | 1-0 (w=1.00-0.00) | Loss ≈ 0.126 | Vitt Tot ≈ 0.118 (Med ≈ 0.118) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.118 (Med ≈ 0.118) | Tournaments: Dehscension XLVII
+    - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.238 (W ≈ 0.238, L ≈ -0.000)
+vs Phoenix                   (#105) | 1-0 (w=1.00-0.00) | Loss ≈ 0.226 | Vitt Tot ≈ 0.202 (Med ≈ 0.202) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.202 (Med ≈ 0.202) | Tournaments: Dehtour III
   Tournaments by impact (most -> least):
-    - Dehscension XLVII: 1-0 (w=1.00-0.00) | Tot ≈ 0.118 (W ≈ 0.118, L ≈ -0.000)
-vs Suor Genoveffa            (#135) | 1-0 (w=1.00-0.00) | Loss ≈ 0.120 | Vitt Tot ≈ 0.113 (Med ≈ 0.113) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.113 (Med ≈ 0.113) | Tournaments: Ducato Binding Blade
-  Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.113 (W ≈ 0.113, L ≈ -0.000)
-vs Dannykrueger              (#138) | 1-0 (w=1.00-0.00) | Loss ≈ 0.116 | Vitt Tot ≈ 0.109 (Med ≈ 0.109) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.109 (Med ≈ 0.109) | Tournaments: Dehscension XLVII
+    - Dehtour III: 1-0 (w=1.00-0.00) | Tot ≈ 0.202 (W ≈ 0.202, L ≈ -0.000)
+vs Holiday Ougi              (#134) | 1-0 (w=1.00-0.00) | Loss ≈ 0.116 | Vitt Tot ≈ 0.109 (Med ≈ 0.109) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.109 (Med ≈ 0.109) | Tournaments: Dehscension XLVII
   Tournaments by impact (most -> least):
     - Dehscension XLVII: 1-0 (w=1.00-0.00) | Tot ≈ 0.109 (W ≈ 0.109, L ≈ -0.000)
-vs Fede64                    (#123) | 1-0 (w=0.75-0.00) | Loss ≈ 0.112 | Vitt Tot ≈ 0.104 (Med ≈ 0.138) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.104 (Med ≈ 0.138) | Tournaments: Dehscension XLVI
+vs Dannykrueger              (#138) | 1-0 (w=1.00-0.00) | Loss ≈ 0.113 | Vitt Tot ≈ 0.107 (Med ≈ 0.107) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.107 (Med ≈ 0.107) | Tournaments: Dehscension XLVII
   Tournaments by impact (most -> least):
-    - Dehscension XLVI: 1-0 (w=0.75-0.00) | Tot ≈ 0.104 (W ≈ 0.104, L ≈ -0.000)
+    - Dehscension XLVII: 1-0 (w=1.00-0.00) | Tot ≈ 0.107 (W ≈ 0.107, L ≈ -0.000)
+vs Fede64                    (#123) | 1-0 (w=0.75-0.00) | Loss ≈ 0.109 | Vitt Tot ≈ 0.101 (Med ≈ 0.135) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.101 (Med ≈ 0.135) | Tournaments: Dehscension XLVI
+  Tournaments by impact (most -> least):
+    - Dehscension XLVI: 1-0 (w=0.75-0.00) | Tot ≈ 0.101 (W ≈ 0.101, L ≈ -0.000)
 vs Ndrept                    (#165) | 1-0 (w=0.75-0.00) | Loss ≈ 0.031 | Vitt Tot ≈ 0.031 (Med ≈ 0.041) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.031 (Med ≈ 0.041) | Tournaments: Dehscension XLVI
   Tournaments by impact (most -> least):
     - Dehscension XLVI: 1-0 (w=0.75-0.00) | Tot ≈ 0.031 (W ≈ 0.031, L ≈ -0.000)
-vs ForzaPanino               (#182) | 1-0 (w=1.00-0.00) | Loss ≈ 0.028 | Vitt Tot ≈ 0.028 (Med ≈ 0.028) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.028 (Med ≈ 0.028) | Tournaments: Dehtour III
+vs ForzaPanino               (#181) | 1-0 (w=1.00-0.00) | Loss ≈ 0.028 | Vitt Tot ≈ 0.027 (Med ≈ 0.027) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.027 (Med ≈ 0.027) | Tournaments: Dehtour III
   Tournaments by impact (most -> least):
-    - Dehtour III: 1-0 (w=1.00-0.00) | Tot ≈ 0.028 (W ≈ 0.028, L ≈ -0.000)
-vs Merula                    (#340) | 1-0 (w=2.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Masterclass 6
-  Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs DOStcg                    (#346) | 1-0 (w=2.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Masterclass 6
+    - Dehtour III: 1-0 (w=1.00-0.00) | Tot ≈ 0.027 (W ≈ 0.027, L ≈ -0.000)
+vs DOStcg                    (#340) | 1-0 (w=2.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Otrebor                   (#31) | 0-1 (w=0.00-1.00) | Loss ≈ 0.167 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.153 (Med ≈ -0.153) | Tot ≈ -0.153 (Med ≈ -0.153) | Tournaments: Dehscension XLV
+vs Merula                    (#345) | 1-0 (w=2.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Dehscension XLV: 0-1 (w=0.00-1.00) | Tot ≈ -0.153 (W ≈ 0.000, L ≈ -0.153)
-vs Climax                    (#84) | 1-1 (w=1.00-1.00) | Loss ≈ 1.414 | Vitt Tot ≈ 0.418 (Med ≈ 0.418) | Sconf Tot ≈ -0.582 (Med ≈ -0.582) | Tot ≈ -0.165 (Med ≈ -0.082) | Tournaments: Dehscension XLV, Dehtour III
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Otrebor                   (#31) | 0-1 (w=0.00-1.00) | Loss ≈ 0.174 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.159 (Med ≈ -0.159) | Tot ≈ -0.159 (Med ≈ -0.159) | Tournaments: Dehscension XLV
   Tournaments by impact (most -> least):
-    - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.418 (W ≈ 0.418, L ≈ -0.000)
-    - Dehtour III: 0-1 (w=0.00-1.00) | Tot ≈ -0.582 (W ≈ 0.000, L ≈ -0.582)
-vs Oshawott2206              (#30) | 0-3 (w=0.00-3.00) | Loss ≈ 0.482 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.446 (Med ≈ -0.149) | Tot ≈ -0.446 (Med ≈ -0.149) | Tournaments: Dehscension XLV, Dehscension XLVII, Dehtour III
+    - Dehscension XLV: 0-1 (w=0.00-1.00) | Tot ≈ -0.159 (W ≈ 0.000, L ≈ -0.159)
+vs Climax                    (#84) | 1-1 (w=1.00-1.00) | Loss ≈ 1.427 | Vitt Tot ≈ 0.400 (Med ≈ 0.400) | Sconf Tot ≈ -0.600 (Med ≈ -0.600) | Tot ≈ -0.200 (Med ≈ -0.100) | Tournaments: Dehscension XLV, Dehtour III
   Tournaments by impact (most -> least):
-    - Dehscension XLV: 0-1 (w=0.00-1.00) | Tot ≈ -0.149 (W ≈ 0.000, L ≈ -0.149)
-    - Dehscension XLVII: 0-1 (w=0.00-1.00) | Tot ≈ -0.149 (W ≈ 0.000, L ≈ -0.149)
-    - Dehtour III: 0-1 (w=0.00-1.00) | Tot ≈ -0.149 (W ≈ 0.000, L ≈ -0.149)
-vs Lore                      (#63) | 0-1 (w=0.00-1.00) | Loss ≈ 0.640 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.473 (Med ≈ -0.473) | Tot ≈ -0.473 (Med ≈ -0.473) | Tournaments: Ducato Binding Blade
+    - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.400 (W ≈ 0.400, L ≈ -0.000)
+    - Dehtour III: 0-1 (w=0.00-1.00) | Tot ≈ -0.600 (W ≈ 0.000, L ≈ -0.600)
+vs Oshawott2206              (#37) | 0-3 (w=0.00-3.00) | Loss ≈ 0.722 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.641 (Med ≈ -0.214) | Tot ≈ -0.641 (Med ≈ -0.214) | Tournaments: Dehscension XLV, Dehscension XLVII, Dehtour III
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.473 (W ≈ 0.000, L ≈ -0.473)
-vs ProMeteor                 (#82) | 0-1 (w=0.00-1.00) | Loss ≈ 1.013 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.637 (Med ≈ -0.637) | Tot ≈ -0.637 (Med ≈ -0.637) | Tournaments: Ducato Binding Blade
+    - Dehscension XLV: 0-1 (w=0.00-1.00) | Tot ≈ -0.214 (W ≈ 0.000, L ≈ -0.214)
+    - Dehscension XLVII: 0-1 (w=0.00-1.00) | Tot ≈ -0.214 (W ≈ 0.000, L ≈ -0.214)
+    - Dehtour III: 0-1 (w=0.00-1.00) | Tot ≈ -0.214 (W ≈ 0.000, L ≈ -0.214)
+vs Lore                      (#60) | 0-1 (w=0.00-2.20) | Loss ≈ 1.386 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.028 (Med ≈ -0.467) | Tot ≈ -1.028 (Med ≈ -0.467) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.637 (W ≈ 0.000, L ≈ -0.637)
-vs Loewe                     (#66) | 0-1 (w=0.00-2.50) | Loss ≈ 1.700 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.233 (Med ≈ -0.493) | Tot ≈ -1.233 (Med ≈ -0.493) | Tournaments: Smash Masterclass 6
+    - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -1.028 (W ≈ 0.000, L ≈ -1.028)
+vs Loewe                     (#55) | 0-1 (w=0.00-2.50) | Loss ≈ 1.493 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.124 (Med ≈ -0.450) | Tot ≈ -1.124 (Med ≈ -0.450) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -1.233 (W ≈ 0.000, L ≈ -1.233)
-vs Tiger                     (#144) | 0-1 (w=0.00-2.50) | Loss ≈ 6.476 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -2.313 (Med ≈ -0.925) | Tot ≈ -2.313 (Med ≈ -0.925) | Tournaments: Smash Masterclass 6
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -1.124 (W ≈ 0.000, L ≈ -1.124)
+vs ProMeteor                 (#73) | 0-1 (w=0.00-2.20) | Loss ≈ 1.969 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.301 (Med ≈ -0.591) | Tot ≈ -1.301 (Med ≈ -0.591) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -2.313 (W ≈ 0.000, L ≈ -2.313)
+    - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -1.301 (W ≈ 0.000, L ≈ -1.301)
+vs Tiger                     (#145) | 0-1 (w=0.00-2.50) | Loss ≈ 6.504 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -2.315 (Med ≈ -0.926) | Tot ≈ -2.315 (Med ≈ -0.926) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -2.315 (W ≈ 0.000, L ≈ -2.315)
 
 Tournament summary (by absolute impact):
-  - Smash Masterclass 6: 4-2 (w=10.00-5.00) | Abs ≈ 5.792 | Signed ≈ -1.299
-  - Ducato Binding Blade: 2-2 (w=2.00-2.00) | Abs ≈ 2.184 | Signed ≈ -0.034
-  - Dehtour III: 3-2 (w=3.00-2.00) | Abs ≈ 1.462 | Signed ≈ 0.001
-  - Dehscension XLV: 3-2 (w=3.00-2.00) | Abs ≈ 1.402 | Signed ≈ 0.798
-  - Dehscension XLVI: 5-1 (w=3.75-0.75) | Abs ≈ 0.938 | Signed ≈ 0.938
-  - Dehscension XLVII: 2-2 (w=2.00-2.00) | Abs ≈ 0.857 | Signed ≈ -0.402
-Total sets across tournaments: 30 | Total signed impact ≈ 0.001 | Total abs impact ≈ 12.637
+  - Smash Masterclass 6: 4-2 (w=10.00-5.00) | Abs ≈ 5.901 | Signed ≈ -0.977
+  - Ducato Binding Blade: 2-2 (w=4.40-4.40) | Abs ≈ 4.642 | Signed ≈ -0.017
+  - Dehtour III: 3-2 (w=3.00-2.00) | Abs ≈ 1.546 | Signed ≈ -0.082
+  - Dehscension XLV: 3-2 (w=3.00-2.00) | Abs ≈ 1.436 | Signed ≈ 0.689
+  - Dehscension XLVII: 2-2 (w=2.00-2.00) | Abs ≈ 0.927 | Signed ≈ -0.495
+  - Dehscension XLVI: 5-1 (w=3.75-0.75) | Abs ≈ 0.883 | Signed ≈ 0.883
+Total sets across tournaments: 30 | Total signed impact ≈ 0.001 | Total abs impact ≈ 15.334
 
 Tournaments by signed impact (best -> worst):
-  - Dehscension XLVI: 5-1 | Signed ≈ 0.938 | Abs ≈ 0.938
-  - Dehscension XLV: 3-2 | Signed ≈ 0.798 | Abs ≈ 1.402
-  - Dehtour III: 3-2 | Signed ≈ 0.001 | Abs ≈ 1.462
-  - Ducato Binding Blade: 2-2 | Signed ≈ -0.034 | Abs ≈ 2.184
-  - Dehscension XLVII: 2-2 | Signed ≈ -0.402 | Abs ≈ 0.857
-  - Smash Masterclass 6: 4-2 | Signed ≈ -1.299 | Abs ≈ 5.792
+  - Dehscension XLVI: 5-1 | Signed ≈ 0.883 | Abs ≈ 0.883
+  - Dehscension XLV: 3-2 | Signed ≈ 0.689 | Abs ≈ 1.436
+  - Ducato Binding Blade: 2-2 | Signed ≈ -0.017 | Abs ≈ 4.642
+  - Dehtour III: 3-2 | Signed ≈ -0.082 | Abs ≈ 1.546
+  - Dehscension XLVII: 2-2 | Signed ≈ -0.495 | Abs ≈ 0.927
+  - Smash Masterclass 6: 4-2 | Signed ≈ -0.977 | Abs ≈ 5.901
 
 Quick summary:
-  - Most impactful (by Abs): Smash Masterclass 6.csv -> 4-2 | Abs ≈ 5.792 | Signed ≈ -1.299
-  - Best tournament (by Signed): Dehscension XLVI.csv -> 5-1 | Signed ≈ 0.938 | Abs ≈ 0.938
-  - Worst tournament (by Signed): Smash Masterclass 6.csv -> 4-2 | Signed ≈ -1.299 | Abs ≈ 5.792
+  - Most impactful (by Abs): Smash Masterclass 6.csv -> 4-2 | Abs ≈ 5.901 | Signed ≈ -0.977
+  - Best tournament (by Signed): Dehscension XLVI.csv -> 5-1 | Signed ≈ 0.883 | Abs ≈ 0.883
+  - Worst tournament (by Signed): Smash Masterclass 6.csv -> 4-2 | Signed ≈ -0.977 | Abs ≈ 5.901

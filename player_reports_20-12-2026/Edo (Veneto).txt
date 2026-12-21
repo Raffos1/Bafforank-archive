@@ -1,6 +1,6 @@
-Report per Edo (Veneto) (#178)
-Ability: 3.6133
-Data head-to-head: 20-12-2026
+Report per Edo (Veneto) (#173)
+Ability: 3.6877
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -10,27 +10,27 @@ Record vs Tutti: 4-4 (50.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Foxelby                   (#167) | 1-0 (w=1.00-0.00) | Loss ≈ 0.739 | Vitt Tot ≈ 0.522 (Med ≈ 0.522) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.522 (Med ≈ 0.522) | Tournaments: Victory Road 43
+vs Foxelby                   (#162) | 1-0 (w=1.00-0.00) | Loss ≈ 0.822 | Vitt Tot ≈ 0.561 (Med ≈ 0.561) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.561 (Med ≈ 0.561) | Tournaments: Victory Road 43
   Tournaments by impact (most -> least):
-    - Victory Road 43: 1-0 (w=1.00-0.00) | Tot ≈ 0.522 (W ≈ 0.522, L ≈ -0.000)
-vs b00gard                   (#220) | 1-0 (w=1.00-0.00) | Loss ≈ 0.176 | Vitt Tot ≈ 0.162 (Med ≈ 0.162) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.162 (Med ≈ 0.162) | Tournaments: Victory Road 43
+    - Victory Road 43: 1-0 (w=1.00-0.00) | Tot ≈ 0.561 (W ≈ 0.561, L ≈ -0.000)
+vs b00gard                   (#220) | 1-0 (w=1.00-0.00) | Loss ≈ 0.171 | Vitt Tot ≈ 0.157 (Med ≈ 0.157) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.157 (Med ≈ 0.157) | Tournaments: Victory Road 43
   Tournaments by impact (most -> least):
-    - Victory Road 43: 1-0 (w=1.00-0.00) | Tot ≈ 0.162 (W ≈ 0.162, L ≈ -0.000)
-vs Olaf                      (#115) | 0-1 (w=0.00-1.00) | Loss ≈ 0.159 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.147 (Med ≈ -0.147) | Tot ≈ -0.147 (Med ≈ -0.147) | Tournaments: Victory Road 43
+    - Victory Road 43: 1-0 (w=1.00-0.00) | Tot ≈ 0.157 (W ≈ 0.157, L ≈ -0.000)
+vs Olaf                      (#115) | 0-1 (w=0.00-1.00) | Loss ≈ 0.181 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.165 (Med ≈ -0.165) | Tot ≈ -0.165 (Med ≈ -0.165) | Tournaments: Victory Road 43
   Tournaments by impact (most -> least):
-    - Victory Road 43: 0-1 (w=0.00-1.00) | Tot ≈ -0.147 (W ≈ 0.000, L ≈ -0.147)
-vs Ribal                     (#176) | 0-1 (w=0.00-1.00) | Loss ≈ 0.768 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.536 (Med ≈ -0.536) | Tot ≈ -0.536 (Med ≈ -0.536) | Tournaments: Victory Road 43
+    - Victory Road 43: 0-1 (w=0.00-1.00) | Tot ≈ -0.165 (W ≈ 0.000, L ≈ -0.165)
+vs Ribal                     (#175) | 0-1 (w=0.00-1.00) | Loss ≈ 0.801 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.551 (Med ≈ -0.551) | Tot ≈ -0.551 (Med ≈ -0.551) | Tournaments: Victory Road 43
   Tournaments by impact (most -> least):
-    - Victory Road 43: 0-1 (w=0.00-1.00) | Tot ≈ -0.536 (W ≈ 0.000, L ≈ -0.536)
+    - Victory Road 43: 0-1 (w=0.00-1.00) | Tot ≈ -0.551 (W ≈ 0.000, L ≈ -0.551)
 
 Tournament summary (by absolute impact):
-  - Victory Road 43: 2-2 (w=2.00-2.00) | Abs ≈ 1.367 | Signed ≈ 0.001
-Total sets across tournaments: 4 | Total signed impact ≈ 0.001 | Total abs impact ≈ 1.367
+  - Victory Road 43: 2-2 (w=2.00-2.00) | Abs ≈ 1.434 | Signed ≈ 0.001
+Total sets across tournaments: 4 | Total signed impact ≈ 0.001 | Total abs impact ≈ 1.434
 
 Tournaments by signed impact (best -> worst):
-  - Victory Road 43: 2-2 | Signed ≈ 0.001 | Abs ≈ 1.367
+  - Victory Road 43: 2-2 | Signed ≈ 0.001 | Abs ≈ 1.434
 
 Quick summary:
-  - Most impactful (by Abs): Victory Road 43.csv -> 2-2 | Abs ≈ 1.367 | Signed ≈ 0.001
-  - Best tournament (by Signed): Victory Road 43.csv -> 2-2 | Signed ≈ 0.001 | Abs ≈ 1.367
-  - Worst tournament (by Signed): Victory Road 43.csv -> 2-2 | Signed ≈ 0.001 | Abs ≈ 1.367
+  - Most impactful (by Abs): Victory Road 43.csv -> 2-2 | Abs ≈ 1.434 | Signed ≈ 0.001
+  - Best tournament (by Signed): Victory Road 43.csv -> 2-2 | Signed ≈ 0.001 | Abs ≈ 1.434
+  - Worst tournament (by Signed): Victory Road 43.csv -> 2-2 | Signed ≈ 0.001 | Abs ≈ 1.434

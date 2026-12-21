@@ -1,6 +1,6 @@
 Report per narice furibonda (#385)
-Ability: -4.4709
-Data head-to-head: 20-12-2026
+Ability: -4.4513
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------

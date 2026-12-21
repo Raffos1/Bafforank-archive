@@ -1,6 +1,6 @@
-Report per GioBo (#446)
-Ability: -6.5060
-Data head-to-head: 20-12-2026
+Report per GioBo (#448)
+Ability: -6.5770
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -10,29 +10,29 @@ Record vs Tutti: 4-8 (33.3%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Tommax                    (#512) | 1-0 (w=0.75-0.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.005 (Med ≈ 0.007) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.005 (Med ≈ 0.007) | Tournaments: F-air & Balanced Mensile 2
+vs Tommax                    (#513) | 1-0 (w=0.75-0.00) | Loss ≈ 0.006 | Vitt Tot ≈ 0.005 (Med ≈ 0.007) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.005 (Med ≈ 0.007) | Tournaments: F-air & Balanced Mensile 2
   Tournaments by impact (most -> least):
     - F-air & Balanced Mensile 2: 1-0 (w=0.75-0.00) | Tot ≈ 0.005 (W ≈ 0.005, L ≈ -0.000)
-vs Galaxia                   (#518) | 1-0 (w=0.75-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.002) | Tournaments: F-air & Balanced Mensile 1
+vs Galaxia                   (#520) | 1-0 (w=0.75-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.002) | Tournaments: F-air & Balanced Mensile 1
   Tournaments by impact (most -> least):
     - F-air & Balanced Mensile 1: 1-0 (w=0.75-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
-vs BigEma                    (#44) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: F-air & Balanced Mensile 2
+vs BigEma                    (#43) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: F-air & Balanced Mensile 2
   Tournaments by impact (most -> least):
     - F-air & Balanced Mensile 2: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
-vs kooty                     (#213) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: F-air & Balanced Mensile 1
+vs kooty                     (#218) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: F-air & Balanced Mensile 1
   Tournaments by impact (most -> least):
     - F-air & Balanced Mensile 1: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Gobby                     (#263) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: F-air & Balanced Mensile 2
+vs Gobby                     (#266) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: F-air & Balanced Mensile 2
   Tournaments by impact (most -> least):
     - F-air & Balanced Mensile 2: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
-vs JackSbirrow               (#334) | 0-1 (w=0.00-0.75) | Loss ≈ 0.008 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.008 (Med ≈ -0.011) | Tot ≈ -0.008 (Med ≈ -0.011) | Tournaments: F-air & Balanced Mensile 1
+vs JackSbirrow               (#341) | 0-1 (w=0.00-0.75) | Loss ≈ 0.008 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.008 (Med ≈ -0.011) | Tot ≈ -0.008 (Med ≈ -0.011) | Tournaments: F-air & Balanced Mensile 1
   Tournaments by impact (most -> least):
     - F-air & Balanced Mensile 1: 0-1 (w=0.00-0.75) | Tot ≈ -0.008 (W ≈ 0.000, L ≈ -0.008)
 
 Tournament summary (by absolute impact):
   - F-air & Balanced Mensile 1: 1-2 (w=0.75-1.50) | Abs ≈ 0.010 | Signed ≈ -0.007
   - F-air & Balanced Mensile 2: 1-2 (w=0.75-1.50) | Abs ≈ 0.006 | Signed ≈ 0.005
-Total sets across tournaments: 6 | Total signed impact ≈ -0.001 | Total abs impact ≈ 0.015
+Total sets across tournaments: 6 | Total signed impact ≈ -0.001 | Total abs impact ≈ 0.016
 
 Tournaments by signed impact (best -> worst):
   - F-air & Balanced Mensile 2: 1-2 | Signed ≈ 0.005 | Abs ≈ 0.006

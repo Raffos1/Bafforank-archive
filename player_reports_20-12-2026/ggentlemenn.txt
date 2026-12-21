@@ -1,6 +1,6 @@
-Report per ggentlemenn (#33) (#31)
-Ability: 8.8665
-Data head-to-head: 20-12-2026
+Report per ggentlemenn (#34) (#31)
+Ability: 8.7628
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -10,55 +10,55 @@ Record vs Tutti: 20-8 (71.4%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Hale_17                   (#29) | 2-0 (w=2.00-0.00) | Loss ≈ 1.508 | Vitt Tot ≈ 1.059 (Med ≈ 0.529) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.059 (Med ≈ 0.529) | Tournaments: Path to Glory 25
+vs Hale_17                   (#29) | 2-0 (w=2.00-0.00) | Loss ≈ 1.462 | Vitt Tot ≈ 1.037 (Med ≈ 0.519) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.037 (Med ≈ 0.519) | Tournaments: Path to Glory 25
   Tournaments by impact (most -> least):
-    - Path to Glory 25: 2-0 (w=2.00-0.00) | Tot ≈ 1.059 (W ≈ 1.059, L ≈ -0.000)
-vs Leagh                     (#37) | 1-0 (w=1.00-0.00) | Loss ≈ 0.566 | Vitt Tot ≈ 0.432 (Med ≈ 0.432) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.432 (Med ≈ 0.432) | Tournaments: Path to Glory 25
+    - Path to Glory 25: 2-0 (w=2.00-0.00) | Tot ≈ 1.037 (W ≈ 1.037, L ≈ -0.000)
+vs Leagh                     (#39) | 1-0 (w=1.00-0.00) | Loss ≈ 0.535 | Vitt Tot ≈ 0.414 (Med ≈ 0.414) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.414 (Med ≈ 0.414) | Tournaments: Path to Glory 25
   Tournaments by impact (most -> least):
-    - Path to Glory 25: 1-0 (w=1.00-0.00) | Tot ≈ 0.432 (W ≈ 0.432, L ≈ -0.000)
-vs Chrono256                 (#133) | 1-0 (w=2.00-0.00) | Loss ≈ 0.050 | Vitt Tot ≈ 0.049 (Med ≈ 0.025) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.049 (Med ≈ 0.025) | Tournaments: L'Arena Dei Pupi
+    - Path to Glory 25: 1-0 (w=1.00-0.00) | Tot ≈ 0.414 (W ≈ 0.414, L ≈ -0.000)
+vs Chrono256                 (#132) | 1-0 (w=2.00-0.00) | Loss ≈ 0.051 | Vitt Tot ≈ 0.051 (Med ≈ 0.025) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.051 (Med ≈ 0.025) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
-    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.049 (W ≈ 0.049, L ≈ -0.000)
-vs PigoPreacher              (#109) | 1-0 (w=1.00-0.00) | Loss ≈ 0.049 | Vitt Tot ≈ 0.048 (Med ≈ 0.048) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.048 (Med ≈ 0.048) | Tournaments: Path to Glory 25
+    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.051 (W ≈ 0.051, L ≈ -0.000)
+vs PigoPreacher              (#113) | 1-0 (w=1.00-0.00) | Loss ≈ 0.047 | Vitt Tot ≈ 0.046 (Med ≈ 0.046) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.046 (Med ≈ 0.046) | Tournaments: Path to Glory 25
   Tournaments by impact (most -> least):
-    - Path to Glory 25: 1-0 (w=1.00-0.00) | Tot ≈ 0.048 (W ≈ 0.048, L ≈ -0.000)
-vs D3kuu                     (#126) | 1-0 (w=1.00-0.00) | Loss ≈ 0.035 | Vitt Tot ≈ 0.034 (Med ≈ 0.034) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.034 (Med ≈ 0.034) | Tournaments: Path to Glory 25
+    - Path to Glory 25: 1-0 (w=1.00-0.00) | Tot ≈ 0.046 (W ≈ 0.046, L ≈ -0.000)
+vs D3kuu                     (#129) | 1-0 (w=1.00-0.00) | Loss ≈ 0.034 | Vitt Tot ≈ 0.033 (Med ≈ 0.033) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.033 (Med ≈ 0.033) | Tournaments: Path to Glory 25
   Tournaments by impact (most -> least):
-    - Path to Glory 25: 1-0 (w=1.00-0.00) | Tot ≈ 0.034 (W ≈ 0.034, L ≈ -0.000)
-vs Lil Cate                  (#294) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: L'Arena Dei Pupi
+    - Path to Glory 25: 1-0 (w=1.00-0.00) | Tot ≈ 0.033 (W ≈ 0.033, L ≈ -0.000)
+vs Otrebor                   (#31) | 1-1 (w=1.00-1.00) | Loss ≈ 1.387 | Vitt Tot ≈ 0.507 (Med ≈ 0.507) | Sconf Tot ≈ -0.493 (Med ≈ -0.493) | Tot ≈ 0.015 (Med ≈ 0.007) | Tournaments: Toucan's Fight Club 32
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 32: 1-1 (w=1.00-1.00) | Tot ≈ 0.015 (W ≈ 0.507, L ≈ -0.493)
+vs Lil Cate                  (#283) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
     - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Smeezy                    (#282) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 32
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Entony                    (#310) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 32
+vs Entony                    (#313) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 32
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Otrebor                   (#31) | 1-1 (w=1.00-1.00) | Loss ≈ 1.386 | Vitt Tot ≈ 0.497 (Med ≈ 0.497) | Sconf Tot ≈ -0.503 (Med ≈ -0.503) | Tot ≈ -0.005 (Med ≈ -0.003) | Tournaments: Toucan's Fight Club 32
+vs Jigglypoly                (#16) | 0-1 (w=0.00-1.00) | Loss ≈ 0.328 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.279 (Med ≈ -0.279) | Tot ≈ -0.279 (Med ≈ -0.279) | Tournaments: Toucan's Fight Club 32
   Tournaments by impact (most -> least):
-    - Toucan's Fight Club 32: 1-1 (w=1.00-1.00) | Tot ≈ -0.005 (W ≈ 0.497, L ≈ -0.503)
-vs Jigglypoly                (#16) | 0-1 (w=0.00-1.00) | Loss ≈ 0.325 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.278 (Med ≈ -0.278) | Tot ≈ -0.278 (Med ≈ -0.278) | Tournaments: Toucan's Fight Club 32
+    - Toucan's Fight Club 32: 0-1 (w=0.00-1.00) | Tot ≈ -0.279 (W ≈ 0.000, L ≈ -0.279)
+vs RawBean                   (#15) | 0-1 (w=0.00-2.00) | Loss ≈ 0.566 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.493 (Med ≈ -0.247) | Tot ≈ -0.493 (Med ≈ -0.247) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
-    - Toucan's Fight Club 32: 0-1 (w=0.00-1.00) | Tot ≈ -0.278 (W ≈ 0.000, L ≈ -0.278)
-vs RawBean                   (#15) | 0-1 (w=0.00-2.00) | Loss ≈ 0.582 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.505 (Med ≈ -0.252) | Tot ≈ -0.505 (Med ≈ -0.252) | Tournaments: L'Arena Dei Pupi
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.493 (W ≈ 0.000, L ≈ -0.493)
+vs Omega                     (#24) | 0-1 (w=0.00-2.00) | Loss ≈ 1.058 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.822 (Med ≈ -0.411) | Tot ≈ -0.822 (Med ≈ -0.411) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
-    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.505 (W ≈ 0.000, L ≈ -0.505)
-vs Omega                     (#23) | 0-1 (w=0.00-2.00) | Loss ≈ 1.078 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.833 (Med ≈ -0.417) | Tot ≈ -0.833 (Med ≈ -0.417) | Tournaments: L'Arena Dei Pupi
-  Tournaments by impact (most -> least):
-    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.833 (W ≈ 0.000, L ≈ -0.833)
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.822 (W ≈ 0.000, L ≈ -0.822)
 
 Tournament summary (by absolute impact):
-  - Path to Glory 25: 5-0 (w=5.00-0.00) | Abs ≈ 1.573 | Signed ≈ 1.573
-  - L'Arena Dei Pupi: 2-2 (w=4.00-4.00) | Abs ≈ 1.388 | Signed ≈ -1.288
-  - Toucan's Fight Club 32: 3-2 (w=3.00-2.00) | Abs ≈ 0.283 | Signed ≈ -0.283
-Total sets across tournaments: 14 | Total signed impact ≈ 0.002 | Total abs impact ≈ 3.244
+  - Path to Glory 25: 5-0 (w=5.00-0.00) | Abs ≈ 1.531 | Signed ≈ 1.531
+  - L'Arena Dei Pupi: 2-2 (w=4.00-4.00) | Abs ≈ 1.366 | Signed ≈ -1.264
+  - Toucan's Fight Club 32: 3-2 (w=3.00-2.00) | Abs ≈ 0.294 | Signed ≈ -0.264
+Total sets across tournaments: 14 | Total signed impact ≈ 0.002 | Total abs impact ≈ 3.191
 
 Tournaments by signed impact (best -> worst):
-  - Path to Glory 25: 5-0 | Signed ≈ 1.573 | Abs ≈ 1.573
-  - Toucan's Fight Club 32: 3-2 | Signed ≈ -0.283 | Abs ≈ 0.283
-  - L'Arena Dei Pupi: 2-2 | Signed ≈ -1.288 | Abs ≈ 1.388
+  - Path to Glory 25: 5-0 | Signed ≈ 1.531 | Abs ≈ 1.531
+  - Toucan's Fight Club 32: 3-2 | Signed ≈ -0.264 | Abs ≈ 0.294
+  - L'Arena Dei Pupi: 2-2 | Signed ≈ -1.264 | Abs ≈ 1.366
 
 Quick summary:
-  - Most impactful (by Abs): Path to Glory 25.csv -> 5-0 | Abs ≈ 1.573 | Signed ≈ 1.573
-  - Best tournament (by Signed): Path to Glory 25.csv -> 5-0 | Signed ≈ 1.573 | Abs ≈ 1.573
-  - Worst tournament (by Signed): L'Arena Dei Pupi.csv -> 2-2 | Signed ≈ -1.288 | Abs ≈ 1.388
+  - Most impactful (by Abs): Path to Glory 25.csv -> 5-0 | Abs ≈ 1.531 | Signed ≈ 1.531
+  - Best tournament (by Signed): Path to Glory 25.csv -> 5-0 | Signed ≈ 1.531 | Abs ≈ 1.531
+  - Worst tournament (by Signed): L'Arena Dei Pupi.csv -> 2-2 | Signed ≈ -1.264 | Abs ≈ 1.366

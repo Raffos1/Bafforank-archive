@@ -1,6 +1,6 @@
-Report per KennyOrnitorinco (#179)
-Ability: 3.6133
-Data head-to-head: 20-12-2026
+Report per KennyOrnitorinco (#178)
+Ability: 3.5509
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -10,41 +10,41 @@ Record vs Tutti: 8-8 (50.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs TheSunTitan               (#157) | 1-0 (w=2.00-0.00) | Loss ≈ 2.126 | Vitt Tot ≈ 1.309 (Med ≈ 0.655) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.309 (Med ≈ 0.655) | Tournaments: Red Carpet 2026
+vs TheSunTitan               (#156) | 1-0 (w=2.00-0.00) | Loss ≈ 2.165 | Vitt Tot ≈ 1.323 (Med ≈ 0.661) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.323 (Med ≈ 0.661) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
-    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 1.309 (W ≈ 1.309, L ≈ -0.000)
-vs Trenitalia                (#221) | 1-0 (w=1.50-0.00) | Loss ≈ 0.283 | Vitt Tot ≈ 0.258 (Med ≈ 0.172) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.258 (Med ≈ 0.172) | Tournaments: The Great Office Onslaught - Domenica
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 1.323 (W ≈ 1.323, L ≈ -0.000)
+vs Trenitalia                (#224) | 1-0 (w=1.50-0.00) | Loss ≈ 0.285 | Vitt Tot ≈ 0.259 (Med ≈ 0.173) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.259 (Med ≈ 0.173) | Tournaments: The Great Office Onslaught - Domenica
   Tournaments by impact (most -> least):
-    - The Great Office Onslaught - Domenica: 1-0 (w=1.50-0.00) | Tot ≈ 0.258 (W ≈ 0.258, L ≈ -0.000)
-vs Danren                    (#322) | 1-0 (w=1.50-0.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.004 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.004 (Med ≈ 0.003) | Tournaments: The Great Office Onslaught - Domenica
+    - The Great Office Onslaught - Domenica: 1-0 (w=1.50-0.00) | Tot ≈ 0.259 (W ≈ 0.259, L ≈ -0.000)
+vs Danren                    (#328) | 1-0 (w=1.50-0.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.004 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.004 (Med ≈ 0.003) | Tournaments: The Great Office Onslaught - Domenica
   Tournaments by impact (most -> least):
     - The Great Office Onslaught - Domenica: 1-0 (w=1.50-0.00) | Tot ≈ 0.004 (W ≈ 0.004, L ≈ -0.000)
-vs Cagnazzo                  (#371) | 1-0 (w=2.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
+vs Cagnazzo                  (#372) | 1-0 (w=2.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
     - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs Atlante                   (#101) | 0-1 (w=0.00-2.00) | Loss ≈ 0.156 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.150 (Med ≈ -0.075) | Tot ≈ -0.150 (Med ≈ -0.075) | Tournaments: Red Carpet 2026
+vs Atlante                   (#102) | 0-1 (w=0.00-2.00) | Loss ≈ 0.161 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.155 (Med ≈ -0.077) | Tot ≈ -0.155 (Med ≈ -0.077) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
-    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.150 (W ≈ 0.000, L ≈ -0.150)
-vs Adlo                      (#117) | 0-1 (w=0.00-2.00) | Loss ≈ 0.284 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.265 (Med ≈ -0.132) | Tot ≈ -0.265 (Med ≈ -0.132) | Tournaments: Red Carpet 2026
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.155 (W ≈ 0.000, L ≈ -0.155)
+vs Adlo                      (#118) | 0-1 (w=0.00-2.00) | Loss ≈ 0.313 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.290 (Med ≈ -0.145) | Tot ≈ -0.290 (Med ≈ -0.145) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
-    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.265 (W ≈ 0.000, L ≈ -0.265)
-vs Tiger                     (#144) | 0-1 (w=0.00-1.50) | Loss ≈ 0.496 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.423 (Med ≈ -0.282) | Tot ≈ -0.423 (Med ≈ -0.282) | Tournaments: The Great Office Onslaught - Domenica
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.290 (W ≈ 0.000, L ≈ -0.290)
+vs Tiger                     (#145) | 0-1 (w=0.00-1.50) | Loss ≈ 0.482 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.412 (Med ≈ -0.275) | Tot ≈ -0.412 (Med ≈ -0.275) | Tournaments: The Great Office Onslaught - Domenica
   Tournaments by impact (most -> least):
-    - The Great Office Onslaught - Domenica: 0-1 (w=0.00-1.50) | Tot ≈ -0.423 (W ≈ 0.000, L ≈ -0.423)
-vs TimesUp                   (#174) | 0-1 (w=0.00-1.50) | Loss ≈ 1.008 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.734 (Med ≈ -0.489) | Tot ≈ -0.734 (Med ≈ -0.489) | Tournaments: The Great Office Onslaught - Domenica
+    - The Great Office Onslaught - Domenica: 0-1 (w=0.00-1.50) | Tot ≈ -0.412 (W ≈ 0.000, L ≈ -0.412)
+vs TimesUp                   (#177) | 0-1 (w=0.00-1.50) | Loss ≈ 1.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.730 (Med ≈ -0.486) | Tot ≈ -0.730 (Med ≈ -0.486) | Tournaments: The Great Office Onslaught - Domenica
   Tournaments by impact (most -> least):
-    - The Great Office Onslaught - Domenica: 0-1 (w=0.00-1.50) | Tot ≈ -0.734 (W ≈ 0.000, L ≈ -0.734)
+    - The Great Office Onslaught - Domenica: 0-1 (w=0.00-1.50) | Tot ≈ -0.730 (W ≈ 0.000, L ≈ -0.730)
 
 Tournament summary (by absolute impact):
-  - Red Carpet 2026: 2-2 (w=4.00-4.00) | Abs ≈ 1.725 | Signed ≈ 0.896
-  - The Great Office Onslaught - Domenica: 2-2 (w=3.00-3.00) | Abs ≈ 1.418 | Signed ≈ -0.895
-Total sets across tournaments: 8 | Total signed impact ≈ 0.001 | Total abs impact ≈ 3.143
+  - Red Carpet 2026: 2-2 (w=4.00-4.00) | Abs ≈ 1.768 | Signed ≈ 0.879
+  - The Great Office Onslaught - Domenica: 2-2 (w=3.00-3.00) | Abs ≈ 1.405 | Signed ≈ -0.878
+Total sets across tournaments: 8 | Total signed impact ≈ 0.001 | Total abs impact ≈ 3.173
 
 Tournaments by signed impact (best -> worst):
-  - Red Carpet 2026: 2-2 | Signed ≈ 0.896 | Abs ≈ 1.725
-  - The Great Office Onslaught - Domenica: 2-2 | Signed ≈ -0.895 | Abs ≈ 1.418
+  - Red Carpet 2026: 2-2 | Signed ≈ 0.879 | Abs ≈ 1.768
+  - The Great Office Onslaught - Domenica: 2-2 | Signed ≈ -0.878 | Abs ≈ 1.405
 
 Quick summary:
-  - Most impactful (by Abs): Red Carpet 2026.csv -> 2-2 | Abs ≈ 1.725 | Signed ≈ 0.896
-  - Best tournament (by Signed): Red Carpet 2026.csv -> 2-2 | Signed ≈ 0.896 | Abs ≈ 1.725
-  - Worst tournament (by Signed): The Great Office Onslaught - Domenica.csv -> 2-2 | Signed ≈ -0.895 | Abs ≈ 1.418
+  - Most impactful (by Abs): Red Carpet 2026.csv -> 2-2 | Abs ≈ 1.768 | Signed ≈ 0.879
+  - Best tournament (by Signed): Red Carpet 2026.csv -> 2-2 | Signed ≈ 0.879 | Abs ≈ 1.768
+  - Worst tournament (by Signed): The Great Office Onslaught - Domenica.csv -> 2-2 | Signed ≈ -0.878 | Abs ≈ 1.405

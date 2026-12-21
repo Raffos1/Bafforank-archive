@@ -1,92 +1,92 @@
 Report per One O'Seven (#27) (#25)
-Ability: 9.2410
-Data head-to-head: 20-12-2026
+Ability: 9.1425
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 4-5 (44.4%)
-Record vs Top 50 ITA: 9-9 (50.0%)
+Record vs Top 50 ITA: 10-9 (52.6%)
 Record vs Tutti: 46-18 (71.9%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Porké                     (#14) | 3-3 (w=3.00-4.00) | Loss ≈ 5.104 | Vitt Tot ≈ 2.143 (Med ≈ 0.714) | Sconf Tot ≈ -1.143 (Med ≈ -0.286) | Tot ≈ 0.999 (Med ≈ 0.143) | Tournaments: L'Arena Dei Pupi, Winds of Piracy 22, Winds of Piracy 23
+vs Porké                     (#14) | 3-3 (w=3.00-4.00) | Loss ≈ 5.114 | Vitt Tot ≈ 2.149 (Med ≈ 0.716) | Sconf Tot ≈ -1.135 (Med ≈ -0.284) | Tot ≈ 1.013 (Med ≈ 0.145) | Tournaments: L'Arena Dei Pupi, Winds of Piracy 22, Winds of Piracy 23
   Tournaments by impact (most -> least):
-    - Winds of Piracy 23: 2-0 (w=2.00-0.00) | Tot ≈ 1.428 (W ≈ 1.428, L ≈ -0.000)
-    - Winds of Piracy 22: 1-2 (w=1.00-2.00) | Tot ≈ 0.143 (W ≈ 0.714, L ≈ -0.572)
-    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.572 (W ≈ 0.000, L ≈ -0.572)
-vs Ludo                      (#36) | 1-0 (w=1.00-0.00) | Loss ≈ 0.483 | Vitt Tot ≈ 0.383 (Med ≈ 0.383) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.383 (Med ≈ 0.383) | Tournaments: Winds of Piracy 22
+    - Winds of Piracy 23: 2-0 (w=2.00-0.00) | Tot ≈ 1.432 (W ≈ 1.432, L ≈ -0.000)
+    - Winds of Piracy 22: 1-2 (w=1.00-2.00) | Tot ≈ 0.149 (W ≈ 0.716, L ≈ -0.568)
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.568 (W ≈ 0.000, L ≈ -0.568)
+vs Ludo                      (#30) | 1-0 (w=1.00-0.00) | Loss ≈ 0.612 | Vitt Tot ≈ 0.458 (Med ≈ 0.458) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.458 (Med ≈ 0.458) | Tournaments: Winds of Piracy 22
   Tournaments by impact (most -> least):
-    - Winds of Piracy 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.383 (W ≈ 0.383, L ≈ -0.000)
-vs Lore                      (#63) | 1-0 (w=1.00-0.00) | Loss ≈ 0.153 | Vitt Tot ≈ 0.142 (Med ≈ 0.142) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.142 (Med ≈ 0.142) | Tournaments: Winds of Piracy 22
+    - Winds of Piracy 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.458 (W ≈ 0.458, L ≈ -0.000)
+vs Lore                      (#60) | 1-0 (w=1.00-0.00) | Loss ≈ 0.167 | Vitt Tot ≈ 0.154 (Med ≈ 0.154) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.154 (Med ≈ 0.154) | Tournaments: Winds of Piracy 22
   Tournaments by impact (most -> least):
-    - Winds of Piracy 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.142 (W ≈ 0.142, L ≈ -0.000)
-vs Vingé                     (#78) | 1-0 (w=1.00-0.00) | Loss ≈ 0.094 | Vitt Tot ≈ 0.090 (Med ≈ 0.090) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.090 (Med ≈ 0.090) | Tournaments: Winds of Piracy 22
+    - Winds of Piracy 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.154 (W ≈ 0.154, L ≈ -0.000)
+vs Vingé                     (#74) | 1-0 (w=1.00-0.00) | Loss ≈ 0.104 | Vitt Tot ≈ 0.098 (Med ≈ 0.098) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.098 (Med ≈ 0.098) | Tournaments: Winds of Piracy 22
   Tournaments by impact (most -> least):
-    - Winds of Piracy 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.090 (W ≈ 0.090, L ≈ -0.000)
-vs Arima                     (#100) | 1-0 (w=2.00-0.00) | Loss ≈ 0.078 | Vitt Tot ≈ 0.077 (Med ≈ 0.038) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.077 (Med ≈ 0.038) | Tournaments: L'Arena Dei Pupi
+    - Winds of Piracy 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.098 (W ≈ 0.098, L ≈ -0.000)
+vs Arima                     (#104) | 1-0 (w=2.00-0.00) | Loss ≈ 0.063 | Vitt Tot ≈ 0.062 (Med ≈ 0.031) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.062 (Med ≈ 0.031) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
-    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.077 (W ≈ 0.077, L ≈ -0.000)
-vs Wavelight                 (#141) | 1-0 (w=2.00-0.00) | Loss ≈ 0.034 | Vitt Tot ≈ 0.034 (Med ≈ 0.017) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.034 (Med ≈ 0.017) | Tournaments: L'Arena Dei Pupi
+    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.062 (W ≈ 0.062, L ≈ -0.000)
+vs Wavelight                 (#144) | 1-0 (w=2.00-0.00) | Loss ≈ 0.035 | Vitt Tot ≈ 0.035 (Med ≈ 0.017) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.035 (Med ≈ 0.017) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
-    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.034 (W ≈ 0.034, L ≈ -0.000)
+    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.035 (W ≈ 0.035, L ≈ -0.000)
 vs Fabio_CHD                 (#159) | 1-0 (w=1.00-0.00) | Loss ≈ 0.009 | Vitt Tot ≈ 0.009 (Med ≈ 0.009) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.009 (Med ≈ 0.009) | Tournaments: Winds of Piracy 22
   Tournaments by impact (most -> least):
     - Winds of Piracy 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.009 (W ≈ 0.009, L ≈ -0.000)
-vs diegorz                   (#211) | 2-0 (w=1.50-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: Super Smash Brothers Club 2nd Edition, Super Smash Brothers Club 3rd Edition
+vs diegorz                   (#215) | 2-0 (w=1.50-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: Super Smash Brothers Club 2nd Edition, Super Smash Brothers Club 3rd Edition
   Tournaments by impact (most -> least):
     - Super Smash Brothers Club 2nd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
     - Super Smash Brothers Club 3rd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs Cashew                    (#234) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.001) | Tournaments: Super Smash Brothers Club 2nd Edition
+vs Cashew                    (#238) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.001) | Tournaments: Super Smash Brothers Club 2nd Edition
   Tournaments by impact (most -> least):
     - Super Smash Brothers Club 2nd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs FraPro30                  (#239) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.001) | Tournaments: Super Smash Brothers Club 2nd Edition
+vs FraPro30                  (#244) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.001) | Tournaments: Super Smash Brothers Club 2nd Edition
   Tournaments by impact (most -> least):
     - Super Smash Brothers Club 2nd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs hiro                      (#247) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Super Smash Brothers Club 3rd Edition
+vs hiro                      (#251) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Super Smash Brothers Club 3rd Edition
   Tournaments by impact (most -> least):
     - Super Smash Brothers Club 3rd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Meltedheart               (#273) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: L'Arena Dei Pupi
+vs Meltedheart               (#274) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
     - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Parapeppe                 (#311) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Super Smash Brothers Club 3rd Edition
+vs Parapeppe                 (#315) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Super Smash Brothers Club 3rd Edition
   Tournaments by impact (most -> least):
     - Super Smash Brothers Club 3rd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Porroboy44                (#325) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Super Smash Brothers Club 2nd Edition
+vs Porroboy44                (#331) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Super Smash Brothers Club 2nd Edition
   Tournaments by impact (most -> least):
     - Super Smash Brothers Club 2nd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Toms                      (#456) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Winds of Piracy 23
+vs Toms                      (#461) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Winds of Piracy 23
   Tournaments by impact (most -> least):
     - Winds of Piracy 23: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Sasyzza                   (#17) | 1-2 (w=1.00-2.00) | Loss ≈ 1.913 | Vitt Tot ≈ 0.645 (Med ≈ 0.645) | Sconf Tot ≈ -0.709 (Med ≈ -0.355) | Tot ≈ -0.064 (Med ≈ -0.021) | Tournaments: Winds of Piracy 23
+vs Sasyzza                   (#20) | 1-2 (w=1.00-2.00) | Loss ≈ 1.949 | Vitt Tot ≈ 0.587 (Med ≈ 0.587) | Sconf Tot ≈ -0.825 (Med ≈ -0.413) | Tot ≈ -0.238 (Med ≈ -0.079) | Tournaments: Winds of Piracy 23
   Tournaments by impact (most -> least):
-    - Winds of Piracy 23: 1-2 (w=1.00-2.00) | Tot ≈ -0.064 (W ≈ 0.645, L ≈ -0.709)
-vs BigEma                    (#44) | 4-3 (w=3.50-2.25) | Loss ≈ 3.977 | Vitt Tot ≈ 1.023 (Med ≈ 0.292) | Sconf Tot ≈ -1.592 (Med ≈ -0.708) | Tot ≈ -0.569 (Med ≈ -0.099) | Tournaments: Super Smash Brothers Club 2nd Edition, Super Smash Brothers Club 3rd Edition, Winds of Piracy 22, Winds of Piracy 23
+    - Winds of Piracy 23: 1-2 (w=1.00-2.00) | Tot ≈ -0.238 (W ≈ 0.587, L ≈ -0.825)
+vs BigEma                    (#43) | 4-3 (w=3.50-2.25) | Loss ≈ 3.950 | Vitt Tot ≈ 1.061 (Med ≈ 0.303) | Sconf Tot ≈ -1.568 (Med ≈ -0.697) | Tot ≈ -0.507 (Med ≈ -0.088) | Tournaments: Super Smash Brothers Club 2nd Edition, Super Smash Brothers Club 3rd Edition, Winds of Piracy 22, Winds of Piracy 23
   Tournaments by impact (most -> least):
-    - Winds of Piracy 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.292 (W ≈ 0.292, L ≈ -0.000)
-    - Winds of Piracy 23: 1-0 (w=1.00-0.00) | Tot ≈ 0.292 (W ≈ 0.292, L ≈ -0.000)
-    - Super Smash Brothers Club 2nd Edition: 2-1 (w=1.50-0.75) | Tot ≈ -0.092 (W ≈ 0.439, L ≈ -0.531)
-    - Super Smash Brothers Club 3rd Edition: 0-2 (w=0.00-1.50) | Tot ≈ -1.061 (W ≈ 0.000, L ≈ -1.061)
-vs Otrebor                   (#31) | 0-1 (w=0.00-2.00) | Loss ≈ 1.601 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.102 (Med ≈ -0.551) | Tot ≈ -1.102 (Med ≈ -0.551) | Tournaments: L'Arena Dei Pupi
+    - Winds of Piracy 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.303 (W ≈ 0.303, L ≈ -0.000)
+    - Winds of Piracy 23: 1-0 (w=1.00-0.00) | Tot ≈ 0.303 (W ≈ 0.303, L ≈ -0.000)
+    - Super Smash Brothers Club 2nd Edition: 2-1 (w=1.50-0.75) | Tot ≈ -0.068 (W ≈ 0.455, L ≈ -0.523)
+    - Super Smash Brothers Club 3rd Edition: 0-2 (w=0.00-1.50) | Tot ≈ -1.045 (W ≈ 0.000, L ≈ -1.045)
+vs Otrebor                   (#31) | 0-1 (w=0.00-2.00) | Loss ≈ 1.565 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.086 (Med ≈ -0.543) | Tot ≈ -1.086 (Med ≈ -0.543) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
-    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -1.102 (W ≈ 0.000, L ≈ -1.102)
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -1.086 (W ≈ 0.000, L ≈ -1.086)
 
 Tournament summary (by absolute impact):
-  - Winds of Piracy 23: 5-2 (w=5.00-2.00) | Abs ≈ 1.785 | Signed ≈ 1.657
-  - L'Arena Dei Pupi: 3-2 (w=6.00-4.00) | Abs ≈ 1.784 | Signed ≈ -1.563
-  - Super Smash Brothers Club 3rd Edition: 3-2 (w=2.25-1.50) | Abs ≈ 1.063 | Signed ≈ -1.060
-  - Winds of Piracy 22: 6-2 (w=6.00-2.00) | Abs ≈ 1.058 | Signed ≈ 1.058
-  - Super Smash Brothers Club 2nd Edition: 6-1 (w=4.50-0.75) | Abs ≈ 0.094 | Signed ≈ -0.090
-Total sets across tournaments: 32 | Total signed impact ≈ 0.002 | Total abs impact ≈ 5.784
+  - Winds of Piracy 23: 5-2 (w=5.00-2.00) | Abs ≈ 1.974 | Signed ≈ 1.497
+  - L'Arena Dei Pupi: 3-2 (w=6.00-4.00) | Abs ≈ 1.750 | Signed ≈ -1.556
+  - Winds of Piracy 22: 6-2 (w=6.00-2.00) | Abs ≈ 1.171 | Signed ≈ 1.171
+  - Super Smash Brothers Club 3rd Edition: 3-2 (w=2.25-1.50) | Abs ≈ 1.047 | Signed ≈ -1.044
+  - Super Smash Brothers Club 2nd Edition: 6-1 (w=4.50-0.75) | Abs ≈ 0.070 | Signed ≈ -0.066
+Total sets across tournaments: 32 | Total signed impact ≈ 0.002 | Total abs impact ≈ 6.011
 
 Tournaments by signed impact (best -> worst):
-  - Winds of Piracy 23: 5-2 | Signed ≈ 1.657 | Abs ≈ 1.785
-  - Winds of Piracy 22: 6-2 | Signed ≈ 1.058 | Abs ≈ 1.058
-  - Super Smash Brothers Club 2nd Edition: 6-1 | Signed ≈ -0.090 | Abs ≈ 0.094
-  - Super Smash Brothers Club 3rd Edition: 3-2 | Signed ≈ -1.060 | Abs ≈ 1.063
-  - L'Arena Dei Pupi: 3-2 | Signed ≈ -1.563 | Abs ≈ 1.784
+  - Winds of Piracy 23: 5-2 | Signed ≈ 1.497 | Abs ≈ 1.974
+  - Winds of Piracy 22: 6-2 | Signed ≈ 1.171 | Abs ≈ 1.171
+  - Super Smash Brothers Club 2nd Edition: 6-1 | Signed ≈ -0.066 | Abs ≈ 0.070
+  - Super Smash Brothers Club 3rd Edition: 3-2 | Signed ≈ -1.044 | Abs ≈ 1.047
+  - L'Arena Dei Pupi: 3-2 | Signed ≈ -1.556 | Abs ≈ 1.750
 
 Quick summary:
-  - Most impactful (by Abs): Winds of Piracy 23.csv -> 5-2 | Abs ≈ 1.785 | Signed ≈ 1.657
-  - Best tournament (by Signed): Winds of Piracy 23.csv -> 5-2 | Signed ≈ 1.657 | Abs ≈ 1.785
-  - Worst tournament (by Signed): L'Arena Dei Pupi.csv -> 3-2 | Signed ≈ -1.563 | Abs ≈ 1.784
+  - Most impactful (by Abs): Winds of Piracy 23.csv -> 5-2 | Abs ≈ 1.974 | Signed ≈ 1.497
+  - Best tournament (by Signed): Winds of Piracy 23.csv -> 5-2 | Signed ≈ 1.497 | Abs ≈ 1.974
+  - Worst tournament (by Signed): L'Arena Dei Pupi.csv -> 3-2 | Signed ≈ -1.556 | Abs ≈ 1.750

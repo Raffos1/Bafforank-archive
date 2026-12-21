@@ -1,6 +1,6 @@
-Report per NICK (Veneto) (#498)
-Ability: -9.4783
-Data head-to-head: 20-12-2026
+Report per NICK (Veneto) (#497)
+Ability: -9.4548
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -16,7 +16,7 @@ vs SF3S                      (#538) | 1-0 (w=1.00-0.00) | Loss ≈ 0.003 | Vitt 
 vs Shad                      (#9) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Victory Road 43
   Tournaments by impact (most -> least):
     - Victory Road 43: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
-vs ANLoti_                   (#393) | 0-1 (w=0.00-1.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.005 (Med ≈ -0.005) | Tot ≈ -0.005 (Med ≈ -0.005) | Tournaments: Victory Road 43
+vs ANLoti_                   (#395) | 0-1 (w=0.00-1.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.005 (Med ≈ -0.005) | Tot ≈ -0.005 (Med ≈ -0.005) | Tournaments: Victory Road 43
   Tournaments by impact (most -> least):
     - Victory Road 43: 0-1 (w=0.00-1.00) | Tot ≈ -0.005 (W ≈ 0.000, L ≈ -0.005)
 

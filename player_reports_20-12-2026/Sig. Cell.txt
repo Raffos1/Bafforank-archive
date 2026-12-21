@@ -1,6 +1,6 @@
-Report per Sig. Cell (#156)
-Ability: 4.3512
-Data head-to-head: 20-12-2026
+Report per Sig. Cell (#154)
+Ability: 4.3578
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -10,24 +10,24 @@ Record vs Tutti: 2-4 (33.3%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs ForzaPanino               (#182) | 1-0 (w=1.00-0.00) | Loss ≈ 0.313 | Vitt Tot ≈ 0.269 (Med ≈ 0.269) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.269 (Med ≈ 0.269) | Tournaments: Dehscension XLV
+vs ForzaPanino               (#181) | 1-0 (w=1.00-0.00) | Loss ≈ 0.303 | Vitt Tot ≈ 0.262 (Med ≈ 0.262) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.262 (Med ≈ 0.262) | Tournaments: Dehscension XLV
   Tournaments by impact (most -> least):
-    - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.269 (W ≈ 0.269, L ≈ -0.000)
-vs Oshawott2206              (#30) | 0-1 (w=0.00-1.00) | Loss ≈ 0.013 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.013 (Med ≈ -0.013) | Tot ≈ -0.013 (Med ≈ -0.013) | Tournaments: Dehscension XLV
+    - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.262 (W ≈ 0.262, L ≈ -0.000)
+vs Oshawott2206              (#37) | 0-1 (w=0.00-1.00) | Loss ≈ 0.021 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.021 (Med ≈ -0.021) | Tot ≈ -0.021 (Med ≈ -0.021) | Tournaments: Dehscension XLV
   Tournaments by impact (most -> least):
-    - Dehscension XLV: 0-1 (w=0.00-1.00) | Tot ≈ -0.013 (W ≈ 0.000, L ≈ -0.013)
-vs Phoenix                   (#112) | 0-1 (w=0.00-1.00) | Loss ≈ 0.294 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.255 (Med ≈ -0.255) | Tot ≈ -0.255 (Med ≈ -0.255) | Tournaments: Dehscension XLV
+    - Dehscension XLV: 0-1 (w=0.00-1.00) | Tot ≈ -0.021 (W ≈ 0.000, L ≈ -0.021)
+vs Phoenix                   (#105) | 0-1 (w=0.00-1.00) | Loss ≈ 0.274 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.239 (Med ≈ -0.239) | Tot ≈ -0.239 (Med ≈ -0.239) | Tournaments: Dehscension XLV
   Tournaments by impact (most -> least):
-    - Dehscension XLV: 0-1 (w=0.00-1.00) | Tot ≈ -0.255 (W ≈ 0.000, L ≈ -0.255)
+    - Dehscension XLV: 0-1 (w=0.00-1.00) | Tot ≈ -0.239 (W ≈ 0.000, L ≈ -0.239)
 
 Tournament summary (by absolute impact):
-  - Dehscension XLV: 1-2 (w=1.00-2.00) | Abs ≈ 0.537 | Signed ≈ 0.001
-Total sets across tournaments: 3 | Total signed impact ≈ 0.001 | Total abs impact ≈ 0.537
+  - Dehscension XLV: 1-2 (w=1.00-2.00) | Abs ≈ 0.522 | Signed ≈ 0.001
+Total sets across tournaments: 3 | Total signed impact ≈ 0.001 | Total abs impact ≈ 0.522
 
 Tournaments by signed impact (best -> worst):
-  - Dehscension XLV: 1-2 | Signed ≈ 0.001 | Abs ≈ 0.537
+  - Dehscension XLV: 1-2 | Signed ≈ 0.001 | Abs ≈ 0.522
 
 Quick summary:
-  - Most impactful (by Abs): Dehscension XLV.csv -> 1-2 | Abs ≈ 0.537 | Signed ≈ 0.001
-  - Best tournament (by Signed): Dehscension XLV.csv -> 1-2 | Signed ≈ 0.001 | Abs ≈ 0.537
-  - Worst tournament (by Signed): Dehscension XLV.csv -> 1-2 | Signed ≈ 0.001 | Abs ≈ 0.537
+  - Most impactful (by Abs): Dehscension XLV.csv -> 1-2 | Abs ≈ 0.522 | Signed ≈ 0.001
+  - Best tournament (by Signed): Dehscension XLV.csv -> 1-2 | Signed ≈ 0.001 | Abs ≈ 0.522
+  - Worst tournament (by Signed): Dehscension XLV.csv -> 1-2 | Signed ≈ 0.001 | Abs ≈ 0.522

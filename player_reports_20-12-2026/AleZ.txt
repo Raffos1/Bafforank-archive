@@ -1,6 +1,6 @@
-Report per AleZ (#421)
-Ability: -5.7364
-Data head-to-head: 20-12-2026
+Report per AleZ (#420)
+Ability: -5.6731
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------

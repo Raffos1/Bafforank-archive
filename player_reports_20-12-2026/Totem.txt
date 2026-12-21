@@ -1,6 +1,6 @@
-Report per Totem (#170) (#120)
-Ability: 3.7489
-Data head-to-head: 20-12-2026
+Report per Totem (#172) (#121)
+Ability: 3.7142
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -10,69 +10,69 @@ Record vs Tutti: 16-16 (50.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Xentor                    (#188) | 1-0 (w=2.50-0.00) | Loss ≈ 1.146 | Vitt Tot ≈ 0.919 (Med ≈ 0.368) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.919 (Med ≈ 0.368) | Tournaments: Smash Masterclass 6
+vs Xentor                    (#188) | 1-0 (w=2.50-0.00) | Loss ≈ 1.151 | Vitt Tot ≈ 0.922 (Med ≈ 0.369) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.922 (Med ≈ 0.369) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.919 (W ≈ 0.919, L ≈ -0.000)
-vs DonCascone                (#190) | 1-0 (w=2.50-0.00) | Loss ≈ 1.072 | Vitt Tot ≈ 0.872 (Med ≈ 0.349) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.872 (Med ≈ 0.349) | Tournaments: Smash Masterclass 6
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.922 (W ≈ 0.922, L ≈ -0.000)
+vs DonCascone                (#190) | 1-0 (w=2.50-0.00) | Loss ≈ 1.083 | Vitt Tot ≈ 0.879 (Med ≈ 0.352) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.879 (Med ≈ 0.352) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.872 (W ≈ 0.872, L ≈ -0.000)
-vs Tatte                     (#245) | 1-0 (w=2.50-0.00) | Loss ≈ 0.206 | Vitt Tot ≈ 0.198 (Med ≈ 0.079) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.198 (Med ≈ 0.079) | Tournaments: Smash Masterclass 6
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.879 (W ≈ 0.879, L ≈ -0.000)
+vs Tatte                     (#246) | 1-0 (w=2.50-0.00) | Loss ≈ 0.217 | Vitt Tot ≈ 0.208 (Med ≈ 0.083) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.208 (Med ≈ 0.083) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.198 (W ≈ 0.198, L ≈ -0.000)
-vs Zackos                    (#387) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 59
-  Tournaments by impact (most -> least):
-    - Smash Class 59: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Poyo96                    (#418) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 59
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.208 (W ≈ 0.208, L ≈ -0.000)
+vs Zackos                    (#389) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 59
   Tournaments by impact (most -> least):
     - Smash Class 59: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs parpello                  (#473) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 61
+vs Poyo96                    (#427) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 59
   Tournaments by impact (most -> least):
-    - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Andrea                    (#475) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 62
+    - Smash Class 59: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Andrea                    (#473) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 62
   Tournaments by impact (most -> least):
     - Smash Class 62: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs parpello                  (#474) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 61
+  Tournaments by impact (most -> least):
+    - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Alba                      (#506) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 62
   Tournaments by impact (most -> least):
     - Smash Class 62: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Midoriss                  (#26) | 0-1 (w=0.00-1.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.005 (Med ≈ -0.005) | Tot ≈ -0.005 (Med ≈ -0.005) | Tournaments: Smash Class 59
+vs Midoriss                  (#28) | 0-1 (w=0.00-1.00) | Loss ≈ 0.006 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.006 (Med ≈ -0.006) | Tot ≈ -0.006 (Med ≈ -0.006) | Tournaments: Smash Class 59
   Tournaments by impact (most -> least):
-    - Smash Class 59: 0-1 (w=0.00-1.00) | Tot ≈ -0.005 (W ≈ 0.000, L ≈ -0.005)
-vs Sadler                    (#35) | 0-1 (w=0.00-2.50) | Loss ≈ 0.016 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.016 (Med ≈ -0.006) | Tot ≈ -0.016 (Med ≈ -0.006) | Tournaments: Smash Masterclass 6
+    - Smash Class 59: 0-1 (w=0.00-1.00) | Tot ≈ -0.006 (W ≈ 0.000, L ≈ -0.006)
+vs Sadler                    (#35) | 0-1 (w=0.00-2.50) | Loss ≈ 0.016 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.016 (Med ≈ -0.007) | Tot ≈ -0.016 (Med ≈ -0.007) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.016 (W ≈ 0.000, L ≈ -0.016)
-vs Jix                       (#71) | 0-1 (w=0.00-1.70) | Loss ≈ 0.067 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.066 (Med ≈ -0.039) | Tot ≈ -0.066 (Med ≈ -0.039) | Tournaments: Smash Class 62
+vs Jix                       (#70) | 0-1 (w=0.00-1.70) | Loss ≈ 0.073 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.071 (Med ≈ -0.042) | Tot ≈ -0.071 (Med ≈ -0.042) | Tournaments: Smash Class 62
   Tournaments by impact (most -> least):
-    - Smash Class 62: 0-1 (w=0.00-1.70) | Tot ≈ -0.066 (W ≈ 0.000, L ≈ -0.066)
-vs Climax                    (#84) | 0-1 (w=0.00-2.50) | Loss ≈ 0.115 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.113 (Med ≈ -0.045) | Tot ≈ -0.113 (Med ≈ -0.045) | Tournaments: Smash Masterclass 6
+    - Smash Class 62: 0-1 (w=0.00-1.70) | Tot ≈ -0.071 (W ≈ 0.000, L ≈ -0.071)
+vs Climax                    (#84) | 0-1 (w=0.00-2.50) | Loss ≈ 0.122 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.119 (Med ≈ -0.048) | Tot ≈ -0.119 (Med ≈ -0.048) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.113 (W ≈ 0.000, L ≈ -0.113)
-vs Extrick                   (#88) | 0-1 (w=0.00-1.70) | Loss ≈ 0.127 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.122 (Med ≈ -0.072) | Tot ≈ -0.122 (Med ≈ -0.072) | Tournaments: Smash Class 61
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.119 (W ≈ 0.000, L ≈ -0.119)
+vs Extrick                   (#88) | 0-1 (w=0.00-1.70) | Loss ≈ 0.137 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.131 (Med ≈ -0.077) | Tot ≈ -0.131 (Med ≈ -0.077) | Tournaments: Smash Class 61
   Tournaments by impact (most -> least):
-    - Smash Class 61: 0-1 (w=0.00-1.70) | Tot ≈ -0.122 (W ≈ 0.000, L ≈ -0.122)
-vs Yazbat                    (#96) | 0-1 (w=0.00-1.70) | Loss ≈ 0.149 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.143 (Med ≈ -0.084) | Tot ≈ -0.143 (Med ≈ -0.084) | Tournaments: Smash Class 62
+    - Smash Class 61: 0-1 (w=0.00-1.70) | Tot ≈ -0.131 (W ≈ 0.000, L ≈ -0.131)
+vs Yazbat                    (#91) | 0-1 (w=0.00-1.70) | Loss ≈ 0.148 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.141 (Med ≈ -0.083) | Tot ≈ -0.141 (Med ≈ -0.083) | Tournaments: Smash Class 62
   Tournaments by impact (most -> least):
-    - Smash Class 62: 0-1 (w=0.00-1.70) | Tot ≈ -0.143 (W ≈ 0.000, L ≈ -0.143)
-vs Cano                      (#148) | 0-1 (w=0.00-1.00) | Loss ≈ 0.333 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.283 (Med ≈ -0.283) | Tot ≈ -0.283 (Med ≈ -0.283) | Tournaments: Smash Class 59
+    - Smash Class 62: 0-1 (w=0.00-1.70) | Tot ≈ -0.141 (W ≈ 0.000, L ≈ -0.141)
+vs Cano                      (#148) | 0-1 (w=0.00-1.00) | Loss ≈ 0.329 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.280 (Med ≈ -0.280) | Tot ≈ -0.280 (Med ≈ -0.280) | Tournaments: Smash Class 59
   Tournaments by impact (most -> least):
-    - Smash Class 59: 0-1 (w=0.00-1.00) | Tot ≈ -0.283 (W ≈ 0.000, L ≈ -0.283)
-vs wingdings                 (#200) | 0-1 (w=0.00-1.70) | Loss ≈ 2.223 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.240 (Med ≈ -0.730) | Tot ≈ -1.240 (Med ≈ -0.730) | Tournaments: Smash Class 61
+    - Smash Class 59: 0-1 (w=0.00-1.00) | Tot ≈ -0.280 (W ≈ 0.000, L ≈ -0.280)
+vs wingdings                 (#201) | 0-1 (w=0.00-1.70) | Loss ≈ 2.232 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.243 (Med ≈ -0.731) | Tot ≈ -1.243 (Med ≈ -0.731) | Tournaments: Smash Class 61
   Tournaments by impact (most -> least):
-    - Smash Class 61: 0-1 (w=0.00-1.70) | Tot ≈ -1.240 (W ≈ 0.000, L ≈ -1.240)
+    - Smash Class 61: 0-1 (w=0.00-1.70) | Tot ≈ -1.243 (W ≈ 0.000, L ≈ -1.243)
 
 Tournament summary (by absolute impact):
-  - Smash Masterclass 6: 3-2 (w=7.50-5.00) | Abs ≈ 2.118 | Signed ≈ 1.860
-  - Smash Class 61: 1-2 (w=1.70-3.40) | Abs ≈ 1.363 | Signed ≈ -1.363
-  - Smash Class 59: 2-2 (w=2.00-2.00) | Abs ≈ 0.288 | Signed ≈ -0.288
-  - Smash Class 62: 2-2 (w=3.40-3.40) | Abs ≈ 0.209 | Signed ≈ -0.209
-Total sets across tournaments: 16 | Total signed impact ≈ 0.001 | Total abs impact ≈ 3.978
+  - Smash Masterclass 6: 3-2 (w=7.50-5.00) | Abs ≈ 2.145 | Signed ≈ 1.873
+  - Smash Class 61: 1-2 (w=1.70-3.40) | Abs ≈ 1.374 | Signed ≈ -1.374
+  - Smash Class 59: 2-2 (w=2.00-2.00) | Abs ≈ 0.286 | Signed ≈ -0.286
+  - Smash Class 62: 2-2 (w=3.40-3.40) | Abs ≈ 0.212 | Signed ≈ -0.212
+Total sets across tournaments: 16 | Total signed impact ≈ 0.001 | Total abs impact ≈ 4.018
 
 Tournaments by signed impact (best -> worst):
-  - Smash Masterclass 6: 3-2 | Signed ≈ 1.860 | Abs ≈ 2.118
-  - Smash Class 62: 2-2 | Signed ≈ -0.209 | Abs ≈ 0.209
-  - Smash Class 59: 2-2 | Signed ≈ -0.288 | Abs ≈ 0.288
-  - Smash Class 61: 1-2 | Signed ≈ -1.363 | Abs ≈ 1.363
+  - Smash Masterclass 6: 3-2 | Signed ≈ 1.873 | Abs ≈ 2.145
+  - Smash Class 62: 2-2 | Signed ≈ -0.212 | Abs ≈ 0.212
+  - Smash Class 59: 2-2 | Signed ≈ -0.286 | Abs ≈ 0.286
+  - Smash Class 61: 1-2 | Signed ≈ -1.374 | Abs ≈ 1.374
 
 Quick summary:
-  - Most impactful (by Abs): Smash Masterclass 6.csv -> 3-2 | Abs ≈ 2.118 | Signed ≈ 1.860
-  - Best tournament (by Signed): Smash Masterclass 6.csv -> 3-2 | Signed ≈ 1.860 | Abs ≈ 2.118
-  - Worst tournament (by Signed): Smash Class 61.csv -> 1-2 | Signed ≈ -1.363 | Abs ≈ 1.363
+  - Most impactful (by Abs): Smash Masterclass 6.csv -> 3-2 | Abs ≈ 2.145 | Signed ≈ 1.873
+  - Best tournament (by Signed): Smash Masterclass 6.csv -> 3-2 | Signed ≈ 1.873 | Abs ≈ 2.145
+  - Worst tournament (by Signed): Smash Class 61.csv -> 1-2 | Signed ≈ -1.374 | Abs ≈ 1.374

@@ -1,6 +1,6 @@
-Report per Costa (#419)
-Ability: -5.6336
-Data head-to-head: 20-12-2026
+Report per Costa (#417)
+Ability: -5.6083
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -10,7 +10,7 @@ Record vs Tutti: 0-2 (0.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Vento (Veneto)            (#269) | 0-1 (w=0.00-1.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.001) | Tot ≈ -0.001 (Med ≈ -0.001) | Tournaments: Victory Road 43
+vs Vento (Veneto)            (#270) | 0-1 (w=0.00-1.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.001) | Tot ≈ -0.001 (Med ≈ -0.001) | Tournaments: Victory Road 43
   Tournaments by impact (most -> least):
     - Victory Road 43: 0-1 (w=0.00-1.00) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
 

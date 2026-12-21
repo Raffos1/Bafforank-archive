@@ -1,6 +1,6 @@
 Report per Daniov54 (#499)
-Ability: -9.7554
-Data head-to-head: 20-12-2026
+Ability: -9.8152
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -10,10 +10,10 @@ Record vs Tutti: 0-4 (0.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Alon                      (#295) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Caprato con la Salsa! #3
+vs Alon                      (#300) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Caprato con la Salsa! #3
   Tournaments by impact (most -> least):
     - Caprato con la Salsa! #3: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Abrah_                    (#383) | 0-1 (w=0.00-0.75) | Loss ≈ 0.002 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.002 (Med ≈ -0.003) | Tot ≈ -0.002 (Med ≈ -0.003) | Tournaments: Caprato con la Salsa! #3
+vs Abrah_                    (#386) | 0-1 (w=0.00-0.75) | Loss ≈ 0.002 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.002 (Med ≈ -0.003) | Tot ≈ -0.002 (Med ≈ -0.003) | Tournaments: Caprato con la Salsa! #3
   Tournaments by impact (most -> least):
     - Caprato con la Salsa! #3: 0-1 (w=0.00-0.75) | Tot ≈ -0.002 (W ≈ 0.000, L ≈ -0.002)
 

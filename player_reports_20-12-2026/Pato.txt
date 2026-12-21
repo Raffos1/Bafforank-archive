@@ -1,70 +1,70 @@
-Report per Pato (#45) (#41)
-Ability: 8.3568
-Data head-to-head: 20-12-2026
+Report per Pato (#50) (#44)
+Ability: 7.7472
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 1-2 (33.3%)
-Record vs Top 50 ITA: 3-5 (37.5%)
+Record vs Top 50 ITA: 2-4 (33.3%)
 Record vs Tutti: 16-12 (57.1%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Picio                     (#22) | 1-0 (w=1.70-0.00) | Loss ≈ 2.213 | Vitt Tot ≈ 1.237 (Med ≈ 0.728) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.237 (Med ≈ 0.728) | Tournaments: Genova Summer Gauntlet
+vs Picio                     (#22) | 1-0 (w=1.70-0.00) | Loss ≈ 2.332 | Vitt Tot ≈ 1.269 (Med ≈ 0.746) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.269 (Med ≈ 0.746) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
-    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 1.237 (W ≈ 1.237, L ≈ -0.000)
-vs DpAndrew                  (#39) | 1-0 (w=1.70-0.00) | Loss ≈ 1.190 | Vitt Tot ≈ 0.856 (Med ≈ 0.504) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.856 (Med ≈ 0.504) | Tournaments: Genova Summer Gauntlet
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 1.269 (W ≈ 1.269, L ≈ -0.000)
+vs DpAndrew                  (#41) | 1-0 (w=1.70-0.00) | Loss ≈ 1.297 | Vitt Tot ≈ 0.907 (Med ≈ 0.534) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.907 (Med ≈ 0.534) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
-    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.856 (W ≈ 0.856, L ≈ -0.000)
-vs Cacca Dura                (#54) | 1-0 (w=1.70-0.00) | Loss ≈ 0.611 | Vitt Tot ≈ 0.513 (Med ≈ 0.302) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.513 (Med ≈ 0.302) | Tournaments: Genova Summer Gauntlet
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.907 (W ≈ 0.907, L ≈ -0.000)
+vs Cacca Dura                (#67) | 1-0 (w=1.70-0.00) | Loss ≈ 0.630 | Vitt Tot ≈ 0.526 (Med ≈ 0.310) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.526 (Med ≈ 0.310) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
-    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.513 (W ≈ 0.513, L ≈ -0.000)
-vs IDK                       (#72) | 1-0 (w=1.00-0.00) | Loss ≈ 0.220 | Vitt Tot ≈ 0.197 (Med ≈ 0.197) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.197 (Med ≈ 0.197) | Tournaments: Ducato Binding Blade
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.526 (W ≈ 0.526, L ≈ -0.000)
+vs IDK                       (#72) | 1-0 (w=2.20-0.00) | Loss ≈ 0.555 | Vitt Tot ≈ 0.490 (Med ≈ 0.223) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.490 (Med ≈ 0.223) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.197 (W ≈ 0.197, L ≈ -0.000)
-vs Burzof                    (#95) | 1-0 (w=1.00-0.00) | Loss ≈ 0.131 | Vitt Tot ≈ 0.123 (Med ≈ 0.123) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.123 (Med ≈ 0.123) | Tournaments: Ducato Binding Blade
+    - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.490 (W ≈ 0.490, L ≈ -0.000)
+vs Burzof                    (#94) | 1-0 (w=2.20-0.00) | Loss ≈ 0.382 | Vitt Tot ≈ 0.351 (Med ≈ 0.160) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.351 (Med ≈ 0.160) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.123 (W ≈ 0.123, L ≈ -0.000)
-vs Phoenix                   (#112) | 1-0 (w=1.70-0.00) | Loss ≈ 0.112 | Vitt Tot ≈ 0.109 (Med ≈ 0.064) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.109 (Med ≈ 0.064) | Tournaments: Genova Summer Gauntlet
+    - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.351 (W ≈ 0.351, L ≈ -0.000)
+vs Phoenix                   (#105) | 1-0 (w=1.70-0.00) | Loss ≈ 0.162 | Vitt Tot ≈ 0.155 (Med ≈ 0.091) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.155 (Med ≈ 0.091) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
-    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.109 (W ≈ 0.109, L ≈ -0.000)
-vs genyo                     (#143) | 1-0 (w=1.50-0.00) | Loss ≈ 0.046 | Vitt Tot ≈ 0.045 (Med ≈ 0.030) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.045 (Med ≈ 0.030) | Tournaments: Milano Smash District - XXXV
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.155 (W ≈ 0.155, L ≈ -0.000)
+vs genyo                     (#141) | 1-0 (w=1.50-0.00) | Loss ≈ 0.060 | Vitt Tot ≈ 0.059 (Med ≈ 0.039) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.059 (Med ≈ 0.039) | Tournaments: Milano Smash District - XXXV
   Tournaments by impact (most -> least):
-    - Milano Smash District - XXXV: 1-0 (w=1.50-0.00) | Tot ≈ 0.045 (W ≈ 0.045, L ≈ -0.000)
-vs Foxelby                   (#167) | 1-0 (w=1.50-0.00) | Loss ≈ 0.017 | Vitt Tot ≈ 0.017 (Med ≈ 0.011) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.017 (Med ≈ 0.011) | Tournaments: Milano Smash District - XXXV
+    - Milano Smash District - XXXV: 1-0 (w=1.50-0.00) | Tot ≈ 0.059 (W ≈ 0.059, L ≈ -0.000)
+vs Foxelby                   (#162) | 1-0 (w=1.50-0.00) | Loss ≈ 0.029 | Vitt Tot ≈ 0.028 (Med ≈ 0.019) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.028 (Med ≈ 0.019) | Tournaments: Milano Smash District - XXXV
   Tournaments by impact (most -> least):
-    - Milano Smash District - XXXV: 1-0 (w=1.50-0.00) | Tot ≈ 0.017 (W ≈ 0.017, L ≈ -0.000)
-vs y0lT                      (#4) | 0-1 (w=0.00-1.70) | Loss ≈ 0.029 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.028 (Med ≈ -0.017) | Tot ≈ -0.028 (Med ≈ -0.017) | Tournaments: Genova Summer Gauntlet
+    - Milano Smash District - XXXV: 1-0 (w=1.50-0.00) | Tot ≈ 0.028 (W ≈ 0.028, L ≈ -0.000)
+vs y0lT                      (#4) | 0-1 (w=0.00-1.70) | Loss ≈ 0.026 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.026 (Med ≈ -0.015) | Tot ≈ -0.026 (Med ≈ -0.015) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
-    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.028 (W ≈ 0.000, L ≈ -0.028)
-vs Jigglypoly                (#16) | 0-1 (w=0.00-1.00) | Loss ≈ 0.206 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.186 (Med ≈ -0.186) | Tot ≈ -0.186 (Med ≈ -0.186) | Tournaments: Ducato Binding Blade
+    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.026 (W ≈ 0.000, L ≈ -0.026)
+vs Jigglypoly                (#16) | 0-1 (w=0.00-2.20) | Loss ≈ 0.385 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.353 (Med ≈ -0.160) | Tot ≈ -0.353 (Med ≈ -0.160) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.186 (W ≈ 0.000, L ≈ -0.186)
-vs Otrebor                   (#31) | 0-1 (w=0.00-1.00) | Loss ≈ 0.471 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.375 (Med ≈ -0.375) | Tot ≈ -0.375 (Med ≈ -0.375) | Tournaments: Ducato Binding Blade
+    - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -0.353 (W ≈ 0.000, L ≈ -0.353)
+vs Ghendai                   (#25) | 0-1 (w=0.00-1.50) | Loss ≈ 0.463 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.398 (Med ≈ -0.265) | Tot ≈ -0.398 (Med ≈ -0.265) | Tournaments: Milano Smash District - XXXV
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.375 (W ≈ 0.000, L ≈ -0.375)
-vs Ghendai                   (#24) | 0-1 (w=0.00-1.50) | Loss ≈ 0.543 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.456 (Med ≈ -0.304) | Tot ≈ -0.456 (Med ≈ -0.304) | Tournaments: Milano Smash District - XXXV
+    - Milano Smash District - XXXV: 0-1 (w=0.00-1.50) | Tot ≈ -0.398 (W ≈ 0.000, L ≈ -0.398)
+vs Otrebor                   (#31) | 0-1 (w=0.00-2.20) | Loss ≈ 0.861 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.712 (Med ≈ -0.324) | Tot ≈ -0.712 (Med ≈ -0.324) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
-    - Milano Smash District - XXXV: 0-1 (w=0.00-1.50) | Tot ≈ -0.456 (W ≈ 0.000, L ≈ -0.456)
-vs Ven                       (#51) | 0-1 (w=0.00-1.70) | Loss ≈ 1.312 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.914 (Med ≈ -0.538) | Tot ≈ -0.914 (Med ≈ -0.538) | Tournaments: Genova Summer Gauntlet
+    - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -0.712 (W ≈ 0.000, L ≈ -0.712)
+vs Diragon                   (#64) | 0-1 (w=0.00-1.50) | Loss ≈ 1.923 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.084 (Med ≈ -0.722) | Tot ≈ -1.084 (Med ≈ -0.722) | Tournaments: Milano Smash District - XXXV
   Tournaments by impact (most -> least):
-    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.914 (W ≈ 0.000, L ≈ -0.914)
-vs Diragon                   (#65) | 0-1 (w=0.00-1.50) | Loss ≈ 2.123 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.136 (Med ≈ -0.757) | Tot ≈ -1.136 (Med ≈ -0.757) | Tournaments: Milano Smash District - XXXV
+    - Milano Smash District - XXXV: 0-1 (w=0.00-1.50) | Tot ≈ -1.084 (W ≈ 0.000, L ≈ -1.084)
+vs Ven                       (#75) | 0-1 (w=0.00-1.70) | Loss ≈ 2.119 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.211 (Med ≈ -0.712) | Tot ≈ -1.211 (Med ≈ -0.712) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
-    - Milano Smash District - XXXV: 0-1 (w=0.00-1.50) | Tot ≈ -1.136 (W ≈ 0.000, L ≈ -1.136)
+    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -1.211 (W ≈ 0.000, L ≈ -1.211)
 
 Tournament summary (by absolute impact):
-  - Genova Summer Gauntlet: 4-2 (w=6.80-3.40) | Abs ≈ 3.658 | Signed ≈ 1.773
-  - Milano Smash District - XXXV: 2-2 (w=3.00-3.00) | Abs ≈ 1.654 | Signed ≈ -1.530
-  - Ducato Binding Blade: 2-2 (w=2.00-2.00) | Abs ≈ 0.882 | Signed ≈ -0.241
-Total sets across tournaments: 14 | Total signed impact ≈ 0.002 | Total abs impact ≈ 6.194
+  - Genova Summer Gauntlet: 4-2 (w=6.80-3.40) | Abs ≈ 4.094 | Signed ≈ 1.621
+  - Ducato Binding Blade: 2-2 (w=4.40-4.40) | Abs ≈ 1.907 | Signed ≈ -0.224
+  - Milano Smash District - XXXV: 2-2 (w=3.00-3.00) | Abs ≈ 1.569 | Signed ≈ -1.395
+Total sets across tournaments: 14 | Total signed impact ≈ 0.002 | Total abs impact ≈ 7.570
 
 Tournaments by signed impact (best -> worst):
-  - Genova Summer Gauntlet: 4-2 | Signed ≈ 1.773 | Abs ≈ 3.658
-  - Ducato Binding Blade: 2-2 | Signed ≈ -0.241 | Abs ≈ 0.882
-  - Milano Smash District - XXXV: 2-2 | Signed ≈ -1.530 | Abs ≈ 1.654
+  - Genova Summer Gauntlet: 4-2 | Signed ≈ 1.621 | Abs ≈ 4.094
+  - Ducato Binding Blade: 2-2 | Signed ≈ -0.224 | Abs ≈ 1.907
+  - Milano Smash District - XXXV: 2-2 | Signed ≈ -1.395 | Abs ≈ 1.569
 
 Quick summary:
-  - Most impactful (by Abs): Genova Summer Gauntlet.csv -> 4-2 | Abs ≈ 3.658 | Signed ≈ 1.773
-  - Best tournament (by Signed): Genova Summer Gauntlet.csv -> 4-2 | Signed ≈ 1.773 | Abs ≈ 3.658
-  - Worst tournament (by Signed): Milano Smash District - XXXV.csv -> 2-2 | Signed ≈ -1.530 | Abs ≈ 1.654
+  - Most impactful (by Abs): Genova Summer Gauntlet.csv -> 4-2 | Abs ≈ 4.094 | Signed ≈ 1.621
+  - Best tournament (by Signed): Genova Summer Gauntlet.csv -> 4-2 | Signed ≈ 1.621 | Abs ≈ 4.094
+  - Worst tournament (by Signed): Milano Smash District - XXXV.csv -> 2-2 | Signed ≈ -1.395 | Abs ≈ 1.569

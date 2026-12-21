@@ -1,6 +1,6 @@
-Report per McFreaky (HN) (#241)
-Ability: 1.5433
-Data head-to-head: 20-12-2026
+Report per McFreaky (HN) (#239)
+Ability: 1.6579
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -10,27 +10,27 @@ Record vs Tutti: 4-4 (50.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Matterhorn                (#326) | 1-0 (w=1.00-0.00) | Loss ≈ 0.023 | Vitt Tot ≈ 0.023 (Med ≈ 0.023) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.023 (Med ≈ 0.023) | Tournaments: Path to Glory 24
+vs Matterhorn                (#323) | 1-0 (w=1.00-0.00) | Loss ≈ 0.029 | Vitt Tot ≈ 0.029 (Med ≈ 0.029) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.029 (Med ≈ 0.029) | Tournaments: Path to Glory 24
   Tournaments by impact (most -> least):
-    - Path to Glory 24: 1-0 (w=1.00-0.00) | Tot ≈ 0.023 (W ≈ 0.023, L ≈ -0.000)
-vs Kitshime                  (#481) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Path to Glory 24
+    - Path to Glory 24: 1-0 (w=1.00-0.00) | Tot ≈ 0.029 (W ≈ 0.029, L ≈ -0.000)
+vs Kitshime                  (#479) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Path to Glory 24
   Tournaments by impact (most -> least):
     - Path to Glory 24: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Mattyus                   (#75) | 0-1 (w=0.00-1.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.003 (Med ≈ -0.003) | Tot ≈ -0.003 (Med ≈ -0.003) | Tournaments: Path to Glory 24
+vs Mattyus                   (#80) | 0-1 (w=0.00-1.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.005 (Med ≈ -0.005) | Tot ≈ -0.005 (Med ≈ -0.005) | Tournaments: Path to Glory 24
   Tournaments by impact (most -> least):
-    - Path to Glory 24: 0-1 (w=0.00-1.00) | Tot ≈ -0.003 (W ≈ 0.000, L ≈ -0.003)
-vs Bless                     (#124) | 0-1 (w=0.00-1.00) | Loss ≈ 0.020 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.019 (Med ≈ -0.019) | Tot ≈ -0.019 (Med ≈ -0.019) | Tournaments: Path to Glory 24
+    - Path to Glory 24: 0-1 (w=0.00-1.00) | Tot ≈ -0.005 (W ≈ 0.000, L ≈ -0.005)
+vs Bless                     (#126) | 0-1 (w=0.00-1.00) | Loss ≈ 0.024 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.023 (Med ≈ -0.023) | Tot ≈ -0.023 (Med ≈ -0.023) | Tournaments: Path to Glory 24
   Tournaments by impact (most -> least):
-    - Path to Glory 24: 0-1 (w=0.00-1.00) | Tot ≈ -0.019 (W ≈ 0.000, L ≈ -0.019)
+    - Path to Glory 24: 0-1 (w=0.00-1.00) | Tot ≈ -0.023 (W ≈ 0.000, L ≈ -0.023)
 
 Tournament summary (by absolute impact):
-  - Path to Glory 24: 2-2 (w=2.00-2.00) | Abs ≈ 0.046 | Signed ≈ 0.000
-Total sets across tournaments: 4 | Total signed impact ≈ 0.000 | Total abs impact ≈ 0.046
+  - Path to Glory 24: 2-2 (w=2.00-2.00) | Abs ≈ 0.057 | Signed ≈ 0.000
+Total sets across tournaments: 4 | Total signed impact ≈ 0.000 | Total abs impact ≈ 0.057
 
 Tournaments by signed impact (best -> worst):
-  - Path to Glory 24: 2-2 | Signed ≈ 0.000 | Abs ≈ 0.046
+  - Path to Glory 24: 2-2 | Signed ≈ 0.000 | Abs ≈ 0.057
 
 Quick summary:
-  - Most impactful (by Abs): Path to Glory 24.csv -> 2-2 | Abs ≈ 0.046 | Signed ≈ 0.000
-  - Best tournament (by Signed): Path to Glory 24.csv -> 2-2 | Signed ≈ 0.000 | Abs ≈ 0.046
-  - Worst tournament (by Signed): Path to Glory 24.csv -> 2-2 | Signed ≈ 0.000 | Abs ≈ 0.046
+  - Most impactful (by Abs): Path to Glory 24.csv -> 2-2 | Abs ≈ 0.057 | Signed ≈ 0.000
+  - Best tournament (by Signed): Path to Glory 24.csv -> 2-2 | Signed ≈ 0.000 | Abs ≈ 0.057
+  - Worst tournament (by Signed): Path to Glory 24.csv -> 2-2 | Signed ≈ 0.000 | Abs ≈ 0.057

@@ -1,6 +1,6 @@
-Report per metasaint (#323)
-Ability: -1.8828
-Data head-to-head: 20-12-2026
+Report per metasaint (#327)
+Ability: -1.8620
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -14,23 +14,23 @@ vs gransex                   (#472) | 2-0 (w=1.50-0.00) | Loss ≈ 0.003 | Vitt 
   Tournaments by impact (most -> least):
     - Puglia FGC - Round 15: 1-0 (w=0.75-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
     - Puglia FGC - Round 17: 1-0 (w=0.75-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs GRAND SEX                 (#463) | 1-0 (w=0.75-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.002) | Tournaments: Puglia FGC - Round 13
+vs GRAND SEX                 (#464) | 1-0 (w=0.75-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.002) | Tournaments: Puglia FGC - Round 13
   Tournaments by impact (most -> least):
     - Puglia FGC - Round 13: 1-0 (w=0.75-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
-vs Trejohn6 (US)             (#19.5) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Puglia FGC - Round 13
+vs Trejohn6 (US)             (#18.5) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Puglia FGC - Round 13
   Tournaments by impact (most -> least):
     - Puglia FGC - Round 13: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
-vs reverseZ                  (#62) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Puglia FGC - Round 13
+vs reverseZ                  (#58) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Puglia FGC - Round 13
   Tournaments by impact (most -> least):
     - Puglia FGC - Round 13: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Miiky                     (#48) | 0-3 (w=0.00-2.25) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Puglia FGC - Round 15, Puglia FGC - Round 17
+vs Miiky                     (#46) | 0-3 (w=0.00-2.25) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Puglia FGC - Round 15, Puglia FGC - Round 17
   Tournaments by impact (most -> least):
     - Puglia FGC - Round 15: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
     - Puglia FGC - Round 17: 0-2 (w=0.00-1.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Tjson                     (#92) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Puglia FGC - Round 16
+vs Tjson                     (#90) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Puglia FGC - Round 16
   Tournaments by impact (most -> least):
     - Puglia FGC - Round 16: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
-vs dany                      (#336) | 3-2 (w=2.25-1.50) | Loss ≈ 2.524 | Vitt Tot ≈ 0.897 (Med ≈ 0.399) | Sconf Tot ≈ -0.902 (Med ≈ -0.601) | Tot ≈ -0.005 (Med ≈ -0.001) | Tournaments: Puglia FGC - Round 13, Puglia FGC - Round 15, Puglia FGC - Round 16, Puglia FGC - Round 17
+vs dany                      (#338) | 3-2 (w=2.25-1.50) | Loss ≈ 2.524 | Vitt Tot ≈ 0.897 (Med ≈ 0.399) | Sconf Tot ≈ -0.902 (Med ≈ -0.601) | Tot ≈ -0.005 (Med ≈ -0.001) | Tournaments: Puglia FGC - Round 13, Puglia FGC - Round 15, Puglia FGC - Round 16, Puglia FGC - Round 17
   Tournaments by impact (most -> least):
     - Puglia FGC - Round 17: 2-0 (w=1.50-0.00) | Tot ≈ 0.598 (W ≈ 0.598, L ≈ -0.000)
     - Puglia FGC - Round 13: 1-0 (w=0.75-0.00) | Tot ≈ 0.299 (W ≈ 0.299, L ≈ -0.000)

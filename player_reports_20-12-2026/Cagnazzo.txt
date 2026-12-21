@@ -1,6 +1,6 @@
-Report per Cagnazzo (#371)
-Ability: -3.6072
-Data head-to-head: 20-12-2026
+Report per Cagnazzo (#372)
+Ability: -3.6560
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -13,7 +13,7 @@ Head-to-Head dettagliati (modello Bradley-Terry):
 vs Shad                      (#9) | 0-1 (w=0.00-2.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
     - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
-vs KennyOrnitorinco          (#179) | 0-1 (w=0.00-2.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.000) | Tot ≈ -0.001 (Med ≈ -0.000) | Tournaments: Red Carpet 2026
+vs KennyOrnitorinco          (#178) | 0-1 (w=0.00-2.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.000) | Tot ≈ -0.001 (Med ≈ -0.000) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
     - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
 

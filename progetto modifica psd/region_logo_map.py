@@ -96,6 +96,9 @@ REGION_LOGO_MAP = {
     "ink": {"regione": "piemonte.png", "personaggio": "Kirby 0.png"},
     "NESS Bibi": {"regione": "piemonte.png", "personaggio": "Ness 0.png"},
     "Kappa.": {"regione": "piemonte.png", "personaggio": "Cloud 0.png"},
+    "Lil Cate": {"regione": "piemonte.png", "personaggio": "Falco 0.png"},
+    "Wertyu": {"regione": "piemonte.png", "personaggio": "Pichu 0.png"},
+    "Ixumy": {"regione": "piemonte.png", "personaggio": "King Dedede 0.png"},
     "EnergiZe": {"regione": "piemonte.png", "personaggio": "Mario 0.png"},
     "Minos": {"regione": "piemonte.png", "personaggio": "Wii Fit Trainer 0.png"},
 
@@ -308,7 +311,7 @@ REGION_LOGO_MAP = {
     "Baseballbat Charizard": {"regione": "marche.png", "personaggio": "Kazuya 0.png"},
     "MastroDucc": {"regione": "marche.png", "personaggio": "King K. Rool 0.png"},
     "GiaOurBoy": {"regione": "marche.png", "personaggio": "Roy 0.png"},
-    "LoReZ": {"regione": "marche.png", "personaggio": "Steve 0.png"},
+    "LoReZ": {"regione": "marche.png", "personaggio": "Minecraft 0.png"},
     "Kira": {"regione": "marche.png", "personaggio": "Joker 0.png"},
     "Naive": {"regione": "marche.png", "personaggio": "Cloud 0.png"},
     "Giadde": {"regione": "marche.png", "personaggio": "Yoshi 0.png"},
@@ -587,6 +590,7 @@ REGION_LOGO_MAP = {
     "Lord Lamacorno": {"regione": "messina.png", "personaggio": "Little Mac 0.png"},
     "Noppy": {"regione": "messina.png", "personaggio": "Terry 0.png"},
     "Roxas81": {"regione": "messina.png", "personaggio": "Kazuya 7.png"},
+    "WoodlandCharlie": {"regione": "messina.png", "personaggio": "Rosalina & Luma 0.png"},
     "TheWarco": {"regione": "messina.png", "personaggio": "Little Mac 0.png"},
 
     

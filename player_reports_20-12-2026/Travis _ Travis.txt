@@ -1,6 +1,6 @@
-Report per Travis | Travis (#270)
-Ability: 0.4722
-Data head-to-head: 20-12-2026
+Report per Travis | Travis (#263)
+Ability: 0.8799
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -10,27 +10,27 @@ Record vs Tutti: 4-4 (50.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Lil Cate                  (#294) | 1-0 (w=1.50-0.00) | Loss ≈ 0.565 | Vitt Tot ≈ 0.471 (Med ≈ 0.314) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.471 (Med ≈ 0.314) | Tournaments: Boja Taunt! 1
+vs Lil Cate                  (#283) | 1-0 (w=1.50-0.00) | Loss ≈ 0.541 | Vitt Tot ≈ 0.454 (Med ≈ 0.303) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.454 (Med ≈ 0.303) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
-    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.471 (W ≈ 0.471, L ≈ -0.000)
-vs Tinda                     (#508) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Boja Taunt! 1
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.454 (W ≈ 0.454, L ≈ -0.000)
+vs Tinda                     (#507) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs NatuCliff                 (#139) | 0-1 (w=0.00-1.50) | Loss ≈ 0.014 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.013 (Med ≈ -0.009) | Tot ≈ -0.013 (Med ≈ -0.009) | Tournaments: Boja Taunt! 1
+vs NatuCliff                 (#117) | 0-1 (w=0.00-1.50) | Loss ≈ 0.014 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.014 (Med ≈ -0.009) | Tot ≈ -0.014 (Med ≈ -0.009) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
-    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.013 (W ≈ 0.000, L ≈ -0.013)
-vs Picchiatore Rapagnetta    (#250) | 0-1 (w=0.00-1.50) | Loss ≈ 0.545 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.457 (Med ≈ -0.305) | Tot ≈ -0.457 (Med ≈ -0.305) | Tournaments: Boja Taunt! 1
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.014 (W ≈ 0.000, L ≈ -0.014)
+vs Picchiatore Rapagnetta    (#236) | 0-1 (w=0.00-1.50) | Loss ≈ 0.522 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.441 (Med ≈ -0.294) | Tot ≈ -0.441 (Med ≈ -0.294) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
-    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.457 (W ≈ 0.000, L ≈ -0.457)
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.441 (W ≈ 0.000, L ≈ -0.441)
 
 Tournament summary (by absolute impact):
-  - Boja Taunt! 1: 2-2 (w=3.00-3.00) | Abs ≈ 0.941 | Signed ≈ 0.000
-Total sets across tournaments: 4 | Total signed impact ≈ 0.000 | Total abs impact ≈ 0.941
+  - Boja Taunt! 1: 2-2 (w=3.00-3.00) | Abs ≈ 0.909 | Signed ≈ 0.000
+Total sets across tournaments: 4 | Total signed impact ≈ 0.000 | Total abs impact ≈ 0.909
 
 Tournaments by signed impact (best -> worst):
-  - Boja Taunt! 1: 2-2 | Signed ≈ 0.000 | Abs ≈ 0.941
+  - Boja Taunt! 1: 2-2 | Signed ≈ 0.000 | Abs ≈ 0.909
 
 Quick summary:
-  - Most impactful (by Abs): Boja Taunt! 1.csv -> 2-2 | Abs ≈ 0.941 | Signed ≈ 0.000
-  - Best tournament (by Signed): Boja Taunt! 1.csv -> 2-2 | Signed ≈ 0.000 | Abs ≈ 0.941
-  - Worst tournament (by Signed): Boja Taunt! 1.csv -> 2-2 | Signed ≈ 0.000 | Abs ≈ 0.941
+  - Most impactful (by Abs): Boja Taunt! 1.csv -> 2-2 | Abs ≈ 0.909 | Signed ≈ 0.000
+  - Best tournament (by Signed): Boja Taunt! 1.csv -> 2-2 | Signed ≈ 0.000 | Abs ≈ 0.909
+  - Worst tournament (by Signed): Boja Taunt! 1.csv -> 2-2 | Signed ≈ 0.000 | Abs ≈ 0.909

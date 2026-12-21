@@ -1,6 +1,6 @@
 Report per Greg065 (#545)
-Ability: -24.0616
-Data head-to-head: 20-12-2026
+Ability: -24.0662
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -10,7 +10,7 @@ Record vs Tutti: 0-4 (0.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs ZeroTwo                   (#274) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
+vs ZeroTwo                   (#276) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
   Tournaments by impact (most -> least):
     - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Andoominio                (#543) | 0-1 (w=0.00-0.75) | Loss ≈ 0.005 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.005 (Med ≈ -0.007) | Tot ≈ -0.005 (Med ≈ -0.007) | Tournaments: Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo

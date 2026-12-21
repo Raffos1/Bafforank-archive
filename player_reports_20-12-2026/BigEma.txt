@@ -1,141 +1,141 @@
-Report per BigEma (#44) (#40)
-Ability: 8.3570
-Data head-to-head: 20-12-2026
+Report per BigEma (#43) (#40)
+Ability: 8.3099
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 2-6 (25.0%)
-Record vs Top 50 ITA: 6-13 (31.6%)
+Record vs Top 50 ITA: 7-14 (33.3%)
 Record vs Tutti: 64-32 (66.7%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs RawBean                   (#15) | 1-0 (w=2.00-0.00) | Loss ≈ 3.865 | Vitt Tot ≈ 1.710 (Med ≈ 0.855) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.710 (Med ≈ 0.855) | Tournaments: L'Arena Dei Pupi
+vs RawBean                   (#15) | 1-0 (w=2.00-0.00) | Loss ≈ 3.818 | Vitt Tot ≈ 1.703 (Med ≈ 0.852) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.703 (Med ≈ 0.852) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
-    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 1.710 (W ≈ 1.710, L ≈ -0.000)
-vs Sasyzza                   (#17) | 1-0 (w=1.50-0.00) | Loss ≈ 2.530 | Vitt Tot ≈ 1.222 (Med ≈ 0.815) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.222 (Med ≈ 0.815) | Tournaments: Winds of Piracy 19
+    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 1.703 (W ≈ 1.703, L ≈ -0.000)
+vs Sasyzza                   (#20) | 1-0 (w=1.50-0.00) | Loss ≈ 2.178 | Vitt Tot ≈ 1.149 (Med ≈ 0.766) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.149 (Med ≈ 0.766) | Tournaments: Winds of Piracy 19
   Tournaments by impact (most -> least):
-    - Winds of Piracy 19: 1-0 (w=1.50-0.00) | Tot ≈ 1.222 (W ≈ 1.222, L ≈ -0.000)
-vs One O'Seven               (#27) | 3-4 (w=2.25-3.50) | Loss ≈ 3.977 | Vitt Tot ≈ 1.592 (Med ≈ 0.708) | Sconf Tot ≈ -1.023 (Med ≈ -0.292) | Tot ≈ 0.569 (Med ≈ 0.099) | Tournaments: Super Smash Brothers Club 2nd Edition, Super Smash Brothers Club 3rd Edition, Winds of Piracy 22, Winds of Piracy 23
+    - Winds of Piracy 19: 1-0 (w=1.50-0.00) | Tot ≈ 1.149 (W ≈ 1.149, L ≈ -0.000)
+vs One O'Seven               (#27) | 3-4 (w=2.25-3.50) | Loss ≈ 3.950 | Vitt Tot ≈ 1.568 (Med ≈ 0.697) | Sconf Tot ≈ -1.061 (Med ≈ -0.303) | Tot ≈ 0.507 (Med ≈ 0.088) | Tournaments: Super Smash Brothers Club 2nd Edition, Super Smash Brothers Club 3rd Edition, Winds of Piracy 22, Winds of Piracy 23
   Tournaments by impact (most -> least):
-    - Super Smash Brothers Club 3rd Edition: 2-0 (w=1.50-0.00) | Tot ≈ 1.061 (W ≈ 1.061, L ≈ -0.000)
-    - Super Smash Brothers Club 2nd Edition: 1-2 (w=0.75-1.50) | Tot ≈ 0.092 (W ≈ 0.531, L ≈ -0.439)
-    - Winds of Piracy 22: 0-1 (w=0.00-1.00) | Tot ≈ -0.292 (W ≈ 0.000, L ≈ -0.292)
-    - Winds of Piracy 23: 0-1 (w=0.00-1.00) | Tot ≈ -0.292 (W ≈ 0.000, L ≈ -0.292)
-vs Vingé                     (#78) | 2-0 (w=2.50-0.00) | Loss ≈ 0.534 | Vitt Tot ≈ 0.481 (Med ≈ 0.192) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.481 (Med ≈ 0.192) | Tournaments: Winds of Piracy 21, Winds of Piracy 22
+    - Super Smash Brothers Club 3rd Edition: 2-0 (w=1.50-0.00) | Tot ≈ 1.045 (W ≈ 1.045, L ≈ -0.000)
+    - Super Smash Brothers Club 2nd Edition: 1-2 (w=0.75-1.50) | Tot ≈ 0.068 (W ≈ 0.523, L ≈ -0.455)
+    - Winds of Piracy 22: 0-1 (w=0.00-1.00) | Tot ≈ -0.303 (W ≈ 0.000, L ≈ -0.303)
+    - Winds of Piracy 23: 0-1 (w=0.00-1.00) | Tot ≈ -0.303 (W ≈ 0.000, L ≈ -0.303)
+vs Vingé                     (#74) | 2-0 (w=2.50-0.00) | Loss ≈ 0.560 | Vitt Tot ≈ 0.502 (Med ≈ 0.201) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.502 (Med ≈ 0.201) | Tournaments: Winds of Piracy 21, Winds of Piracy 22
   Tournaments by impact (most -> least):
-    - Winds of Piracy 21: 1-0 (w=1.50-0.00) | Tot ≈ 0.289 (W ≈ 0.289, L ≈ -0.000)
-    - Winds of Piracy 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.192 (W ≈ 0.192, L ≈ -0.000)
-vs Arima                     (#100) | 2-0 (w=2.50-0.00) | Loss ≈ 0.231 | Vitt Tot ≈ 0.220 (Med ≈ 0.088) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.220 (Med ≈ 0.088) | Tournaments: Winds of Piracy 21, Winds of Piracy 23
+    - Winds of Piracy 21: 1-0 (w=1.50-0.00) | Tot ≈ 0.301 (W ≈ 0.301, L ≈ -0.000)
+    - Winds of Piracy 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.201 (W ≈ 0.201, L ≈ -0.000)
+vs Arima                     (#104) | 2-0 (w=2.50-0.00) | Loss ≈ 0.177 | Vitt Tot ≈ 0.171 (Med ≈ 0.068) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.171 (Med ≈ 0.068) | Tournaments: Winds of Piracy 21, Winds of Piracy 23
   Tournaments by impact (most -> least):
-    - Winds of Piracy 21: 1-0 (w=1.50-0.00) | Tot ≈ 0.132 (W ≈ 0.132, L ≈ -0.000)
-    - Winds of Piracy 23: 1-0 (w=1.00-0.00) | Tot ≈ 0.088 (W ≈ 0.088, L ≈ -0.000)
-vs logic                     (#168) | 2-0 (w=1.50-0.00) | Loss ≈ 0.022 | Vitt Tot ≈ 0.022 (Med ≈ 0.015) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.022 (Med ≈ 0.015) | Tournaments: F-air & Balanced Mensile 1, F-air & Balanced Mensile 2
+    - Winds of Piracy 21: 1-0 (w=1.50-0.00) | Tot ≈ 0.103 (W ≈ 0.103, L ≈ -0.000)
+    - Winds of Piracy 23: 1-0 (w=1.00-0.00) | Tot ≈ 0.068 (W ≈ 0.068, L ≈ -0.000)
+vs Ludo                      (#30) | 1-2 (w=1.50-2.50) | Loss ≈ 2.657 | Vitt Tot ≈ 0.990 (Med ≈ 0.660) | Sconf Tot ≈ -0.851 (Med ≈ -0.340) | Tot ≈ 0.139 (Med ≈ 0.035) | Tournaments: Winds of Piracy 19, Winds of Piracy 22
   Tournaments by impact (most -> least):
-    - F-air & Balanced Mensile 1: 1-0 (w=0.75-0.00) | Tot ≈ 0.011 (W ≈ 0.011, L ≈ -0.000)
-    - F-air & Balanced Mensile 2: 1-0 (w=0.75-0.00) | Tot ≈ 0.011 (W ≈ 0.011, L ≈ -0.000)
-vs RedXenomorph              (#193) | 2-0 (w=2.50-0.00) | Loss ≈ 0.013 | Vitt Tot ≈ 0.013 (Med ≈ 0.005) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.013 (Med ≈ 0.005) | Tournaments: Winds of Piracy 19, Winds of Piracy 22
+    - Winds of Piracy 19: 1-1 (w=1.50-1.50) | Tot ≈ 0.479 (W ≈ 0.990, L ≈ -0.510)
+    - Winds of Piracy 22: 0-1 (w=0.00-1.00) | Tot ≈ -0.340 (W ≈ 0.000, L ≈ -0.340)
+vs logic                     (#169) | 2-0 (w=1.50-0.00) | Loss ≈ 0.021 | Vitt Tot ≈ 0.021 (Med ≈ 0.014) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.021 (Med ≈ 0.014) | Tournaments: F-air & Balanced Mensile 1, F-air & Balanced Mensile 2
+  Tournaments by impact (most -> least):
+    - F-air & Balanced Mensile 1: 1-0 (w=0.75-0.00) | Tot ≈ 0.010 (W ≈ 0.010, L ≈ -0.000)
+    - F-air & Balanced Mensile 2: 1-0 (w=0.75-0.00) | Tot ≈ 0.010 (W ≈ 0.010, L ≈ -0.000)
+vs RedXenomorph              (#194) | 2-0 (w=2.50-0.00) | Loss ≈ 0.013 | Vitt Tot ≈ 0.013 (Med ≈ 0.005) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.013 (Med ≈ 0.005) | Tournaments: Winds of Piracy 19, Winds of Piracy 22
   Tournaments by impact (most -> least):
     - Winds of Piracy 19: 1-0 (w=1.50-0.00) | Tot ≈ 0.008 (W ≈ 0.008, L ≈ -0.000)
     - Winds of Piracy 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.005 (W ≈ 0.005, L ≈ -0.000)
-vs diegorz                   (#211) | 3-0 (w=2.25-0.00) | Loss ≈ 0.007 | Vitt Tot ≈ 0.007 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.007 (Med ≈ 0.003) | Tournaments: F-air & Balanced Mensile 1, Super Smash Brothers Club 2nd Edition, Super Smash Brothers Club 3rd Edition
+vs diegorz                   (#215) | 3-0 (w=2.25-0.00) | Loss ≈ 0.006 | Vitt Tot ≈ 0.006 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.006 (Med ≈ 0.003) | Tournaments: F-air & Balanced Mensile 1, Super Smash Brothers Club 2nd Edition, Super Smash Brothers Club 3rd Edition
   Tournaments by impact (most -> least):
     - F-air & Balanced Mensile 1: 1-0 (w=0.75-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
     - Super Smash Brothers Club 2nd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
     - Super Smash Brothers Club 3rd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
-vs Aether                    (#215) | 1-0 (w=1.50-0.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.004 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.004 (Med ≈ 0.003) | Tournaments: Winds of Piracy 20
+vs Aether                    (#216) | 1-0 (w=1.50-0.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.004 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.004 (Med ≈ 0.003) | Tournaments: Winds of Piracy 20
   Tournaments by impact (most -> least):
     - Winds of Piracy 20: 1-0 (w=1.50-0.00) | Tot ≈ 0.004 (W ≈ 0.004, L ≈ -0.000)
-vs Spingo                    (#238) | 1-0 (w=1.50-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: Winds of Piracy 20
+vs Spingo                    (#237) | 1-0 (w=1.50-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.002) | Tournaments: Winds of Piracy 20
   Tournaments by impact (most -> least):
     - Winds of Piracy 20: 1-0 (w=1.50-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
-vs Gory                      (#223) | 1-0 (w=0.75-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.002) | Tournaments: Super Smash Brothers Club 2nd Edition
+vs RdC                       (#235) | 1-0 (w=1.00-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.002) | Tournaments: Winds of Piracy 23
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 23: 1-0 (w=1.00-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
+vs Gory                      (#227) | 1-0 (w=0.75-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.002) | Tournaments: Super Smash Brothers Club 2nd Edition
   Tournaments by impact (most -> least):
     - Super Smash Brothers Club 2nd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
-vs BomberGG                  (#230) | 1-0 (w=0.75-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.002) | Tournaments: Super Smash Brothers Club 3rd Edition
+vs BomberGG                  (#234) | 1-0 (w=0.75-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.002) | Tournaments: Super Smash Brothers Club 3rd Edition
   Tournaments by impact (most -> least):
     - Super Smash Brothers Club 3rd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs RdC                       (#236) | 1-0 (w=1.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Winds of Piracy 23
-  Tournaments by impact (most -> least):
-    - Winds of Piracy 23: 1-0 (w=1.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs MurdererFight             (#237) | 1-0 (w=0.75-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: F-air & Balanced Mensile 2
+vs MurdererFight             (#243) | 1-0 (w=0.75-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: F-air & Balanced Mensile 2
   Tournaments by impact (most -> least):
     - F-air & Balanced Mensile 2: 1-0 (w=0.75-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs Boringuy                  (#266) | 1-0 (w=1.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Winds of Piracy 19
+vs Boringuy                  (#271) | 1-0 (w=1.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Winds of Piracy 19
   Tournaments by impact (most -> least):
     - Winds of Piracy 19: 1-0 (w=1.50-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs Parapeppe                 (#311) | 2-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: F-air & Balanced Mensile 1, Super Smash Brothers Club 2nd Edition
+vs Parapeppe                 (#315) | 2-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: F-air & Balanced Mensile 1, Super Smash Brothers Club 2nd Edition
   Tournaments by impact (most -> least):
     - F-air & Balanced Mensile 1: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
     - Super Smash Brothers Club 2nd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Alex Emp                  (#307) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: F-air & Balanced Mensile 2
+vs Alex Emp                  (#312) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: F-air & Balanced Mensile 2
   Tournaments by impact (most -> least):
     - F-air & Balanced Mensile 2: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Astro                     (#395) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Winds of Piracy 19
+vs Astro                     (#398) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Winds of Piracy 19
   Tournaments by impact (most -> least):
     - Winds of Piracy 19: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs GioBo                     (#446) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: F-air & Balanced Mensile 2
+vs GioBo                     (#448) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: F-air & Balanced Mensile 2
   Tournaments by impact (most -> least):
     - F-air & Balanced Mensile 2: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Tommax                    (#512) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: F-air & Balanced Mensile 1
+vs Tommax                    (#513) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: F-air & Balanced Mensile 1
   Tournaments by impact (most -> least):
     - F-air & Balanced Mensile 1: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Forze                     (#5) | 0-1 (w=0.00-1.50) | Loss ≈ 0.044 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.044 (Med ≈ -0.029) | Tot ≈ -0.044 (Med ≈ -0.029) | Tournaments: Winds of Piracy 21
+vs Forze                     (#5) | 0-1 (w=0.00-1.50) | Loss ≈ 0.046 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.045 (Med ≈ -0.030) | Tot ≈ -0.045 (Med ≈ -0.030) | Tournaments: Winds of Piracy 21
   Tournaments by impact (most -> least):
-    - Winds of Piracy 21: 0-1 (w=0.00-1.50) | Tot ≈ -0.044 (W ≈ 0.000, L ≈ -0.044)
-vs Signor_Lei                (#7) | 0-2 (w=0.00-1.50) | Loss ≈ 0.062 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.060 (Med ≈ -0.040) | Tot ≈ -0.060 (Med ≈ -0.040) | Tournaments: F-air & Balanced Mensile 1
+    - Winds of Piracy 21: 0-1 (w=0.00-1.50) | Tot ≈ -0.045 (W ≈ 0.000, L ≈ -0.045)
+vs Signor_Lei                (#8) | 0-2 (w=0.00-1.50) | Loss ≈ 0.076 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.075 (Med ≈ -0.050) | Tot ≈ -0.075 (Med ≈ -0.050) | Tournaments: F-air & Balanced Mensile 1
   Tournaments by impact (most -> least):
-    - F-air & Balanced Mensile 1: 0-2 (w=0.00-1.50) | Tot ≈ -0.060 (W ≈ 0.000, L ≈ -0.060)
-vs Ludo                      (#36) | 1-2 (w=1.50-2.50) | Loss ≈ 2.651 | Vitt Tot ≈ 0.901 (Med ≈ 0.601) | Sconf Tot ≈ -0.998 (Med ≈ -0.399) | Tot ≈ -0.097 (Med ≈ -0.024) | Tournaments: Winds of Piracy 19, Winds of Piracy 22
+    - F-air & Balanced Mensile 1: 0-2 (w=0.00-1.50) | Tot ≈ -0.075 (W ≈ 0.000, L ≈ -0.075)
+vs Kyoma                     (#33) | 0-1 (w=0.00-1.50) | Loss ≈ 0.357 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.317 (Med ≈ -0.212) | Tot ≈ -0.317 (Med ≈ -0.212) | Tournaments: Winds of Piracy 21
   Tournaments by impact (most -> least):
-    - Winds of Piracy 19: 1-1 (w=1.50-1.50) | Tot ≈ 0.302 (W ≈ 0.901, L ≈ -0.599)
-    - Winds of Piracy 22: 0-1 (w=0.00-1.00) | Tot ≈ -0.399 (W ≈ 0.000, L ≈ -0.399)
-vs Kyoma                     (#34) | 0-1 (w=0.00-1.50) | Loss ≈ 0.344 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.307 (Med ≈ -0.205) | Tot ≈ -0.307 (Med ≈ -0.205) | Tournaments: Winds of Piracy 21
+    - Winds of Piracy 21: 0-1 (w=0.00-1.50) | Tot ≈ -0.317 (W ≈ 0.000, L ≈ -0.317)
+vs Omega                     (#24) | 0-1 (w=0.00-2.00) | Loss ≈ 0.631 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.541 (Med ≈ -0.271) | Tot ≈ -0.541 (Med ≈ -0.271) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
-    - Winds of Piracy 21: 0-1 (w=0.00-1.50) | Tot ≈ -0.307 (W ≈ 0.000, L ≈ -0.307)
-vs Omega                     (#23) | 0-1 (w=0.00-2.00) | Loss ≈ 0.612 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.527 (Med ≈ -0.264) | Tot ≈ -0.527 (Med ≈ -0.264) | Tournaments: L'Arena Dei Pupi
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.541 (W ≈ 0.000, L ≈ -0.541)
+vs Ben97                     (#17) | 0-3 (w=0.00-4.00) | Loss ≈ 0.897 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.804 (Med ≈ -0.201) | Tot ≈ -0.804 (Med ≈ -0.201) | Tournaments: Winds of Piracy 19, Winds of Piracy 20, Winds of Piracy 23
   Tournaments by impact (most -> least):
-    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.527 (W ≈ 0.000, L ≈ -0.527)
-vs Ben97                     (#19) | 0-3 (w=0.00-4.00) | Loss ≈ 0.835 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.754 (Med ≈ -0.188) | Tot ≈ -0.754 (Med ≈ -0.188) | Tournaments: Winds of Piracy 19, Winds of Piracy 20, Winds of Piracy 23
+    - Winds of Piracy 23: 0-1 (w=0.00-1.00) | Tot ≈ -0.201 (W ≈ 0.000, L ≈ -0.201)
+    - Winds of Piracy 19: 0-1 (w=0.00-1.50) | Tot ≈ -0.301 (W ≈ 0.000, L ≈ -0.301)
+    - Winds of Piracy 20: 0-1 (w=0.00-1.50) | Tot ≈ -0.301 (W ≈ 0.000, L ≈ -0.301)
+vs Lore                      (#60) | 1-1 (w=1.00-2.00) | Loss ≈ 2.791 | Vitt Tot ≈ 0.295 (Med ≈ 0.295) | Sconf Tot ≈ -1.410 (Med ≈ -0.705) | Tot ≈ -1.115 (Med ≈ -0.372) | Tournaments: L'Arena Dei Pupi, Winds of Piracy 22
   Tournaments by impact (most -> least):
-    - Winds of Piracy 23: 0-1 (w=0.00-1.00) | Tot ≈ -0.188 (W ≈ 0.000, L ≈ -0.188)
-    - Winds of Piracy 19: 0-1 (w=0.00-1.50) | Tot ≈ -0.283 (W ≈ 0.000, L ≈ -0.283)
-    - Winds of Piracy 20: 0-1 (w=0.00-1.50) | Tot ≈ -0.283 (W ≈ 0.000, L ≈ -0.283)
-vs Lore                      (#63) | 1-1 (w=1.00-2.00) | Loss ≈ 2.845 | Vitt Tot ≈ 0.285 (Med ≈ 0.285) | Sconf Tot ≈ -1.430 (Med ≈ -0.715) | Tot ≈ -1.144 (Med ≈ -0.381) | Tournaments: L'Arena Dei Pupi, Winds of Piracy 22
+    - Winds of Piracy 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.295 (W ≈ 0.295, L ≈ -0.000)
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -1.410 (W ≈ 0.000, L ≈ -1.410)
+vs Reki                      (#120) | 1-1 (w=1.50-1.50) | Loss ≈ 4.360 | Vitt Tot ≈ 0.087 (Med ≈ 0.058) | Sconf Tot ≈ -1.413 (Med ≈ -0.942) | Tot ≈ -1.326 (Med ≈ -0.442) | Tournaments: Winds of Piracy 19, Winds of Piracy 20
   Tournaments by impact (most -> least):
-    - Winds of Piracy 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.285 (W ≈ 0.285, L ≈ -0.000)
-    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -1.430 (W ≈ 0.000, L ≈ -1.430)
-vs Reki                      (#119) | 1-1 (w=1.50-1.50) | Loss ≈ 4.323 | Vitt Tot ≈ 0.089 (Med ≈ 0.060) | Sconf Tot ≈ -1.411 (Med ≈ -0.940) | Tot ≈ -1.321 (Med ≈ -0.440) | Tournaments: Winds of Piracy 19, Winds of Piracy 20
-  Tournaments by impact (most -> least):
-    - Winds of Piracy 19: 1-0 (w=1.50-0.00) | Tot ≈ 0.089 (W ≈ 0.089, L ≈ -0.000)
-    - Winds of Piracy 20: 0-1 (w=0.00-1.50) | Tot ≈ -1.411 (W ≈ 0.000, L ≈ -1.411)
+    - Winds of Piracy 19: 1-0 (w=1.50-0.00) | Tot ≈ 0.087 (W ≈ 0.087, L ≈ -0.000)
+    - Winds of Piracy 20: 0-1 (w=0.00-1.50) | Tot ≈ -1.413 (W ≈ 0.000, L ≈ -1.413)
 
 Tournament summary (by absolute impact):
-  - L'Arena Dei Pupi: 1-2 (w=2.00-4.00) | Abs ≈ 3.667 | Signed ≈ -0.246
-  - Winds of Piracy 19: 6-2 (w=9.00-3.00) | Abs ≈ 1.905 | Signed ≈ 1.340
-  - Winds of Piracy 20: 2-2 (w=3.00-3.00) | Abs ≈ 1.699 | Signed ≈ -1.687
-  - Winds of Piracy 22: 3-2 (w=3.00-2.00) | Abs ≈ 1.175 | Signed ≈ -0.209
-  - Super Smash Brothers Club 3rd Edition: 4-0 (w=3.00-0.00) | Abs ≈ 1.065 | Signed ≈ 1.065
-  - Winds of Piracy 21: 2-2 (w=3.00-3.00) | Abs ≈ 0.772 | Signed ≈ 0.070
-  - Winds of Piracy 23: 2-2 (w=2.00-2.00) | Abs ≈ 0.570 | Signed ≈ -0.391
-  - Super Smash Brothers Club 2nd Edition: 4-2 (w=3.00-1.50) | Abs ≈ 0.096 | Signed ≈ 0.096
-  - F-air & Balanced Mensile 1: 4-2 (w=3.00-1.50) | Abs ≈ 0.074 | Signed ≈ -0.047
+  - L'Arena Dei Pupi: 1-2 (w=2.00-4.00) | Abs ≈ 3.654 | Signed ≈ -0.247
+  - Winds of Piracy 19: 6-2 (w=9.00-3.00) | Abs ≈ 2.025 | Signed ≈ 1.422
+  - Winds of Piracy 20: 2-2 (w=3.00-3.00) | Abs ≈ 1.721 | Signed ≈ -1.708
+  - Winds of Piracy 22: 3-2 (w=3.00-2.00) | Abs ≈ 1.144 | Signed ≈ -0.142
+  - Super Smash Brothers Club 3rd Edition: 4-0 (w=3.00-0.00) | Abs ≈ 1.049 | Signed ≈ 1.049
+  - Winds of Piracy 21: 2-2 (w=3.00-3.00) | Abs ≈ 0.766 | Signed ≈ 0.041
+  - Winds of Piracy 23: 2-2 (w=2.00-2.00) | Abs ≈ 0.574 | Signed ≈ -0.434
+  - F-air & Balanced Mensile 1: 4-2 (w=3.00-1.50) | Abs ≈ 0.087 | Signed ≈ -0.062
+  - Super Smash Brothers Club 2nd Edition: 4-2 (w=3.00-1.50) | Abs ≈ 0.072 | Signed ≈ 0.072
   - F-air & Balanced Mensile 2: 4-0 (w=3.00-0.00) | Abs ≈ 0.012 | Signed ≈ 0.012
-Total sets across tournaments: 48 | Total signed impact ≈ 0.002 | Total abs impact ≈ 11.036
+Total sets across tournaments: 48 | Total signed impact ≈ 0.002 | Total abs impact ≈ 11.104
 
 Tournaments by signed impact (best -> worst):
-  - Winds of Piracy 19: 6-2 | Signed ≈ 1.340 | Abs ≈ 1.905
-  - Super Smash Brothers Club 3rd Edition: 4-0 | Signed ≈ 1.065 | Abs ≈ 1.065
-  - Super Smash Brothers Club 2nd Edition: 4-2 | Signed ≈ 0.096 | Abs ≈ 0.096
-  - Winds of Piracy 21: 2-2 | Signed ≈ 0.070 | Abs ≈ 0.772
+  - Winds of Piracy 19: 6-2 | Signed ≈ 1.422 | Abs ≈ 2.025
+  - Super Smash Brothers Club 3rd Edition: 4-0 | Signed ≈ 1.049 | Abs ≈ 1.049
+  - Super Smash Brothers Club 2nd Edition: 4-2 | Signed ≈ 0.072 | Abs ≈ 0.072
+  - Winds of Piracy 21: 2-2 | Signed ≈ 0.041 | Abs ≈ 0.766
   - F-air & Balanced Mensile 2: 4-0 | Signed ≈ 0.012 | Abs ≈ 0.012
-  - F-air & Balanced Mensile 1: 4-2 | Signed ≈ -0.047 | Abs ≈ 0.074
-  - Winds of Piracy 22: 3-2 | Signed ≈ -0.209 | Abs ≈ 1.175
-  - L'Arena Dei Pupi: 1-2 | Signed ≈ -0.246 | Abs ≈ 3.667
-  - Winds of Piracy 23: 2-2 | Signed ≈ -0.391 | Abs ≈ 0.570
-  - Winds of Piracy 20: 2-2 | Signed ≈ -1.687 | Abs ≈ 1.699
+  - F-air & Balanced Mensile 1: 4-2 | Signed ≈ -0.062 | Abs ≈ 0.087
+  - Winds of Piracy 22: 3-2 | Signed ≈ -0.142 | Abs ≈ 1.144
+  - L'Arena Dei Pupi: 1-2 | Signed ≈ -0.247 | Abs ≈ 3.654
+  - Winds of Piracy 23: 2-2 | Signed ≈ -0.434 | Abs ≈ 0.574
+  - Winds of Piracy 20: 2-2 | Signed ≈ -1.708 | Abs ≈ 1.721
 
 Quick summary:
-  - Most impactful (by Abs): L'Arena Dei Pupi.csv -> 1-2 | Abs ≈ 3.667 | Signed ≈ -0.246
-  - Best tournament (by Signed): Winds of Piracy 19.csv -> 6-2 | Signed ≈ 1.340 | Abs ≈ 1.905
-  - Worst tournament (by Signed): Winds of Piracy 20.csv -> 2-2 | Signed ≈ -1.687 | Abs ≈ 1.699
+  - Most impactful (by Abs): L'Arena Dei Pupi.csv -> 1-2 | Abs ≈ 3.654 | Signed ≈ -0.247
+  - Best tournament (by Signed): Winds of Piracy 19.csv -> 6-2 | Signed ≈ 1.422 | Abs ≈ 2.025
+  - Worst tournament (by Signed): Winds of Piracy 20.csv -> 2-2 | Signed ≈ -1.708 | Abs ≈ 1.721

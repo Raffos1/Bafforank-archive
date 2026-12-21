@@ -1,6 +1,6 @@
-Report per Fwerix (#427)
-Ability: -5.8771
-Data head-to-head: 20-12-2026
+Report per Fwerix (#425)
+Ability: -5.8416
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------

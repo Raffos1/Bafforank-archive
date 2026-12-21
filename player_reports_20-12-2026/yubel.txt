@@ -1,6 +1,6 @@
-Report per yubel (#195)
-Ability: 2.9299
-Data head-to-head: 20-12-2026
+Report per yubel (#197)
+Ability: 2.8519
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -10,41 +10,41 @@ Record vs Tutti: 12-8 (60.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Wavelight                 (#141) | 1-2 (w=0.75-1.50) | Loss ≈ 1.800 | Vitt Tot ≈ 0.663 (Med ≈ 0.884) | Sconf Tot ≈ -0.174 (Med ≈ -0.116) | Tot ≈ 0.489 (Med ≈ 0.217) | Tournaments: Super Smash Brothers Club
+vs Wavelight                 (#144) | 1-2 (w=0.75-1.50) | Loss ≈ 1.808 | Vitt Tot ≈ 0.664 (Med ≈ 0.886) | Sconf Tot ≈ -0.172 (Med ≈ -0.114) | Tot ≈ 0.492 (Med ≈ 0.219) | Tournaments: Super Smash Brothers Club
   Tournaments by impact (most -> least):
-    - Super Smash Brothers Club: 1-2 (w=0.75-1.50) | Tot ≈ 0.489 (W ≈ 0.663, L ≈ -0.174)
-vs Commander Spinach         (#191) | 1-0 (w=0.75-0.00) | Loss ≈ 0.625 | Vitt Tot ≈ 0.424 (Med ≈ 0.565) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.424 (Med ≈ 0.565) | Tournaments: Super Smash Brothers Club
+    - Super Smash Brothers Club: 1-2 (w=0.75-1.50) | Tot ≈ 0.492 (W ≈ 0.664, L ≈ -0.172)
+vs Commander Spinach         (#191) | 1-0 (w=0.75-0.00) | Loss ≈ 0.624 | Vitt Tot ≈ 0.424 (Med ≈ 0.565) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.424 (Med ≈ 0.565) | Tournaments: Super Smash Brothers Club
   Tournaments by impact (most -> least):
     - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.424 (W ≈ 0.424, L ≈ -0.000)
-vs Cashew                    (#234) | 1-0 (w=0.75-0.00) | Loss ≈ 0.184 | Vitt Tot ≈ 0.163 (Med ≈ 0.218) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.163 (Med ≈ 0.218) | Tournaments: Super Smash Brothers Club Dic Sun 20
+vs Cashew                    (#238) | 1-0 (w=0.75-0.00) | Loss ≈ 0.181 | Vitt Tot ≈ 0.161 (Med ≈ 0.215) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.161 (Med ≈ 0.215) | Tournaments: Super Smash Brothers Club Dic Sun 20
   Tournaments by impact (most -> least):
-    - Super Smash Brothers Club Dic Sun 20: 1-0 (w=0.75-0.00) | Tot ≈ 0.163 (W ≈ 0.163, L ≈ -0.000)
-vs Gobby                     (#263) | 1-0 (w=0.75-0.00) | Loss ≈ 0.073 | Vitt Tot ≈ 0.070 (Med ≈ 0.093) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.070 (Med ≈ 0.093) | Tournaments: Super Smash Brothers Club
+    - Super Smash Brothers Club Dic Sun 20: 1-0 (w=0.75-0.00) | Tot ≈ 0.161 (W ≈ 0.161, L ≈ -0.000)
+vs Gobby                     (#266) | 1-0 (w=0.75-0.00) | Loss ≈ 0.073 | Vitt Tot ≈ 0.070 (Med ≈ 0.093) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.070 (Med ≈ 0.093) | Tournaments: Super Smash Brothers Club
   Tournaments by impact (most -> least):
     - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.070 (W ≈ 0.070, L ≈ -0.000)
-vs Alaric                    (#292) | 1-0 (w=0.75-0.00) | Loss ≈ 0.027 | Vitt Tot ≈ 0.026 (Med ≈ 0.035) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.026 (Med ≈ 0.035) | Tournaments: Super Smash Brothers Club Dic Sun 20
+vs Alaric                    (#297) | 1-0 (w=0.75-0.00) | Loss ≈ 0.027 | Vitt Tot ≈ 0.026 (Med ≈ 0.035) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.026 (Med ≈ 0.035) | Tournaments: Super Smash Brothers Club Dic Sun 20
   Tournaments by impact (most -> least):
     - Super Smash Brothers Club Dic Sun 20: 1-0 (w=0.75-0.00) | Tot ≈ 0.026 (W ≈ 0.026, L ≈ -0.000)
-vs bl3nk                     (#369) | 1-0 (w=0.75-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Super Smash Brothers Club
+vs bl3nk                     (#370) | 1-0 (w=0.75-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Super Smash Brothers Club
   Tournaments by impact (most -> least):
     - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs Gory                      (#223) | 0-1 (w=0.00-0.75) | Loss ≈ 0.957 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.541 (Med ≈ -0.721) | Tot ≈ -0.541 (Med ≈ -0.721) | Tournaments: Super Smash Brothers Club Dic Sun 20
+vs Gory                      (#227) | 0-1 (w=0.00-0.75) | Loss ≈ 0.960 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.542 (Med ≈ -0.722) | Tot ≈ -0.542 (Med ≈ -0.722) | Tournaments: Super Smash Brothers Club Dic Sun 20
   Tournaments by impact (most -> least):
-    - Super Smash Brothers Club Dic Sun 20: 0-1 (w=0.00-0.75) | Tot ≈ -0.541 (W ≈ 0.000, L ≈ -0.541)
-vs hiro                      (#247) | 0-1 (w=0.00-0.75) | Loss ≈ 1.384 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.632 (Med ≈ -0.842) | Tot ≈ -0.632 (Med ≈ -0.842) | Tournaments: Super Smash Brothers Club Dic Sun 20
+    - Super Smash Brothers Club Dic Sun 20: 0-1 (w=0.00-0.75) | Tot ≈ -0.542 (W ≈ 0.000, L ≈ -0.542)
+vs hiro                      (#251) | 0-1 (w=0.00-0.75) | Loss ≈ 1.387 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.632 (Med ≈ -0.843) | Tot ≈ -0.632 (Med ≈ -0.843) | Tournaments: Super Smash Brothers Club Dic Sun 20
   Tournaments by impact (most -> least):
     - Super Smash Brothers Club Dic Sun 20: 0-1 (w=0.00-0.75) | Tot ≈ -0.632 (W ≈ 0.000, L ≈ -0.632)
 
 Tournament summary (by absolute impact):
-  - Super Smash Brothers Club Dic Sun 20: 2-2 (w=1.50-1.50) | Abs ≈ 1.362 | Signed ≈ -0.983
-  - Super Smash Brothers Club: 4-2 (w=3.00-1.50) | Abs ≈ 0.983 | Signed ≈ 0.983
-Total sets across tournaments: 10 | Total signed impact ≈ 0.001 | Total abs impact ≈ 2.345
+  - Super Smash Brothers Club Dic Sun 20: 2-2 (w=1.50-1.50) | Abs ≈ 1.361 | Signed ≈ -0.986
+  - Super Smash Brothers Club: 4-2 (w=3.00-1.50) | Abs ≈ 0.987 | Signed ≈ 0.987
+Total sets across tournaments: 10 | Total signed impact ≈ 0.001 | Total abs impact ≈ 2.348
 
 Tournaments by signed impact (best -> worst):
-  - Super Smash Brothers Club: 4-2 | Signed ≈ 0.983 | Abs ≈ 0.983
-  - Super Smash Brothers Club Dic Sun 20: 2-2 | Signed ≈ -0.983 | Abs ≈ 1.362
+  - Super Smash Brothers Club: 4-2 | Signed ≈ 0.987 | Abs ≈ 0.987
+  - Super Smash Brothers Club Dic Sun 20: 2-2 | Signed ≈ -0.986 | Abs ≈ 1.361
 
 Quick summary:
-  - Most impactful (by Abs): Super Smash Brothers Club Dic Sun 20.csv -> 2-2 | Abs ≈ 1.362 | Signed ≈ -0.983
-  - Best tournament (by Signed): Super Smash Brothers Club.csv -> 4-2 | Signed ≈ 0.983 | Abs ≈ 0.983
-  - Worst tournament (by Signed): Super Smash Brothers Club Dic Sun 20.csv -> 2-2 | Signed ≈ -0.983 | Abs ≈ 1.362
+  - Most impactful (by Abs): Super Smash Brothers Club Dic Sun 20.csv -> 2-2 | Abs ≈ 1.361 | Signed ≈ -0.986
+  - Best tournament (by Signed): Super Smash Brothers Club.csv -> 4-2 | Signed ≈ 0.987 | Abs ≈ 0.987
+  - Worst tournament (by Signed): Super Smash Brothers Club Dic Sun 20.csv -> 2-2 | Signed ≈ -0.986 | Abs ≈ 1.361

@@ -1,6 +1,6 @@
-Report per Djekooo (#86)
-Ability: 6.6345
-Data head-to-head: 20-12-2026
+Report per Djekooo (#85)
+Ability: 6.5353
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -10,30 +10,30 @@ Record vs Tutti: 6-4 (60.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Greed                     (#152) | 1-0 (w=2.00-0.00) | Loss ≈ 0.147 | Vitt Tot ≈ 0.141 (Med ≈ 0.071) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.141 (Med ≈ 0.071) | Tournaments: L'Arena Dei Pupi
+vs Greed                     (#151) | 1-0 (w=2.00-0.00) | Loss ≈ 0.148 | Vitt Tot ≈ 0.143 (Med ≈ 0.072) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.143 (Med ≈ 0.072) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
-    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.141 (W ≈ 0.141, L ≈ -0.000)
-vs Emerillion                (#204) | 1-0 (w=2.00-0.00) | Loss ≈ 0.022 | Vitt Tot ≈ 0.021 (Med ≈ 0.011) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.021 (Med ≈ 0.011) | Tournaments: L'Arena Dei Pupi
+    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.143 (W ≈ 0.143, L ≈ -0.000)
+vs Emerillion                (#204) | 1-0 (w=2.00-0.00) | Loss ≈ 0.023 | Vitt Tot ≈ 0.023 (Med ≈ 0.011) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.023 (Med ≈ 0.011) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
-    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.021 (W ≈ 0.021, L ≈ -0.000)
-vs Roxas81                   (#291) | 1-0 (w=2.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: L'Arena Dei Pupi
+    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.023 (W ≈ 0.023, L ≈ -0.000)
+vs Roxas81                   (#296) | 1-0 (w=2.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
     - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs RaffoBaffo                (#10) | 0-1 (w=0.00-2.00) | Loss ≈ 0.040 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.040 (Med ≈ -0.020) | Tot ≈ -0.040 (Med ≈ -0.020) | Tournaments: L'Arena Dei Pupi
+vs RaffoBaffo                (#10) | 0-1 (w=0.00-2.00) | Loss ≈ 0.043 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.042 (Med ≈ -0.021) | Tot ≈ -0.042 (Med ≈ -0.021) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
-    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.040 (W ≈ 0.000, L ≈ -0.040)
-vs Jigglypoly                (#16) | 0-1 (w=0.00-2.00) | Loss ≈ 0.127 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.123 (Med ≈ -0.061) | Tot ≈ -0.123 (Med ≈ -0.061) | Tournaments: L'Arena Dei Pupi
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.042 (W ≈ 0.000, L ≈ -0.042)
+vs Jigglypoly                (#16) | 0-1 (w=0.00-2.00) | Loss ≈ 0.127 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.123 (Med ≈ -0.062) | Tot ≈ -0.123 (Med ≈ -0.062) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
     - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.123 (W ≈ 0.000, L ≈ -0.123)
 
 Tournament summary (by absolute impact):
-  - L'Arena Dei Pupi: 3-2 (w=6.00-4.00) | Abs ≈ 0.327 | Signed ≈ 0.001
-Total sets across tournaments: 5 | Total signed impact ≈ 0.001 | Total abs impact ≈ 0.327
+  - L'Arena Dei Pupi: 3-2 (w=6.00-4.00) | Abs ≈ 0.332 | Signed ≈ 0.001
+Total sets across tournaments: 5 | Total signed impact ≈ 0.001 | Total abs impact ≈ 0.332
 
 Tournaments by signed impact (best -> worst):
-  - L'Arena Dei Pupi: 3-2 | Signed ≈ 0.001 | Abs ≈ 0.327
+  - L'Arena Dei Pupi: 3-2 | Signed ≈ 0.001 | Abs ≈ 0.332
 
 Quick summary:
-  - Most impactful (by Abs): L'Arena Dei Pupi.csv -> 3-2 | Abs ≈ 0.327 | Signed ≈ 0.001
-  - Best tournament (by Signed): L'Arena Dei Pupi.csv -> 3-2 | Signed ≈ 0.001 | Abs ≈ 0.327
-  - Worst tournament (by Signed): L'Arena Dei Pupi.csv -> 3-2 | Signed ≈ 0.001 | Abs ≈ 0.327
+  - Most impactful (by Abs): L'Arena Dei Pupi.csv -> 3-2 | Abs ≈ 0.332 | Signed ≈ 0.001
+  - Best tournament (by Signed): L'Arena Dei Pupi.csv -> 3-2 | Signed ≈ 0.001 | Abs ≈ 0.332
+  - Worst tournament (by Signed): L'Arena Dei Pupi.csv -> 3-2 | Signed ≈ 0.001 | Abs ≈ 0.332

@@ -1,6 +1,6 @@
 Report per Raarchyor (FR) (#1.5)
-Ability: 17.7019
-Data head-to-head: 20-12-2026
+Ability: 17.6620
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------

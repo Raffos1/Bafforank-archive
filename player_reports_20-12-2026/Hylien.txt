@@ -1,56 +1,56 @@
-Report per Hylien (#77)
-Ability: 6.9637
-Data head-to-head: 20-12-2026
+Report per Hylien (#69)
+Ability: 7.0668
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-3 (0.0%)
-Record vs Top 50 ITA: 0-3 (0.0%)
+Record vs Top 50 ITA: 1-3 (25.0%)
 Record vs Tutti: 12-8 (60.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Loewe                     (#66) | 1-0 (w=1.70-0.00) | Loss ≈ 1.077 | Vitt Tot ≈ 0.798 (Med ≈ 0.469) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.798 (Med ≈ 0.469) | Tournaments: Genova Summer Gauntlet
+vs Loewe                     (#55) | 1-0 (w=1.70-0.00) | Loss ≈ 1.113 | Vitt Tot ≈ 0.817 (Med ≈ 0.480) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.817 (Med ≈ 0.480) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
-    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.798 (W ≈ 0.798, L ≈ -0.000)
-vs Extrick                   (#88) | 1-0 (w=1.70-0.00) | Loss ≈ 0.543 | Vitt Tot ≈ 0.465 (Med ≈ 0.273) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.465 (Med ≈ 0.273) | Tournaments: Genova Summer Gauntlet
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.817 (W ≈ 0.817, L ≈ -0.000)
+vs Extrick                   (#88) | 1-0 (w=1.70-0.00) | Loss ≈ 0.447 | Vitt Tot ≈ 0.393 (Med ≈ 0.231) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.393 (Med ≈ 0.231) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
-    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.465 (W ≈ 0.465, L ≈ -0.000)
-vs SpikyGordo                (#111) | 1-0 (w=1.00-0.00) | Loss ≈ 0.203 | Vitt Tot ≈ 0.184 (Med ≈ 0.184) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.184 (Med ≈ 0.184) | Tournaments: Ducato Binding Blade
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.393 (W ≈ 0.393, L ≈ -0.000)
+vs SpikyGordo                (#112) | 1-0 (w=2.20-0.00) | Loss ≈ 0.375 | Vitt Tot ≈ 0.345 (Med ≈ 0.157) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.345 (Med ≈ 0.157) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.184 (W ≈ 0.184, L ≈ -0.000)
-vs Roxas2305                 (#129) | 1-0 (w=1.00-0.00) | Loss ≈ 0.127 | Vitt Tot ≈ 0.119 (Med ≈ 0.119) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.119 (Med ≈ 0.119) | Tournaments: Ducato Binding Blade
+    - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.345 (W ≈ 0.345, L ≈ -0.000)
+vs Roxas2305                 (#124) | 1-0 (w=2.20-0.00) | Loss ≈ 0.267 | Vitt Tot ≈ 0.251 (Med ≈ 0.114) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.251 (Med ≈ 0.114) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.119 (W ≈ 0.119, L ≈ -0.000)
-vs Señor Murder              (#231) | 1-0 (w=1.70-0.00) | Loss ≈ 0.007 | Vitt Tot ≈ 0.007 (Med ≈ 0.004) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.007 (Med ≈ 0.004) | Tournaments: Genova Summer Gauntlet
+    - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.251 (W ≈ 0.251, L ≈ -0.000)
+vs Señor Murder              (#212) | 1-0 (w=1.70-0.00) | Loss ≈ 0.010 | Vitt Tot ≈ 0.010 (Med ≈ 0.006) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.010 (Med ≈ 0.006) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
-    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.007 (W ≈ 0.007, L ≈ -0.000)
-vs Franchecc0                (#413) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Genova Summer Gauntlet
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.010 (W ≈ 0.010, L ≈ -0.000)
+vs Franchecc0                (#401) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
     - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Shad                      (#9) | 0-1 (w=0.00-1.00) | Loss ≈ 0.020 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.019 (Med ≈ -0.019) | Tot ≈ -0.019 (Med ≈ -0.019) | Tournaments: Ducato Binding Blade
+vs Shad                      (#9) | 0-1 (w=0.00-2.20) | Loss ≈ 0.056 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.055 (Med ≈ -0.025) | Tot ≈ -0.055 (Med ≈ -0.025) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.019 (W ≈ 0.000, L ≈ -0.019)
-vs RawBean                   (#15) | 0-1 (w=0.00-1.00) | Loss ≈ 0.068 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.066 (Med ≈ -0.066) | Tot ≈ -0.066 (Med ≈ -0.066) | Tournaments: Ducato Binding Blade
+    - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -0.055 (W ≈ 0.000, L ≈ -0.055)
+vs RawBean                   (#15) | 0-1 (w=0.00-2.20) | Loss ≈ 0.179 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.172 (Med ≈ -0.078) | Tot ≈ -0.172 (Med ≈ -0.078) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.066 (W ≈ 0.000, L ≈ -0.066)
-vs Picio                     (#22) | 0-1 (w=0.00-1.70) | Loss ≈ 0.209 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.197 (Med ≈ -0.116) | Tot ≈ -0.197 (Med ≈ -0.116) | Tournaments: Genova Summer Gauntlet
+    - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -0.172 (W ≈ 0.000, L ≈ -0.172)
+vs Picio                     (#22) | 0-1 (w=0.00-1.70) | Loss ≈ 0.279 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.257 (Med ≈ -0.151) | Tot ≈ -0.257 (Med ≈ -0.151) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
-    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.197 (W ≈ 0.000, L ≈ -0.197)
-vs Yazbat                    (#96) | 0-1 (w=0.00-1.70) | Loss ≈ 2.414 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.289 (Med ≈ -0.758) | Tot ≈ -1.289 (Med ≈ -0.758) | Tournaments: Genova Summer Gauntlet
+    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.257 (W ≈ 0.000, L ≈ -0.257)
+vs Yazbat                    (#91) | 0-1 (w=0.00-1.70) | Loss ≈ 2.594 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.330 (Med ≈ -0.783) | Tot ≈ -1.330 (Med ≈ -0.783) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
-    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -1.289 (W ≈ 0.000, L ≈ -1.289)
+    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -1.330 (W ≈ 0.000, L ≈ -1.330)
 
 Tournament summary (by absolute impact):
-  - Genova Summer Gauntlet: 4-2 (w=6.80-3.40) | Abs ≈ 2.756 | Signed ≈ -0.216
-  - Ducato Binding Blade: 2-2 (w=2.00-2.00) | Abs ≈ 0.388 | Signed ≈ 0.218
-Total sets across tournaments: 10 | Total signed impact ≈ 0.001 | Total abs impact ≈ 3.144
+  - Genova Summer Gauntlet: 4-2 (w=6.80-3.40) | Abs ≈ 2.807 | Signed ≈ -0.367
+  - Ducato Binding Blade: 2-2 (w=4.40-4.40) | Abs ≈ 0.823 | Signed ≈ 0.369
+Total sets across tournaments: 10 | Total signed impact ≈ 0.002 | Total abs impact ≈ 3.630
 
 Tournaments by signed impact (best -> worst):
-  - Ducato Binding Blade: 2-2 | Signed ≈ 0.218 | Abs ≈ 0.388
-  - Genova Summer Gauntlet: 4-2 | Signed ≈ -0.216 | Abs ≈ 2.756
+  - Ducato Binding Blade: 2-2 | Signed ≈ 0.369 | Abs ≈ 0.823
+  - Genova Summer Gauntlet: 4-2 | Signed ≈ -0.367 | Abs ≈ 2.807
 
 Quick summary:
-  - Most impactful (by Abs): Genova Summer Gauntlet.csv -> 4-2 | Abs ≈ 2.756 | Signed ≈ -0.216
-  - Best tournament (by Signed): Ducato Binding Blade.csv -> 2-2 | Signed ≈ 0.218 | Abs ≈ 0.388
-  - Worst tournament (by Signed): Genova Summer Gauntlet.csv -> 4-2 | Signed ≈ -0.216 | Abs ≈ 2.756
+  - Most impactful (by Abs): Genova Summer Gauntlet.csv -> 4-2 | Abs ≈ 2.807 | Signed ≈ -0.367
+  - Best tournament (by Signed): Ducato Binding Blade.csv -> 2-2 | Signed ≈ 0.369 | Abs ≈ 0.823
+  - Worst tournament (by Signed): Genova Summer Gauntlet.csv -> 4-2 | Signed ≈ -0.367 | Abs ≈ 2.807

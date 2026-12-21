@@ -1,6 +1,6 @@
-Report per [PS] JAVIELRICO (ES) (#29.5)
-Ability: 9.1388
-Data head-to-head: 20-12-2026
+Report per [PS] JAVIELRICO (ES) (#25.5)
+Ability: 9.1933
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -10,24 +10,24 @@ Record vs Tutti: 0-0 (0.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Loewe                     (#66) | 1-0 (w=1.00-0.00) | Loss ≈ 0.067 | Vitt Tot ≈ 0.065 (Med ≈ 0.065) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.065 (Med ≈ 0.065) | Tournaments: Trifulca Tropical 5
+vs Loewe                     (#55) | 1-0 (w=1.00-0.00) | Loss ≈ 0.074 | Vitt Tot ≈ 0.071 (Med ≈ 0.071) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.071 (Med ≈ 0.071) | Tournaments: Trifulca Tropical 5
   Tournaments by impact (most -> least):
-    - Trifulca Tropical 5: 1-0 (w=1.00-0.00) | Tot ≈ 0.065 (W ≈ 0.065, L ≈ -0.000)
+    - Trifulca Tropical 5: 1-0 (w=1.00-0.00) | Tot ≈ 0.071 (W ≈ 0.071, L ≈ -0.000)
 vs M4E                       (#1) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Trifulca Tropical 5
   Tournaments by impact (most -> least):
     - Trifulca Tropical 5: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Meercko                   (#3) | 0-1 (w=0.00-1.00) | Loss ≈ 0.065 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.063 (Med ≈ -0.063) | Tot ≈ -0.063 (Med ≈ -0.063) | Tournaments: Trifulca Tropical 5
+vs Meercko                   (#3) | 0-1 (w=0.00-1.00) | Loss ≈ 0.072 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.069 (Med ≈ -0.069) | Tot ≈ -0.069 (Med ≈ -0.069) | Tournaments: Trifulca Tropical 5
   Tournaments by impact (most -> least):
-    - Trifulca Tropical 5: 0-1 (w=0.00-1.00) | Tot ≈ -0.063 (W ≈ 0.000, L ≈ -0.063)
+    - Trifulca Tropical 5: 0-1 (w=0.00-1.00) | Tot ≈ -0.069 (W ≈ 0.000, L ≈ -0.069)
 
 Tournament summary (by absolute impact):
-  - Trifulca Tropical 5: 1-2 (w=1.00-2.00) | Abs ≈ 0.128 | Signed ≈ 0.002
-Total sets across tournaments: 3 | Total signed impact ≈ 0.002 | Total abs impact ≈ 0.128
+  - Trifulca Tropical 5: 1-2 (w=1.00-2.00) | Abs ≈ 0.140 | Signed ≈ 0.002
+Total sets across tournaments: 3 | Total signed impact ≈ 0.002 | Total abs impact ≈ 0.140
 
 Tournaments by signed impact (best -> worst):
-  - Trifulca Tropical 5: 1-2 | Signed ≈ 0.002 | Abs ≈ 0.128
+  - Trifulca Tropical 5: 1-2 | Signed ≈ 0.002 | Abs ≈ 0.140
 
 Quick summary:
-  - Most impactful (by Abs): Trifulca Tropical 5.csv -> 1-2 | Abs ≈ 0.128 | Signed ≈ 0.002
-  - Best tournament (by Signed): Trifulca Tropical 5.csv -> 1-2 | Signed ≈ 0.002 | Abs ≈ 0.128
-  - Worst tournament (by Signed): Trifulca Tropical 5.csv -> 1-2 | Signed ≈ 0.002 | Abs ≈ 0.128
+  - Most impactful (by Abs): Trifulca Tropical 5.csv -> 1-2 | Abs ≈ 0.140 | Signed ≈ 0.002
+  - Best tournament (by Signed): Trifulca Tropical 5.csv -> 1-2 | Signed ≈ 0.002 | Abs ≈ 0.140
+  - Worst tournament (by Signed): Trifulca Tropical 5.csv -> 1-2 | Signed ≈ 0.002 | Abs ≈ 0.140

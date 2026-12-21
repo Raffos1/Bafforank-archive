@@ -1,6 +1,6 @@
 Report per Noppy (#429)
-Ability: -5.9732
-Data head-to-head: 20-12-2026
+Ability: -5.9785
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -19,10 +19,10 @@ vs Supercanemagico           (#533) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt 
 vs Coree                     (#540) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
   Tournaments by impact (most -> least):
     - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs ZeroTwo                   (#274) | 0-1 (w=0.00-0.75) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.001) | Tot ≈ -0.001 (Med ≈ -0.001) | Tournaments: Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
+vs ZeroTwo                   (#276) | 0-1 (w=0.00-0.75) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.001) | Tot ≈ -0.001 (Med ≈ -0.001) | Tournaments: Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
   Tournaments by impact (most -> least):
     - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 0-1 (w=0.00-0.75) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
-vs Oli :3                    (#360) | 0-1 (w=0.00-0.75) | Loss ≈ 0.030 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.029 (Med ≈ -0.039) | Tot ≈ -0.029 (Med ≈ -0.039) | Tournaments: Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
+vs Oli :3                    (#361) | 0-1 (w=0.00-0.75) | Loss ≈ 0.030 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.029 (Med ≈ -0.039) | Tot ≈ -0.029 (Med ≈ -0.039) | Tournaments: Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
   Tournaments by impact (most -> least):
     - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 0-1 (w=0.00-0.75) | Tot ≈ -0.029 (W ≈ 0.000, L ≈ -0.029)
 

@@ -1,95 +1,95 @@
-Report per Ikleos (#164) (#115)
-Ability: 4.0272
-Data head-to-head: 20-12-2026
+Report per Ikleos (#166) (#117)
+Ability: 3.8828
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-3 (0.0%)
-Record vs Top 50 ITA: 0-4 (0.0%)
+Record vs Top 50 ITA: 0-5 (0.0%)
 Record vs Tutti: 18-24 (42.9%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs DonCascone                (#190) | 1-0 (w=1.50-0.00) | Loss ≈ 0.522 | Vitt Tot ≈ 0.441 (Med ≈ 0.294) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.441 (Med ≈ 0.294) | Tournaments: Milano Smash District - XXXIV
+vs DonCascone                (#190) | 1-0 (w=1.50-0.00) | Loss ≈ 0.581 | Vitt Tot ≈ 0.482 (Med ≈ 0.321) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.482 (Med ≈ 0.321) | Tournaments: Milano Smash District - XXXIV
   Tournaments by impact (most -> least):
-    - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.441 (W ≈ 0.441, L ≈ -0.000)
-vs Ribal                     (#176) | 1-0 (w=1.00-0.00) | Loss ≈ 0.522 | Vitt Tot ≈ 0.407 (Med ≈ 0.407) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.407 (Med ≈ 0.407) | Tournaments: Victory Road 44
+    - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.482 (W ≈ 0.482, L ≈ -0.000)
+vs Ribal                     (#175) | 1-0 (w=1.00-0.00) | Loss ≈ 0.595 | Vitt Tot ≈ 0.449 (Med ≈ 0.449) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.449 (Med ≈ 0.449) | Tournaments: Victory Road 44
   Tournaments by impact (most -> least):
-    - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.407 (W ≈ 0.407, L ≈ -0.000)
-vs Kermit                    (#262) | 1-0 (w=1.70-0.00) | Loss ≈ 0.060 | Vitt Tot ≈ 0.059 (Med ≈ 0.035) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.059 (Med ≈ 0.035) | Tournaments: Milano Smash District - XXXVI
+    - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.449 (W ≈ 0.449, L ≈ -0.000)
+vs Kermit                    (#256) | 1-0 (w=1.70-0.00) | Loss ≈ 0.085 | Vitt Tot ≈ 0.083 (Med ≈ 0.049) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.083 (Med ≈ 0.049) | Tournaments: Milano Smash District - XXXVI
   Tournaments by impact (most -> least):
-    - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.059 (W ≈ 0.059, L ≈ -0.000)
-vs Harmonia                  (#260) | 1-0 (w=1.00-0.00) | Loss ≈ 0.039 | Vitt Tot ≈ 0.038 (Med ≈ 0.038) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.038 (Med ≈ 0.038) | Tournaments: Victory Road 41
+    - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.083 (W ≈ 0.083, L ≈ -0.000)
+vs Harmonia                  (#257) | 1-0 (w=1.00-0.00) | Loss ≈ 0.049 | Vitt Tot ≈ 0.048 (Med ≈ 0.048) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.048 (Med ≈ 0.048) | Tournaments: Victory Road 41
   Tournaments by impact (most -> least):
-    - Victory Road 41: 1-0 (w=1.00-0.00) | Tot ≈ 0.038 (W ≈ 0.038, L ≈ -0.000)
-vs saturo                    (#365) | 1-0 (w=1.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Milano Smash District - XXXIV
+    - Victory Road 41: 1-0 (w=1.00-0.00) | Tot ≈ 0.048 (W ≈ 0.048, L ≈ -0.000)
+vs saturo                    (#367) | 1-0 (w=1.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Milano Smash District - XXXIV
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs Sir Richard PUNTO         (#368) | 1-0 (w=1.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Milano Smash District - XXXVII
+vs Sir Richard PUNTO         (#369) | 1-0 (w=1.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Milano Smash District - XXXVII
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXVII: 1-0 (w=1.50-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs Marshadower               (#366) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Victory Road 44
+vs Marshadower               (#368) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Victory Road 44
   Tournaments by impact (most -> least):
     - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Sprite                    (#400) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Milano Smash District - XXXVII
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXVII: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Irekos                    (#423) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Victory Road 44
+vs Irekos                    (#422) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Victory Road 44
   Tournaments by impact (most -> least):
     - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs y0lT                      (#4) | 0-1 (w=0.00-1.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Milano Smash District - XXXVII
-  Tournaments by impact (most -> least):
-    - Milano Smash District - XXXVII: 0-1 (w=0.00-1.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Meercko                   (#3) | 0-1 (w=0.00-1.70) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Milano Smash District - XXXVI
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXVI: 0-1 (w=0.00-1.70) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Bosco                     (#21) | 0-1 (w=0.00-1.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.004 (Med ≈ -0.004) | Tot ≈ -0.004 (Med ≈ -0.004) | Tournaments: Victory Road 44
+vs y0lT                      (#4) | 0-1 (w=0.00-1.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Milano Smash District - XXXVII
   Tournaments by impact (most -> least):
-    - Victory Road 44: 0-1 (w=0.00-1.00) | Tot ≈ -0.004 (W ≈ 0.000, L ≈ -0.004)
-vs Final Mix                 (#28) | 0-1 (w=0.00-1.50) | Loss ≈ 0.010 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.010 (Med ≈ -0.007) | Tot ≈ -0.010 (Med ≈ -0.007) | Tournaments: Milano Smash District - XXXIV
+    - Milano Smash District - XXXVII: 0-1 (w=0.00-1.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Bosco                     (#21) | 0-1 (w=0.00-1.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.005 (Med ≈ -0.005) | Tot ≈ -0.005 (Med ≈ -0.005) | Tournaments: Victory Road 44
   Tournaments by impact (most -> least):
-    - Milano Smash District - XXXIV: 0-1 (w=0.00-1.50) | Tot ≈ -0.010 (W ≈ 0.000, L ≈ -0.010)
-vs Loewe                     (#66) | 0-1 (w=0.00-1.00) | Loss ≈ 0.042 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.041 (Med ≈ -0.041) | Tot ≈ -0.041 (Med ≈ -0.041) | Tournaments: Victory Road 41
+    - Victory Road 44: 0-1 (w=0.00-1.00) | Tot ≈ -0.005 (W ≈ 0.000, L ≈ -0.005)
+vs Final Mix                 (#23) | 0-1 (w=0.00-1.50) | Loss ≈ 0.008 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.008 (Med ≈ -0.005) | Tot ≈ -0.008 (Med ≈ -0.005) | Tournaments: Milano Smash District - XXXIV
   Tournaments by impact (most -> least):
-    - Victory Road 41: 0-1 (w=0.00-1.00) | Tot ≈ -0.041 (W ≈ 0.000, L ≈ -0.041)
-vs IDK                       (#72) | 0-1 (w=0.00-1.00) | Loss ≈ 0.052 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.051 (Med ≈ -0.051) | Tot ≈ -0.051 (Med ≈ -0.051) | Tournaments: Ducato Binding Blade
+    - Milano Smash District - XXXIV: 0-1 (w=0.00-1.50) | Tot ≈ -0.008 (W ≈ 0.000, L ≈ -0.008)
+vs Loewe                     (#55) | 0-1 (w=0.00-1.00) | Loss ≈ 0.031 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.030 (Med ≈ -0.030) | Tot ≈ -0.030 (Med ≈ -0.030) | Tournaments: Victory Road 41
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.051 (W ≈ 0.000, L ≈ -0.051)
-vs Yazbat                    (#96) | 0-1 (w=0.00-1.00) | Loss ≈ 0.111 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.105 (Med ≈ -0.105) | Tot ≈ -0.105 (Med ≈ -0.105) | Tournaments: Victory Road 41
+    - Victory Road 41: 0-1 (w=0.00-1.00) | Tot ≈ -0.030 (W ≈ 0.000, L ≈ -0.030)
+vs Yazbat                    (#91) | 0-1 (w=0.00-1.00) | Loss ≈ 0.099 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.094 (Med ≈ -0.094) | Tot ≈ -0.094 (Med ≈ -0.094) | Tournaments: Victory Road 41
   Tournaments by impact (most -> least):
-    - Victory Road 41: 0-1 (w=0.00-1.00) | Tot ≈ -0.105 (W ≈ 0.000, L ≈ -0.105)
-vs Diragon                   (#65) | 0-2 (w=0.00-3.00) | Loss ≈ 0.120 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.118 (Med ≈ -0.039) | Tot ≈ -0.118 (Med ≈ -0.039) | Tournaments: Milano Smash District - XXXIV, Milano Smash District - XXXVII
+    - Victory Road 41: 0-1 (w=0.00-1.00) | Tot ≈ -0.094 (W ≈ 0.000, L ≈ -0.094)
+vs IDK                       (#72) | 0-1 (w=0.00-2.20) | Loss ≈ 0.113 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.110 (Med ≈ -0.050) | Tot ≈ -0.110 (Med ≈ -0.050) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
-    - Milano Smash District - XXXIV: 0-1 (w=0.00-1.50) | Tot ≈ -0.059 (W ≈ 0.000, L ≈ -0.059)
-    - Milano Smash District - XXXVII: 0-1 (w=0.00-1.50) | Tot ≈ -0.059 (W ≈ 0.000, L ≈ -0.059)
-vs Extrick                   (#88) | 0-1 (w=0.00-1.70) | Loss ≈ 0.161 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.154 (Med ≈ -0.091) | Tot ≈ -0.154 (Med ≈ -0.091) | Tournaments: Milano Smash District - XXXVI
+    - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -0.110 (W ≈ 0.000, L ≈ -0.110)
+vs Diragon                   (#64) | 0-2 (w=0.00-3.00) | Loss ≈ 0.116 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.114 (Med ≈ -0.038) | Tot ≈ -0.114 (Med ≈ -0.038) | Tournaments: Milano Smash District - XXXIV, Milano Smash District - XXXVII
   Tournaments by impact (most -> least):
-    - Milano Smash District - XXXVI: 0-1 (w=0.00-1.70) | Tot ≈ -0.154 (W ≈ 0.000, L ≈ -0.154)
-vs Voix                      (#113) | 0-1 (w=0.00-1.00) | Loss ≈ 0.181 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.165 (Med ≈ -0.165) | Tot ≈ -0.165 (Med ≈ -0.165) | Tournaments: Ducato Binding Blade
+    - Milano Smash District - XXXIV: 0-1 (w=0.00-1.50) | Tot ≈ -0.057 (W ≈ 0.000, L ≈ -0.057)
+    - Milano Smash District - XXXVII: 0-1 (w=0.00-1.50) | Tot ≈ -0.057 (W ≈ 0.000, L ≈ -0.057)
+vs Extrick                   (#88) | 0-1 (w=0.00-1.70) | Loss ≈ 0.156 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.149 (Med ≈ -0.088) | Tot ≈ -0.149 (Med ≈ -0.088) | Tournaments: Milano Smash District - XXXVI
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.165 (W ≈ 0.000, L ≈ -0.165)
-vs genyo                     (#143) | 0-1 (w=0.00-1.00) | Loss ≈ 0.352 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.297 (Med ≈ -0.297) | Tot ≈ -0.297 (Med ≈ -0.297) | Tournaments: Victory Road 44
+    - Milano Smash District - XXXVI: 0-1 (w=0.00-1.70) | Tot ≈ -0.149 (W ≈ 0.000, L ≈ -0.149)
+vs genyo                     (#141) | 0-1 (w=0.00-1.00) | Loss ≈ 0.316 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.271 (Med ≈ -0.271) | Tot ≈ -0.271 (Med ≈ -0.271) | Tournaments: Victory Road 44
   Tournaments by impact (most -> least):
-    - Victory Road 44: 0-1 (w=0.00-1.00) | Tot ≈ -0.297 (W ≈ 0.000, L ≈ -0.297)
+    - Victory Road 44: 0-1 (w=0.00-1.00) | Tot ≈ -0.271 (W ≈ 0.000, L ≈ -0.271)
+vs Voix                      (#103) | 0-1 (w=0.00-2.20) | Loss ≈ 0.300 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.280 (Med ≈ -0.127) | Tot ≈ -0.280 (Med ≈ -0.127) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -0.280 (W ≈ 0.000, L ≈ -0.280)
 
 Tournament summary (by absolute impact):
-  - Victory Road 44: 3-2 (w=3.00-2.00) | Abs ≈ 0.708 | Signed ≈ 0.106
-  - Milano Smash District - XXXIV: 2-2 (w=3.00-3.00) | Abs ≈ 0.511 | Signed ≈ 0.373
-  - Ducato Binding Blade: 0-2 (w=0.00-2.00) | Abs ≈ 0.216 | Signed ≈ -0.216
-  - Milano Smash District - XXXVI: 1-2 (w=1.70-3.40) | Abs ≈ 0.213 | Signed ≈ -0.095
-  - Victory Road 41: 1-2 (w=1.00-2.00) | Abs ≈ 0.184 | Signed ≈ -0.107
-  - Milano Smash District - XXXVII: 2-2 (w=3.00-3.00) | Abs ≈ 0.060 | Signed ≈ -0.059
-Total sets across tournaments: 21 | Total signed impact ≈ 0.001 | Total abs impact ≈ 1.893
+  - Victory Road 44: 3-2 (w=3.00-2.00) | Abs ≈ 0.725 | Signed ≈ 0.173
+  - Milano Smash District - XXXIV: 2-2 (w=3.00-3.00) | Abs ≈ 0.547 | Signed ≈ 0.418
+  - Ducato Binding Blade: 0-2 (w=0.00-4.40) | Abs ≈ 0.391 | Signed ≈ -0.391
+  - Milano Smash District - XXXVI: 1-2 (w=1.70-3.40) | Abs ≈ 0.232 | Signed ≈ -0.067
+  - Victory Road 41: 1-2 (w=1.00-2.00) | Abs ≈ 0.172 | Signed ≈ -0.077
+  - Milano Smash District - XXXVII: 2-2 (w=3.00-3.00) | Abs ≈ 0.058 | Signed ≈ -0.057
+Total sets across tournaments: 21 | Total signed impact ≈ 0.001 | Total abs impact ≈ 2.124
 
 Tournaments by signed impact (best -> worst):
-  - Milano Smash District - XXXIV: 2-2 | Signed ≈ 0.373 | Abs ≈ 0.511
-  - Victory Road 44: 3-2 | Signed ≈ 0.106 | Abs ≈ 0.708
-  - Milano Smash District - XXXVII: 2-2 | Signed ≈ -0.059 | Abs ≈ 0.060
-  - Milano Smash District - XXXVI: 1-2 | Signed ≈ -0.095 | Abs ≈ 0.213
-  - Victory Road 41: 1-2 | Signed ≈ -0.107 | Abs ≈ 0.184
-  - Ducato Binding Blade: 0-2 | Signed ≈ -0.216 | Abs ≈ 0.216
+  - Milano Smash District - XXXIV: 2-2 | Signed ≈ 0.418 | Abs ≈ 0.547
+  - Victory Road 44: 3-2 | Signed ≈ 0.173 | Abs ≈ 0.725
+  - Milano Smash District - XXXVII: 2-2 | Signed ≈ -0.057 | Abs ≈ 0.058
+  - Milano Smash District - XXXVI: 1-2 | Signed ≈ -0.067 | Abs ≈ 0.232
+  - Victory Road 41: 1-2 | Signed ≈ -0.077 | Abs ≈ 0.172
+  - Ducato Binding Blade: 0-2 | Signed ≈ -0.391 | Abs ≈ 0.391
 
 Quick summary:
-  - Most impactful (by Abs): Victory Road 44.csv -> 3-2 | Abs ≈ 0.708 | Signed ≈ 0.106
-  - Best tournament (by Signed): Milano Smash District - XXXIV.csv -> 2-2 | Signed ≈ 0.373 | Abs ≈ 0.511
-  - Worst tournament (by Signed): Ducato Binding Blade.csv -> 0-2 | Signed ≈ -0.216 | Abs ≈ 0.216
+  - Most impactful (by Abs): Victory Road 44.csv -> 3-2 | Abs ≈ 0.725 | Signed ≈ 0.173
+  - Best tournament (by Signed): Milano Smash District - XXXIV.csv -> 2-2 | Signed ≈ 0.418 | Abs ≈ 0.547
+  - Worst tournament (by Signed): Ducato Binding Blade.csv -> 0-2 | Signed ≈ -0.391 | Abs ≈ 0.391

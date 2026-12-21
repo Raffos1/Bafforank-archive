@@ -1,35 +1,35 @@
-Report per Raicuta (#43) (#39)
-Ability: 8.3794
-Data head-to-head: 20-12-2026
+Report per Raicuta (#42) (#39)
+Ability: 8.3274
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-4 (0.0%)
-Record vs Top 50 ITA: 3-10 (23.1%)
+Record vs Top 50 ITA: 4-10 (28.6%)
 Record vs Tutti: 44-20 (68.8%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Ludo                      (#36) | 1-0 (w=2.50-0.00) | Loss ≈ 2.261 | Vitt Tot ≈ 1.488 (Med ≈ 0.595) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.488 (Med ≈ 0.595) | Tournaments: Smash Masterclass 6
+vs Ludo                      (#30) | 1-0 (w=2.50-0.00) | Loss ≈ 2.667 | Vitt Tot ≈ 1.640 (Med ≈ 0.656) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.640 (Med ≈ 0.656) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 1.488 (W ≈ 1.488, L ≈ -0.000)
-vs Fyze                      (#64) | 1-0 (w=1.70-0.00) | Loss ≈ 0.544 | Vitt Tot ≈ 0.465 (Med ≈ 0.274) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.465 (Med ≈ 0.274) | Tournaments: Genova Summer Gauntlet
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 1.640 (W ≈ 1.640, L ≈ -0.000)
+vs Fyze                      (#62) | 1-0 (w=1.70-0.00) | Loss ≈ 0.529 | Vitt Tot ≈ 0.455 (Med ≈ 0.268) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.455 (Med ≈ 0.268) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
-    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.465 (W ≈ 0.465, L ≈ -0.000)
-vs Raffaele                  (#60) | 1-0 (w=1.00-0.00) | Loss ≈ 0.524 | Vitt Tot ≈ 0.408 (Med ≈ 0.408) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.408 (Med ≈ 0.408) | Tournaments: Toucan's Fight Club 31
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.455 (W ≈ 0.455, L ≈ -0.000)
+vs Raffaele                  (#59) | 1-0 (w=1.00-0.00) | Loss ≈ 0.512 | Vitt Tot ≈ 0.401 (Med ≈ 0.401) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.401 (Med ≈ 0.401) | Tournaments: Toucan's Fight Club 31
   Tournaments by impact (most -> least):
-    - Toucan's Fight Club 31: 1-0 (w=1.00-0.00) | Tot ≈ 0.408 (W ≈ 0.408, L ≈ -0.000)
-vs Phoenix                   (#112) | 2-0 (w=4.20-0.00) | Loss ≈ 0.321 | Vitt Tot ≈ 0.309 (Med ≈ 0.073) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.309 (Med ≈ 0.073) | Tournaments: Genova Summer Gauntlet, Smash Masterclass 6
+    - Toucan's Fight Club 31: 1-0 (w=1.00-0.00) | Tot ≈ 0.401 (W ≈ 0.401, L ≈ -0.000)
+vs Phoenix                   (#105) | 2-0 (w=4.20-0.00) | Loss ≈ 0.367 | Vitt Tot ≈ 0.352 (Med ≈ 0.084) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.352 (Med ≈ 0.084) | Tournaments: Genova Summer Gauntlet, Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.184 (W ≈ 0.184, L ≈ -0.000)
-    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.125 (W ≈ 0.125, L ≈ -0.000)
-vs Syren                     (#98) | 1-0 (w=2.50-0.00) | Loss ≈ 0.294 | Vitt Tot ≈ 0.277 (Med ≈ 0.111) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.277 (Med ≈ 0.111) | Tournaments: Smash Masterclass 6
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.209 (W ≈ 0.209, L ≈ -0.000)
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.142 (W ≈ 0.142, L ≈ -0.000)
+vs Syren                     (#99) | 1-0 (w=2.50-0.00) | Loss ≈ 0.281 | Vitt Tot ≈ 0.266 (Med ≈ 0.106) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.266 (Med ≈ 0.106) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.277 (W ≈ 0.277, L ≈ -0.000)
-vs LilSeba                   (#173) | 1-0 (w=1.70-0.00) | Loss ≈ 0.018 | Vitt Tot ≈ 0.018 (Med ≈ 0.010) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.018 (Med ≈ 0.010) | Tournaments: Genova Summer Gauntlet
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.266 (W ≈ 0.266, L ≈ -0.000)
+vs LilSeba                   (#184) | 1-0 (w=1.70-0.00) | Loss ≈ 0.015 | Vitt Tot ≈ 0.014 (Med ≈ 0.009) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.014 (Med ≈ 0.009) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
-    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.018 (W ≈ 0.018, L ≈ -0.000)
-vs Ryusei                    (#218) | 4-0 (w=3.25-0.00) | Loss ≈ 0.007 | Vitt Tot ≈ 0.007 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.007 (Med ≈ 0.002) | Tournaments: Toucan's Fight Club 27 - 2, Toucan's Fight Club 29, Toucan's Fight Club 31, Toucan's Fight Club 33
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.014 (W ≈ 0.014, L ≈ -0.000)
+vs Ryusei                    (#221) | 4-0 (w=3.25-0.00) | Loss ≈ 0.008 | Vitt Tot ≈ 0.008 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.008 (Med ≈ 0.002) | Tournaments: Toucan's Fight Club 27 - 2, Toucan's Fight Club 29, Toucan's Fight Club 31, Toucan's Fight Club 33
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 31: 1-0 (w=1.00-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
     - Toucan's Fight Club 27 - 2: 1-0 (w=0.75-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
@@ -41,65 +41,65 @@ vs Fratm空                    (#232) | 1-0 (w=0.75-0.00) | Loss ≈ 0.001 | Vit
 vs Carminucc                 (#249) | 1-0 (w=0.75-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Toucan's Fight Club 33
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 33: 1-0 (w=0.75-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs Marius                    (#253) | 1-0 (w=0.75-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Toucan's Fight Club 33
+vs Marius                    (#254) | 1-0 (w=0.75-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Toucan's Fight Club 33
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 33: 1-0 (w=0.75-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs Chardz                    (#256) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.001) | Tournaments: Toucan's Fight Club 27 - 2
+vs Chardz                    (#255) | 1-0 (w=0.75-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Toucan's Fight Club 27 - 2
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 27 - 2: 1-0 (w=0.75-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs Margi                     (#273) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 27 - 2
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 27 - 2: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Margi                     (#279) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 27 - 2
-  Tournaments by impact (most -> least):
-    - Toucan's Fight Club 27 - 2: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Ealot Van Zieks           (#287) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 29
+vs Ealot Van Zieks           (#285) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 29
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 29: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Entony                    (#310) | 2-0 (w=1.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 27 - 2, Toucan's Fight Club 31
+vs Entony                    (#313) | 2-0 (w=1.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 27 - 2, Toucan's Fight Club 31
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 31: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
     - Toucan's Fight Club 27 - 2: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Goanh247                  (#416) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 27 - 2
+vs Goanh247                  (#414) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 27 - 2
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 27 - 2: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Nils                      (#493) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 33
+vs Nils                      (#492) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 33
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 33: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Ryng                      (#11) | 0-1 (w=0.00-2.50) | Loss ≈ 0.241 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.230 (Med ≈ -0.092) | Tot ≈ -0.230 (Med ≈ -0.092) | Tournaments: Smash Masterclass 6
+vs Ryng                      (#11) | 0-1 (w=0.00-2.50) | Loss ≈ 0.272 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.258 (Med ≈ -0.103) | Tot ≈ -0.258 (Med ≈ -0.103) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.230 (W ≈ 0.000, L ≈ -0.230)
-vs Jigglypoly                (#16) | 0-2 (w=0.00-2.00) | Loss ≈ 0.360 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.329 (Med ≈ -0.165) | Tot ≈ -0.329 (Med ≈ -0.165) | Tournaments: Toucan's Fight Club 31
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.258 (W ≈ 0.000, L ≈ -0.258)
+vs Jigglypoly                (#16) | 0-2 (w=0.00-2.00) | Loss ≈ 0.381 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.347 (Med ≈ -0.173) | Tot ≈ -0.347 (Med ≈ -0.173) | Tournaments: Toucan's Fight Club 31
   Tournaments by impact (most -> least):
-    - Toucan's Fight Club 31: 0-2 (w=0.00-2.00) | Tot ≈ -0.329 (W ≈ 0.000, L ≈ -0.329)
-vs Picio                     (#22) | 0-1 (w=0.00-1.70) | Loss ≈ 0.475 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.414 (Med ≈ -0.244) | Tot ≈ -0.414 (Med ≈ -0.244) | Tournaments: Genova Summer Gauntlet
+    - Toucan's Fight Club 31: 0-2 (w=0.00-2.00) | Tot ≈ -0.347 (W ≈ 0.000, L ≈ -0.347)
+vs Picio                     (#22) | 0-1 (w=0.00-1.70) | Loss ≈ 0.539 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.462 (Med ≈ -0.272) | Tot ≈ -0.462 (Med ≈ -0.272) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
-    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.414 (W ≈ 0.000, L ≈ -0.414)
-vs DpAndrew                  (#39) | 0-1 (w=0.00-1.70) | Loss ≈ 1.046 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.781 (Med ≈ -0.460) | Tot ≈ -0.781 (Med ≈ -0.460) | Tournaments: Genova Summer Gauntlet
+    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.462 (W ≈ 0.000, L ≈ -0.462)
+vs DpAndrew                  (#41) | 0-1 (w=0.00-1.70) | Loss ≈ 1.143 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.832 (Med ≈ -0.489) | Tot ≈ -0.832 (Med ≈ -0.489) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
-    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.781 (W ≈ 0.000, L ≈ -0.781)
-vs Otrebor                   (#31) | 1-5 (w=1.00-5.50) | Loss ≈ 3.372 | Vitt Tot ≈ 0.659 (Med ≈ 0.659) | Sconf Tot ≈ -1.878 (Med ≈ -0.341) | Tot ≈ -1.219 (Med ≈ -0.188) | Tournaments: Smash Masterclass 6, Toucan's Fight Club 27 - 2, Toucan's Fight Club 29, Toucan's Fight Club 31
+    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.832 (W ≈ 0.000, L ≈ -0.832)
+vs Otrebor                   (#31) | 1-5 (w=1.00-5.50) | Loss ≈ 3.388 | Vitt Tot ≈ 0.656 (Med ≈ 0.656) | Sconf Tot ≈ -1.894 (Med ≈ -0.344) | Tot ≈ -1.239 (Med ≈ -0.191) | Tournaments: Smash Masterclass 6, Toucan's Fight Club 27 - 2, Toucan's Fight Club 29, Toucan's Fight Club 31
   Tournaments by impact (most -> least):
-    - Toucan's Fight Club 31: 1-0 (w=1.00-0.00) | Tot ≈ 0.659 (W ≈ 0.659, L ≈ -0.000)
-    - Toucan's Fight Club 27 - 2: 0-2 (w=0.00-1.50) | Tot ≈ -0.512 (W ≈ 0.000, L ≈ -0.512)
-    - Toucan's Fight Club 29: 0-2 (w=0.00-1.50) | Tot ≈ -0.512 (W ≈ 0.000, L ≈ -0.512)
-    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.853 (W ≈ 0.000, L ≈ -0.853)
+    - Toucan's Fight Club 31: 1-0 (w=1.00-0.00) | Tot ≈ 0.656 (W ≈ 0.656, L ≈ -0.000)
+    - Toucan's Fight Club 27 - 2: 0-2 (w=0.00-1.50) | Tot ≈ -0.517 (W ≈ 0.000, L ≈ -0.517)
+    - Toucan's Fight Club 29: 0-2 (w=0.00-1.50) | Tot ≈ -0.517 (W ≈ 0.000, L ≈ -0.517)
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.861 (W ≈ 0.000, L ≈ -0.861)
 
 Tournament summary (by absolute impact):
-  - Smash Masterclass 6: 3-2 (w=7.50-5.00) | Abs ≈ 3.032 | Signed ≈ 0.866
-  - Genova Summer Gauntlet: 3-2 (w=5.10-3.40) | Abs ≈ 1.804 | Signed ≈ -0.588
-  - Toucan's Fight Club 31: 4-2 (w=4.00-2.00) | Abs ≈ 1.398 | Signed ≈ 0.739
-  - Toucan's Fight Club 29: 3-2 (w=2.25-1.50) | Abs ≈ 0.515 | Signed ≈ -0.509
-  - Toucan's Fight Club 27 - 2: 5-2 (w=3.75-1.50) | Abs ≈ 0.515 | Signed ≈ -0.510
+  - Smash Masterclass 6: 3-2 (w=7.50-5.00) | Abs ≈ 3.233 | Signed ≈ 0.996
+  - Genova Summer Gauntlet: 3-2 (w=5.10-3.40) | Abs ≈ 1.905 | Signed ≈ -0.682
+  - Toucan's Fight Club 31: 4-2 (w=4.00-2.00) | Abs ≈ 1.405 | Signed ≈ 0.712
+  - Toucan's Fight Club 29: 3-2 (w=2.25-1.50) | Abs ≈ 0.520 | Signed ≈ -0.513
+  - Toucan's Fight Club 27 - 2: 5-2 (w=3.75-1.50) | Abs ≈ 0.519 | Signed ≈ -0.514
   - Toucan's Fight Club 33: 4-0 (w=3.00-0.00) | Abs ≈ 0.003 | Signed ≈ 0.003
-Total sets across tournaments: 32 | Total signed impact ≈ 0.002 | Total abs impact ≈ 7.266
+Total sets across tournaments: 32 | Total signed impact ≈ 0.002 | Total abs impact ≈ 7.587
 
 Tournaments by signed impact (best -> worst):
-  - Smash Masterclass 6: 3-2 | Signed ≈ 0.866 | Abs ≈ 3.032
-  - Toucan's Fight Club 31: 4-2 | Signed ≈ 0.739 | Abs ≈ 1.398
+  - Smash Masterclass 6: 3-2 | Signed ≈ 0.996 | Abs ≈ 3.233
+  - Toucan's Fight Club 31: 4-2 | Signed ≈ 0.712 | Abs ≈ 1.405
   - Toucan's Fight Club 33: 4-0 | Signed ≈ 0.003 | Abs ≈ 0.003
-  - Toucan's Fight Club 29: 3-2 | Signed ≈ -0.509 | Abs ≈ 0.515
-  - Toucan's Fight Club 27 - 2: 5-2 | Signed ≈ -0.510 | Abs ≈ 0.515
-  - Genova Summer Gauntlet: 3-2 | Signed ≈ -0.588 | Abs ≈ 1.804
+  - Toucan's Fight Club 29: 3-2 | Signed ≈ -0.513 | Abs ≈ 0.520
+  - Toucan's Fight Club 27 - 2: 5-2 | Signed ≈ -0.514 | Abs ≈ 0.519
+  - Genova Summer Gauntlet: 3-2 | Signed ≈ -0.682 | Abs ≈ 1.905
 
 Quick summary:
-  - Most impactful (by Abs): Smash Masterclass 6.csv -> 3-2 | Abs ≈ 3.032 | Signed ≈ 0.866
-  - Best tournament (by Signed): Smash Masterclass 6.csv -> 3-2 | Signed ≈ 0.866 | Abs ≈ 3.032
-  - Worst tournament (by Signed): Genova Summer Gauntlet.csv -> 3-2 | Signed ≈ -0.588 | Abs ≈ 1.804
+  - Most impactful (by Abs): Smash Masterclass 6.csv -> 3-2 | Abs ≈ 3.233 | Signed ≈ 0.996
+  - Best tournament (by Signed): Smash Masterclass 6.csv -> 3-2 | Signed ≈ 0.996 | Abs ≈ 3.233
+  - Worst tournament (by Signed): Genova Summer Gauntlet.csv -> 3-2 | Signed ≈ -0.682 | Abs ≈ 1.905

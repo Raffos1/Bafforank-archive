@@ -1,6 +1,6 @@
-Report per Ronnie Coleman (#362)
-Ability: -3.1560
-Data head-to-head: 20-12-2026
+Report per Ronnie Coleman (#366)
+Ability: -3.3335
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -10,19 +10,19 @@ Record vs Tutti: 6-4 (60.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Paolinazzo                (#353) | 1-0 (w=1.00-0.00) | Loss ≈ 0.991 | Vitt Tot ≈ 0.629 (Med ≈ 0.629) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.629 (Med ≈ 0.629) | Tournaments: Caveja Smash XX
+vs Paolinazzo                (#357) | 1-0 (w=1.00-0.00) | Loss ≈ 0.991 | Vitt Tot ≈ 0.629 (Med ≈ 0.629) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.629 (Med ≈ 0.629) | Tournaments: Caveja Smash XX
   Tournaments by impact (most -> least):
     - Caveja Smash XX: 1-0 (w=1.00-0.00) | Tot ≈ 0.629 (W ≈ 0.629, L ≈ -0.000)
-vs Mattiteo                  (#487) | 1-0 (w=1.00-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.002) | Tournaments: Caveja Smash XX
+vs Mattiteo                  (#488) | 1-0 (w=1.00-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.002) | Tournaments: Caveja Smash XX
   Tournaments by impact (most -> least):
     - Caveja Smash XX: 1-0 (w=1.00-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
-vs mUg0                      (#523) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Caveja Smash XX
+vs mUg0                      (#527) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Caveja Smash XX
   Tournaments by impact (most -> least):
     - Caveja Smash XX: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Gimuz                     (#331) | 0-1 (w=0.00-1.00) | Loss ≈ 0.299 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.259 (Med ≈ -0.259) | Tot ≈ -0.259 (Med ≈ -0.259) | Tournaments: Caveja Smash XX
+vs Gimuz                     (#343) | 0-1 (w=0.00-1.00) | Loss ≈ 0.300 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.259 (Med ≈ -0.259) | Tot ≈ -0.259 (Med ≈ -0.259) | Tournaments: Caveja Smash XX
   Tournaments by impact (most -> least):
     - Caveja Smash XX: 0-1 (w=0.00-1.00) | Tot ≈ -0.259 (W ≈ 0.000, L ≈ -0.259)
-vs Bezzo                     (#354) | 0-1 (w=0.00-1.00) | Loss ≈ 0.466 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.373 (Med ≈ -0.373) | Tot ≈ -0.373 (Med ≈ -0.373) | Tournaments: Caveja Smash XX
+vs Bezzo                     (#358) | 0-1 (w=0.00-1.00) | Loss ≈ 0.466 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.373 (Med ≈ -0.373) | Tot ≈ -0.373 (Med ≈ -0.373) | Tournaments: Caveja Smash XX
   Tournaments by impact (most -> least):
     - Caveja Smash XX: 0-1 (w=0.00-1.00) | Tot ≈ -0.373 (W ≈ 0.000, L ≈ -0.373)
 

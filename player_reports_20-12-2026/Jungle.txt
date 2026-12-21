@@ -1,6 +1,6 @@
-Report per Jungle (#136) (#98)
-Ability: 5.0251
-Data head-to-head: 20-12-2026
+Report per Jungle (#137) (#99)
+Ability: 4.9407
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -10,123 +10,123 @@ Record vs Tutti: 28-36 (43.8%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs bertoleo                  (#20) | 1-1 (w=1.50-1.00) | Loss ≈ 7.063 | Vitt Tot ≈ 1.486 (Med ≈ 0.991) | Sconf Tot ≈ -0.009 (Med ≈ -0.009) | Tot ≈ 1.477 (Med ≈ 0.591) | Tournaments: Smash Class 59, Smash Class 60
+vs bertoleo                  (#19) | 1-1 (w=1.50-1.00) | Loss ≈ 6.953 | Vitt Tot ≈ 1.485 (Med ≈ 0.990) | Sconf Tot ≈ -0.010 (Med ≈ -0.010) | Tot ≈ 1.476 (Med ≈ 0.590) | Tournaments: Smash Class 59, Smash Class 60
   Tournaments by impact (most -> least):
-    - Smash Class 60: 1-0 (w=1.50-0.00) | Tot ≈ 1.486 (W ≈ 1.486, L ≈ -0.000)
-    - Smash Class 59: 0-1 (w=0.00-1.00) | Tot ≈ -0.009 (W ≈ 0.000, L ≈ -0.009)
-vs Yazbat                    (#96) | 1-0 (w=1.70-0.00) | Loss ≈ 2.633 | Vitt Tot ≈ 1.339 (Med ≈ 0.787) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.339 (Med ≈ 0.787) | Tournaments: Smash Class 61
+    - Smash Class 60: 1-0 (w=1.50-0.00) | Tot ≈ 1.485 (W ≈ 1.485, L ≈ -0.000)
+    - Smash Class 59: 0-1 (w=0.00-1.00) | Tot ≈ -0.010 (W ≈ 0.000, L ≈ -0.010)
+vs Yazbat                    (#91) | 1-0 (w=1.70-0.00) | Loss ≈ 2.711 | Vitt Tot ≈ 1.355 (Med ≈ 0.797) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.355 (Med ≈ 0.797) | Tournaments: Smash Class 61
   Tournaments by impact (most -> least):
-    - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 1.339 (W ≈ 1.339, L ≈ -0.000)
-vs Gabribros                 (#146) | 1-0 (w=1.50-0.00) | Loss ≈ 1.143 | Vitt Tot ≈ 0.800 (Med ≈ 0.533) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.800 (Med ≈ 0.533) | Tournaments: Judikes Brawl VIII
+    - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 1.355 (W ≈ 1.355, L ≈ -0.000)
+vs Gabribros                 (#149) | 1-0 (w=1.50-0.00) | Loss ≈ 1.146 | Vitt Tot ≈ 0.801 (Med ≈ 0.534) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.801 (Med ≈ 0.534) | Tournaments: Judikes Brawl VIII
   Tournaments by impact (most -> least):
-    - Judikes Brawl VIII: 1-0 (w=1.50-0.00) | Tot ≈ 0.800 (W ≈ 0.800, L ≈ -0.000)
-vs Ndrept                    (#165) | 1-0 (w=1.70-0.00) | Loss ≈ 0.605 | Vitt Tot ≈ 0.509 (Med ≈ 0.299) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.509 (Med ≈ 0.299) | Tournaments: Milano Smash District - XXXVI
+    - Judikes Brawl VIII: 1-0 (w=1.50-0.00) | Tot ≈ 0.801 (W ≈ 0.801, L ≈ -0.000)
+vs Ndrept                    (#165) | 1-0 (w=1.70-0.00) | Loss ≈ 0.638 | Vitt Tot ≈ 0.532 (Med ≈ 0.313) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.532 (Med ≈ 0.313) | Tournaments: Milano Smash District - XXXVI
   Tournaments by impact (most -> least):
-    - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.509 (W ≈ 0.509, L ≈ -0.000)
-vs Foxelby                   (#167) | 1-0 (w=1.50-0.00) | Loss ≈ 0.481 | Vitt Tot ≈ 0.411 (Med ≈ 0.274) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.411 (Med ≈ 0.274) | Tournaments: Milano Smash District - XXXIV
+    - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.532 (W ≈ 0.532, L ≈ -0.000)
+vs Foxelby                   (#162) | 1-0 (w=1.50-0.00) | Loss ≈ 0.628 | Vitt Tot ≈ 0.513 (Med ≈ 0.342) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.513 (Med ≈ 0.342) | Tournaments: Milano Smash District - XXXIV
   Tournaments by impact (most -> least):
-    - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.411 (W ≈ 0.411, L ≈ -0.000)
-vs Stommpy                   (#180) | 1-0 (w=1.00-0.00) | Loss ≈ 0.244 | Vitt Tot ≈ 0.217 (Med ≈ 0.217) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.217 (Med ≈ 0.217) | Tournaments: Smash Class 59
+    - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.513 (W ≈ 0.513, L ≈ -0.000)
+vs AlphYx311                 (#192) | 1-0 (w=2.20-0.00) | Loss ≈ 0.335 | Vitt Tot ≈ 0.311 (Med ≈ 0.141) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.311 (Med ≈ 0.141) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
-    - Smash Class 59: 1-0 (w=1.00-0.00) | Tot ≈ 0.217 (W ≈ 0.217, L ≈ -0.000)
-vs wingdings                 (#200) | 1-0 (w=1.70-0.00) | Loss ≈ 0.201 | Vitt Tot ≈ 0.190 (Med ≈ 0.112) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.190 (Med ≈ 0.112) | Tournaments: Smash Class 61
+    - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.311 (W ≈ 0.311, L ≈ -0.000)
+vs Stommpy                   (#176) | 1-0 (w=1.00-0.00) | Loss ≈ 0.269 | Vitt Tot ≈ 0.236 (Med ≈ 0.236) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.236 (Med ≈ 0.236) | Tournaments: Smash Class 59
   Tournaments by impact (most -> least):
-    - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 0.190 (W ≈ 0.190, L ≈ -0.000)
-vs AlphYx311                 (#192) | 1-0 (w=1.00-0.00) | Loss ≈ 0.150 | Vitt Tot ≈ 0.140 (Med ≈ 0.140) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.140 (Med ≈ 0.140) | Tournaments: Ducato Binding Blade
+    - Smash Class 59: 1-0 (w=1.00-0.00) | Tot ≈ 0.236 (W ≈ 0.236, L ≈ -0.000)
+vs wingdings                 (#201) | 1-0 (w=1.70-0.00) | Loss ≈ 0.209 | Vitt Tot ≈ 0.197 (Med ≈ 0.116) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.197 (Med ≈ 0.116) | Tournaments: Smash Class 61
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.140 (W ≈ 0.140, L ≈ -0.000)
-vs ArrobAbgius               (#207) | 1-0 (w=1.50-0.00) | Loss ≈ 0.135 | Vitt Tot ≈ 0.129 (Med ≈ 0.086) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.129 (Med ≈ 0.086) | Tournaments: Judikes Brawl VIII
+    - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 0.197 (W ≈ 0.197, L ≈ -0.000)
+vs ArrobAbgius               (#209) | 1-0 (w=1.50-0.00) | Loss ≈ 0.136 | Vitt Tot ≈ 0.130 (Med ≈ 0.086) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.130 (Med ≈ 0.086) | Tournaments: Judikes Brawl VIII
   Tournaments by impact (most -> least):
-    - Judikes Brawl VIII: 1-0 (w=1.50-0.00) | Tot ≈ 0.129 (W ≈ 0.129, L ≈ -0.000)
-vs choky                     (#330) | 2-0 (w=3.50-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: Ducato Binding Blade, Smash Masterclass 6
+    - Judikes Brawl VIII: 1-0 (w=1.50-0.00) | Tot ≈ 0.130 (W ≈ 0.130, L ≈ -0.000)
+vs choky                     (#349) | 2-0 (w=4.70-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.000) | Tournaments: Ducato Binding Blade, Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
-    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+    - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
 vs pollice                   (#384) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 62
   Tournaments by impact (most -> least):
     - Smash Class 62: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs giu (Emilia)              (#439) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 60
-  Tournaments by impact (most -> least):
-    - Smash Class 60: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Luci-Belmont              (#451) | 1-0 (w=2.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Masterclass 6
+vs Luci-Belmont              (#444) | 1-0 (w=2.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Shad                      (#9) | 0-1 (w=0.00-1.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.002 (Med ≈ -0.002) | Tot ≈ -0.002 (Med ≈ -0.002) | Tournaments: Ducato Binding Blade
+vs giu (Emilia)              (#440) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 60
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.002 (W ≈ 0.000, L ≈ -0.002)
+    - Smash Class 60: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Shad                      (#9) | 0-1 (w=0.00-2.20) | Loss ≈ 0.004 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.004 (Med ≈ -0.002) | Tot ≈ -0.004 (Med ≈ -0.002) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -0.004 (W ≈ 0.000, L ≈ -0.004)
 vs RawBean                   (#15) | 0-1 (w=0.00-1.70) | Loss ≈ 0.010 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.010 (Med ≈ -0.006) | Tot ≈ -0.010 (Med ≈ -0.006) | Tournaments: Smash Class 61
   Tournaments by impact (most -> least):
     - Smash Class 61: 0-1 (w=0.00-1.70) | Tot ≈ -0.010 (W ≈ 0.000, L ≈ -0.010)
-vs Ghendai                   (#24) | 0-1 (w=0.00-1.50) | Loss ≈ 0.020 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.019 (Med ≈ -0.013) | Tot ≈ -0.019 (Med ≈ -0.013) | Tournaments: Milano Smash District - XXXIV
+vs Ghendai                   (#25) | 0-1 (w=0.00-1.50) | Loss ≈ 0.020 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.020 (Med ≈ -0.013) | Tot ≈ -0.020 (Med ≈ -0.013) | Tournaments: Milano Smash District - XXXIV
   Tournaments by impact (most -> least):
-    - Milano Smash District - XXXIV: 0-1 (w=0.00-1.50) | Tot ≈ -0.019 (W ≈ 0.000, L ≈ -0.019)
-vs Midoriss                  (#26) | 0-1 (w=0.00-1.50) | Loss ≈ 0.021 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.021 (Med ≈ -0.014) | Tot ≈ -0.021 (Med ≈ -0.014) | Tournaments: Smash Class 60
+    - Milano Smash District - XXXIV: 0-1 (w=0.00-1.50) | Tot ≈ -0.020 (W ≈ 0.000, L ≈ -0.020)
+vs Final Mix                 (#23) | 0-1 (w=0.00-1.70) | Loss ≈ 0.021 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.021 (Med ≈ -0.012) | Tot ≈ -0.021 (Med ≈ -0.012) | Tournaments: Milano Smash District - XXXVI
   Tournaments by impact (most -> least):
-    - Smash Class 60: 0-1 (w=0.00-1.50) | Tot ≈ -0.021 (W ≈ 0.000, L ≈ -0.021)
-vs Final Mix                 (#28) | 0-1 (w=0.00-1.70) | Loss ≈ 0.026 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.026 (Med ≈ -0.015) | Tot ≈ -0.026 (Med ≈ -0.015) | Tournaments: Milano Smash District - XXXVI
+    - Milano Smash District - XXXVI: 0-1 (w=0.00-1.70) | Tot ≈ -0.021 (W ≈ 0.000, L ≈ -0.021)
+vs Midoriss                  (#28) | 0-1 (w=0.00-1.50) | Loss ≈ 0.025 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.024 (Med ≈ -0.016) | Tot ≈ -0.024 (Med ≈ -0.016) | Tournaments: Smash Class 60
   Tournaments by impact (most -> least):
-    - Milano Smash District - XXXVI: 0-1 (w=0.00-1.70) | Tot ≈ -0.026 (W ≈ 0.000, L ≈ -0.026)
-vs Otrebor                   (#31) | 0-1 (w=0.00-1.70) | Loss ≈ 0.031 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.030 (Med ≈ -0.018) | Tot ≈ -0.030 (Med ≈ -0.018) | Tournaments: Milano Smash District - XXXVI
+    - Smash Class 60: 0-1 (w=0.00-1.50) | Tot ≈ -0.024 (W ≈ 0.000, L ≈ -0.024)
+vs Otrebor                   (#31) | 0-1 (w=0.00-1.70) | Loss ≈ 0.030 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.030 (Med ≈ -0.017) | Tot ≈ -0.030 (Med ≈ -0.017) | Tournaments: Milano Smash District - XXXVI
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXVI: 0-1 (w=0.00-1.70) | Tot ≈ -0.030 (W ≈ 0.000, L ≈ -0.030)
-vs Jix                       (#71) | 0-1 (w=0.00-1.70) | Loss ≈ 0.192 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.181 (Med ≈ -0.107) | Tot ≈ -0.181 (Med ≈ -0.107) | Tournaments: Smash Class 61
+vs Jix                       (#70) | 0-1 (w=0.00-1.70) | Loss ≈ 0.196 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.185 (Med ≈ -0.109) | Tot ≈ -0.185 (Med ≈ -0.109) | Tournaments: Smash Class 61
   Tournaments by impact (most -> least):
-    - Smash Class 61: 0-1 (w=0.00-1.70) | Tot ≈ -0.181 (W ≈ 0.000, L ≈ -0.181)
-vs Tamenko                   (#76) | 0-1 (w=0.00-1.50) | Loss ≈ 0.197 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.185 (Med ≈ -0.123) | Tot ≈ -0.185 (Med ≈ -0.123) | Tournaments: Judikes Brawl VIII
+    - Smash Class 61: 0-1 (w=0.00-1.70) | Tot ≈ -0.185 (W ≈ 0.000, L ≈ -0.185)
+vs Tamenko                   (#77) | 0-1 (w=0.00-1.50) | Loss ≈ 0.215 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.201 (Med ≈ -0.134) | Tot ≈ -0.201 (Med ≈ -0.134) | Tournaments: Judikes Brawl VIII
   Tournaments by impact (most -> least):
-    - Judikes Brawl VIII: 0-1 (w=0.00-1.50) | Tot ≈ -0.185 (W ≈ 0.000, L ≈ -0.185)
-vs Extrick                   (#88) | 0-1 (w=0.00-1.70) | Loss ≈ 0.350 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.316 (Med ≈ -0.186) | Tot ≈ -0.316 (Med ≈ -0.186) | Tournaments: Smash Class 62
+    - Judikes Brawl VIII: 0-1 (w=0.00-1.50) | Tot ≈ -0.201 (W ≈ 0.000, L ≈ -0.201)
+vs Extrick                   (#88) | 0-1 (w=0.00-1.70) | Loss ≈ 0.359 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.324 (Med ≈ -0.191) | Tot ≈ -0.324 (Med ≈ -0.191) | Tournaments: Smash Class 62
   Tournaments by impact (most -> least):
-    - Smash Class 62: 0-1 (w=0.00-1.70) | Tot ≈ -0.316 (W ≈ 0.000, L ≈ -0.316)
-vs Roxas2305                 (#129) | 0-1 (w=0.00-1.00) | Loss ≈ 0.493 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.389 (Med ≈ -0.389) | Tot ≈ -0.389 (Med ≈ -0.389) | Tournaments: Ducato Binding Blade
+    - Smash Class 62: 0-1 (w=0.00-1.70) | Tot ≈ -0.324 (W ≈ 0.000, L ≈ -0.324)
+vs Voix                      (#103) | 0-1 (w=0.00-1.50) | Loss ≈ 0.459 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.395 (Med ≈ -0.263) | Tot ≈ -0.395 (Med ≈ -0.263) | Tournaments: Milano Smash District - XXXIV
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.389 (W ≈ 0.000, L ≈ -0.389)
-vs Sweet Dreams II           (#105) | 0-1 (w=0.00-1.50) | Loss ≈ 0.508 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.431 (Med ≈ -0.287) | Tot ≈ -0.431 (Med ≈ -0.287) | Tournaments: Judikes Brawl VIII
+    - Milano Smash District - XXXIV: 0-1 (w=0.00-1.50) | Tot ≈ -0.395 (W ≈ 0.000, L ≈ -0.395)
+vs Burzof                    (#94) | 0-1 (w=0.00-2.50) | Loss ≈ 0.446 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.409 (Med ≈ -0.163) | Tot ≈ -0.409 (Med ≈ -0.163) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Judikes Brawl VIII: 0-1 (w=0.00-1.50) | Tot ≈ -0.431 (W ≈ 0.000, L ≈ -0.431)
-vs Burzof                    (#95) | 0-1 (w=0.00-2.50) | Loss ≈ 0.486 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.442 (Med ≈ -0.177) | Tot ≈ -0.442 (Med ≈ -0.177) | Tournaments: Smash Masterclass 6
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.409 (W ≈ 0.000, L ≈ -0.409)
+vs Sweet Dreams II           (#110) | 0-1 (w=0.00-1.50) | Loss ≈ 0.511 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.433 (Med ≈ -0.289) | Tot ≈ -0.433 (Med ≈ -0.289) | Tournaments: Judikes Brawl VIII
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.442 (W ≈ 0.000, L ≈ -0.442)
-vs Voix                      (#113) | 0-1 (w=0.00-1.50) | Loss ≈ 0.562 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.469 (Med ≈ -0.312) | Tot ≈ -0.469 (Med ≈ -0.312) | Tournaments: Milano Smash District - XXXIV
+    - Judikes Brawl VIII: 0-1 (w=0.00-1.50) | Tot ≈ -0.433 (W ≈ 0.000, L ≈ -0.433)
+vs Cano                      (#148) | 0-1 (w=0.00-1.00) | Loss ≈ 0.739 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.523 (Med ≈ -0.523) | Tot ≈ -0.523 (Med ≈ -0.523) | Tournaments: Smash Class 59
   Tournaments by impact (most -> least):
-    - Milano Smash District - XXXIV: 0-1 (w=0.00-1.50) | Tot ≈ -0.469 (W ≈ 0.000, L ≈ -0.469)
-vs Cano                      (#148) | 0-1 (w=0.00-1.00) | Loss ≈ 0.773 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.538 (Med ≈ -0.538) | Tot ≈ -0.538 (Med ≈ -0.538) | Tournaments: Smash Class 59
+    - Smash Class 59: 0-1 (w=0.00-1.00) | Tot ≈ -0.523 (W ≈ 0.000, L ≈ -0.523)
+vs MisterVreo                (#131) | 0-1 (w=0.00-1.50) | Loss ≈ 0.765 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.599 (Med ≈ -0.399) | Tot ≈ -0.599 (Med ≈ -0.399) | Tournaments: Smash Class 60
   Tournaments by impact (most -> least):
-    - Smash Class 59: 0-1 (w=0.00-1.00) | Tot ≈ -0.538 (W ≈ 0.000, L ≈ -0.538)
-vs MisterVreo                (#128) | 0-1 (w=0.00-1.50) | Loss ≈ 0.736 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.581 (Med ≈ -0.388) | Tot ≈ -0.581 (Med ≈ -0.388) | Tournaments: Smash Class 60
+    - Smash Class 60: 0-1 (w=0.00-1.50) | Tot ≈ -0.599 (W ≈ 0.000, L ≈ -0.599)
+vs Yggi                      (#130) | 0-1 (w=0.00-1.70) | Loss ≈ 0.926 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.714 (Med ≈ -0.420) | Tot ≈ -0.714 (Med ≈ -0.420) | Tournaments: Smash Class 62
   Tournaments by impact (most -> least):
-    - Smash Class 60: 0-1 (w=0.00-1.50) | Tot ≈ -0.581 (W ≈ 0.000, L ≈ -0.581)
-vs Yggi                      (#130) | 0-1 (w=0.00-1.70) | Loss ≈ 0.924 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.713 (Med ≈ -0.419) | Tot ≈ -0.713 (Med ≈ -0.419) | Tournaments: Smash Class 62
+    - Smash Class 62: 0-1 (w=0.00-1.70) | Tot ≈ -0.714 (W ≈ 0.000, L ≈ -0.714)
+vs Roxas2305                 (#124) | 0-1 (w=0.00-2.20) | Loss ≈ 0.963 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.780 (Med ≈ -0.355) | Tot ≈ -0.780 (Med ≈ -0.355) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
-    - Smash Class 62: 0-1 (w=0.00-1.70) | Tot ≈ -0.713 (W ≈ 0.000, L ≈ -0.713)
-vs LorenzoMS                 (#118) | 0-1 (w=0.00-2.50) | Loss ≈ 1.054 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.860 (Med ≈ -0.344) | Tot ≈ -0.860 (Med ≈ -0.344) | Tournaments: Smash Masterclass 6
+    - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -0.780 (W ≈ 0.000, L ≈ -0.780)
+vs LorenzoMS                 (#122) | 0-1 (w=0.00-2.50) | Loss ≈ 1.084 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.880 (Med ≈ -0.352) | Tot ≈ -0.880 (Med ≈ -0.352) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.860 (W ≈ 0.000, L ≈ -0.860)
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.880 (W ≈ 0.000, L ≈ -0.880)
 
 Tournament summary (by absolute impact):
-  - Smash Class 60: 2-2 (w=3.00-3.00) | Abs ≈ 2.089 | Signed ≈ 0.884
-  - Smash Class 61: 2-2 (w=3.40-3.40) | Abs ≈ 1.720 | Signed ≈ 1.337
-  - Judikes Brawl VIII: 2-2 (w=3.00-3.00) | Abs ≈ 1.544 | Signed ≈ 0.313
-  - Smash Masterclass 6: 2-2 (w=5.00-5.00) | Abs ≈ 1.303 | Signed ≈ -1.300
-  - Smash Class 62: 1-2 (w=1.70-3.40) | Abs ≈ 1.029 | Signed ≈ -1.029
-  - Milano Smash District - XXXIV: 1-2 (w=1.50-3.00) | Abs ≈ 0.900 | Signed ≈ -0.077
-  - Smash Class 59: 1-2 (w=1.00-2.00) | Abs ≈ 0.764 | Signed ≈ -0.330
-  - Milano Smash District - XXXVI: 1-2 (w=1.70-3.40) | Abs ≈ 0.565 | Signed ≈ 0.453
-  - Ducato Binding Blade: 2-2 (w=2.00-2.00) | Abs ≈ 0.531 | Signed ≈ -0.250
-Total sets across tournaments: 32 | Total signed impact ≈ 0.001 | Total abs impact ≈ 10.445
+  - Smash Class 60: 2-2 (w=3.00-3.00) | Abs ≈ 2.109 | Signed ≈ 0.862
+  - Smash Class 61: 2-2 (w=3.40-3.40) | Abs ≈ 1.747 | Signed ≈ 1.356
+  - Judikes Brawl VIII: 2-2 (w=3.00-3.00) | Abs ≈ 1.565 | Signed ≈ 0.297
+  - Smash Masterclass 6: 2-2 (w=5.00-5.00) | Abs ≈ 1.289 | Signed ≈ -1.287
+  - Ducato Binding Blade: 2-2 (w=4.40-4.40) | Abs ≈ 1.096 | Signed ≈ -0.472
+  - Smash Class 62: 1-2 (w=1.70-3.40) | Abs ≈ 1.038 | Signed ≈ -1.038
+  - Milano Smash District - XXXIV: 1-2 (w=1.50-3.00) | Abs ≈ 0.928 | Signed ≈ 0.098
+  - Smash Class 59: 1-2 (w=1.00-2.00) | Abs ≈ 0.768 | Signed ≈ -0.296
+  - Milano Smash District - XXXVI: 1-2 (w=1.70-3.40) | Abs ≈ 0.583 | Signed ≈ 0.481
+Total sets across tournaments: 32 | Total signed impact ≈ 0.001 | Total abs impact ≈ 11.124
 
 Tournaments by signed impact (best -> worst):
-  - Smash Class 61: 2-2 | Signed ≈ 1.337 | Abs ≈ 1.720
-  - Smash Class 60: 2-2 | Signed ≈ 0.884 | Abs ≈ 2.089
-  - Milano Smash District - XXXVI: 1-2 | Signed ≈ 0.453 | Abs ≈ 0.565
-  - Judikes Brawl VIII: 2-2 | Signed ≈ 0.313 | Abs ≈ 1.544
-  - Milano Smash District - XXXIV: 1-2 | Signed ≈ -0.077 | Abs ≈ 0.900
-  - Ducato Binding Blade: 2-2 | Signed ≈ -0.250 | Abs ≈ 0.531
-  - Smash Class 59: 1-2 | Signed ≈ -0.330 | Abs ≈ 0.764
-  - Smash Class 62: 1-2 | Signed ≈ -1.029 | Abs ≈ 1.029
-  - Smash Masterclass 6: 2-2 | Signed ≈ -1.300 | Abs ≈ 1.303
+  - Smash Class 61: 2-2 | Signed ≈ 1.356 | Abs ≈ 1.747
+  - Smash Class 60: 2-2 | Signed ≈ 0.862 | Abs ≈ 2.109
+  - Milano Smash District - XXXVI: 1-2 | Signed ≈ 0.481 | Abs ≈ 0.583
+  - Judikes Brawl VIII: 2-2 | Signed ≈ 0.297 | Abs ≈ 1.565
+  - Milano Smash District - XXXIV: 1-2 | Signed ≈ 0.098 | Abs ≈ 0.928
+  - Smash Class 59: 1-2 | Signed ≈ -0.296 | Abs ≈ 0.768
+  - Ducato Binding Blade: 2-2 | Signed ≈ -0.472 | Abs ≈ 1.096
+  - Smash Class 62: 1-2 | Signed ≈ -1.038 | Abs ≈ 1.038
+  - Smash Masterclass 6: 2-2 | Signed ≈ -1.287 | Abs ≈ 1.289
 
 Quick summary:
-  - Most impactful (by Abs): Smash Class 60.csv -> 2-2 | Abs ≈ 2.089 | Signed ≈ 0.884
-  - Best tournament (by Signed): Smash Class 61.csv -> 2-2 | Signed ≈ 1.337 | Abs ≈ 1.720
-  - Worst tournament (by Signed): Smash Masterclass 6.csv -> 2-2 | Signed ≈ -1.300 | Abs ≈ 1.303
+  - Most impactful (by Abs): Smash Class 60.csv -> 2-2 | Abs ≈ 2.109 | Signed ≈ 0.862
+  - Best tournament (by Signed): Smash Class 61.csv -> 2-2 | Signed ≈ 1.356 | Abs ≈ 1.747
+  - Worst tournament (by Signed): Smash Masterclass 6.csv -> 2-2 | Signed ≈ -1.287 | Abs ≈ 1.289

@@ -1,6 +1,6 @@
-Report per Monald (#142)
-Ability: 4.8564
-Data head-to-head: 20-12-2026
+Report per Monald (#146)
+Ability: 4.7839
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -10,24 +10,24 @@ Record vs Tutti: 2-4 (33.3%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Ligrefet                  (#172) | 1-0 (w=1.50-0.00) | Loss ≈ 0.334 | Vitt Tot ≈ 0.300 (Med ≈ 0.200) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.300 (Med ≈ 0.200) | Tournaments: The Great Office Onslaught - Domenica
+vs Ligrefet                  (#174) | 1-0 (w=1.50-0.00) | Loss ≈ 0.343 | Vitt Tot ≈ 0.307 (Med ≈ 0.205) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.307 (Med ≈ 0.205) | Tournaments: The Great Office Onslaught - Domenica
   Tournaments by impact (most -> least):
-    - The Great Office Onslaught - Domenica: 1-0 (w=1.50-0.00) | Tot ≈ 0.300 (W ≈ 0.300, L ≈ -0.000)
-vs Bafio                     (#49) | 0-1 (w=0.00-1.50) | Loss ≈ 0.101 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.098 (Med ≈ -0.065) | Tot ≈ -0.098 (Med ≈ -0.065) | Tournaments: The Great Office Onslaught - Domenica
+    - The Great Office Onslaught - Domenica: 1-0 (w=1.50-0.00) | Tot ≈ 0.307 (W ≈ 0.307, L ≈ -0.000)
+vs Bafio                     (#48) | 0-1 (w=0.00-1.50) | Loss ≈ 0.106 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.102 (Med ≈ -0.068) | Tot ≈ -0.102 (Med ≈ -0.068) | Tournaments: The Great Office Onslaught - Domenica
   Tournaments by impact (most -> least):
-    - The Great Office Onslaught - Domenica: 0-1 (w=0.00-1.50) | Tot ≈ -0.098 (W ≈ 0.000, L ≈ -0.098)
-vs Orochix                   (#69) | 0-1 (w=0.00-1.50) | Loss ≈ 0.216 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.201 (Med ≈ -0.134) | Tot ≈ -0.201 (Med ≈ -0.134) | Tournaments: The Great Office Onslaught - Domenica
+    - The Great Office Onslaught - Domenica: 0-1 (w=0.00-1.50) | Tot ≈ -0.102 (W ≈ 0.000, L ≈ -0.102)
+vs Orochix                   (#68) | 0-1 (w=0.00-1.50) | Loss ≈ 0.219 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.204 (Med ≈ -0.136) | Tot ≈ -0.204 (Med ≈ -0.136) | Tournaments: The Great Office Onslaught - Domenica
   Tournaments by impact (most -> least):
-    - The Great Office Onslaught - Domenica: 0-1 (w=0.00-1.50) | Tot ≈ -0.201 (W ≈ 0.000, L ≈ -0.201)
+    - The Great Office Onslaught - Domenica: 0-1 (w=0.00-1.50) | Tot ≈ -0.204 (W ≈ 0.000, L ≈ -0.204)
 
 Tournament summary (by absolute impact):
-  - The Great Office Onslaught - Domenica: 1-2 (w=1.50-3.00) | Abs ≈ 0.598 | Signed ≈ 0.001
-Total sets across tournaments: 3 | Total signed impact ≈ 0.001 | Total abs impact ≈ 0.598
+  - The Great Office Onslaught - Domenica: 1-2 (w=1.50-3.00) | Abs ≈ 0.613 | Signed ≈ 0.001
+Total sets across tournaments: 3 | Total signed impact ≈ 0.001 | Total abs impact ≈ 0.613
 
 Tournaments by signed impact (best -> worst):
-  - The Great Office Onslaught - Domenica: 1-2 | Signed ≈ 0.001 | Abs ≈ 0.598
+  - The Great Office Onslaught - Domenica: 1-2 | Signed ≈ 0.001 | Abs ≈ 0.613
 
 Quick summary:
-  - Most impactful (by Abs): The Great Office Onslaught - Domenica.csv -> 1-2 | Abs ≈ 0.598 | Signed ≈ 0.001
-  - Best tournament (by Signed): The Great Office Onslaught - Domenica.csv -> 1-2 | Signed ≈ 0.001 | Abs ≈ 0.598
-  - Worst tournament (by Signed): The Great Office Onslaught - Domenica.csv -> 1-2 | Signed ≈ 0.001 | Abs ≈ 0.598
+  - Most impactful (by Abs): The Great Office Onslaught - Domenica.csv -> 1-2 | Abs ≈ 0.613 | Signed ≈ 0.001
+  - Best tournament (by Signed): The Great Office Onslaught - Domenica.csv -> 1-2 | Signed ≈ 0.001 | Abs ≈ 0.613
+  - Worst tournament (by Signed): The Great Office Onslaught - Domenica.csv -> 1-2 | Signed ≈ 0.001 | Abs ≈ 0.613

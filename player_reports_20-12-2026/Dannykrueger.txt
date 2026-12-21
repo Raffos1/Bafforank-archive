@@ -1,6 +1,6 @@
 Report per Dannykrueger (#138) (#100)
-Ability: 4.9194
-Data head-to-head: 20-12-2026
+Ability: 4.8777
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -10,46 +10,46 @@ Record vs Tutti: 6-12 (33.3%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Climax                    (#84) | 1-0 (w=1.00-0.00) | Loss ≈ 1.925 | Vitt Tot ≈ 0.854 (Med ≈ 0.854) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.854 (Med ≈ 0.854) | Tournaments: Dehscension XLVII
+vs Climax                    (#84) | 1-0 (w=1.00-0.00) | Loss ≈ 1.883 | Vitt Tot ≈ 0.848 (Med ≈ 0.848) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.848 (Med ≈ 0.848) | Tournaments: Dehscension XLVII
   Tournaments by impact (most -> least):
-    - Dehscension XLVII: 1-0 (w=1.00-0.00) | Tot ≈ 0.854 (W ≈ 0.854, L ≈ -0.000)
-vs Ragazzo Sam               (#93) | 1-0 (w=1.00-0.00) | Loss ≈ 1.649 | Vitt Tot ≈ 0.808 (Med ≈ 0.808) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.808 (Med ≈ 0.808) | Tournaments: Dehscension XLVII
+    - Dehscension XLVII: 1-0 (w=1.00-0.00) | Tot ≈ 0.848 (W ≈ 0.848, L ≈ -0.000)
+vs Ragazzo Sam               (#92) | 1-0 (w=1.00-0.00) | Loss ≈ 1.690 | Vitt Tot ≈ 0.815 (Med ≈ 0.815) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.815 (Med ≈ 0.815) | Tournaments: Dehscension XLVII
   Tournaments by impact (most -> least):
-    - Dehscension XLVII: 1-0 (w=1.00-0.00) | Tot ≈ 0.808 (W ≈ 0.808, L ≈ -0.000)
-vs Phoenix                   (#112) | 1-0 (w=1.00-0.00) | Loss ≈ 1.048 | Vitt Tot ≈ 0.649 (Med ≈ 0.649) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.649 (Med ≈ 0.649) | Tournaments: Dehscension XLV
+    - Dehscension XLVII: 1-0 (w=1.00-0.00) | Tot ≈ 0.815 (W ≈ 0.815, L ≈ -0.000)
+vs Phoenix                   (#105) | 1-0 (w=1.00-0.00) | Loss ≈ 1.137 | Vitt Tot ≈ 0.679 (Med ≈ 0.679) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.679 (Med ≈ 0.679) | Tournaments: Dehscension XLV
   Tournaments by impact (most -> least):
-    - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.649 (W ≈ 0.649, L ≈ -0.000)
-vs Oshawott2206              (#30) | 0-1 (w=0.00-1.00) | Loss ≈ 0.021 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.021 (Med ≈ -0.021) | Tot ≈ -0.021 (Med ≈ -0.021) | Tournaments: Dehscension XLV
+    - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.679 (W ≈ 0.679, L ≈ -0.000)
+vs Oshawott2206              (#37) | 0-1 (w=0.00-1.00) | Loss ≈ 0.032 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.031 (Med ≈ -0.031) | Tot ≈ -0.031 (Med ≈ -0.031) | Tournaments: Dehscension XLV
   Tournaments by impact (most -> least):
-    - Dehscension XLV: 0-1 (w=0.00-1.00) | Tot ≈ -0.021 (W ≈ 0.000, L ≈ -0.021)
-vs MIG                       (#73) | 0-1 (w=0.00-1.00) | Loss ≈ 0.116 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.109 (Med ≈ -0.109) | Tot ≈ -0.109 (Med ≈ -0.109) | Tournaments: Dehscension XLVII
+    - Dehscension XLV: 0-1 (w=0.00-1.00) | Tot ≈ -0.031 (W ≈ 0.000, L ≈ -0.031)
+vs MIG                       (#63) | 0-1 (w=0.00-1.00) | Loss ≈ 0.113 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.107 (Med ≈ -0.107) | Tot ≈ -0.107 (Med ≈ -0.107) | Tournaments: Dehscension XLVII
   Tournaments by impact (most -> least):
-    - Dehscension XLVII: 0-1 (w=0.00-1.00) | Tot ≈ -0.109 (W ≈ 0.000, L ≈ -0.109)
-vs Fede64                    (#123) | 0-1 (w=0.00-0.75) | Loss ≈ 0.425 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.324 (Med ≈ -0.433) | Tot ≈ -0.324 (Med ≈ -0.433) | Tournaments: Dehscension XLVI
+    - Dehscension XLVII: 0-1 (w=0.00-1.00) | Tot ≈ -0.107 (W ≈ 0.000, L ≈ -0.107)
+vs Fede64                    (#123) | 0-1 (w=0.00-0.75) | Loss ≈ 0.427 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.326 (Med ≈ -0.434) | Tot ≈ -0.326 (Med ≈ -0.434) | Tournaments: Dehscension XLVI
   Tournaments by impact (most -> least):
-    - Dehscension XLVI: 0-1 (w=0.00-0.75) | Tot ≈ -0.324 (W ≈ 0.000, L ≈ -0.324)
-vs Hell shake                (#125) | 0-1 (w=0.00-1.00) | Loss ≈ 0.569 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.434 (Med ≈ -0.434) | Tot ≈ -0.434 (Med ≈ -0.434) | Tournaments: Dehscension XLVII
+    - Dehscension XLVI: 0-1 (w=0.00-0.75) | Tot ≈ -0.326 (W ≈ 0.000, L ≈ -0.326)
+vs Hell shake                (#127) | 0-1 (w=0.00-1.00) | Loss ≈ 0.589 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.445 (Med ≈ -0.445) | Tot ≈ -0.445 (Med ≈ -0.445) | Tournaments: Dehscension XLVII
   Tournaments by impact (most -> least):
-    - Dehscension XLVII: 0-1 (w=0.00-1.00) | Tot ≈ -0.434 (W ≈ 0.000, L ≈ -0.434)
-vs Rio-ST                    (#162) | 0-1 (w=0.00-1.00) | Loss ≈ 1.229 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.707 (Med ≈ -0.707) | Tot ≈ -0.707 (Med ≈ -0.707) | Tournaments: Dehscension XLV
+    - Dehscension XLVII: 0-1 (w=0.00-1.00) | Tot ≈ -0.445 (W ≈ 0.000, L ≈ -0.445)
+vs DxK                       (#230) | 0-1 (w=0.00-0.75) | Loss ≈ 2.323 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.716 (Med ≈ -0.955) | Tot ≈ -0.716 (Med ≈ -0.955) | Tournaments: Dehscension XLVI
   Tournaments by impact (most -> least):
-    - Dehscension XLV: 0-1 (w=0.00-1.00) | Tot ≈ -0.707 (W ≈ 0.000, L ≈ -0.707)
-vs DxK                       (#226) | 0-1 (w=0.00-0.75) | Loss ≈ 2.288 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.714 (Med ≈ -0.953) | Tot ≈ -0.714 (Med ≈ -0.953) | Tournaments: Dehscension XLVI
+    - Dehscension XLVI: 0-1 (w=0.00-0.75) | Tot ≈ -0.716 (W ≈ 0.000, L ≈ -0.716)
+vs Rio-ST                    (#163) | 0-1 (w=0.00-1.00) | Loss ≈ 1.260 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.716 (Med ≈ -0.716) | Tot ≈ -0.716 (Med ≈ -0.716) | Tournaments: Dehscension XLV
   Tournaments by impact (most -> least):
-    - Dehscension XLVI: 0-1 (w=0.00-0.75) | Tot ≈ -0.714 (W ≈ 0.000, L ≈ -0.714)
+    - Dehscension XLV: 0-1 (w=0.00-1.00) | Tot ≈ -0.716 (W ≈ 0.000, L ≈ -0.716)
 
 Tournament summary (by absolute impact):
-  - Dehscension XLVII: 2-2 (w=2.00-2.00) | Abs ≈ 2.205 | Signed ≈ 1.119
-  - Dehscension XLV: 1-2 (w=1.00-2.00) | Abs ≈ 1.378 | Signed ≈ -0.079
-  - Dehscension XLVI: 0-2 (w=0.00-1.50) | Abs ≈ 1.039 | Signed ≈ -1.039
-Total sets across tournaments: 9 | Total signed impact ≈ 0.001 | Total abs impact ≈ 4.621
+  - Dehscension XLVII: 2-2 (w=2.00-2.00) | Abs ≈ 2.215 | Signed ≈ 1.111
+  - Dehscension XLV: 1-2 (w=1.00-2.00) | Abs ≈ 1.427 | Signed ≈ -0.069
+  - Dehscension XLVI: 0-2 (w=0.00-1.50) | Abs ≈ 1.042 | Signed ≈ -1.042
+Total sets across tournaments: 9 | Total signed impact ≈ 0.001 | Total abs impact ≈ 4.684
 
 Tournaments by signed impact (best -> worst):
-  - Dehscension XLVII: 2-2 | Signed ≈ 1.119 | Abs ≈ 2.205
-  - Dehscension XLV: 1-2 | Signed ≈ -0.079 | Abs ≈ 1.378
-  - Dehscension XLVI: 0-2 | Signed ≈ -1.039 | Abs ≈ 1.039
+  - Dehscension XLVII: 2-2 | Signed ≈ 1.111 | Abs ≈ 2.215
+  - Dehscension XLV: 1-2 | Signed ≈ -0.069 | Abs ≈ 1.427
+  - Dehscension XLVI: 0-2 | Signed ≈ -1.042 | Abs ≈ 1.042
 
 Quick summary:
-  - Most impactful (by Abs): Dehscension XLVII.csv -> 2-2 | Abs ≈ 2.205 | Signed ≈ 1.119
-  - Best tournament (by Signed): Dehscension XLVII.csv -> 2-2 | Signed ≈ 1.119 | Abs ≈ 2.205
-  - Worst tournament (by Signed): Dehscension XLVI.csv -> 0-2 | Signed ≈ -1.039 | Abs ≈ 1.039
+  - Most impactful (by Abs): Dehscension XLVII.csv -> 2-2 | Abs ≈ 2.215 | Signed ≈ 1.111
+  - Best tournament (by Signed): Dehscension XLVII.csv -> 2-2 | Signed ≈ 1.111 | Abs ≈ 2.215
+  - Worst tournament (by Signed): Dehscension XLVI.csv -> 0-2 | Signed ≈ -1.042 | Abs ≈ 1.042

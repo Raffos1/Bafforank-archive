@@ -1,101 +1,101 @@
 Report per Bosco (#21) (#19)
-Ability: 9.6090
-Data head-to-head: 20-12-2026
+Ability: 9.4395
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 1-10 (9.1%)
-Record vs Top 50 ITA: 3-10 (23.1%)
+Record vs Top 50 ITA: 5-10 (33.3%)
 Record vs Tutti: 38-20 (65.5%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs firstbones                (#13) | 1-0 (w=1.50-0.00) | Loss ≈ 1.914 | Vitt Tot ≈ 1.081 (Med ≈ 0.721) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.081 (Med ≈ 0.721) | Tournaments: Next Level - Chapter 5
+vs firstbones                (#13) | 1-0 (w=1.50-0.00) | Loss ≈ 1.626 | Vitt Tot ≈ 0.993 (Med ≈ 0.662) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.993 (Med ≈ 0.662) | Tournaments: Next Level - Chapter 5
   Tournaments by impact (most -> least):
-    - Next Level - Chapter 5: 1-0 (w=1.50-0.00) | Tot ≈ 1.081 (W ≈ 1.081, L ≈ -0.000)
-vs Zhab                      (#41) | 1-0 (w=2.50-0.00) | Loss ≈ 0.652 | Vitt Tot ≈ 0.574 (Med ≈ 0.230) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.574 (Med ≈ 0.230) | Tournaments: Smash Masterclass 6
+    - Next Level - Chapter 5: 1-0 (w=1.50-0.00) | Tot ≈ 0.993 (W ≈ 0.993, L ≈ -0.000)
+vs Zhab                      (#38) | 1-0 (w=2.50-0.00) | Loss ≈ 0.848 | Vitt Tot ≈ 0.719 (Med ≈ 0.288) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.719 (Med ≈ 0.288) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.574 (W ≈ 0.574, L ≈ -0.000)
-vs Francyyy                  (#46) | 1-0 (w=1.50-0.00) | Loss ≈ 0.373 | Vitt Tot ≈ 0.330 (Med ≈ 0.220) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.330 (Med ≈ 0.220) | Tournaments: Next Level - Chapter 5
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.719 (W ≈ 0.719, L ≈ -0.000)
+vs Francyyy                  (#44) | 1-0 (w=1.50-0.00) | Loss ≈ 0.405 | Vitt Tot ≈ 0.355 (Med ≈ 0.236) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.355 (Med ≈ 0.236) | Tournaments: Next Level - Chapter 5
   Tournaments by impact (most -> least):
-    - Next Level - Chapter 5: 1-0 (w=1.50-0.00) | Tot ≈ 0.330 (W ≈ 0.330, L ≈ -0.000)
-vs EdgyKing                  (#70) | 1-0 (w=2.50-0.00) | Loss ≈ 0.303 | Vitt Tot ≈ 0.286 (Med ≈ 0.114) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.286 (Med ≈ 0.114) | Tournaments: Smash Masterclass 6
+    - Next Level - Chapter 5: 1-0 (w=1.50-0.00) | Tot ≈ 0.355 (W ≈ 0.355, L ≈ -0.000)
+vs Loewe                     (#55) | 2-0 (w=2.00-0.00) | Loss ≈ 0.271 | Vitt Tot ≈ 0.254 (Med ≈ 0.127) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.254 (Med ≈ 0.127) | Tournaments: Victory Road 41
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.286 (W ≈ 0.286, L ≈ -0.000)
-vs Loewe                     (#66) | 2-0 (w=2.00-0.00) | Loss ≈ 0.200 | Vitt Tot ≈ 0.190 (Med ≈ 0.095) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.190 (Med ≈ 0.095) | Tournaments: Victory Road 41
+    - Victory Road 41: 2-0 (w=2.00-0.00) | Tot ≈ 0.254 (W ≈ 0.254, L ≈ -0.000)
+vs EdgyKing                  (#79) | 1-0 (w=2.50-0.00) | Loss ≈ 0.220 | Vitt Tot ≈ 0.210 (Med ≈ 0.084) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.210 (Med ≈ 0.084) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Victory Road 41: 2-0 (w=2.00-0.00) | Tot ≈ 0.190 (W ≈ 0.190, L ≈ -0.000)
-vs Tamenko                   (#76) | 1-0 (w=1.50-0.00) | Loss ≈ 0.105 | Vitt Tot ≈ 0.102 (Med ≈ 0.068) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.102 (Med ≈ 0.068) | Tournaments: Next Level - Chapter 5
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.210 (W ≈ 0.210, L ≈ -0.000)
+vs Tamenko                   (#77) | 1-0 (w=1.50-0.00) | Loss ≈ 0.104 | Vitt Tot ≈ 0.101 (Med ≈ 0.067) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.101 (Med ≈ 0.067) | Tournaments: Next Level - Chapter 5
   Tournaments by impact (most -> least):
-    - Next Level - Chapter 5: 1-0 (w=1.50-0.00) | Tot ≈ 0.102 (W ≈ 0.102, L ≈ -0.000)
-vs IDK                       (#72) | 1-0 (w=1.00-0.00) | Loss ≈ 0.080 | Vitt Tot ≈ 0.077 (Med ≈ 0.077) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.077 (Med ≈ 0.077) | Tournaments: Victory Road 44
+    - Next Level - Chapter 5: 1-0 (w=1.50-0.00) | Tot ≈ 0.101 (W ≈ 0.101, L ≈ -0.000)
+vs IDK                       (#72) | 1-0 (w=1.00-0.00) | Loss ≈ 0.082 | Vitt Tot ≈ 0.079 (Med ≈ 0.079) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.079 (Med ≈ 0.079) | Tournaments: Victory Road 44
   Tournaments by impact (most -> least):
-    - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.077 (W ≈ 0.077, L ≈ -0.000)
-vs Yazbat                    (#96) | 1-0 (w=1.00-0.00) | Loss ≈ 0.037 | Vitt Tot ≈ 0.036 (Med ≈ 0.036) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.036 (Med ≈ 0.036) | Tournaments: Victory Road 45
+    - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.079 (W ≈ 0.079, L ≈ -0.000)
+vs Yazbat                    (#91) | 1-0 (w=1.00-0.00) | Loss ≈ 0.043 | Vitt Tot ≈ 0.042 (Med ≈ 0.042) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.042 (Med ≈ 0.042) | Tournaments: Victory Road 45
   Tournaments by impact (most -> least):
-    - Victory Road 45: 1-0 (w=1.00-0.00) | Tot ≈ 0.036 (W ≈ 0.036, L ≈ -0.000)
-vs Olaf                      (#115) | 1-0 (w=1.00-0.00) | Loss ≈ 0.020 | Vitt Tot ≈ 0.020 (Med ≈ 0.020) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.020 (Med ≈ 0.020) | Tournaments: Victory Road 45
+    - Victory Road 45: 1-0 (w=1.00-0.00) | Tot ≈ 0.042 (W ≈ 0.042, L ≈ -0.000)
+vs Olaf                      (#115) | 1-0 (w=1.00-0.00) | Loss ≈ 0.023 | Vitt Tot ≈ 0.022 (Med ≈ 0.022) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.022 (Med ≈ 0.022) | Tournaments: Victory Road 45
   Tournaments by impact (most -> least):
-    - Victory Road 45: 1-0 (w=1.00-0.00) | Tot ≈ 0.020 (W ≈ 0.020, L ≈ -0.000)
-vs LorenzoMS                 (#118) | 1-0 (w=1.00-0.00) | Loss ≈ 0.019 | Vitt Tot ≈ 0.019 (Med ≈ 0.019) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.019 (Med ≈ 0.019) | Tournaments: Victory Road 44
+    - Victory Road 45: 1-0 (w=1.00-0.00) | Tot ≈ 0.022 (W ≈ 0.022, L ≈ -0.000)
+vs LorenzoMS                 (#122) | 1-0 (w=1.00-0.00) | Loss ≈ 0.020 | Vitt Tot ≈ 0.020 (Med ≈ 0.020) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.020 (Med ≈ 0.020) | Tournaments: Victory Road 44
   Tournaments by impact (most -> least):
-    - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.019 (W ≈ 0.019, L ≈ -0.000)
-vs AeroPancake               (#132) | 1-0 (w=1.00-0.00) | Loss ≈ 0.014 | Vitt Tot ≈ 0.014 (Med ≈ 0.014) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.014 (Med ≈ 0.014) | Tournaments: Victory Road 45
+    - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.020 (W ≈ 0.020, L ≈ -0.000)
+vs AeroPancake               (#135) | 1-0 (w=1.00-0.00) | Loss ≈ 0.014 | Vitt Tot ≈ 0.014 (Med ≈ 0.014) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.014 (Med ≈ 0.014) | Tournaments: Victory Road 45
   Tournaments by impact (most -> least):
     - Victory Road 45: 1-0 (w=1.00-0.00) | Tot ≈ 0.014 (W ≈ 0.014, L ≈ -0.000)
-vs Sparkyy                   (#150) | 1-0 (w=1.00-0.00) | Loss ≈ 0.009 | Vitt Tot ≈ 0.009 (Med ≈ 0.009) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.009 (Med ≈ 0.009) | Tournaments: Victory Road 41
+vs Sparkyy                   (#152) | 1-0 (w=1.00-0.00) | Loss ≈ 0.010 | Vitt Tot ≈ 0.010 (Med ≈ 0.010) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.010 (Med ≈ 0.010) | Tournaments: Victory Road 41
   Tournaments by impact (most -> least):
-    - Victory Road 41: 1-0 (w=1.00-0.00) | Tot ≈ 0.009 (W ≈ 0.009, L ≈ -0.000)
-vs Draglen                   (#155) | 1-0 (w=1.00-0.00) | Loss ≈ 0.006 | Vitt Tot ≈ 0.006 (Med ≈ 0.006) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.006 (Med ≈ 0.006) | Tournaments: Victory Road 44
+    - Victory Road 41: 1-0 (w=1.00-0.00) | Tot ≈ 0.010 (W ≈ 0.010, L ≈ -0.000)
+vs Draglen                   (#153) | 1-0 (w=1.00-0.00) | Loss ≈ 0.008 | Vitt Tot ≈ 0.008 (Med ≈ 0.008) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.008 (Med ≈ 0.008) | Tournaments: Victory Road 44
   Tournaments by impact (most -> least):
-    - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.006 (W ≈ 0.006, L ≈ -0.000)
-vs Ikleos                    (#164) | 1-0 (w=1.00-0.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.004 (Med ≈ 0.004) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.004 (Med ≈ 0.004) | Tournaments: Victory Road 44
+    - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.008 (W ≈ 0.008, L ≈ -0.000)
+vs Ikleos                    (#166) | 1-0 (w=1.00-0.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.005 (Med ≈ 0.005) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.005 (Med ≈ 0.005) | Tournaments: Victory Road 44
   Tournaments by impact (most -> least):
-    - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.004 (W ≈ 0.004, L ≈ -0.000)
-vs Harmonia                  (#260) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Victory Road 45
+    - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.005 (W ≈ 0.005, L ≈ -0.000)
+vs Harmonia                  (#257) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Victory Road 45
   Tournaments by impact (most -> least):
     - Victory Road 45: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Kereven                   (#304) | 1-0 (w=2.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Masterclass 6
+vs Kereven                   (#306) | 1-0 (w=2.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Centipede                 (#305) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Next Level - Chapter 5
+vs Centipede                 (#310) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Next Level - Chapter 5
   Tournaments by impact (most -> least):
     - Next Level - Chapter 5: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Mirai19                   (#406) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Victory Road 41
+vs Mirai19                   (#403) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Victory Road 41
   Tournaments by impact (most -> least):
     - Victory Road 41: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs RaffoBaffo                (#10) | 0-1 (w=0.00-1.50) | Loss ≈ 0.287 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.261 (Med ≈ -0.174) | Tot ≈ -0.261 (Med ≈ -0.174) | Tournaments: Next Level - Chapter 5
+vs RaffoBaffo                (#10) | 0-1 (w=0.00-1.50) | Loss ≈ 0.286 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.260 (Med ≈ -0.174) | Tot ≈ -0.260 (Med ≈ -0.174) | Tournaments: Next Level - Chapter 5
   Tournaments by impact (most -> least):
-    - Next Level - Chapter 5: 0-1 (w=0.00-1.50) | Tot ≈ -0.261 (W ≈ 0.000, L ≈ -0.261)
-vs Paky                      (#8) | 0-1 (w=0.00-2.50) | Loss ≈ 0.324 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.304 (Med ≈ -0.122) | Tot ≈ -0.304 (Med ≈ -0.122) | Tournaments: Smash Masterclass 6
+    - Next Level - Chapter 5: 0-1 (w=0.00-1.50) | Tot ≈ -0.260 (W ≈ 0.000, L ≈ -0.260)
+vs Paky                      (#7) | 0-1 (w=0.00-2.50) | Loss ≈ 0.318 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.299 (Med ≈ -0.120) | Tot ≈ -0.299 (Med ≈ -0.120) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.304 (W ≈ 0.000, L ≈ -0.304)
-vs Shad                      (#9) | 0-7 (w=0.00-7.50) | Loss ≈ 1.160 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.075 (Med ≈ -0.143) | Tot ≈ -1.075 (Med ≈ -0.143) | Tournaments: Next Level - Chapter 5, Victory Road 41, Victory Road 44, Victory Road 45
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.299 (W ≈ 0.000, L ≈ -0.299)
+vs Shad                      (#9) | 0-7 (w=0.00-7.50) | Loss ≈ 1.139 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.056 (Med ≈ -0.141) | Tot ≈ -1.056 (Med ≈ -0.141) | Tournaments: Next Level - Chapter 5, Victory Road 41, Victory Road 44, Victory Road 45
   Tournaments by impact (most -> least):
-    - Next Level - Chapter 5: 0-1 (w=0.00-1.50) | Tot ≈ -0.215 (W ≈ 0.000, L ≈ -0.215)
-    - Victory Road 41: 0-2 (w=0.00-2.00) | Tot ≈ -0.287 (W ≈ 0.000, L ≈ -0.287)
-    - Victory Road 44: 0-2 (w=0.00-2.00) | Tot ≈ -0.287 (W ≈ 0.000, L ≈ -0.287)
-    - Victory Road 45: 0-2 (w=0.00-2.00) | Tot ≈ -0.287 (W ≈ 0.000, L ≈ -0.287)
-vs Sasyzza                   (#17) | 0-1 (w=0.00-2.50) | Loss ≈ 1.461 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.107 (Med ≈ -0.443) | Tot ≈ -1.107 (Med ≈ -0.443) | Tournaments: Smash Masterclass 6
+    - Next Level - Chapter 5: 0-1 (w=0.00-1.50) | Tot ≈ -0.211 (W ≈ 0.000, L ≈ -0.211)
+    - Victory Road 41: 0-2 (w=0.00-2.00) | Tot ≈ -0.282 (W ≈ 0.000, L ≈ -0.282)
+    - Victory Road 44: 0-2 (w=0.00-2.00) | Tot ≈ -0.282 (W ≈ 0.000, L ≈ -0.282)
+    - Victory Road 45: 0-2 (w=0.00-2.00) | Tot ≈ -0.282 (W ≈ 0.000, L ≈ -0.282)
+vs Sasyzza                   (#20) | 0-1 (w=0.00-2.50) | Loss ≈ 1.664 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.215 (Med ≈ -0.486) | Tot ≈ -1.215 (Med ≈ -0.486) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -1.107 (W ≈ 0.000, L ≈ -1.107)
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -1.215 (W ≈ 0.000, L ≈ -1.215)
 
 Tournament summary (by absolute impact):
-  - Smash Masterclass 6: 3-2 (w=7.50-5.00) | Abs ≈ 2.271 | Signed ≈ -0.551
-  - Next Level - Chapter 5: 4-2 (w=6.00-3.00) | Abs ≈ 1.989 | Signed ≈ 1.037
-  - Victory Road 41: 4-2 (w=4.00-2.00) | Abs ≈ 0.486 | Signed ≈ -0.088
-  - Victory Road 44: 4-2 (w=4.00-2.00) | Abs ≈ 0.393 | Signed ≈ -0.180
-  - Victory Road 45: 4-2 (w=4.00-2.00) | Abs ≈ 0.357 | Signed ≈ -0.216
-Total sets across tournaments: 29 | Total signed impact ≈ 0.002 | Total abs impact ≈ 5.496
+  - Smash Masterclass 6: 3-2 (w=7.50-5.00) | Abs ≈ 2.444 | Signed ≈ -0.584
+  - Next Level - Chapter 5: 4-2 (w=6.00-3.00) | Abs ≈ 1.920 | Signed ≈ 0.977
+  - Victory Road 41: 4-2 (w=4.00-2.00) | Abs ≈ 0.546 | Signed ≈ -0.018
+  - Victory Road 44: 4-2 (w=4.00-2.00) | Abs ≈ 0.393 | Signed ≈ -0.170
+  - Victory Road 45: 4-2 (w=4.00-2.00) | Abs ≈ 0.360 | Signed ≈ -0.203
+Total sets across tournaments: 29 | Total signed impact ≈ 0.002 | Total abs impact ≈ 5.663
 
 Tournaments by signed impact (best -> worst):
-  - Next Level - Chapter 5: 4-2 | Signed ≈ 1.037 | Abs ≈ 1.989
-  - Victory Road 41: 4-2 | Signed ≈ -0.088 | Abs ≈ 0.486
-  - Victory Road 44: 4-2 | Signed ≈ -0.180 | Abs ≈ 0.393
-  - Victory Road 45: 4-2 | Signed ≈ -0.216 | Abs ≈ 0.357
-  - Smash Masterclass 6: 3-2 | Signed ≈ -0.551 | Abs ≈ 2.271
+  - Next Level - Chapter 5: 4-2 | Signed ≈ 0.977 | Abs ≈ 1.920
+  - Victory Road 41: 4-2 | Signed ≈ -0.018 | Abs ≈ 0.546
+  - Victory Road 44: 4-2 | Signed ≈ -0.170 | Abs ≈ 0.393
+  - Victory Road 45: 4-2 | Signed ≈ -0.203 | Abs ≈ 0.360
+  - Smash Masterclass 6: 3-2 | Signed ≈ -0.584 | Abs ≈ 2.444
 
 Quick summary:
-  - Most impactful (by Abs): Smash Masterclass 6.csv -> 3-2 | Abs ≈ 2.271 | Signed ≈ -0.551
-  - Best tournament (by Signed): Next Level - Chapter 5.csv -> 4-2 | Signed ≈ 1.037 | Abs ≈ 1.989
-  - Worst tournament (by Signed): Smash Masterclass 6.csv -> 3-2 | Signed ≈ -0.551 | Abs ≈ 2.271
+  - Most impactful (by Abs): Smash Masterclass 6.csv -> 3-2 | Abs ≈ 2.444 | Signed ≈ -0.584
+  - Best tournament (by Signed): Next Level - Chapter 5.csv -> 4-2 | Signed ≈ 0.977 | Abs ≈ 1.920
+  - Worst tournament (by Signed): Smash Masterclass 6.csv -> 3-2 | Signed ≈ -0.584 | Abs ≈ 2.444

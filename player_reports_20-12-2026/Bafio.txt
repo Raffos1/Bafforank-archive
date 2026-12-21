@@ -1,6 +1,6 @@
-Report per Bafio (#49) (#44)
-Ability: 7.9895
-Data head-to-head: 20-12-2026
+Report per Bafio (#48) (#43)
+Ability: 7.8643
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -10,81 +10,81 @@ Record vs Tutti: 32-20 (61.5%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Omega                     (#23) | 1-1 (w=1.00-1.50) | Loss ≈ 1.948 | Vitt Tot ≈ 0.801 (Med ≈ 0.801) | Sconf Tot ≈ -0.298 (Med ≈ -0.199) | Tot ≈ 0.503 (Med ≈ 0.201) | Tournaments: StraSmash #22, The Great Office Onslaught - Sabato
+vs Omega                     (#24) | 1-1 (w=1.00-1.50) | Loss ≈ 1.970 | Vitt Tot ≈ 0.808 (Med ≈ 0.808) | Sconf Tot ≈ -0.288 (Med ≈ -0.192) | Tot ≈ 0.520 (Med ≈ 0.208) | Tournaments: StraSmash #22, The Great Office Onslaught - Sabato
   Tournaments by impact (most -> least):
-    - The Great Office Onslaught - Sabato: 1-0 (w=1.00-0.00) | Tot ≈ 0.801 (W ≈ 0.801, L ≈ -0.000)
-    - StraSmash #22: 0-1 (w=0.00-1.50) | Tot ≈ -0.298 (W ≈ 0.000, L ≈ -0.298)
-vs Orochix                   (#69) | 4-1 (w=4.50-1.50) | Loss ≈ 3.427 | Vitt Tot ≈ 1.397 (Med ≈ 0.311) | Sconf Tot ≈ -1.034 (Med ≈ -0.689) | Tot ≈ 0.363 (Med ≈ 0.061) | Tournaments: SUP#34 Spicy Ultimate Party, StraSmash #21, The Great Office Onslaught - Domenica, The Great Office Onslaught - Sabato
+    - The Great Office Onslaught - Sabato: 1-0 (w=1.00-0.00) | Tot ≈ 0.808 (W ≈ 0.808, L ≈ -0.000)
+    - StraSmash #22: 0-1 (w=0.00-1.50) | Tot ≈ -0.288 (W ≈ 0.000, L ≈ -0.288)
+vs Orochix                   (#68) | 4-1 (w=4.50-1.50) | Loss ≈ 3.438 | Vitt Tot ≈ 1.425 (Med ≈ 0.317) | Sconf Tot ≈ -1.025 (Med ≈ -0.683) | Tot ≈ 0.400 (Med ≈ 0.067) | Tournaments: SUP#34 Spicy Ultimate Party, StraSmash #21, The Great Office Onslaught - Domenica, The Great Office Onslaught - Sabato
   Tournaments by impact (most -> least):
-    - StraSmash #21: 2-0 (w=2.00-0.00) | Tot ≈ 0.621 (W ≈ 0.621, L ≈ -0.000)
-    - SUP#34 Spicy Ultimate Party: 1-0 (w=1.50-0.00) | Tot ≈ 0.466 (W ≈ 0.466, L ≈ -0.000)
-    - The Great Office Onslaught - Sabato: 1-0 (w=1.00-0.00) | Tot ≈ 0.311 (W ≈ 0.311, L ≈ -0.000)
-    - The Great Office Onslaught - Domenica: 0-1 (w=0.00-1.50) | Tot ≈ -1.034 (W ≈ 0.000, L ≈ -1.034)
-vs ARTIC                     (#103) | 1-0 (w=1.50-0.00) | Loss ≈ 0.268 | Vitt Tot ≈ 0.245 (Med ≈ 0.164) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.245 (Med ≈ 0.164) | Tournaments: SUP#34 Spicy Ultimate Party
+    - StraSmash #21: 2-0 (w=2.00-0.00) | Tot ≈ 0.633 (W ≈ 0.633, L ≈ -0.000)
+    - SUP#34 Spicy Ultimate Party: 1-0 (w=1.50-0.00) | Tot ≈ 0.475 (W ≈ 0.475, L ≈ -0.000)
+    - The Great Office Onslaught - Sabato: 1-0 (w=1.00-0.00) | Tot ≈ 0.317 (W ≈ 0.317, L ≈ -0.000)
+    - The Great Office Onslaught - Domenica: 0-1 (w=0.00-1.50) | Tot ≈ -1.025 (W ≈ 0.000, L ≈ -1.025)
+vs ARTIC                     (#106) | 1-0 (w=1.50-0.00) | Loss ≈ 0.271 | Vitt Tot ≈ 0.248 (Med ≈ 0.165) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.248 (Med ≈ 0.165) | Tournaments: SUP#34 Spicy Ultimate Party
   Tournaments by impact (most -> least):
-    - SUP#34 Spicy Ultimate Party: 1-0 (w=1.50-0.00) | Tot ≈ 0.245 (W ≈ 0.245, L ≈ -0.000)
-vs Naked_Sora                (#104) | 1-0 (w=1.00-0.00) | Loss ≈ 0.162 | Vitt Tot ≈ 0.149 (Med ≈ 0.149) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.149 (Med ≈ 0.149) | Tournaments: StraSmash #21
+    - SUP#34 Spicy Ultimate Party: 1-0 (w=1.50-0.00) | Tot ≈ 0.248 (W ≈ 0.248, L ≈ -0.000)
+vs Naked_Sora                (#109) | 1-0 (w=1.00-0.00) | Loss ≈ 0.168 | Vitt Tot ≈ 0.155 (Med ≈ 0.155) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.155 (Med ≈ 0.155) | Tournaments: StraSmash #21
   Tournaments by impact (most -> least):
-    - StraSmash #21: 1-0 (w=1.00-0.00) | Tot ≈ 0.149 (W ≈ 0.149, L ≈ -0.000)
-vs Tiger                     (#144) | 2-0 (w=2.50-0.00) | Loss ≈ 0.103 | Vitt Tot ≈ 0.100 (Med ≈ 0.040) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.100 (Med ≈ 0.040) | Tournaments: The Great Office Onslaught - Domenica, The Great Office Onslaught - Sabato
+    - StraSmash #21: 1-0 (w=1.00-0.00) | Tot ≈ 0.155 (W ≈ 0.155, L ≈ -0.000)
+vs Tiger                     (#145) | 2-0 (w=2.50-0.00) | Loss ≈ 0.112 | Vitt Tot ≈ 0.110 (Med ≈ 0.044) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.110 (Med ≈ 0.044) | Tournaments: The Great Office Onslaught - Domenica, The Great Office Onslaught - Sabato
   Tournaments by impact (most -> least):
-    - The Great Office Onslaught - Domenica: 1-0 (w=1.50-0.00) | Tot ≈ 0.060 (W ≈ 0.060, L ≈ -0.000)
-    - The Great Office Onslaught - Sabato: 1-0 (w=1.00-0.00) | Tot ≈ 0.040 (W ≈ 0.040, L ≈ -0.000)
-vs Monald                    (#142) | 1-0 (w=1.50-0.00) | Loss ≈ 0.101 | Vitt Tot ≈ 0.098 (Med ≈ 0.065) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.098 (Med ≈ 0.065) | Tournaments: The Great Office Onslaught - Domenica
+    - The Great Office Onslaught - Domenica: 1-0 (w=1.50-0.00) | Tot ≈ 0.066 (W ≈ 0.066, L ≈ -0.000)
+    - The Great Office Onslaught - Sabato: 1-0 (w=1.00-0.00) | Tot ≈ 0.044 (W ≈ 0.044, L ≈ -0.000)
+vs Monald                    (#146) | 1-0 (w=1.50-0.00) | Loss ≈ 0.106 | Vitt Tot ≈ 0.102 (Med ≈ 0.068) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.102 (Med ≈ 0.068) | Tournaments: The Great Office Onslaught - Domenica
   Tournaments by impact (most -> least):
-    - The Great Office Onslaught - Domenica: 1-0 (w=1.50-0.00) | Tot ≈ 0.098 (W ≈ 0.098, L ≈ -0.000)
-vs Meredith                  (#145) | 1-0 (w=1.00-0.00) | Loss ≈ 0.064 | Vitt Tot ≈ 0.062 (Med ≈ 0.062) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.062 (Med ≈ 0.062) | Tournaments: The Great Office Onslaught - Sabato
+    - The Great Office Onslaught - Domenica: 1-0 (w=1.50-0.00) | Tot ≈ 0.102 (W ≈ 0.102, L ≈ -0.000)
+vs Meredith                  (#147) | 1-0 (w=1.00-0.00) | Loss ≈ 0.067 | Vitt Tot ≈ 0.064 (Med ≈ 0.064) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.064 (Med ≈ 0.064) | Tournaments: The Great Office Onslaught - Sabato
   Tournaments by impact (most -> least):
-    - The Great Office Onslaught - Sabato: 1-0 (w=1.00-0.00) | Tot ≈ 0.062 (W ≈ 0.062, L ≈ -0.000)
-vs Ligrefet                  (#172) | 1-0 (w=1.00-0.00) | Loss ≈ 0.017 | Vitt Tot ≈ 0.017 (Med ≈ 0.017) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.017 (Med ≈ 0.017) | Tournaments: The Great Office Onslaught - Sabato
+    - The Great Office Onslaught - Sabato: 1-0 (w=1.00-0.00) | Tot ≈ 0.064 (W ≈ 0.064, L ≈ -0.000)
+vs Ligrefet                  (#174) | 1-0 (w=1.00-0.00) | Loss ≈ 0.019 | Vitt Tot ≈ 0.018 (Med ≈ 0.018) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.018 (Med ≈ 0.018) | Tournaments: The Great Office Onslaught - Sabato
   Tournaments by impact (most -> least):
-    - The Great Office Onslaught - Sabato: 1-0 (w=1.00-0.00) | Tot ≈ 0.017 (W ≈ 0.017, L ≈ -0.000)
-vs ShiYa                     (#224) | 2-0 (w=2.50-0.00) | Loss ≈ 0.008 | Vitt Tot ≈ 0.008 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.008 (Med ≈ 0.003) | Tournaments: StraSmash #21, StraSmash #22
+    - The Great Office Onslaught - Sabato: 1-0 (w=1.00-0.00) | Tot ≈ 0.018 (W ≈ 0.018, L ≈ -0.000)
+vs ShiYa                     (#226) | 2-0 (w=2.50-0.00) | Loss ≈ 0.008 | Vitt Tot ≈ 0.008 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.008 (Med ≈ 0.003) | Tournaments: StraSmash #21, StraSmash #22
   Tournaments by impact (most -> least):
     - StraSmash #22: 1-0 (w=1.50-0.00) | Tot ≈ 0.005 (W ≈ 0.005, L ≈ -0.000)
     - StraSmash #21: 1-0 (w=1.00-0.00) | Tot ≈ 0.003 (W ≈ 0.003, L ≈ -0.000)
-vs Genga                     (#255) | 1-0 (w=1.50-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: SUP#34 Spicy Ultimate Party
+vs Genga                     (#261) | 1-0 (w=1.50-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: SUP#34 Spicy Ultimate Party
   Tournaments by impact (most -> least):
     - SUP#34 Spicy Ultimate Party: 1-0 (w=1.50-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
-vs Ringo_                    (#265) | 1-0 (w=1.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: StraSmash #22
+vs Ringo_                    (#267) | 1-0 (w=1.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: StraSmash #22
   Tournaments by impact (most -> least):
     - StraSmash #22: 1-0 (w=1.50-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs Paky                      (#8) | 0-1 (w=0.00-1.50) | Loss ≈ 0.041 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.040 (Med ≈ -0.027) | Tot ≈ -0.040 (Med ≈ -0.027) | Tournaments: StraSmash #22
+vs Paky                      (#7) | 0-1 (w=0.00-1.50) | Loss ≈ 0.042 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.041 (Med ≈ -0.027) | Tot ≈ -0.041 (Med ≈ -0.027) | Tournaments: StraSmash #22
   Tournaments by impact (most -> least):
-    - StraSmash #22: 0-1 (w=0.00-1.50) | Tot ≈ -0.040 (W ≈ 0.000, L ≈ -0.040)
-vs RaffoBaffo                (#10) | 0-1 (w=0.00-1.00) | Loss ≈ 0.041 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.040 (Med ≈ -0.040) | Tot ≈ -0.040 (Med ≈ -0.040) | Tournaments: The Great Office Onslaught - Sabato
+    - StraSmash #22: 0-1 (w=0.00-1.50) | Tot ≈ -0.041 (W ≈ 0.000, L ≈ -0.041)
+vs RaffoBaffo                (#10) | 0-1 (w=0.00-1.00) | Loss ≈ 0.043 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.042 (Med ≈ -0.042) | Tot ≈ -0.042 (Med ≈ -0.042) | Tournaments: The Great Office Onslaught - Sabato
   Tournaments by impact (most -> least):
-    - The Great Office Onslaught - Sabato: 0-1 (w=0.00-1.00) | Tot ≈ -0.040 (W ≈ 0.000, L ≈ -0.040)
+    - The Great Office Onslaught - Sabato: 0-1 (w=0.00-1.00) | Tot ≈ -0.042 (W ≈ 0.000, L ≈ -0.042)
 vs GANDIX                    (#6) | 0-2 (w=0.00-2.00) | Loss ≈ 0.055 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.054 (Med ≈ -0.027) | Tot ≈ -0.054 (Med ≈ -0.027) | Tournaments: StraSmash #21
   Tournaments by impact (most -> least):
     - StraSmash #21: 0-2 (w=0.00-2.00) | Tot ≈ -0.054 (W ≈ 0.000, L ≈ -0.054)
-vs Ryng                      (#11) | 0-2 (w=0.00-2.50) | Loss ≈ 0.166 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.160 (Med ≈ -0.064) | Tot ≈ -0.160 (Med ≈ -0.064) | Tournaments: The Great Office Onslaught - Domenica, The Great Office Onslaught - Sabato
+vs Ryng                      (#11) | 0-2 (w=0.00-2.50) | Loss ≈ 0.175 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.169 (Med ≈ -0.067) | Tot ≈ -0.169 (Med ≈ -0.067) | Tournaments: The Great Office Onslaught - Domenica, The Great Office Onslaught - Sabato
   Tournaments by impact (most -> least):
-    - The Great Office Onslaught - Sabato: 0-1 (w=0.00-1.00) | Tot ≈ -0.064 (W ≈ 0.000, L ≈ -0.064)
-    - The Great Office Onslaught - Domenica: 0-1 (w=0.00-1.50) | Tot ≈ -0.096 (W ≈ 0.000, L ≈ -0.096)
-vs DaSquid                   (#58) | 0-1 (w=0.00-1.50) | Loss ≈ 0.808 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.625 (Med ≈ -0.416) | Tot ≈ -0.625 (Med ≈ -0.416) | Tournaments: SUP#34 Spicy Ultimate Party
+    - The Great Office Onslaught - Sabato: 0-1 (w=0.00-1.00) | Tot ≈ -0.067 (W ≈ 0.000, L ≈ -0.067)
+    - The Great Office Onslaught - Domenica: 0-1 (w=0.00-1.50) | Tot ≈ -0.101 (W ≈ 0.000, L ≈ -0.101)
+vs DaSquid                   (#61) | 0-1 (w=0.00-1.50) | Loss ≈ 0.840 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.643 (Med ≈ -0.429) | Tot ≈ -0.643 (Med ≈ -0.429) | Tournaments: SUP#34 Spicy Ultimate Party
   Tournaments by impact (most -> least):
-    - SUP#34 Spicy Ultimate Party: 0-1 (w=0.00-1.50) | Tot ≈ -0.625 (W ≈ 0.000, L ≈ -0.625)
-vs MVarmata                  (#47) | 0-1 (w=0.00-1.50) | Loss ≈ 0.813 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.628 (Med ≈ -0.419) | Tot ≈ -0.628 (Med ≈ -0.419) | Tournaments: SUP#34 Spicy Ultimate Party
+    - SUP#34 Spicy Ultimate Party: 0-1 (w=0.00-1.50) | Tot ≈ -0.643 (W ≈ 0.000, L ≈ -0.643)
+vs MVarmata                  (#47) | 0-1 (w=0.00-1.50) | Loss ≈ 0.902 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.678 (Med ≈ -0.452) | Tot ≈ -0.678 (Med ≈ -0.452) | Tournaments: SUP#34 Spicy Ultimate Party
   Tournaments by impact (most -> least):
-    - SUP#34 Spicy Ultimate Party: 0-1 (w=0.00-1.50) | Tot ≈ -0.628 (W ≈ 0.000, L ≈ -0.628)
+    - SUP#34 Spicy Ultimate Party: 0-1 (w=0.00-1.50) | Tot ≈ -0.678 (W ≈ 0.000, L ≈ -0.678)
 
 Tournament summary (by absolute impact):
-  - SUP#34 Spicy Ultimate Party: 3-2 (w=4.50-3.00) | Abs ≈ 1.965 | Signed ≈ -0.540
-  - The Great Office Onslaught - Sabato: 5-2 (w=5.00-2.00) | Abs ≈ 1.335 | Signed ≈ 1.127
-  - The Great Office Onslaught - Domenica: 2-2 (w=3.00-3.00) | Abs ≈ 1.288 | Signed ≈ -0.972
-  - StraSmash #21: 4-2 (w=4.00-2.00) | Abs ≈ 0.828 | Signed ≈ 0.719
-  - StraSmash #22: 2-2 (w=3.00-3.00) | Abs ≈ 0.344 | Signed ≈ -0.332
-Total sets across tournaments: 26 | Total signed impact ≈ 0.002 | Total abs impact ≈ 5.760
+  - SUP#34 Spicy Ultimate Party: 3-2 (w=4.50-3.00) | Abs ≈ 2.046 | Signed ≈ -0.597
+  - The Great Office Onslaught - Sabato: 5-2 (w=5.00-2.00) | Abs ≈ 1.361 | Signed ≈ 1.142
+  - The Great Office Onslaught - Domenica: 2-2 (w=3.00-3.00) | Abs ≈ 1.294 | Signed ≈ -0.958
+  - StraSmash #21: 4-2 (w=4.00-2.00) | Abs ≈ 0.846 | Signed ≈ 0.737
+  - StraSmash #22: 2-2 (w=3.00-3.00) | Abs ≈ 0.335 | Signed ≈ -0.323
+Total sets across tournaments: 26 | Total signed impact ≈ 0.002 | Total abs impact ≈ 5.881
 
 Tournaments by signed impact (best -> worst):
-  - The Great Office Onslaught - Sabato: 5-2 | Signed ≈ 1.127 | Abs ≈ 1.335
-  - StraSmash #21: 4-2 | Signed ≈ 0.719 | Abs ≈ 0.828
-  - StraSmash #22: 2-2 | Signed ≈ -0.332 | Abs ≈ 0.344
-  - SUP#34 Spicy Ultimate Party: 3-2 | Signed ≈ -0.540 | Abs ≈ 1.965
-  - The Great Office Onslaught - Domenica: 2-2 | Signed ≈ -0.972 | Abs ≈ 1.288
+  - The Great Office Onslaught - Sabato: 5-2 | Signed ≈ 1.142 | Abs ≈ 1.361
+  - StraSmash #21: 4-2 | Signed ≈ 0.737 | Abs ≈ 0.846
+  - StraSmash #22: 2-2 | Signed ≈ -0.323 | Abs ≈ 0.335
+  - SUP#34 Spicy Ultimate Party: 3-2 | Signed ≈ -0.597 | Abs ≈ 2.046
+  - The Great Office Onslaught - Domenica: 2-2 | Signed ≈ -0.958 | Abs ≈ 1.294
 
 Quick summary:
-  - Most impactful (by Abs): SUP#34 Spicy Ultimate Party.csv -> 3-2 | Abs ≈ 1.965 | Signed ≈ -0.540
-  - Best tournament (by Signed): The Great Office Onslaught - Sabato.csv -> 5-2 | Signed ≈ 1.127 | Abs ≈ 1.335
-  - Worst tournament (by Signed): The Great Office Onslaught - Domenica.csv -> 2-2 | Signed ≈ -0.972 | Abs ≈ 1.288
+  - Most impactful (by Abs): SUP#34 Spicy Ultimate Party.csv -> 3-2 | Abs ≈ 2.046 | Signed ≈ -0.597
+  - Best tournament (by Signed): The Great Office Onslaught - Sabato.csv -> 5-2 | Signed ≈ 1.142 | Abs ≈ 1.361
+  - Worst tournament (by Signed): The Great Office Onslaught - Domenica.csv -> 2-2 | Signed ≈ -0.958 | Abs ≈ 1.294

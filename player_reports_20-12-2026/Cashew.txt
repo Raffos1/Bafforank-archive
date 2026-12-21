@@ -1,6 +1,6 @@
-Report per Cashew (#234) (#153)
-Ability: 1.7749
-Data head-to-head: 20-12-2026
+Report per Cashew (#238) (#155)
+Ability: 1.6786
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -10,73 +10,73 @@ Record vs Tutti: 20-16 (55.6%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs ZioJanny                  (#203) | 1-0 (w=1.50-0.00) | Loss ≈ 1.847 | Vitt Tot ≈ 1.062 (Med ≈ 0.708) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.062 (Med ≈ 0.708) | Tournaments: Winds of Piracy 19
+vs ZioJanny                  (#207) | 1-0 (w=1.50-0.00) | Loss ≈ 1.843 | Vitt Tot ≈ 1.061 (Med ≈ 0.707) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.061 (Med ≈ 0.707) | Tournaments: Winds of Piracy 19
   Tournaments by impact (most -> least):
-    - Winds of Piracy 19: 1-0 (w=1.50-0.00) | Tot ≈ 1.062 (W ≈ 1.062, L ≈ -0.000)
-vs diegorz                   (#211) | 1-0 (w=0.75-0.00) | Loss ≈ 0.812 | Vitt Tot ≈ 0.496 (Med ≈ 0.661) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.496 (Med ≈ 0.661) | Tournaments: Super Smash Brothers Club Dic Sun 20
+    - Winds of Piracy 19: 1-0 (w=1.50-0.00) | Tot ≈ 1.061 (W ≈ 1.061, L ≈ -0.000)
+vs diegorz                   (#215) | 1-0 (w=0.75-0.00) | Loss ≈ 0.818 | Vitt Tot ≈ 0.498 (Med ≈ 0.664) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.498 (Med ≈ 0.664) | Tournaments: Super Smash Brothers Club Dic Sun 20
   Tournaments by impact (most -> least):
-    - Super Smash Brothers Club Dic Sun 20: 1-0 (w=0.75-0.00) | Tot ≈ 0.496 (W ≈ 0.496, L ≈ -0.000)
-vs MurdererFight             (#237) | 1-0 (w=0.75-0.00) | Loss ≈ 0.470 | Vitt Tot ≈ 0.349 (Med ≈ 0.466) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.349 (Med ≈ 0.466) | Tournaments: Super Smash Brothers Club
+    - Super Smash Brothers Club Dic Sun 20: 1-0 (w=0.75-0.00) | Tot ≈ 0.498 (W ≈ 0.498, L ≈ -0.000)
+vs MurdererFight             (#243) | 1-0 (w=0.75-0.00) | Loss ≈ 0.474 | Vitt Tot ≈ 0.351 (Med ≈ 0.468) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.351 (Med ≈ 0.468) | Tournaments: Super Smash Brothers Club
   Tournaments by impact (most -> least):
-    - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.349 (W ≈ 0.349, L ≈ -0.000)
-vs Macchina da Guerra        (#283) | 1-0 (w=0.75-0.00) | Loss ≈ 0.115 | Vitt Tot ≈ 0.106 (Med ≈ 0.142) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.106 (Med ≈ 0.142) | Tournaments: Super Smash Brothers Club
+    - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.351 (W ≈ 0.351, L ≈ -0.000)
+vs Macchina da Guerra        (#291) | 1-0 (w=0.75-0.00) | Loss ≈ 0.115 | Vitt Tot ≈ 0.107 (Med ≈ 0.143) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.107 (Med ≈ 0.143) | Tournaments: Super Smash Brothers Club
   Tournaments by impact (most -> least):
-    - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.106 (W ≈ 0.106, L ≈ -0.000)
-vs Alaric                    (#292) | 1-0 (w=0.75-0.00) | Loss ≈ 0.092 | Vitt Tot ≈ 0.086 (Med ≈ 0.115) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.086 (Med ≈ 0.115) | Tournaments: Super Smash Brothers Club 2nd Edition
+    - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.107 (W ≈ 0.107, L ≈ -0.000)
+vs Alaric                    (#297) | 1-0 (w=0.75-0.00) | Loss ≈ 0.093 | Vitt Tot ≈ 0.088 (Med ≈ 0.117) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.088 (Med ≈ 0.117) | Tournaments: Super Smash Brothers Club 2nd Edition
   Tournaments by impact (most -> least):
-    - Super Smash Brothers Club 2nd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.086 (W ≈ 0.086, L ≈ -0.000)
+    - Super Smash Brothers Club 2nd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.088 (W ≈ 0.088, L ≈ -0.000)
 vs Edino                     (#377) | 1-0 (w=0.75-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.002) | Tournaments: Super Smash Brothers Club 2nd Edition
   Tournaments by impact (most -> least):
     - Super Smash Brothers Club 2nd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
-vs BAF                       (#438) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Winds of Piracy 19
+vs BAF                       (#435) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Winds of Piracy 19
   Tournaments by impact (most -> least):
     - Winds of Piracy 19: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Andres (Catania)          (#432) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Super Smash Brothers Club
+vs Andres (Catania)          (#437) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Super Smash Brothers Club
   Tournaments by impact (most -> least):
     - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Betino_DR75               (#434) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Super Smash Brothers Club Dic Sun 20
+vs Betino_DR75               (#439) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Super Smash Brothers Club Dic Sun 20
   Tournaments by impact (most -> least):
     - Super Smash Brothers Club Dic Sun 20: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Andrea_Urso2019           (#435) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Super Smash Brothers Club Dic Sun 20
+vs Andrea_Urso2019           (#438) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Super Smash Brothers Club Dic Sun 20
   Tournaments by impact (most -> least):
     - Super Smash Brothers Club Dic Sun 20: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs One O'Seven               (#27) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.001) | Tot ≈ -0.000 (Med ≈ -0.001) | Tournaments: Super Smash Brothers Club 2nd Edition
   Tournaments by impact (most -> least):
     - Super Smash Brothers Club 2nd Edition: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Commander Spinach         (#191) | 0-1 (w=0.00-0.75) | Loss ≈ 0.145 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.132 (Med ≈ -0.176) | Tot ≈ -0.132 (Med ≈ -0.176) | Tournaments: Super Smash Brothers Club
+vs Commander Spinach         (#191) | 0-1 (w=0.00-0.75) | Loss ≈ 0.143 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.130 (Med ≈ -0.174) | Tot ≈ -0.130 (Med ≈ -0.174) | Tournaments: Super Smash Brothers Club
   Tournaments by impact (most -> least):
-    - Super Smash Brothers Club: 0-1 (w=0.00-0.75) | Tot ≈ -0.132 (W ≈ 0.000, L ≈ -0.132)
-vs yubel                     (#195) | 0-1 (w=0.00-0.75) | Loss ≈ 0.184 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.163 (Med ≈ -0.218) | Tot ≈ -0.163 (Med ≈ -0.218) | Tournaments: Super Smash Brothers Club Dic Sun 20
+    - Super Smash Brothers Club: 0-1 (w=0.00-0.75) | Tot ≈ -0.130 (W ≈ 0.000, L ≈ -0.130)
+vs yubel                     (#197) | 0-1 (w=0.00-0.75) | Loss ≈ 0.181 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.161 (Med ≈ -0.215) | Tot ≈ -0.161 (Med ≈ -0.215) | Tournaments: Super Smash Brothers Club Dic Sun 20
   Tournaments by impact (most -> least):
-    - Super Smash Brothers Club Dic Sun 20: 0-1 (w=0.00-0.75) | Tot ≈ -0.163 (W ≈ 0.000, L ≈ -0.163)
-vs kooty                     (#213) | 0-1 (w=0.00-0.75) | Loss ≈ 0.327 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.265 (Med ≈ -0.353) | Tot ≈ -0.265 (Med ≈ -0.353) | Tournaments: Super Smash Brothers Club Dic Sun 20
+    - Super Smash Brothers Club Dic Sun 20: 0-1 (w=0.00-0.75) | Tot ≈ -0.161 (W ≈ 0.000, L ≈ -0.161)
+vs kooty                     (#218) | 0-1 (w=0.00-0.75) | Loss ≈ 0.324 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.263 (Med ≈ -0.350) | Tot ≈ -0.263 (Med ≈ -0.350) | Tournaments: Super Smash Brothers Club Dic Sun 20
   Tournaments by impact (most -> least):
-    - Super Smash Brothers Club Dic Sun 20: 0-1 (w=0.00-0.75) | Tot ≈ -0.265 (W ≈ 0.000, L ≈ -0.265)
-vs Retribis                  (#199) | 0-1 (w=0.00-1.50) | Loss ≈ 0.412 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.361 (Med ≈ -0.240) | Tot ≈ -0.361 (Med ≈ -0.240) | Tournaments: Winds of Piracy 19
+    - Super Smash Brothers Club Dic Sun 20: 0-1 (w=0.00-0.75) | Tot ≈ -0.263 (W ≈ 0.000, L ≈ -0.263)
+vs Retribis                  (#202) | 0-1 (w=0.00-1.50) | Loss ≈ 0.427 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.371 (Med ≈ -0.248) | Tot ≈ -0.371 (Med ≈ -0.248) | Tournaments: Winds of Piracy 19
   Tournaments by impact (most -> least):
-    - Winds of Piracy 19: 0-1 (w=0.00-1.50) | Tot ≈ -0.361 (W ≈ 0.000, L ≈ -0.361)
-vs Lynx                      (#216) | 0-1 (w=0.00-1.50) | Loss ≈ 0.690 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.553 (Med ≈ -0.369) | Tot ≈ -0.553 (Med ≈ -0.369) | Tournaments: Winds of Piracy 19
+    - Winds of Piracy 19: 0-1 (w=0.00-1.50) | Tot ≈ -0.371 (W ≈ 0.000, L ≈ -0.371)
+vs Lynx                      (#223) | 0-1 (w=0.00-1.50) | Loss ≈ 0.697 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.558 (Med ≈ -0.372) | Tot ≈ -0.558 (Med ≈ -0.372) | Tournaments: Winds of Piracy 19
   Tournaments by impact (most -> least):
-    - Winds of Piracy 19: 0-1 (w=0.00-1.50) | Tot ≈ -0.553 (W ≈ 0.000, L ≈ -0.553)
-vs Gory                      (#223) | 0-2 (w=0.00-1.50) | Loss ≈ 0.813 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.628 (Med ≈ -0.418) | Tot ≈ -0.628 (Med ≈ -0.418) | Tournaments: Super Smash Brothers Club 2nd Edition, Super Smash Brothers Club
+    - Winds of Piracy 19: 0-1 (w=0.00-1.50) | Tot ≈ -0.558 (W ≈ 0.000, L ≈ -0.558)
+vs Gory                      (#227) | 0-2 (w=0.00-1.50) | Loss ≈ 0.805 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.623 (Med ≈ -0.415) | Tot ≈ -0.623 (Med ≈ -0.415) | Tournaments: Super Smash Brothers Club 2nd Edition, Super Smash Brothers Club
   Tournaments by impact (most -> least):
-    - Super Smash Brothers Club 2nd Edition: 0-1 (w=0.00-0.75) | Tot ≈ -0.314 (W ≈ 0.000, L ≈ -0.314)
-    - Super Smash Brothers Club: 0-1 (w=0.00-0.75) | Tot ≈ -0.314 (W ≈ 0.000, L ≈ -0.314)
+    - Super Smash Brothers Club 2nd Edition: 0-1 (w=0.00-0.75) | Tot ≈ -0.312 (W ≈ 0.000, L ≈ -0.312)
+    - Super Smash Brothers Club: 0-1 (w=0.00-0.75) | Tot ≈ -0.312 (W ≈ 0.000, L ≈ -0.312)
 
 Tournament summary (by absolute impact):
-  - Winds of Piracy 19: 2-2 (w=3.00-3.00) | Abs ≈ 1.976 | Signed ≈ 0.149
-  - Super Smash Brothers Club Dic Sun 20: 3-2 (w=2.25-1.50) | Abs ≈ 0.924 | Signed ≈ 0.068
-  - Super Smash Brothers Club: 3-2 (w=2.25-1.50) | Abs ≈ 0.902 | Signed ≈ 0.010
-  - Super Smash Brothers Club 2nd Edition: 2-2 (w=1.50-1.50) | Abs ≈ 0.402 | Signed ≈ -0.226
-Total sets across tournaments: 18 | Total signed impact ≈ 0.000 | Total abs impact ≈ 4.205
+  - Winds of Piracy 19: 2-2 (w=3.00-3.00) | Abs ≈ 1.990 | Signed ≈ 0.132
+  - Super Smash Brothers Club Dic Sun 20: 3-2 (w=2.25-1.50) | Abs ≈ 0.922 | Signed ≈ 0.074
+  - Super Smash Brothers Club: 3-2 (w=2.25-1.50) | Abs ≈ 0.900 | Signed ≈ 0.016
+  - Super Smash Brothers Club 2nd Edition: 2-2 (w=1.50-1.50) | Abs ≈ 0.401 | Signed ≈ -0.223
+Total sets across tournaments: 18 | Total signed impact ≈ 0.000 | Total abs impact ≈ 4.214
 
 Tournaments by signed impact (best -> worst):
-  - Winds of Piracy 19: 2-2 | Signed ≈ 0.149 | Abs ≈ 1.976
-  - Super Smash Brothers Club Dic Sun 20: 3-2 | Signed ≈ 0.068 | Abs ≈ 0.924
-  - Super Smash Brothers Club: 3-2 | Signed ≈ 0.010 | Abs ≈ 0.902
-  - Super Smash Brothers Club 2nd Edition: 2-2 | Signed ≈ -0.226 | Abs ≈ 0.402
+  - Winds of Piracy 19: 2-2 | Signed ≈ 0.132 | Abs ≈ 1.990
+  - Super Smash Brothers Club Dic Sun 20: 3-2 | Signed ≈ 0.074 | Abs ≈ 0.922
+  - Super Smash Brothers Club: 3-2 | Signed ≈ 0.016 | Abs ≈ 0.900
+  - Super Smash Brothers Club 2nd Edition: 2-2 | Signed ≈ -0.223 | Abs ≈ 0.401
 
 Quick summary:
-  - Most impactful (by Abs): Winds of Piracy 19.csv -> 2-2 | Abs ≈ 1.976 | Signed ≈ 0.149
-  - Best tournament (by Signed): Winds of Piracy 19.csv -> 2-2 | Signed ≈ 0.149 | Abs ≈ 1.976
-  - Worst tournament (by Signed): Super Smash Brothers Club 2nd Edition.csv -> 2-2 | Signed ≈ -0.226 | Abs ≈ 0.402
+  - Most impactful (by Abs): Winds of Piracy 19.csv -> 2-2 | Abs ≈ 1.990 | Signed ≈ 0.132
+  - Best tournament (by Signed): Winds of Piracy 19.csv -> 2-2 | Signed ≈ 0.132 | Abs ≈ 1.990
+  - Worst tournament (by Signed): Super Smash Brothers Club 2nd Edition.csv -> 2-2 | Signed ≈ -0.223 | Abs ≈ 0.401

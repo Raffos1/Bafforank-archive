@@ -1,121 +1,121 @@
 Report per Olaf (#115) (#83)
-Ability: 5.4900
-Data head-to-head: 20-12-2026
+Ability: 5.4355
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-4 (0.0%)
-Record vs Top 50 ITA: 0-4 (0.0%)
+Record vs Top 50 ITA: 0-5 (0.0%)
 Record vs Tutti: 38-28 (57.6%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Genarog                   (#131) | 1-0 (w=1.50-0.00) | Loss ≈ 0.808 | Vitt Tot ≈ 0.625 (Med ≈ 0.416) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.625 (Med ≈ 0.416) | Tournaments: Milano Smash District - XXXIV
+vs Genarog                   (#133) | 1-0 (w=1.50-0.00) | Loss ≈ 0.786 | Vitt Tot ≈ 0.612 (Med ≈ 0.408) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.612 (Med ≈ 0.408) | Tournaments: Milano Smash District - XXXIV
   Tournaments by impact (most -> least):
-    - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.625 (W ≈ 0.625, L ≈ -0.000)
-vs BRZ_Bald                  (#99) | 1-0 (w=0.75-0.00) | Loss ≈ 0.761 | Vitt Tot ≈ 0.478 (Med ≈ 0.637) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.478 (Med ≈ 0.637) | Tournaments: Victory Road 42
+    - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.612 (W ≈ 0.612, L ≈ -0.000)
+vs BRZ_Bald                  (#98) | 1-0 (w=0.75-0.00) | Loss ≈ 0.779 | Vitt Tot ≈ 0.485 (Med ≈ 0.646) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.485 (Med ≈ 0.646) | Tournaments: Victory Road 42
   Tournaments by impact (most -> least):
-    - Victory Road 42: 1-0 (w=0.75-0.00) | Tot ≈ 0.478 (W ≈ 0.478, L ≈ -0.000)
-vs AeroPancake               (#132) | 1-0 (w=1.00-0.00) | Loss ≈ 0.514 | Vitt Tot ≈ 0.402 (Med ≈ 0.402) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.402 (Med ≈ 0.402) | Tournaments: Victory Road 43
+    - Victory Road 42: 1-0 (w=0.75-0.00) | Tot ≈ 0.485 (W ≈ 0.485, L ≈ -0.000)
+vs Yazbat                    (#91) | 1-1 (w=1.00-0.75) | Loss ≈ 1.384 | Vitt Tot ≈ 0.656 (Med ≈ 0.656) | Sconf Tot ≈ -0.258 (Med ≈ -0.344) | Tot ≈ 0.398 (Med ≈ 0.228) | Tournaments: Victory Road 41, Victory Road 42
   Tournaments by impact (most -> least):
-    - Victory Road 43: 1-0 (w=1.00-0.00) | Tot ≈ 0.402 (W ≈ 0.402, L ≈ -0.000)
-vs Yazbat                    (#96) | 1-1 (w=1.00-0.75) | Loss ≈ 1.372 | Vitt Tot ≈ 0.649 (Med ≈ 0.649) | Sconf Tot ≈ -0.263 (Med ≈ -0.351) | Tot ≈ 0.386 (Med ≈ 0.221) | Tournaments: Victory Road 41, Victory Road 42
+    - Victory Road 41: 1-0 (w=1.00-0.00) | Tot ≈ 0.656 (W ≈ 0.656, L ≈ -0.000)
+    - Victory Road 42: 0-1 (w=0.00-0.75) | Tot ≈ -0.258 (W ≈ 0.000, L ≈ -0.258)
+vs AeroPancake               (#135) | 1-0 (w=1.00-0.00) | Loss ≈ 0.489 | Vitt Tot ≈ 0.387 (Med ≈ 0.387) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.387 (Med ≈ 0.387) | Tournaments: Victory Road 43
   Tournaments by impact (most -> least):
-    - Victory Road 41: 1-0 (w=1.00-0.00) | Tot ≈ 0.649 (W ≈ 0.649, L ≈ -0.000)
-    - Victory Road 42: 0-1 (w=0.00-0.75) | Tot ≈ -0.263 (W ≈ 0.000, L ≈ -0.263)
-vs RADU                      (#175) | 1-0 (w=2.50-0.00) | Loss ≈ 0.342 | Vitt Tot ≈ 0.320 (Med ≈ 0.128) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.320 (Med ≈ 0.128) | Tournaments: Smash Masterclass 6
+    - Victory Road 43: 1-0 (w=1.00-0.00) | Tot ≈ 0.387 (W ≈ 0.387, L ≈ -0.000)
+vs RADU                      (#171) | 1-0 (w=2.50-0.00) | Loss ≈ 0.399 | Vitt Tot ≈ 0.369 (Med ≈ 0.148) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.369 (Med ≈ 0.148) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.320 (W ≈ 0.320, L ≈ -0.000)
-vs Draglen                   (#155) | 1-0 (w=1.00-0.00) | Loss ≈ 0.269 | Vitt Tot ≈ 0.236 (Med ≈ 0.236) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.236 (Med ≈ 0.236) | Tournaments: Victory Road 45
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.369 (W ≈ 0.369, L ≈ -0.000)
+vs Draglen                   (#153) | 1-0 (w=1.00-0.00) | Loss ≈ 0.294 | Vitt Tot ≈ 0.255 (Med ≈ 0.255) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.255 (Med ≈ 0.255) | Tournaments: Victory Road 45
   Tournaments by impact (most -> least):
-    - Victory Road 45: 1-0 (w=1.00-0.00) | Tot ≈ 0.236 (W ≈ 0.236, L ≈ -0.000)
-vs Sparkyy                   (#150) | 1-0 (w=0.75-0.00) | Loss ≈ 0.273 | Vitt Tot ≈ 0.229 (Med ≈ 0.305) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.229 (Med ≈ 0.305) | Tournaments: Victory Road 42
+    - Victory Road 45: 1-0 (w=1.00-0.00) | Tot ≈ 0.255 (W ≈ 0.255, L ≈ -0.000)
+vs Sparkyy                   (#152) | 1-0 (w=0.75-0.00) | Loss ≈ 0.282 | Vitt Tot ≈ 0.235 (Med ≈ 0.313) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.235 (Med ≈ 0.313) | Tournaments: Victory Road 42
   Tournaments by impact (most -> least):
-    - Victory Road 42: 1-0 (w=0.75-0.00) | Tot ≈ 0.229 (W ≈ 0.229, L ≈ -0.000)
-vs Edo (Veneto)              (#178) | 1-0 (w=1.00-0.00) | Loss ≈ 0.159 | Vitt Tot ≈ 0.147 (Med ≈ 0.147) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.147 (Med ≈ 0.147) | Tournaments: Victory Road 43
+    - Victory Road 42: 1-0 (w=0.75-0.00) | Tot ≈ 0.235 (W ≈ 0.235, L ≈ -0.000)
+vs Edo (Veneto)              (#173) | 1-0 (w=1.00-0.00) | Loss ≈ 0.181 | Vitt Tot ≈ 0.165 (Med ≈ 0.165) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.165 (Med ≈ 0.165) | Tournaments: Victory Road 43
   Tournaments by impact (most -> least):
-    - Victory Road 43: 1-0 (w=1.00-0.00) | Tot ≈ 0.147 (W ≈ 0.147, L ≈ -0.000)
-vs Ribal                     (#176) | 1-0 (w=0.75-0.00) | Loss ≈ 0.104 | Vitt Tot ≈ 0.097 (Med ≈ 0.130) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.097 (Med ≈ 0.130) | Tournaments: Victory Road 42
+    - Victory Road 43: 1-0 (w=1.00-0.00) | Tot ≈ 0.165 (W ≈ 0.165, L ≈ -0.000)
+vs Ribal                     (#175) | 1-0 (w=0.75-0.00) | Loss ≈ 0.112 | Vitt Tot ≈ 0.104 (Med ≈ 0.139) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.104 (Med ≈ 0.139) | Tournaments: Victory Road 42
   Tournaments by impact (most -> least):
-    - Victory Road 42: 1-0 (w=0.75-0.00) | Tot ≈ 0.097 (W ≈ 0.097, L ≈ -0.000)
-vs Xentor                    (#188) | 1-0 (w=1.00-0.00) | Loss ≈ 0.094 | Vitt Tot ≈ 0.090 (Med ≈ 0.090) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.090 (Med ≈ 0.090) | Tournaments: Victory Road 44
+    - Victory Road 42: 1-0 (w=0.75-0.00) | Tot ≈ 0.104 (W ≈ 0.104, L ≈ -0.000)
+vs Xentor                    (#188) | 1-0 (w=1.00-0.00) | Loss ≈ 0.096 | Vitt Tot ≈ 0.092 (Med ≈ 0.092) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.092 (Med ≈ 0.092) | Tournaments: Victory Road 44
   Tournaments by impact (most -> least):
-    - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.090 (W ≈ 0.090, L ≈ -0.000)
-vs Señor Murder              (#231) | 1-0 (w=1.50-0.00) | Loss ≈ 0.035 | Vitt Tot ≈ 0.034 (Med ≈ 0.023) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.034 (Med ≈ 0.023) | Tournaments: Milano Smash District - XXXIV
+    - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.092 (W ≈ 0.092, L ≈ -0.000)
+vs Señor Murder              (#212) | 1-0 (w=1.50-0.00) | Loss ≈ 0.061 | Vitt Tot ≈ 0.060 (Med ≈ 0.040) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.060 (Med ≈ 0.040) | Tournaments: Milano Smash District - XXXIV
   Tournaments by impact (most -> least):
-    - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.034 (W ≈ 0.034, L ≈ -0.000)
-vs Kapra                     (#251) | 1-0 (w=1.00-0.00) | Loss ≈ 0.011 | Vitt Tot ≈ 0.011 (Med ≈ 0.011) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.011 (Med ≈ 0.011) | Tournaments: Victory Road 44
+    - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.060 (W ≈ 0.060, L ≈ -0.000)
+vs Kapra                     (#252) | 1-0 (w=1.00-0.00) | Loss ≈ 0.012 | Vitt Tot ≈ 0.012 (Med ≈ 0.012) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.012 (Med ≈ 0.012) | Tournaments: Victory Road 44
   Tournaments by impact (most -> least):
-    - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.011 (W ≈ 0.011, L ≈ -0.000)
-vs Synterface                (#280) | 1-0 (w=1.00-0.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.004 (Med ≈ 0.004) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.004 (Med ≈ 0.004) | Tournaments: Victory Road 41
+    - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.012 (W ≈ 0.012, L ≈ -0.000)
+vs Synterface                (#277) | 1-0 (w=1.00-0.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.005 (Med ≈ 0.005) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.005 (Med ≈ 0.005) | Tournaments: Victory Road 41
   Tournaments by impact (most -> least):
-    - Victory Road 41: 1-0 (w=1.00-0.00) | Tot ≈ 0.004 (W ≈ 0.004, L ≈ -0.000)
+    - Victory Road 41: 1-0 (w=1.00-0.00) | Tot ≈ 0.005 (W ≈ 0.005, L ≈ -0.000)
 vs Sprite                    (#400) | 1-0 (w=2.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Kayser95 (BR)             (#376.5) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Victory Road 42
+vs Kayser95 (BR)             (#374.5) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Victory Road 42
   Tournaments by impact (most -> least):
     - Victory Road 42: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs y0lT                      (#4) | 0-1 (w=0.00-1.50) | Loss ≈ 0.002 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.002 (Med ≈ -0.001) | Tot ≈ -0.002 (Med ≈ -0.001) | Tournaments: Milano Smash District - XXXIV
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXIV: 0-1 (w=0.00-1.50) | Tot ≈ -0.002 (W ≈ 0.000, L ≈ -0.002)
-vs Shad                      (#9) | 0-2 (w=0.00-2.00) | Loss ≈ 0.007 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.007 (Med ≈ -0.003) | Tot ≈ -0.007 (Med ≈ -0.003) | Tournaments: Victory Road 41, Victory Road 43
+vs Shad                      (#9) | 0-2 (w=0.00-2.00) | Loss ≈ 0.007 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.007 (Med ≈ -0.004) | Tot ≈ -0.007 (Med ≈ -0.004) | Tournaments: Victory Road 41, Victory Road 43
   Tournaments by impact (most -> least):
-    - Victory Road 41: 0-1 (w=0.00-1.00) | Tot ≈ -0.003 (W ≈ 0.000, L ≈ -0.003)
-    - Victory Road 43: 0-1 (w=0.00-1.00) | Tot ≈ -0.003 (W ≈ 0.000, L ≈ -0.003)
-vs Bosco                     (#21) | 0-1 (w=0.00-1.00) | Loss ≈ 0.020 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.020 (Med ≈ -0.020) | Tot ≈ -0.020 (Med ≈ -0.020) | Tournaments: Victory Road 45
+    - Victory Road 41: 0-1 (w=0.00-1.00) | Tot ≈ -0.004 (W ≈ 0.000, L ≈ -0.004)
+    - Victory Road 43: 0-1 (w=0.00-1.00) | Tot ≈ -0.004 (W ≈ 0.000, L ≈ -0.004)
+vs Bosco                     (#21) | 0-1 (w=0.00-1.00) | Loss ≈ 0.023 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.022 (Med ≈ -0.022) | Tot ≈ -0.022 (Med ≈ -0.022) | Tournaments: Victory Road 45
   Tournaments by impact (most -> least):
-    - Victory Road 45: 0-1 (w=0.00-1.00) | Tot ≈ -0.020 (W ≈ 0.000, L ≈ -0.020)
-vs LorenzoMS                 (#118) | 1-1 (w=1.00-1.00) | Loss ≈ 1.387 | Vitt Tot ≈ 0.488 (Med ≈ 0.488) | Sconf Tot ≈ -0.512 (Med ≈ -0.512) | Tot ≈ -0.024 (Med ≈ -0.012) | Tournaments: Victory Road 41, Victory Road 44
+    - Victory Road 45: 0-1 (w=0.00-1.00) | Tot ≈ -0.022 (W ≈ 0.000, L ≈ -0.022)
+vs LorenzoMS                 (#122) | 1-1 (w=1.00-1.00) | Loss ≈ 1.389 | Vitt Tot ≈ 0.472 (Med ≈ 0.472) | Sconf Tot ≈ -0.528 (Med ≈ -0.528) | Tot ≈ -0.055 (Med ≈ -0.028) | Tournaments: Victory Road 41, Victory Road 44
   Tournaments by impact (most -> least):
-    - Victory Road 41: 1-0 (w=1.00-0.00) | Tot ≈ 0.488 (W ≈ 0.488, L ≈ -0.000)
-    - Victory Road 44: 0-1 (w=0.00-1.00) | Tot ≈ -0.512 (W ≈ 0.000, L ≈ -0.512)
-vs Roxas2305                 (#129) | 1-1 (w=1.00-1.00) | Loss ≈ 1.401 | Vitt Tot ≈ 0.440 (Med ≈ 0.440) | Sconf Tot ≈ -0.560 (Med ≈ -0.560) | Tot ≈ -0.121 (Med ≈ -0.060) | Tournaments: Victory Road 43
+    - Victory Road 41: 1-0 (w=1.00-0.00) | Tot ≈ 0.472 (W ≈ 0.472, L ≈ -0.000)
+    - Victory Road 44: 0-1 (w=0.00-1.00) | Tot ≈ -0.528 (W ≈ 0.000, L ≈ -0.528)
+vs Roxas2305                 (#124) | 1-1 (w=1.00-1.00) | Loss ≈ 1.390 | Vitt Tot ≈ 0.470 (Med ≈ 0.470) | Sconf Tot ≈ -0.530 (Med ≈ -0.530) | Tot ≈ -0.061 (Med ≈ -0.030) | Tournaments: Victory Road 43
   Tournaments by impact (most -> least):
-    - Victory Road 43: 1-1 (w=1.00-1.00) | Tot ≈ -0.121 (W ≈ 0.440, L ≈ -0.560)
-vs Loewe                     (#66) | 0-1 (w=0.00-1.00) | Loss ≈ 0.178 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.163 (Med ≈ -0.163) | Tot ≈ -0.163 (Med ≈ -0.163) | Tournaments: Victory Road 41
+    - Victory Road 43: 1-1 (w=1.00-1.00) | Tot ≈ -0.061 (W ≈ 0.470, L ≈ -0.530)
+vs Loewe                     (#55) | 0-1 (w=0.00-1.00) | Loss ≈ 0.146 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.136 (Med ≈ -0.136) | Tot ≈ -0.136 (Med ≈ -0.136) | Tournaments: Victory Road 41
   Tournaments by impact (most -> least):
-    - Victory Road 41: 0-1 (w=0.00-1.00) | Tot ≈ -0.163 (W ≈ 0.000, L ≈ -0.163)
-vs Yggi                      (#130) | 1-1 (w=1.00-1.00) | Loss ≈ 1.420 | Vitt Tot ≈ 0.409 (Med ≈ 0.409) | Sconf Tot ≈ -0.591 (Med ≈ -0.591) | Tot ≈ -0.182 (Med ≈ -0.091) | Tournaments: Victory Road 44, Victory Road 45
+    - Victory Road 41: 0-1 (w=0.00-1.00) | Tot ≈ -0.136 (W ≈ 0.000, L ≈ -0.136)
+vs Yggi                      (#130) | 1-1 (w=1.00-1.00) | Loss ≈ 1.426 | Vitt Tot ≈ 0.402 (Med ≈ 0.402) | Sconf Tot ≈ -0.598 (Med ≈ -0.598) | Tot ≈ -0.197 (Med ≈ -0.098) | Tournaments: Victory Road 44, Victory Road 45
   Tournaments by impact (most -> least):
-    - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.409 (W ≈ 0.409, L ≈ -0.000)
-    - Victory Road 45: 0-1 (w=0.00-1.00) | Tot ≈ -0.591 (W ≈ 0.000, L ≈ -0.591)
-vs IDK                       (#72) | 0-1 (w=0.00-1.00) | Loss ≈ 0.220 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.197 (Med ≈ -0.197) | Tot ≈ -0.197 (Med ≈ -0.197) | Tournaments: Victory Road 44
+    - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.402 (W ≈ 0.402, L ≈ -0.000)
+    - Victory Road 45: 0-1 (w=0.00-1.00) | Tot ≈ -0.598 (W ≈ 0.000, L ≈ -0.598)
+vs IDK                       (#72) | 0-1 (w=0.00-1.00) | Loss ≈ 0.236 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.210 (Med ≈ -0.210) | Tot ≈ -0.210 (Med ≈ -0.210) | Tournaments: Victory Road 44
   Tournaments by impact (most -> least):
-    - Victory Road 44: 0-1 (w=0.00-1.00) | Tot ≈ -0.197 (W ≈ 0.000, L ≈ -0.197)
-vs genyo                     (#143) | 1-1 (w=0.75-0.75) | Loss ≈ 1.120 | Vitt Tot ≈ 0.255 (Med ≈ 0.341) | Sconf Tot ≈ -0.495 (Med ≈ -0.659) | Tot ≈ -0.239 (Med ≈ -0.159) | Tournaments: Victory Road 42
+    - Victory Road 44: 0-1 (w=0.00-1.00) | Tot ≈ -0.210 (W ≈ 0.000, L ≈ -0.210)
+vs genyo                     (#141) | 1-1 (w=0.75-0.75) | Loss ≈ 1.113 | Vitt Tot ≈ 0.261 (Med ≈ 0.348) | Sconf Tot ≈ -0.489 (Med ≈ -0.652) | Tot ≈ -0.228 (Med ≈ -0.152) | Tournaments: Victory Road 42
   Tournaments by impact (most -> least):
-    - Victory Road 42: 1-1 (w=0.75-0.75) | Tot ≈ -0.239 (W ≈ 0.255, L ≈ -0.495)
-vs Mattroid                  (#81) | 0-1 (w=0.00-2.50) | Loss ≈ 0.741 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.641 (Med ≈ -0.256) | Tot ≈ -0.641 (Med ≈ -0.256) | Tournaments: Smash Masterclass 6
+    - Victory Road 42: 1-1 (w=0.75-0.75) | Tot ≈ -0.228 (W ≈ 0.261, L ≈ -0.489)
+vs Macho                     (#100) | 0-1 (w=0.00-1.50) | Loss ≈ 0.760 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.596 (Med ≈ -0.397) | Tot ≈ -0.596 (Med ≈ -0.397) | Tournaments: Milano Smash District - XXXIV
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.641 (W ≈ 0.000, L ≈ -0.641)
-vs Macho                     (#106) | 0-1 (w=0.00-1.50) | Loss ≈ 0.903 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.679 (Med ≈ -0.452) | Tot ≈ -0.679 (Med ≈ -0.452) | Tournaments: Milano Smash District - XXXIV
+    - Milano Smash District - XXXIV: 0-1 (w=0.00-1.50) | Tot ≈ -0.596 (W ≈ 0.000, L ≈ -0.596)
+vs Extrick                   (#88) | 0-1 (w=0.00-2.50) | Loss ≈ 0.987 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.816 (Med ≈ -0.326) | Tot ≈ -0.816 (Med ≈ -0.326) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Milano Smash District - XXXIV: 0-1 (w=0.00-1.50) | Tot ≈ -0.679 (W ≈ 0.000, L ≈ -0.679)
-vs Extrick                   (#88) | 0-1 (w=0.00-2.50) | Loss ≈ 0.941 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.784 (Med ≈ -0.314) | Tot ≈ -0.784 (Med ≈ -0.314) | Tournaments: Smash Masterclass 6
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.816 (W ≈ 0.000, L ≈ -0.816)
+vs Mattroid                  (#96) | 0-1 (w=0.00-2.50) | Loss ≈ 1.035 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.848 (Med ≈ -0.339) | Tot ≈ -0.848 (Med ≈ -0.339) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.784 (W ≈ 0.000, L ≈ -0.784)
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.848 (W ≈ 0.000, L ≈ -0.848)
 
 Tournament summary (by absolute impact):
-  - Smash Masterclass 6: 2-2 (w=5.00-5.00) | Abs ≈ 1.746 | Signed ≈ -1.105
-  - Milano Smash District - XXXIV: 2-2 (w=3.00-3.00) | Abs ≈ 1.339 | Signed ≈ -0.021
-  - Victory Road 41: 3-2 (w=3.00-2.00) | Abs ≈ 1.308 | Signed ≈ 0.975
-  - Victory Road 42: 5-2 (w=3.75-1.50) | Abs ≈ 1.306 | Signed ≈ 0.302
-  - Victory Road 44: 3-2 (w=3.00-2.00) | Abs ≈ 1.219 | Signed ≈ -0.199
-  - Victory Road 45: 1-2 (w=1.00-2.00) | Abs ≈ 0.847 | Signed ≈ -0.375
-  - Victory Road 43: 3-2 (w=3.00-2.00) | Abs ≈ 0.673 | Signed ≈ 0.425
-Total sets across tournaments: 33 | Total signed impact ≈ 0.001 | Total abs impact ≈ 8.438
+  - Smash Masterclass 6: 2-2 (w=5.00-5.00) | Abs ≈ 2.032 | Signed ≈ -1.294
+  - Victory Road 42: 5-2 (w=3.75-1.50) | Abs ≈ 1.310 | Signed ≈ 0.338
+  - Victory Road 41: 3-2 (w=3.00-2.00) | Abs ≈ 1.273 | Signed ≈ 0.993
+  - Milano Smash District - XXXIV: 2-2 (w=3.00-3.00) | Abs ≈ 1.270 | Signed ≈ 0.074
+  - Victory Road 44: 3-2 (w=3.00-2.00) | Abs ≈ 1.243 | Signed ≈ -0.232
+  - Victory Road 45: 1-2 (w=1.00-2.00) | Abs ≈ 0.876 | Signed ≈ -0.366
+  - Victory Road 43: 3-2 (w=3.00-2.00) | Abs ≈ 0.617 | Signed ≈ 0.488
+Total sets across tournaments: 33 | Total signed impact ≈ 0.001 | Total abs impact ≈ 8.621
 
 Tournaments by signed impact (best -> worst):
-  - Victory Road 41: 3-2 | Signed ≈ 0.975 | Abs ≈ 1.308
-  - Victory Road 43: 3-2 | Signed ≈ 0.425 | Abs ≈ 0.673
-  - Victory Road 42: 5-2 | Signed ≈ 0.302 | Abs ≈ 1.306
-  - Milano Smash District - XXXIV: 2-2 | Signed ≈ -0.021 | Abs ≈ 1.339
-  - Victory Road 44: 3-2 | Signed ≈ -0.199 | Abs ≈ 1.219
-  - Victory Road 45: 1-2 | Signed ≈ -0.375 | Abs ≈ 0.847
-  - Smash Masterclass 6: 2-2 | Signed ≈ -1.105 | Abs ≈ 1.746
+  - Victory Road 41: 3-2 | Signed ≈ 0.993 | Abs ≈ 1.273
+  - Victory Road 43: 3-2 | Signed ≈ 0.488 | Abs ≈ 0.617
+  - Victory Road 42: 5-2 | Signed ≈ 0.338 | Abs ≈ 1.310
+  - Milano Smash District - XXXIV: 2-2 | Signed ≈ 0.074 | Abs ≈ 1.270
+  - Victory Road 44: 3-2 | Signed ≈ -0.232 | Abs ≈ 1.243
+  - Victory Road 45: 1-2 | Signed ≈ -0.366 | Abs ≈ 0.876
+  - Smash Masterclass 6: 2-2 | Signed ≈ -1.294 | Abs ≈ 2.032
 
 Quick summary:
-  - Most impactful (by Abs): Smash Masterclass 6.csv -> 2-2 | Abs ≈ 1.746 | Signed ≈ -1.105
-  - Best tournament (by Signed): Victory Road 41.csv -> 3-2 | Signed ≈ 0.975 | Abs ≈ 1.308
-  - Worst tournament (by Signed): Smash Masterclass 6.csv -> 2-2 | Signed ≈ -1.105 | Abs ≈ 1.746
+  - Most impactful (by Abs): Smash Masterclass 6.csv -> 2-2 | Abs ≈ 2.032 | Signed ≈ -1.294
+  - Best tournament (by Signed): Victory Road 41.csv -> 3-2 | Signed ≈ 0.993 | Abs ≈ 1.273
+  - Worst tournament (by Signed): Smash Masterclass 6.csv -> 2-2 | Signed ≈ -1.294 | Abs ≈ 2.032

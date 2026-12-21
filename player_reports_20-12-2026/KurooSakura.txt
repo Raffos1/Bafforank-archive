@@ -1,6 +1,6 @@
 Report per KurooSakura (#525)
-Ability: -12.6283
-Data head-to-head: 20-12-2026
+Ability: -12.6110
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------

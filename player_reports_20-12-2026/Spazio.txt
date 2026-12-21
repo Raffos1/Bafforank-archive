@@ -1,6 +1,6 @@
-Report per Spazio (#55)
-Ability: 7.6370
-Data head-to-head: 20-12-2026
+Report per Spazio (#56)
+Ability: 7.5011
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
@@ -10,40 +10,40 @@ Record vs Tutti: 10-8 (55.6%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Ghendai                   (#24) | 1-1 (w=1.70-1.50) | Loss ≈ 2.840 | Vitt Tot ≈ 1.293 (Med ≈ 0.760) | Sconf Tot ≈ -0.359 (Med ≈ -0.240) | Tot ≈ 0.933 (Med ≈ 0.292) | Tournaments: Genova Christmas Gauntlet 2026, Genova Summer Gauntlet
+vs Ghendai                   (#25) | 1-1 (w=1.70-1.50) | Loss ≈ 2.880 | Vitt Tot ≈ 1.306 (Med ≈ 0.768) | Sconf Tot ≈ -0.348 (Med ≈ -0.232) | Tot ≈ 0.958 (Med ≈ 0.299) | Tournaments: Genova Christmas Gauntlet 2026, Genova Summer Gauntlet
   Tournaments by impact (most -> least):
-    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 1.293 (W ≈ 1.293, L ≈ -0.000)
-    - Genova Christmas Gauntlet 2026: 0-1 (w=0.00-1.50) | Tot ≈ -0.359 (W ≈ 0.000, L ≈ -0.359)
-vs Tamenko                   (#76) | 1-0 (w=1.70-0.00) | Loss ≈ 0.443 | Vitt Tot ≈ 0.390 (Med ≈ 0.229) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.390 (Med ≈ 0.229) | Tournaments: Genova Summer Gauntlet
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 1.306 (W ≈ 1.306, L ≈ -0.000)
+    - Genova Christmas Gauntlet 2026: 0-1 (w=0.00-1.50) | Tot ≈ -0.348 (W ≈ 0.000, L ≈ -0.348)
+vs Tamenko                   (#77) | 1-0 (w=1.70-0.00) | Loss ≈ 0.430 | Vitt Tot ≈ 0.380 (Med ≈ 0.223) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.380 (Med ≈ 0.223) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
-    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.390 (W ≈ 0.390, L ≈ -0.000)
-vs Suor Genoveffa            (#135) | 1-0 (w=1.50-0.00) | Loss ≈ 0.078 | Vitt Tot ≈ 0.076 (Med ≈ 0.051) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.076 (Med ≈ 0.051) | Tournaments: Genova Christmas Gauntlet 2026
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.380 (W ≈ 0.380, L ≈ -0.000)
+vs Suor Genoveffa            (#136) | 1-0 (w=1.50-0.00) | Loss ≈ 0.084 | Vitt Tot ≈ 0.082 (Med ≈ 0.054) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.082 (Med ≈ 0.054) | Tournaments: Genova Christmas Gauntlet 2026
   Tournaments by impact (most -> least):
-    - Genova Christmas Gauntlet 2026: 1-0 (w=1.50-0.00) | Tot ≈ 0.076 (W ≈ 0.076, L ≈ -0.000)
-vs Corien                    (#386) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Genova Christmas Gauntlet 2026
+    - Genova Christmas Gauntlet 2026: 1-0 (w=1.50-0.00) | Tot ≈ 0.082 (W ≈ 0.082, L ≈ -0.000)
+vs Corien                    (#382) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Genova Christmas Gauntlet 2026
   Tournaments by impact (most -> least):
     - Genova Christmas Gauntlet 2026: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Crazy Stranger            (#422) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Genova Summer Gauntlet
+vs Crazy Stranger            (#418) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
     - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Shad                      (#9) | 0-1 (w=0.00-1.70) | Loss ≈ 0.068 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.067 (Med ≈ -0.039) | Tot ≈ -0.067 (Med ≈ -0.039) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
     - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.067 (W ≈ 0.000, L ≈ -0.067)
-vs DpAndrew                  (#39) | 0-2 (w=0.00-3.20) | Loss ≈ 1.720 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.330 (Med ≈ -0.416) | Tot ≈ -1.330 (Med ≈ -0.416) | Tournaments: Genova Christmas Gauntlet 2026, Genova Summer Gauntlet
+vs DpAndrew                  (#41) | 0-2 (w=0.00-3.20) | Loss ≈ 1.754 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.350 (Med ≈ -0.422) | Tot ≈ -1.350 (Med ≈ -0.422) | Tournaments: Genova Christmas Gauntlet 2026, Genova Summer Gauntlet
   Tournaments by impact (most -> least):
-    - Genova Christmas Gauntlet 2026: 0-1 (w=0.00-1.50) | Tot ≈ -0.624 (W ≈ 0.000, L ≈ -0.624)
-    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.707 (W ≈ 0.000, L ≈ -0.707)
+    - Genova Christmas Gauntlet 2026: 0-1 (w=0.00-1.50) | Tot ≈ -0.633 (W ≈ 0.000, L ≈ -0.633)
+    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.717 (W ≈ 0.000, L ≈ -0.717)
 
 Tournament summary (by absolute impact):
-  - Genova Summer Gauntlet: 3-2 (w=5.10-3.40) | Abs ≈ 2.456 | Signed ≈ 0.909
-  - Genova Christmas Gauntlet 2026: 2-2 (w=3.00-3.00) | Abs ≈ 1.059 | Signed ≈ -0.907
-Total sets across tournaments: 9 | Total signed impact ≈ 0.002 | Total abs impact ≈ 3.515
+  - Genova Summer Gauntlet: 3-2 (w=5.10-3.40) | Abs ≈ 2.470 | Signed ≈ 0.901
+  - Genova Christmas Gauntlet 2026: 2-2 (w=3.00-3.00) | Abs ≈ 1.063 | Signed ≈ -0.899
+Total sets across tournaments: 9 | Total signed impact ≈ 0.002 | Total abs impact ≈ 3.532
 
 Tournaments by signed impact (best -> worst):
-  - Genova Summer Gauntlet: 3-2 | Signed ≈ 0.909 | Abs ≈ 2.456
-  - Genova Christmas Gauntlet 2026: 2-2 | Signed ≈ -0.907 | Abs ≈ 1.059
+  - Genova Summer Gauntlet: 3-2 | Signed ≈ 0.901 | Abs ≈ 2.470
+  - Genova Christmas Gauntlet 2026: 2-2 | Signed ≈ -0.899 | Abs ≈ 1.063
 
 Quick summary:
-  - Most impactful (by Abs): Genova Summer Gauntlet.csv -> 3-2 | Abs ≈ 2.456 | Signed ≈ 0.909
-  - Best tournament (by Signed): Genova Summer Gauntlet.csv -> 3-2 | Signed ≈ 0.909 | Abs ≈ 2.456
-  - Worst tournament (by Signed): Genova Christmas Gauntlet 2026.csv -> 2-2 | Signed ≈ -0.907 | Abs ≈ 1.059
+  - Most impactful (by Abs): Genova Summer Gauntlet.csv -> 3-2 | Abs ≈ 2.470 | Signed ≈ 0.901
+  - Best tournament (by Signed): Genova Summer Gauntlet.csv -> 3-2 | Signed ≈ 0.901 | Abs ≈ 2.470
+  - Worst tournament (by Signed): Genova Christmas Gauntlet 2026.csv -> 2-2 | Signed ≈ -0.899 | Abs ≈ 1.063

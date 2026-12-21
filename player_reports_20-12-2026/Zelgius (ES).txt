@@ -1,6 +1,6 @@
-Report per Zelgius (ES) (#421.5)
-Ability: -5.7406
-Data head-to-head: 20-12-2026
+Report per Zelgius (ES) (#422.5)
+Ability: -5.7405
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------

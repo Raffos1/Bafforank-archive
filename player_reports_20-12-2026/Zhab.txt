@@ -1,117 +1,117 @@
-Report per Zhab (#41) (#38)
-Ability: 8.3980
-Data head-to-head: 20-12-2026
+Report per Zhab (#38) (#35)
+Ability: 8.5331
+Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-4 (0.0%)
-Record vs Top 50 ITA: 5-8 (38.5%)
+Record vs Top 50 ITA: 4-8 (33.3%)
 Record vs Tutti: 36-24 (60.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Otrebor                   (#31) | 1-0 (w=1.70-0.00) | Loss ≈ 1.806 | Vitt Tot ≈ 1.113 (Med ≈ 0.654) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.113 (Med ≈ 0.654) | Tournaments: Milano Smash District - XXXVI
+vs Kartina                   (#32) | 1-0 (w=2.20-0.00) | Loss ≈ 1.938 | Vitt Tot ≈ 1.288 (Med ≈ 0.586) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.288 (Med ≈ 0.586) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
-    - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 1.113 (W ≈ 1.113, L ≈ -0.000)
-vs Ghendai                   (#24) | 1-0 (w=1.50-0.00) | Loss ≈ 1.924 | Vitt Tot ≈ 1.084 (Med ≈ 0.723) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.084 (Med ≈ 0.723) | Tournaments: Milano Smash District - XXXIV
+    - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 1.288 (W ≈ 1.288, L ≈ -0.000)
+vs Otrebor                   (#31) | 1-0 (w=1.70-0.00) | Loss ≈ 1.591 | Vitt Tot ≈ 1.033 (Med ≈ 0.608) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.033 (Med ≈ 0.608) | Tournaments: Milano Smash District - XXXVI
   Tournaments by impact (most -> least):
-    - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 1.084 (W ≈ 1.084, L ≈ -0.000)
-vs Francyyy                  (#46) | 1-0 (w=1.70-0.00) | Loss ≈ 1.133 | Vitt Tot ≈ 0.827 (Med ≈ 0.487) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.827 (Med ≈ 0.487) | Tournaments: Milano Smash District - XXXVI
+    - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 1.033 (W ≈ 1.033, L ≈ -0.000)
+vs Ghendai                   (#25) | 1-0 (w=1.50-0.00) | Loss ≈ 1.674 | Vitt Tot ≈ 1.009 (Med ≈ 0.672) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.009 (Med ≈ 0.672) | Tournaments: Milano Smash District - XXXIV
   Tournaments by impact (most -> least):
-    - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.827 (W ≈ 0.827, L ≈ -0.000)
-vs Kartina                   (#32) | 1-0 (w=1.00-0.00) | Loss ≈ 1.025 | Vitt Tot ≈ 0.641 (Med ≈ 0.641) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.641 (Med ≈ 0.641) | Tournaments: Ducato Binding Blade
+    - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 1.009 (W ≈ 1.009, L ≈ -0.000)
+vs Francyyy                  (#44) | 1-0 (w=1.70-0.00) | Loss ≈ 0.967 | Vitt Tot ≈ 0.738 (Med ≈ 0.434) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.738 (Med ≈ 0.434) | Tournaments: Milano Smash District - XXXVI
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.641 (W ≈ 0.641, L ≈ -0.000)
-vs Vingé                     (#78) | 1-0 (w=2.50-0.00) | Loss ≈ 0.515 | Vitt Tot ≈ 0.465 (Med ≈ 0.186) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.465 (Med ≈ 0.186) | Tournaments: Smash Masterclass 6
+    - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.738 (W ≈ 0.738, L ≈ -0.000)
+vs Mettyu                    (#65) | 1-0 (w=2.20-0.00) | Loss ≈ 0.797 | Vitt Tot ≈ 0.669 (Med ≈ 0.304) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.669 (Med ≈ 0.304) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.465 (W ≈ 0.465, L ≈ -0.000)
-vs Mettyu                    (#61) | 1-0 (w=1.00-0.00) | Loss ≈ 0.509 | Vitt Tot ≈ 0.399 (Med ≈ 0.399) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.399 (Med ≈ 0.399) | Tournaments: Ducato Binding Blade
+    - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.669 (W ≈ 0.669, L ≈ -0.000)
+vs Vingé                     (#74) | 1-0 (w=2.50-0.00) | Loss ≈ 0.458 | Vitt Tot ≈ 0.418 (Med ≈ 0.167) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.418 (Med ≈ 0.167) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.399 (W ≈ 0.399, L ≈ -0.000)
-vs Macho                     (#106) | 2-0 (w=2.50-0.00) | Loss ≈ 0.199 | Vitt Tot ≈ 0.192 (Med ≈ 0.077) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.192 (Med ≈ 0.077) | Tournaments: Ducato Binding Blade, Milano Smash District - XXXIV
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.418 (W ≈ 0.418, L ≈ -0.000)
+vs Macho                     (#100) | 2-0 (w=3.70-0.00) | Loss ≈ 0.305 | Vitt Tot ≈ 0.293 (Med ≈ 0.079) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.293 (Med ≈ 0.079) | Tournaments: Ducato Binding Blade, Milano Smash District - XXXIV
   Tournaments by impact (most -> least):
-    - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.115 (W ≈ 0.115, L ≈ -0.000)
-    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.077 (W ≈ 0.077, L ≈ -0.000)
-vs Voix                      (#113) | 1-0 (w=2.50-0.00) | Loss ≈ 0.182 | Vitt Tot ≈ 0.175 (Med ≈ 0.070) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.175 (Med ≈ 0.070) | Tournaments: Smash Masterclass 6
+    - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.174 (W ≈ 0.174, L ≈ -0.000)
+    - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.119 (W ≈ 0.119, L ≈ -0.000)
+vs ccactuss!                 (#107) | 1-0 (w=2.20-0.00) | Loss ≈ 0.205 | Vitt Tot ≈ 0.196 (Med ≈ 0.089) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.196 (Med ≈ 0.089) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.175 (W ≈ 0.175, L ≈ -0.000)
-vs Claude                    (#87) | 1-0 (w=0.75-0.00) | Loss ≈ 0.195 | Vitt Tot ≈ 0.172 (Med ≈ 0.229) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.172 (Med ≈ 0.229) | Tournaments: Puglia FGC - Round 14
+    - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.196 (W ≈ 0.196, L ≈ -0.000)
+vs Voix                      (#103) | 1-0 (w=2.50-0.00) | Loss ≈ 0.185 | Vitt Tot ≈ 0.179 (Med ≈ 0.071) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.179 (Med ≈ 0.071) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Puglia FGC - Round 14: 1-0 (w=0.75-0.00) | Tot ≈ 0.172 (W ≈ 0.172, L ≈ -0.000)
-vs ccactuss!                 (#107) | 1-0 (w=1.00-0.00) | Loss ≈ 0.106 | Vitt Tot ≈ 0.101 (Med ≈ 0.101) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.101 (Med ≈ 0.101) | Tournaments: Ducato Binding Blade
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.179 (W ≈ 0.179, L ≈ -0.000)
+vs Claude                    (#82) | 1-0 (w=0.75-0.00) | Loss ≈ 0.178 | Vitt Tot ≈ 0.159 (Med ≈ 0.212) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.159 (Med ≈ 0.212) | Tournaments: Puglia FGC - Round 14
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 1-0 (w=1.00-0.00) | Tot ≈ 0.101 (W ≈ 0.101, L ≈ -0.000)
-vs B.Garry                   (#154) | 1-0 (w=2.50-0.00) | Loss ≈ 0.053 | Vitt Tot ≈ 0.053 (Med ≈ 0.021) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.053 (Med ≈ 0.021) | Tournaments: Smash Masterclass 6
+    - Puglia FGC - Round 14: 1-0 (w=0.75-0.00) | Tot ≈ 0.159 (W ≈ 0.159, L ≈ -0.000)
+vs B.Garry                   (#157) | 1-0 (w=2.50-0.00) | Loss ≈ 0.042 | Vitt Tot ≈ 0.042 (Med ≈ 0.017) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.042 (Med ≈ 0.017) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.053 (W ≈ 0.053, L ≈ -0.000)
-vs Holiday Ougi              (#134) | 1-0 (w=0.75-0.00) | Loss ≈ 0.034 | Vitt Tot ≈ 0.033 (Med ≈ 0.044) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.033 (Med ≈ 0.044) | Tournaments: Puglia FGC - Round 14
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.042 (W ≈ 0.042, L ≈ -0.000)
+vs Holiday Ougi              (#134) | 1-0 (w=0.75-0.00) | Loss ≈ 0.027 | Vitt Tot ≈ 0.026 (Med ≈ 0.035) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.026 (Med ≈ 0.035) | Tournaments: Puglia FGC - Round 14
   Tournaments by impact (most -> least):
-    - Puglia FGC - Round 14: 1-0 (w=0.75-0.00) | Tot ≈ 0.033 (W ≈ 0.033, L ≈ -0.000)
-vs LilSeba                   (#173) | 1-0 (w=2.00-0.00) | Loss ≈ 0.020 | Vitt Tot ≈ 0.020 (Med ≈ 0.010) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.020 (Med ≈ 0.010) | Tournaments: L'Arena Dei Pupi
+    - Puglia FGC - Round 14: 1-0 (w=0.75-0.00) | Tot ≈ 0.026 (W ≈ 0.026, L ≈ -0.000)
+vs LilSeba                   (#184) | 1-0 (w=2.00-0.00) | Loss ≈ 0.014 | Vitt Tot ≈ 0.014 (Med ≈ 0.007) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.014 (Med ≈ 0.007) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
-    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.020 (W ≈ 0.020, L ≈ -0.000)
-vs Mr. Octo                  (#184) | 1-0 (w=1.70-0.00) | Loss ≈ 0.013 | Vitt Tot ≈ 0.013 (Med ≈ 0.008) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.013 (Med ≈ 0.008) | Tournaments: Milano Smash District - XXXVI
+    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.014 (W ≈ 0.014, L ≈ -0.000)
+vs Mr. Octo                  (#180) | 1-0 (w=1.70-0.00) | Loss ≈ 0.014 | Vitt Tot ≈ 0.014 (Med ≈ 0.008) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.014 (Med ≈ 0.008) | Tournaments: Milano Smash District - XXXVI
   Tournaments by impact (most -> least):
-    - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.013 (W ≈ 0.013, L ≈ -0.000)
-vs Mr.Dra                    (#312) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: L'Arena Dei Pupi
+    - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.014 (W ≈ 0.014, L ≈ -0.000)
+vs Mr.Dra                    (#316) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
     - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Loby                      (#337) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Puglia FGC - Round 14
+vs Loby                      (#339) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Puglia FGC - Round 14
   Tournaments by impact (most -> least):
     - Puglia FGC - Round 14: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs kubzon                    (#370) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Milano Smash District - XXXIV
+vs kubzon                    (#371) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Milano Smash District - XXXIV
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs M4E                       (#1) | 0-1 (w=0.00-1.70) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Milano Smash District - XXXVI
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXVI: 0-1 (w=0.00-1.70) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
-vs y0lT                      (#4) | 0-1 (w=0.00-1.50) | Loss ≈ 0.022 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.022 (Med ≈ -0.015) | Tot ≈ -0.022 (Med ≈ -0.015) | Tournaments: Milano Smash District - XXXIV
+vs y0lT                      (#4) | 0-1 (w=0.00-1.50) | Loss ≈ 0.031 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.030 (Med ≈ -0.020) | Tot ≈ -0.030 (Med ≈ -0.020) | Tournaments: Milano Smash District - XXXIV
   Tournaments by impact (most -> least):
-    - Milano Smash District - XXXIV: 0-1 (w=0.00-1.50) | Tot ≈ -0.022 (W ≈ 0.000, L ≈ -0.022)
-vs Forze                     (#5) | 0-2 (w=0.00-3.00) | Loss ≈ 0.092 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.091 (Med ≈ -0.030) | Tot ≈ -0.091 (Med ≈ -0.030) | Tournaments: Ducato Binding Blade, L'Arena Dei Pupi
+    - Milano Smash District - XXXIV: 0-1 (w=0.00-1.50) | Tot ≈ -0.030 (W ≈ 0.000, L ≈ -0.030)
+vs Forze                     (#5) | 0-2 (w=0.00-4.20) | Loss ≈ 0.161 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.158 (Med ≈ -0.038) | Tot ≈ -0.158 (Med ≈ -0.038) | Tournaments: Ducato Binding Blade, L'Arena Dei Pupi
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.030 (W ≈ 0.000, L ≈ -0.030)
-    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.061 (W ≈ 0.000, L ≈ -0.061)
-vs Final Mix                 (#28) | 0-1 (w=0.00-1.00) | Loss ≈ 0.374 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.312 (Med ≈ -0.312) | Tot ≈ -0.312 (Med ≈ -0.312) | Tournaments: Ducato Binding Blade
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.075 (W ≈ 0.000, L ≈ -0.075)
+    - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -0.083 (W ≈ 0.000, L ≈ -0.083)
+vs Final Mix                 (#23) | 0-1 (w=0.00-2.20) | Loss ≈ 0.831 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.692 (Med ≈ -0.315) | Tot ≈ -0.692 (Med ≈ -0.315) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
-    - Ducato Binding Blade: 0-1 (w=0.00-1.00) | Tot ≈ -0.312 (W ≈ 0.000, L ≈ -0.312)
-vs Bosco                     (#21) | 0-1 (w=0.00-2.50) | Loss ≈ 0.652 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.574 (Med ≈ -0.230) | Tot ≈ -0.574 (Med ≈ -0.230) | Tournaments: Smash Masterclass 6
+    - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -0.692 (W ≈ 0.000, L ≈ -0.692)
+vs Bosco                     (#21) | 0-1 (w=0.00-2.50) | Loss ≈ 0.848 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.719 (Med ≈ -0.288) | Tot ≈ -0.719 (Med ≈ -0.288) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.574 (W ≈ 0.000, L ≈ -0.574)
-vs Omega                     (#23) | 0-1 (w=0.00-2.50) | Loss ≈ 0.792 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.679 (Med ≈ -0.272) | Tot ≈ -0.679 (Med ≈ -0.272) | Tournaments: Smash Masterclass 6
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.719 (W ≈ 0.000, L ≈ -0.719)
+vs TunaLink                  (#36) | 0-1 (w=0.00-1.70) | Loss ≈ 0.997 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.754 (Med ≈ -0.444) | Tot ≈ -0.754 (Med ≈ -0.444) | Tournaments: Milano Smash District - XXXVI
   Tournaments by impact (most -> least):
-    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.679 (W ≈ 0.000, L ≈ -0.679)
-vs TunaLink                  (#38) | 0-1 (w=0.00-1.70) | Loss ≈ 0.964 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.736 (Med ≈ -0.433) | Tot ≈ -0.736 (Med ≈ -0.433) | Tournaments: Milano Smash District - XXXVI
+    - Milano Smash District - XXXVI: 0-1 (w=0.00-1.70) | Tot ≈ -0.754 (W ≈ 0.000, L ≈ -0.754)
+vs Ludo                      (#30) | 0-1 (w=0.00-2.00) | Loss ≈ 0.995 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.784 (Med ≈ -0.392) | Tot ≈ -0.784 (Med ≈ -0.392) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
-    - Milano Smash District - XXXVI: 0-1 (w=0.00-1.70) | Tot ≈ -0.736 (W ≈ 0.000, L ≈ -0.736)
-vs Ludo                      (#36) | 0-1 (w=0.00-2.00) | Loss ≈ 1.053 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.818 (Med ≈ -0.409) | Tot ≈ -0.818 (Med ≈ -0.409) | Tournaments: L'Arena Dei Pupi
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.784 (W ≈ 0.000, L ≈ -0.784)
+vs Omega                     (#24) | 0-1 (w=0.00-2.50) | Loss ≈ 0.952 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.792 (Med ≈ -0.317) | Tot ≈ -0.792 (Med ≈ -0.317) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
-    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.818 (W ≈ 0.000, L ≈ -0.818)
-vs Kurabu                    (#59) | 0-2 (w=0.00-1.50) | Loss ≈ 1.253 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.850 (Med ≈ -0.566) | Tot ≈ -0.850 (Med ≈ -0.566) | Tournaments: Puglia FGC - Round 14
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.792 (W ≈ 0.000, L ≈ -0.792)
+vs Kurabu                    (#53) | 0-2 (w=0.00-1.50) | Loss ≈ 1.305 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.872 (Med ≈ -0.581) | Tot ≈ -0.872 (Med ≈ -0.581) | Tournaments: Puglia FGC - Round 14
   Tournaments by impact (most -> least):
-    - Puglia FGC - Round 14: 0-2 (w=0.00-1.50) | Tot ≈ -0.850 (W ≈ 0.000, L ≈ -0.850)
-vs Tamenko                   (#76) | 0-1 (w=0.00-1.50) | Loss ≈ 2.442 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.206 (Med ≈ -0.804) | Tot ≈ -1.206 (Med ≈ -0.804) | Tournaments: Milano Smash District - XXXIV
+    - Puglia FGC - Round 14: 0-2 (w=0.00-1.50) | Tot ≈ -0.872 (W ≈ 0.000, L ≈ -0.872)
+vs Tamenko                   (#77) | 0-1 (w=0.00-1.50) | Loss ≈ 2.832 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.273 (Med ≈ -0.849) | Tot ≈ -1.273 (Med ≈ -0.849) | Tournaments: Milano Smash District - XXXIV
   Tournaments by impact (most -> least):
-    - Milano Smash District - XXXIV: 0-1 (w=0.00-1.50) | Tot ≈ -1.206 (W ≈ 0.000, L ≈ -1.206)
+    - Milano Smash District - XXXIV: 0-1 (w=0.00-1.50) | Tot ≈ -1.273 (W ≈ 0.000, L ≈ -1.273)
 
 Tournament summary (by absolute impact):
-  - Milano Smash District - XXXVI: 3-2 (w=5.10-3.40) | Abs ≈ 2.689 | Signed ≈ 1.217
-  - Milano Smash District - XXXIV: 3-2 (w=4.50-3.00) | Abs ≈ 2.427 | Signed ≈ -0.028
-  - Smash Masterclass 6: 3-2 (w=7.50-5.00) | Abs ≈ 1.946 | Signed ≈ -0.560
-  - Ducato Binding Blade: 4-2 (w=4.00-2.00) | Abs ≈ 1.560 | Signed ≈ 0.875
-  - Puglia FGC - Round 14: 3-2 (w=2.25-1.50) | Abs ≈ 1.055 | Signed ≈ -0.644
-  - L'Arena Dei Pupi: 2-2 (w=4.00-4.00) | Abs ≈ 0.899 | Signed ≈ -0.859
-Total sets across tournaments: 30 | Total signed impact ≈ 0.002 | Total abs impact ≈ 10.576
+  - Ducato Binding Blade: 4-2 (w=8.80-4.40) | Abs ≈ 3.102 | Signed ≈ 1.552
+  - Milano Smash District - XXXVI: 3-2 (w=5.10-3.40) | Abs ≈ 2.539 | Signed ≈ 1.030
+  - Milano Smash District - XXXIV: 3-2 (w=4.50-3.00) | Abs ≈ 2.431 | Signed ≈ -0.176
+  - Smash Masterclass 6: 3-2 (w=7.50-5.00) | Abs ≈ 2.150 | Signed ≈ -0.873
+  - Puglia FGC - Round 14: 3-2 (w=2.25-1.50) | Abs ≈ 1.057 | Signed ≈ -0.687
+  - L'Arena Dei Pupi: 2-2 (w=4.00-4.00) | Abs ≈ 0.873 | Signed ≈ -0.845
+Total sets across tournaments: 30 | Total signed impact ≈ 0.002 | Total abs impact ≈ 12.151
 
 Tournaments by signed impact (best -> worst):
-  - Milano Smash District - XXXVI: 3-2 | Signed ≈ 1.217 | Abs ≈ 2.689
-  - Ducato Binding Blade: 4-2 | Signed ≈ 0.875 | Abs ≈ 1.560
-  - Milano Smash District - XXXIV: 3-2 | Signed ≈ -0.028 | Abs ≈ 2.427
-  - Smash Masterclass 6: 3-2 | Signed ≈ -0.560 | Abs ≈ 1.946
-  - Puglia FGC - Round 14: 3-2 | Signed ≈ -0.644 | Abs ≈ 1.055
-  - L'Arena Dei Pupi: 2-2 | Signed ≈ -0.859 | Abs ≈ 0.899
+  - Ducato Binding Blade: 4-2 | Signed ≈ 1.552 | Abs ≈ 3.102
+  - Milano Smash District - XXXVI: 3-2 | Signed ≈ 1.030 | Abs ≈ 2.539
+  - Milano Smash District - XXXIV: 3-2 | Signed ≈ -0.176 | Abs ≈ 2.431
+  - Puglia FGC - Round 14: 3-2 | Signed ≈ -0.687 | Abs ≈ 1.057
+  - L'Arena Dei Pupi: 2-2 | Signed ≈ -0.845 | Abs ≈ 0.873
+  - Smash Masterclass 6: 3-2 | Signed ≈ -0.873 | Abs ≈ 2.150
 
 Quick summary:
-  - Most impactful (by Abs): Milano Smash District - XXXVI.csv -> 3-2 | Abs ≈ 2.689 | Signed ≈ 1.217
-  - Best tournament (by Signed): Milano Smash District - XXXVI.csv -> 3-2 | Signed ≈ 1.217 | Abs ≈ 2.689
-  - Worst tournament (by Signed): L'Arena Dei Pupi.csv -> 2-2 | Signed ≈ -0.859 | Abs ≈ 0.899
+  - Most impactful (by Abs): Ducato Binding Blade.csv -> 4-2 | Abs ≈ 3.102 | Signed ≈ 1.552
+  - Best tournament (by Signed): Ducato Binding Blade.csv -> 4-2 | Signed ≈ 1.552 | Abs ≈ 3.102
+  - Worst tournament (by Signed): Smash Masterclass 6.csv -> 3-2 | Signed ≈ -0.873 | Abs ≈ 2.150
