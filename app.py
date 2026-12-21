@@ -165,6 +165,7 @@ TOURNAMENT_ICON_SERIES = (
 	re.compile(r"dehtour\s+([ivxlcdm]+|\d+)"),
 	re.compile(r"path to glory\s+(\d+)"),
 	re.compile(r"toucan's fight club\s+(\d+)(?:\s*-\s*\d+)?"),
+	re.compile(r"super smash brothers club\s+(\d+)(?:st|nd|rd|th)\s+edition"),
 )
 
 

@@ -180,6 +180,7 @@ REGION_LOGO_MAP = {
 	"Timmo": {"regione": "veneto e friuli.png", "personaggio": "Corrin 0.png"},
 	"Vento": {"regione": "veneto e friuli.png", "personaggio": "Kazuya 0.png"},
 	"Baldrus": {"regione": "veneto e friuli.png", "personaggio": "Dark Pit 0.png"},
+	"Kiytto": {"regione": "veneto e friuli.png", "personaggio": "Sephiroth 0.png"},
 	"b00gard": {"regione": "veneto e friuli.png", "personaggio": "Terry 0.png"},
 	"Vicario": {"regione": "veneto e friuli.png", "personaggio": "Cloud 0.png"},
     
@@ -575,6 +576,8 @@ REGION_LOGO_MAP = {
     "diegorz": {"regione": "sicilia.png", "personaggio": "Mii Brawler.png"},
     "MurdererFight": {"regione": "sicilia.png", "personaggio": "Snake 0.png"},
     "Gory": {"regione": "sicilia.png", "personaggio": "Jigglypuff 0.png"},
+    "Cashew": {"regione": "sicilia.png", "personaggio": "Little Mac 0.png"},
+    "Pizzayolo": {"regione": "sicilia.png", "personaggio": "Toon Link 0.png"},
     "Toon11": {"regione": "sicilia.png", "personaggio": "Toon Link 0.png"},
 
     # Sicilia (Messina)
