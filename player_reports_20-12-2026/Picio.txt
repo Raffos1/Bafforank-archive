@@ -1,12 +1,12 @@
 Report per Picio (#22) (#20)
-Ability: 9.3141
+Ability: 9.3068
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 1-4 (20.0%)
 Record vs Top 50 ITA: 12-8 (60.0%)
-Record vs Tutti: 66-24 (73.3%)
+Record vs Tutti: 33-12 (73.3%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
@@ -58,37 +58,37 @@ vs Mattroid                  (#96) | 1-0 (w=1.50-0.00) | Loss ≈ 0.074 | Vitt T
 vs Voix                      (#103) | 1-0 (w=1.50-0.00) | Loss ≈ 0.052 | Vitt Tot ≈ 0.051 (Med ≈ 0.034) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.051 (Med ≈ 0.034) | Tournaments: Milano Smash District - XMAS
   Tournaments by impact (most -> least):
     - Milano Smash District - XMAS: 1-0 (w=1.50-0.00) | Tot ≈ 0.051 (W ≈ 0.051, L ≈ -0.000)
-vs Krya patata (GR)          (#137.5) | 1-0 (w=2.50-0.00) | Loss ≈ 0.040 | Vitt Tot ≈ 0.039 (Med ≈ 0.016) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.039 (Med ≈ 0.016) | Tournaments: Smash Masterclass 6
+vs Krya patata (GR)          (#138.5) | 1-0 (w=2.50-0.00) | Loss ≈ 0.040 | Vitt Tot ≈ 0.039 (Med ≈ 0.016) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.039 (Med ≈ 0.016) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.039 (W ≈ 0.039, L ≈ -0.000)
-vs NatuCliff                 (#117) | 1-0 (w=1.50-0.00) | Loss ≈ 0.038 | Vitt Tot ≈ 0.038 (Med ≈ 0.025) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.038 (Med ≈ 0.025) | Tournaments: Boja Taunt! 1
+vs NatuCliff                 (#118) | 1-0 (w=1.50-0.00) | Loss ≈ 0.038 | Vitt Tot ≈ 0.038 (Med ≈ 0.025) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.038 (Med ≈ 0.025) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.038 (W ≈ 0.038, L ≈ -0.000)
-vs Zante                     (#139) | 1-0 (w=1.70-0.00) | Loss ≈ 0.024 | Vitt Tot ≈ 0.024 (Med ≈ 0.014) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.024 (Med ≈ 0.014) | Tournaments: Smash Class 62
+vs Zante                     (#140) | 1-0 (w=1.70-0.00) | Loss ≈ 0.024 | Vitt Tot ≈ 0.024 (Med ≈ 0.014) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.024 (Med ≈ 0.014) | Tournaments: Smash Class 62
   Tournaments by impact (most -> least):
     - Smash Class 62: 1-0 (w=1.70-0.00) | Tot ≈ 0.024 (W ≈ 0.024, L ≈ -0.000)
-vs Foxelby                   (#162) | 1-0 (w=2.50-0.00) | Loss ≈ 0.016 | Vitt Tot ≈ 0.016 (Med ≈ 0.007) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.016 (Med ≈ 0.007) | Tournaments: Smash Masterclass 6
+vs Foxelby                   (#163) | 1-0 (w=2.50-0.00) | Loss ≈ 0.016 | Vitt Tot ≈ 0.016 (Med ≈ 0.007) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.016 (Med ≈ 0.007) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.016 (W ≈ 0.016, L ≈ -0.000)
-vs Ndrept                    (#165) | 1-0 (w=1.00-0.00) | Loss ≈ 0.006 | Vitt Tot ≈ 0.006 (Med ≈ 0.006) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.006 (Med ≈ 0.006) | Tournaments: Dehscension XLV
+vs Ndrept                    (#166) | 1-0 (w=1.00-0.00) | Loss ≈ 0.006 | Vitt Tot ≈ 0.006 (Med ≈ 0.006) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.006 (Med ≈ 0.006) | Tournaments: Dehscension XLV
   Tournaments by impact (most -> least):
     - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.006 (W ≈ 0.006, L ≈ -0.000)
-vs neeedle                   (#198) | 1-0 (w=1.50-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.002) | Tournaments: Boja Taunt! 1
+vs neeedle                   (#199) | 1-0 (w=1.50-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.002) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.003 (W ≈ 0.003, L ≈ -0.000)
-vs Señor Murder              (#212) | 1-0 (w=1.50-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: Genova Christmas Gauntlet 2026
+vs Señor Murder              (#215) | 1-0 (w=1.50-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: Genova Christmas Gauntlet 2026
   Tournaments by impact (most -> least):
     - Genova Christmas Gauntlet 2026: 1-0 (w=1.50-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
-vs Tatte                     (#246) | 1-0 (w=1.70-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Smash Class 62
+vs Tatte                     (#248) | 1-0 (w=1.70-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Smash Class 62
   Tournaments by impact (most -> least):
     - Smash Class 62: 1-0 (w=1.70-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs Minos                     (#268) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Genova Summer Gauntlet
+vs Minos                     (#270) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
     - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Ducknboat                 (#321) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 62
+vs Ducknboat                 (#323) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 62
   Tournaments by impact (most -> least):
     - Smash Class 62: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Toon Meth                 (#362) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Dehscension XLV
+vs Toon Meth                 (#365) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Dehscension XLV
   Tournaments by impact (most -> least):
     - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs M4E                       (#1) | 0-2 (w=0.00-3.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Milano Smash District - XMAS

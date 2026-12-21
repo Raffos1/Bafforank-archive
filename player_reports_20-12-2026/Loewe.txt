@@ -1,19 +1,19 @@
 Report per Loewe (#55) (#46)
-Ability: 7.5105
+Ability: 7.5031
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 1-10 (9.1%)
 Record vs Top 50 ITA: 2-10 (16.7%)
-Record vs Tutti: 52-40 (56.5%)
+Record vs Tutti: 26-20 (56.5%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
 vs bertoleo                  (#19) | 1-0 (w=1.70-0.00) | Loss ≈ 3.690 | Vitt Tot ≈ 1.506 (Med ≈ 0.886) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.506 (Med ≈ 0.886) | Tournaments: Smash Class 61
   Tournaments by impact (most -> least):
     - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 1.506 (W ≈ 1.506, L ≈ -0.000)
-vs MVarmata                  (#47) | 1-0 (w=2.20-0.00) | Loss ≈ 2.207 | Vitt Tot ≈ 1.393 (Med ≈ 0.633) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.393 (Med ≈ 0.633) | Tournaments: Ducato Binding Blade
+vs MVarmata                  (#47) | 1-0 (w=2.20-0.00) | Loss ≈ 2.206 | Vitt Tot ≈ 1.393 (Med ≈ 0.633) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.393 (Med ≈ 0.633) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
     - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 1.393 (W ≈ 1.393, L ≈ -0.000)
 vs MIG                       (#63) | 1-0 (w=2.50-0.00) | Loss ≈ 1.493 | Vitt Tot ≈ 1.124 (Med ≈ 0.450) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.124 (Med ≈ 0.450) | Tournaments: Smash Masterclass 6
@@ -22,7 +22,7 @@ vs MIG                       (#63) | 1-0 (w=2.50-0.00) | Loss ≈ 1.493 | Vitt T
 vs Jix                       (#70) | 1-0 (w=1.70-0.00) | Loss ≈ 0.826 | Vitt Tot ≈ 0.654 (Med ≈ 0.385) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.654 (Med ≈ 0.385) | Tournaments: Smash Class 62
   Tournaments by impact (most -> least):
     - Smash Class 62: 1-0 (w=1.70-0.00) | Tot ≈ 0.654 (W ≈ 0.654, L ≈ -0.000)
-vs Tamenko                   (#77) | 1-0 (w=1.70-0.00) | Loss ≈ 0.685 | Vitt Tot ≈ 0.564 (Med ≈ 0.331) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.564 (Med ≈ 0.331) | Tournaments: Smash Class 61
+vs Tamenko                   (#77) | 1-0 (w=1.70-0.00) | Loss ≈ 0.685 | Vitt Tot ≈ 0.564 (Med ≈ 0.332) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.564 (Med ≈ 0.332) | Tournaments: Smash Class 61
   Tournaments by impact (most -> least):
     - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 0.564 (W ≈ 0.564, L ≈ -0.000)
 vs Mattroid                  (#96) | 1-0 (w=2.20-0.00) | Loss ≈ 0.589 | Vitt Tot ≈ 0.517 (Med ≈ 0.235) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.517 (Med ≈ 0.235) | Tournaments: Ducato Binding Blade
@@ -34,52 +34,52 @@ vs Voix                      (#103) | 1-0 (w=2.20-0.00) | Loss ≈ 0.427 | Vitt 
 vs Liuk Lemon                (#111) | 1-0 (w=1.50-0.00) | Loss ≈ 0.296 | Vitt Tot ≈ 0.269 (Med ≈ 0.179) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.269 (Med ≈ 0.179) | Tournaments: Next Level - Chapter 5
   Tournaments by impact (most -> least):
     - Next Level - Chapter 5: 1-0 (w=1.50-0.00) | Tot ≈ 0.269 (W ≈ 0.269, L ≈ -0.000)
-vs genyo                     (#141) | 1-0 (w=2.50-0.00) | Loss ≈ 0.202 | Vitt Tot ≈ 0.194 (Med ≈ 0.077) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.194 (Med ≈ 0.077) | Tournaments: Smash Masterclass 6
+vs genyo                     (#142) | 1-0 (w=2.50-0.00) | Loss ≈ 0.202 | Vitt Tot ≈ 0.194 (Med ≈ 0.077) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.194 (Med ≈ 0.077) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.194 (W ≈ 0.194, L ≈ -0.000)
-vs Fede64                    (#123) | 1-0 (w=1.70-0.00) | Loss ≈ 0.204 | Vitt Tot ≈ 0.192 (Med ≈ 0.113) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.192 (Med ≈ 0.113) | Tournaments: Genova Summer Gauntlet
+vs Fede64                    (#124) | 1-0 (w=1.70-0.00) | Loss ≈ 0.204 | Vitt Tot ≈ 0.192 (Med ≈ 0.113) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.192 (Med ≈ 0.113) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
     - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.192 (W ≈ 0.192, L ≈ -0.000)
 vs Olaf                      (#115) | 1-0 (w=1.00-0.00) | Loss ≈ 0.146 | Vitt Tot ≈ 0.136 (Med ≈ 0.136) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.136 (Med ≈ 0.136) | Tournaments: Victory Road 41
   Tournaments by impact (most -> least):
     - Victory Road 41: 1-0 (w=1.00-0.00) | Tot ≈ 0.136 (W ≈ 0.136, L ≈ -0.000)
-vs LorenzoMS                 (#122) | 1-0 (w=1.00-0.00) | Loss ≈ 0.132 | Vitt Tot ≈ 0.124 (Med ≈ 0.124) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.124 (Med ≈ 0.124) | Tournaments: Victory Road 41
+vs LorenzoMS                 (#123) | 1-0 (w=1.00-0.00) | Loss ≈ 0.132 | Vitt Tot ≈ 0.124 (Med ≈ 0.124) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.124 (Med ≈ 0.124) | Tournaments: Victory Road 41
   Tournaments by impact (most -> least):
     - Victory Road 41: 1-0 (w=1.00-0.00) | Tot ≈ 0.124 (W ≈ 0.124, L ≈ -0.000)
-vs Yggi                      (#130) | 1-0 (w=1.00-0.00) | Loss ≈ 0.100 | Vitt Tot ≈ 0.096 (Med ≈ 0.096) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.096 (Med ≈ 0.096) | Tournaments: Victory Road 45
+vs Yggi                      (#131) | 1-0 (w=1.00-0.00) | Loss ≈ 0.100 | Vitt Tot ≈ 0.096 (Med ≈ 0.096) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.096 (Med ≈ 0.096) | Tournaments: Victory Road 45
   Tournaments by impact (most -> least):
     - Victory Road 45: 1-0 (w=1.00-0.00) | Tot ≈ 0.096 (W ≈ 0.096, L ≈ -0.000)
-vs Zante                     (#139) | 1-0 (w=1.00-0.00) | Loss ≈ 0.084 | Vitt Tot ≈ 0.081 (Med ≈ 0.081) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.081 (Med ≈ 0.081) | Tournaments: Victory Road 45
+vs Zante                     (#140) | 1-0 (w=1.00-0.00) | Loss ≈ 0.084 | Vitt Tot ≈ 0.081 (Med ≈ 0.081) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.081 (Med ≈ 0.081) | Tournaments: Victory Road 45
   Tournaments by impact (most -> least):
     - Victory Road 45: 1-0 (w=1.00-0.00) | Tot ≈ 0.081 (W ≈ 0.081, L ≈ -0.000)
-vs Rio-ST                    (#163) | 1-0 (w=1.70-0.00) | Loss ≈ 0.065 | Vitt Tot ≈ 0.063 (Med ≈ 0.037) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.063 (Med ≈ 0.037) | Tournaments: Genova Summer Gauntlet
+vs Rio-ST                    (#164) | 1-0 (w=1.70-0.00) | Loss ≈ 0.065 | Vitt Tot ≈ 0.063 (Med ≈ 0.037) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.063 (Med ≈ 0.037) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
     - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.063 (W ≈ 0.063, L ≈ -0.000)
-vs Ikleos                    (#166) | 1-0 (w=1.00-0.00) | Loss ≈ 0.031 | Vitt Tot ≈ 0.030 (Med ≈ 0.030) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.030 (Med ≈ 0.030) | Tournaments: Victory Road 41
+vs Ikleos                    (#167) | 1-0 (w=1.00-0.00) | Loss ≈ 0.031 | Vitt Tot ≈ 0.030 (Med ≈ 0.030) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.030 (Med ≈ 0.030) | Tournaments: Victory Road 41
   Tournaments by impact (most -> least):
     - Victory Road 41: 1-0 (w=1.00-0.00) | Tot ≈ 0.030 (W ≈ 0.030, L ≈ -0.000)
-vs neeedle                   (#198) | 1-0 (w=2.50-0.00) | Loss ≈ 0.027 | Vitt Tot ≈ 0.027 (Med ≈ 0.011) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.027 (Med ≈ 0.011) | Tournaments: Smash Masterclass 6
+vs neeedle                   (#199) | 1-0 (w=2.50-0.00) | Loss ≈ 0.027 | Vitt Tot ≈ 0.027 (Med ≈ 0.011) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.027 (Med ≈ 0.011) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.027 (W ≈ 0.027, L ≈ -0.000)
-vs Ribal                     (#175) | 1-0 (w=1.00-0.00) | Loss ≈ 0.025 | Vitt Tot ≈ 0.025 (Med ≈ 0.025) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.025 (Med ≈ 0.025) | Tournaments: Victory Road 45
+vs Ribal                     (#176) | 1-0 (w=1.00-0.00) | Loss ≈ 0.025 | Vitt Tot ≈ 0.025 (Med ≈ 0.025) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.025 (Med ≈ 0.025) | Tournaments: Victory Road 45
   Tournaments by impact (most -> least):
     - Victory Road 45: 1-0 (w=1.00-0.00) | Tot ≈ 0.025 (W ≈ 0.025, L ≈ -0.000)
-vs Tatte                     (#246) | 1-0 (w=1.70-0.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.004 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.004 (Med ≈ 0.002) | Tournaments: Smash Class 61
+vs Tatte                     (#248) | 1-0 (w=1.70-0.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.004 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.004 (Med ≈ 0.002) | Tournaments: Smash Class 61
   Tournaments by impact (most -> least):
     - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 0.004 (W ≈ 0.004, L ≈ -0.000)
-vs Vento (Veneto)            (#270) | 1-0 (w=1.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Victory Road 45
+vs Vento (Veneto)            (#272) | 1-0 (w=1.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Victory Road 45
   Tournaments by impact (most -> least):
     - Victory Road 45: 1-0 (w=1.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs Patozalo (ES)             (#312.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Trifulca Tropical 5
+vs Patozalo (ES)             (#314.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Trifulca Tropical 5
   Tournaments by impact (most -> least):
     - Trifulca Tropical 5: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Zackos                    (#389) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 62
+vs Zackos                    (#391) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 62
   Tournaments by impact (most -> least):
     - Smash Class 62: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs From                      (#512) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Judikes Brawl VIII
+vs From                      (#514) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Judikes Brawl VIII
   Tournaments by impact (most -> least):
     - Judikes Brawl VIII: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Mikuku                    (#504) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Victory Road 43
+vs Mikuku                    (#506) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Victory Road 43
   Tournaments by impact (most -> least):
     - Victory Road 43: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs NFL                       (#2) | 0-1 (w=0.00-1.70) | Loss ≈ 0.008 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.008 (Med ≈ -0.005) | Tot ≈ -0.008 (Med ≈ -0.005) | Tournaments: Smash Class 62
@@ -130,10 +130,10 @@ vs Hylien                    (#69) | 0-1 (w=0.00-1.70) | Loss ≈ 1.113 | Vitt T
 vs Serra                     (#81) | 0-1 (w=0.00-1.50) | Loss ≈ 1.380 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.902 (Med ≈ -0.601) | Tot ≈ -0.902 (Med ≈ -0.601) | Tournaments: Judikes Brawl VIII
   Tournaments by impact (most -> least):
     - Judikes Brawl VIII: 0-1 (w=0.00-1.50) | Tot ≈ -0.902 (W ≈ 0.000, L ≈ -0.902)
-vs Fra Wish                  (#140) | 0-1 (w=0.00-1.50) | Loss ≈ 3.808 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.382 (Med ≈ -0.921) | Tot ≈ -1.382 (Med ≈ -0.921) | Tournaments: Judikes Brawl VIII
+vs Fra Wish                  (#141) | 0-1 (w=0.00-1.50) | Loss ≈ 3.808 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.382 (Med ≈ -0.921) | Tot ≈ -1.382 (Med ≈ -0.921) | Tournaments: Judikes Brawl VIII
   Tournaments by impact (most -> least):
     - Judikes Brawl VIII: 0-1 (w=0.00-1.50) | Tot ≈ -1.382 (W ≈ 0.000, L ≈ -1.382)
-vs AeroPancake               (#135) | 0-2 (w=0.00-2.50) | Loss ≈ 6.007 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -2.274 (Med ≈ -0.910) | Tot ≈ -2.274 (Med ≈ -0.910) | Tournaments: Next Level - Chapter 5, Victory Road 45
+vs AeroPancake               (#136) | 0-2 (w=0.00-2.50) | Loss ≈ 6.007 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -2.274 (Med ≈ -0.910) | Tot ≈ -2.274 (Med ≈ -0.910) | Tournaments: Next Level - Chapter 5, Victory Road 45
   Tournaments by impact (most -> least):
     - Victory Road 45: 0-1 (w=0.00-1.00) | Tot ≈ -0.910 (W ≈ 0.000, L ≈ -0.910)
     - Next Level - Chapter 5: 0-1 (w=0.00-1.50) | Tot ≈ -1.364 (W ≈ 0.000, L ≈ -1.364)

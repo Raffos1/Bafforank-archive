@@ -1,31 +1,31 @@
-Report per D3kuu (#129)
-Ability: 5.0768
+Report per D3kuu (#130)
+Ability: 5.0701
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-0 (0.0%)
 Record vs Top 50 ITA: 0-1 (0.0%)
-Record vs Tutti: 8-4 (66.7%)
+Record vs Tutti: 4-2 (66.7%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Picone                    (#128) | 1-0 (w=1.00-0.00) | Loss ≈ 0.700 | Vitt Tot ≈ 0.504 (Med ≈ 0.504) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.504 (Med ≈ 0.504) | Tournaments: Path to Glory 25
+vs Picone                    (#129) | 1-0 (w=1.00-0.00) | Loss ≈ 0.700 | Vitt Tot ≈ 0.504 (Med ≈ 0.504) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.504 (Med ≈ 0.504) | Tournaments: Path to Glory 25
   Tournaments by impact (most -> least):
     - Path to Glory 25: 1-0 (w=1.00-0.00) | Tot ≈ 0.504 (W ≈ 0.504, L ≈ -0.000)
-vs Manhattan                 (#241) | 1-0 (w=1.00-0.00) | Loss ≈ 0.020 | Vitt Tot ≈ 0.020 (Med ≈ 0.020) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.020 (Med ≈ 0.020) | Tournaments: Path to Glory 25
+vs Manhattan                 (#243) | 1-0 (w=1.00-0.00) | Loss ≈ 0.020 | Vitt Tot ≈ 0.020 (Med ≈ 0.020) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.020 (Med ≈ 0.020) | Tournaments: Path to Glory 25
   Tournaments by impact (most -> least):
     - Path to Glory 25: 1-0 (w=1.00-0.00) | Tot ≈ 0.020 (W ≈ 0.020, L ≈ -0.000)
-vs King Gamer                (#298) | 1-0 (w=1.00-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.003) | Tournaments: Path to Glory 25
+vs King Gamer                (#300) | 1-0 (w=1.00-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.003) | Tournaments: Path to Glory 25
   Tournaments by impact (most -> least):
     - Path to Glory 25: 1-0 (w=1.00-0.00) | Tot ≈ 0.003 (W ≈ 0.003, L ≈ -0.000)
-vs Logo                      (#308) | 1-0 (w=1.00-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.002) | Tournaments: Path to Glory 25
+vs Logo                      (#310) | 1-0 (w=1.00-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.002) | Tournaments: Path to Glory 25
   Tournaments by impact (most -> least):
     - Path to Glory 25: 1-0 (w=1.00-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
 vs ggentlemenn               (#34) | 0-1 (w=0.00-1.00) | Loss ≈ 0.034 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.033 (Med ≈ -0.033) | Tot ≈ -0.033 (Med ≈ -0.033) | Tournaments: Path to Glory 25
   Tournaments by impact (most -> least):
     - Path to Glory 25: 0-1 (w=0.00-1.00) | Tot ≈ -0.033 (W ≈ 0.000, L ≈ -0.033)
-vs Adlo                      (#118) | 0-1 (w=0.00-1.00) | Loss ≈ 0.683 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.495 (Med ≈ -0.495) | Tot ≈ -0.495 (Med ≈ -0.495) | Tournaments: Path to Glory 25
+vs Adlo                      (#119) | 0-1 (w=0.00-1.00) | Loss ≈ 0.683 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.495 (Med ≈ -0.495) | Tot ≈ -0.495 (Med ≈ -0.495) | Tournaments: Path to Glory 25
   Tournaments by impact (most -> least):
     - Path to Glory 25: 0-1 (w=0.00-1.00) | Tot ≈ -0.495 (W ≈ 0.000, L ≈ -0.495)
 

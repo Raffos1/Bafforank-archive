@@ -1,34 +1,34 @@
-Report per neeedle (#198) (#134)
-Ability: 2.8023
+Report per neeedle (#199) (#135)
+Ability: 2.7954
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-2 (0.0%)
 Record vs Top 50 ITA: 0-3 (0.0%)
-Record vs Tutti: 14-16 (46.7%)
+Record vs Tutti: 7-8 (46.7%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Zante                     (#139) | 1-0 (w=1.70-0.00) | Loss ≈ 3.767 | Vitt Tot ≈ 1.515 (Med ≈ 0.891) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.515 (Med ≈ 0.891) | Tournaments: Smash Class 61
+vs Zante                     (#140) | 1-0 (w=1.70-0.00) | Loss ≈ 3.767 | Vitt Tot ≈ 1.515 (Med ≈ 0.891) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.515 (Med ≈ 0.891) | Tournaments: Smash Class 61
   Tournaments by impact (most -> least):
     - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 1.515 (W ≈ 1.515, L ≈ -0.000)
-vs Kappa.                    (#193) | 1-0 (w=1.50-0.00) | Loss ≈ 1.238 | Vitt Tot ≈ 0.843 (Med ≈ 0.562) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.843 (Med ≈ 0.562) | Tournaments: Boja Taunt! 1
+vs Kappa.                    (#194) | 1-0 (w=1.50-0.00) | Loss ≈ 1.238 | Vitt Tot ≈ 0.843 (Med ≈ 0.562) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.843 (Med ≈ 0.562) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.843 (W ≈ 0.843, L ≈ -0.000)
-vs Lil Cate                  (#283) | 1-0 (w=1.50-0.00) | Loss ≈ 0.085 | Vitt Tot ≈ 0.082 (Med ≈ 0.055) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.082 (Med ≈ 0.055) | Tournaments: Boja Taunt! 1
+vs Lil Cate                  (#285) | 1-0 (w=1.50-0.00) | Loss ≈ 0.085 | Vitt Tot ≈ 0.082 (Med ≈ 0.055) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.082 (Med ≈ 0.055) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.082 (W ≈ 0.082, L ≈ -0.000)
-vs Marco 17                  (#288) | 1-0 (w=1.50-0.00) | Loss ≈ 0.076 | Vitt Tot ≈ 0.074 (Med ≈ 0.049) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.074 (Med ≈ 0.049) | Tournaments: Boja Taunt! 1
+vs Marco 17                  (#290) | 1-0 (w=1.50-0.00) | Loss ≈ 0.076 | Vitt Tot ≈ 0.074 (Med ≈ 0.049) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.074 (Med ≈ 0.049) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.074 (W ≈ 0.074, L ≈ -0.000)
-vs Tung                      (#411) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 61
+vs Tung                      (#413) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 61
   Tournaments by impact (most -> least):
     - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Ciuchi                    (#475) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 61
+vs Ciuchi                    (#477) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 61
   Tournaments by impact (most -> least):
     - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs dadde_tomb                (#476) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Boja Taunt! 1
+vs dadde_tomb                (#478) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Siron                     (#12) | 0-1 (w=0.00-1.70) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.001) | Tot ≈ -0.001 (Med ≈ -0.001) | Tournaments: Smash Class 61
@@ -43,16 +43,16 @@ vs Loewe                     (#55) | 0-1 (w=0.00-2.50) | Loss ≈ 0.027 | Vitt T
 vs Keyga                     (#101) | 0-1 (w=0.00-1.70) | Loss ≈ 0.076 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.074 (Med ≈ -0.044) | Tot ≈ -0.074 (Med ≈ -0.044) | Tournaments: Smash Class 61
   Tournaments by impact (most -> least):
     - Smash Class 61: 0-1 (w=0.00-1.70) | Tot ≈ -0.074 (W ≈ 0.000, L ≈ -0.074)
-vs Suor Genoveffa            (#136) | 0-1 (w=0.00-2.50) | Loss ≈ 0.257 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.244 (Med ≈ -0.098) | Tot ≈ -0.244 (Med ≈ -0.098) | Tournaments: Smash Masterclass 6
+vs Suor Genoveffa            (#137) | 0-1 (w=0.00-2.50) | Loss ≈ 0.257 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.244 (Med ≈ -0.098) | Tot ≈ -0.244 (Med ≈ -0.098) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.244 (W ≈ 0.000, L ≈ -0.244)
-vs Mr. Octo                  (#180) | 0-1 (w=0.00-1.50) | Loss ≈ 0.584 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.484 (Med ≈ -0.323) | Tot ≈ -0.484 (Med ≈ -0.323) | Tournaments: Boja Taunt! 1
+vs Mr. Octo                  (#181) | 0-1 (w=0.00-1.50) | Loss ≈ 0.584 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.484 (Med ≈ -0.323) | Tot ≈ -0.484 (Med ≈ -0.323) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.484 (W ≈ 0.000, L ≈ -0.484)
-vs lazycomet                 (#206) | 0-1 (w=0.00-1.50) | Loss ≈ 1.231 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.840 (Med ≈ -0.560) | Tot ≈ -0.840 (Med ≈ -0.560) | Tournaments: Boja Taunt! 1
+vs lazycomet                 (#207) | 0-1 (w=0.00-1.50) | Loss ≈ 1.231 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.840 (Med ≈ -0.560) | Tot ≈ -0.840 (Med ≈ -0.560) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.840 (W ≈ 0.000, L ≈ -0.840)
-vs NESS Bibi                 (#208) | 0-1 (w=0.00-1.50) | Loss ≈ 1.234 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.841 (Med ≈ -0.561) | Tot ≈ -0.841 (Med ≈ -0.561) | Tournaments: Boja Taunt! 1
+vs NESS Bibi                 (#210) | 0-1 (w=0.00-1.50) | Loss ≈ 1.234 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.841 (Med ≈ -0.561) | Tot ≈ -0.841 (Med ≈ -0.561) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.841 (W ≈ 0.000, L ≈ -0.841)
 

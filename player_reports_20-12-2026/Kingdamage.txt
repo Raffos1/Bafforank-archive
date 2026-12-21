@@ -1,22 +1,22 @@
-Report per Kingdamage (#436)
-Ability: -6.0636
+Report per Kingdamage (#438)
+Ability: -6.0694
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-1 (0.0%)
 Record vs Top 50 ITA: 0-1 (0.0%)
-Record vs Tutti: 2-4 (33.3%)
+Record vs Tutti: 1-2 (33.3%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Galaxia                   (#520) | 1-0 (w=0.75-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: F-air & Balanced Mensile 1
+vs Galaxia                   (#523) | 1-0 (w=0.75-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: F-air & Balanced Mensile 1
   Tournaments by impact (most -> least):
     - F-air & Balanced Mensile 1: 1-0 (w=0.75-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
 vs Signor_Lei                (#8) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: F-air & Balanced Mensile 1
   Tournaments by impact (most -> least):
     - F-air & Balanced Mensile 1: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Alex Emp                  (#312) | 0-1 (w=0.00-0.75) | Loss ≈ 0.002 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.002 (Med ≈ -0.003) | Tot ≈ -0.002 (Med ≈ -0.003) | Tournaments: F-air & Balanced Mensile 1
+vs Alex Emp                  (#314) | 0-1 (w=0.00-0.75) | Loss ≈ 0.002 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.002 (Med ≈ -0.003) | Tot ≈ -0.002 (Med ≈ -0.003) | Tournaments: F-air & Balanced Mensile 1
   Tournaments by impact (most -> least):
     - F-air & Balanced Mensile 1: 0-1 (w=0.00-0.75) | Tot ≈ -0.002 (W ≈ 0.000, L ≈ -0.002)
 

@@ -1,12 +1,12 @@
-Report per Zante (#139) (#101)
-Ability: 4.8758
+Report per Zante (#140) (#102)
+Ability: 4.8688
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-2 (0.0%)
 Record vs Top 50 ITA: 0-7 (0.0%)
-Record vs Tutti: 26-24 (52.0%)
+Record vs Tutti: 13-12 (52.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
@@ -17,37 +17,37 @@ vs ProMeteor                 (#73) | 1-1 (w=1.50-2.20) | Loss ≈ 3.325 | Vitt T
   Tournaments by impact (most -> least):
     - Next Level - Chapter 5: 1-0 (w=1.50-0.00) | Tot ≈ 1.298 (W ≈ 1.298, L ≈ -0.000)
     - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -0.296 (W ≈ 0.000, L ≈ -0.296)
-vs AeroPancake               (#135) | 1-0 (w=1.00-0.00) | Loss ≈ 0.757 | Vitt Tot ≈ 0.531 (Med ≈ 0.531) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.531 (Med ≈ 0.531) | Tournaments: Victory Road 45
+vs AeroPancake               (#136) | 1-0 (w=1.00-0.00) | Loss ≈ 0.757 | Vitt Tot ≈ 0.531 (Med ≈ 0.531) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.531 (Med ≈ 0.531) | Tournaments: Victory Road 45
   Tournaments by impact (most -> least):
     - Victory Road 45: 1-0 (w=1.00-0.00) | Tot ≈ 0.531 (W ≈ 0.531, L ≈ -0.000)
-vs Stommpy                   (#176) | 1-0 (w=2.50-0.00) | Loss ≈ 0.596 | Vitt Tot ≈ 0.530 (Med ≈ 0.212) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.530 (Med ≈ 0.212) | Tournaments: Smash Masterclass 6
+vs Stommpy                   (#177) | 1-0 (w=2.50-0.00) | Loss ≈ 0.596 | Vitt Tot ≈ 0.530 (Med ≈ 0.212) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.530 (Med ≈ 0.212) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.530 (W ≈ 0.530, L ≈ -0.000)
-vs Xentor                    (#188) | 1-0 (w=1.70-0.00) | Loss ≈ 0.283 | Vitt Tot ≈ 0.261 (Med ≈ 0.153) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.261 (Med ≈ 0.153) | Tournaments: Smash Class 62
+vs Xentor                    (#189) | 1-0 (w=1.70-0.00) | Loss ≈ 0.283 | Vitt Tot ≈ 0.261 (Med ≈ 0.153) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.261 (Med ≈ 0.153) | Tournaments: Smash Class 62
   Tournaments by impact (most -> least):
     - Smash Class 62: 1-0 (w=1.70-0.00) | Tot ≈ 0.261 (W ≈ 0.261, L ≈ -0.000)
-vs Ribal                     (#175) | 1-0 (w=1.00-0.00) | Loss ≈ 0.254 | Vitt Tot ≈ 0.224 (Med ≈ 0.224) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.224 (Med ≈ 0.224) | Tournaments: Victory Road 45
+vs Ribal                     (#176) | 1-0 (w=1.00-0.00) | Loss ≈ 0.254 | Vitt Tot ≈ 0.224 (Med ≈ 0.224) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.224 (Med ≈ 0.224) | Tournaments: Victory Road 45
   Tournaments by impact (most -> least):
     - Victory Road 45: 1-0 (w=1.00-0.00) | Tot ≈ 0.224 (W ≈ 0.224, L ≈ -0.000)
-vs Ryusei                    (#221) | 1-0 (w=2.20-0.00) | Loss ≈ 0.131 | Vitt Tot ≈ 0.127 (Med ≈ 0.058) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.127 (Med ≈ 0.058) | Tournaments: Ducato Binding Blade
+vs Ryusei                    (#223) | 1-0 (w=2.20-0.00) | Loss ≈ 0.131 | Vitt Tot ≈ 0.127 (Med ≈ 0.058) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.127 (Med ≈ 0.058) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
     - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.127 (W ≈ 0.127, L ≈ -0.000)
-vs Tatte                     (#246) | 1-0 (w=1.50-0.00) | Loss ≈ 0.042 | Vitt Tot ≈ 0.041 (Med ≈ 0.027) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.041 (Med ≈ 0.027) | Tournaments: Next Level - Chapter 5
+vs Tatte                     (#248) | 1-0 (w=1.50-0.00) | Loss ≈ 0.042 | Vitt Tot ≈ 0.041 (Med ≈ 0.027) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.041 (Med ≈ 0.027) | Tournaments: Next Level - Chapter 5
   Tournaments by impact (most -> least):
     - Next Level - Chapter 5: 1-0 (w=1.50-0.00) | Tot ≈ 0.041 (W ≈ 0.041, L ≈ -0.000)
-vs Falcorg                   (#318) | 1-0 (w=1.70-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: Smash Class 62
+vs Falcorg                   (#320) | 1-0 (w=1.70-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: Smash Class 62
   Tournaments by impact (most -> least):
     - Smash Class 62: 1-0 (w=1.70-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
-vs Davpro                    (#455) | 1-0 (w=2.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Masterclass 6
+vs Davpro                    (#458) | 1-0 (w=2.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Shizu                     (#456) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Next Level - Chapter 5
+vs Shizu                     (#459) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Next Level - Chapter 5
   Tournaments by impact (most -> least):
     - Next Level - Chapter 5: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Craro                     (#457) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Next Level - Chapter 5
+vs Craro                     (#460) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Next Level - Chapter 5
   Tournaments by impact (most -> least):
     - Next Level - Chapter 5: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Alba                      (#506) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 61
+vs Alba                      (#508) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 61
   Tournaments by impact (most -> least):
     - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Shad                      (#9) | 0-1 (w=0.00-1.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.002 (Med ≈ -0.002) | Tot ≈ -0.002 (Med ≈ -0.002) | Tournaments: Victory Road 45
@@ -72,13 +72,13 @@ vs DpAndrew                  (#41) | 0-2 (w=0.00-4.70) | Loss ≈ 0.172 | Vitt T
 vs Tamenko                   (#77) | 0-1 (w=0.00-1.50) | Loss ≈ 0.245 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.226 (Med ≈ -0.151) | Tot ≈ -0.226 (Med ≈ -0.151) | Tournaments: Next Level - Chapter 5
   Tournaments by impact (most -> least):
     - Next Level - Chapter 5: 0-1 (w=0.00-1.50) | Tot ≈ -0.226 (W ≈ 0.000, L ≈ -0.226)
-vs Cano                      (#148) | 0-1 (w=0.00-1.70) | Loss ≈ 1.383 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.947 (Med ≈ -0.557) | Tot ≈ -0.947 (Med ≈ -0.557) | Tournaments: Smash Class 62
+vs Cano                      (#149) | 0-1 (w=0.00-1.70) | Loss ≈ 1.383 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.947 (Med ≈ -0.557) | Tot ≈ -0.947 (Med ≈ -0.557) | Tournaments: Smash Class 62
   Tournaments by impact (most -> least):
     - Smash Class 62: 0-1 (w=0.00-1.70) | Tot ≈ -0.947 (W ≈ 0.000, L ≈ -0.947)
-vs Draglen                   (#153) | 0-1 (w=0.00-1.70) | Loss ≈ 1.644 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.054 (Med ≈ -0.620) | Tot ≈ -1.054 (Med ≈ -0.620) | Tournaments: Smash Class 61
+vs Draglen                   (#154) | 0-1 (w=0.00-1.70) | Loss ≈ 1.644 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.054 (Med ≈ -0.620) | Tot ≈ -1.054 (Med ≈ -0.620) | Tournaments: Smash Class 61
   Tournaments by impact (most -> least):
     - Smash Class 61: 0-1 (w=0.00-1.70) | Tot ≈ -1.054 (W ≈ 0.000, L ≈ -1.054)
-vs neeedle                   (#198) | 0-1 (w=0.00-1.70) | Loss ≈ 3.767 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.515 (Med ≈ -0.891) | Tot ≈ -1.515 (Med ≈ -0.891) | Tournaments: Smash Class 61
+vs neeedle                   (#199) | 0-1 (w=0.00-1.70) | Loss ≈ 3.767 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.515 (Med ≈ -0.891) | Tot ≈ -1.515 (Med ≈ -0.891) | Tournaments: Smash Class 61
   Tournaments by impact (most -> least):
     - Smash Class 61: 0-1 (w=0.00-1.70) | Tot ≈ -1.515 (W ≈ 0.000, L ≈ -1.515)
 

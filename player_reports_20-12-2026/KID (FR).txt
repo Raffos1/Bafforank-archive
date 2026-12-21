@@ -1,5 +1,5 @@
 Report per KID (FR) (#1.5)
-Ability: 19.4874
+Ability: 19.4813
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:

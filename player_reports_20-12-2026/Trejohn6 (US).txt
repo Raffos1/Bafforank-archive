@@ -1,5 +1,5 @@
 Report per Trejohn6 (US) (#18.5)
-Ability: 9.5948
+Ability: 9.5880
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
@@ -22,13 +22,13 @@ vs reverseZ                  (#58) | 2-0 (w=1.50-0.00) | Loss ≈ 0.119 | Vitt T
 vs Azz                       (#57) | 1-0 (w=2.00-0.00) | Loss ≈ 0.117 | Vitt Tot ≈ 0.114 (Med ≈ 0.057) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.114 (Med ≈ 0.057) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
     - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.114 (W ≈ 0.114, L ≈ -0.000)
-vs ToasterDani               (#299) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
+vs ToasterDani               (#301) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
     - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs metasaint                 (#327) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Puglia FGC - Round 13
+vs metasaint                 (#329) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Puglia FGC - Round 13
   Tournaments by impact (most -> least):
     - Puglia FGC - Round 13: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Lulu_Yuyu                 (#468) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Puglia FGC - Round 13
+vs Lulu_Yuyu                 (#470) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Puglia FGC - Round 13
   Tournaments by impact (most -> least):
     - Puglia FGC - Round 13: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs y0lT                      (#4) | 0-1 (w=0.00-2.00) | Loss ≈ 0.229 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.217 (Med ≈ -0.108) | Tot ≈ -0.217 (Med ≈ -0.108) | Tournaments: Red Carpet 2026

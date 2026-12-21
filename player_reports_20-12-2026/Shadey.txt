@@ -1,46 +1,46 @@
-Report per Shadey (#186) (#128)
-Ability: 3.2745
+Report per Shadey (#187) (#129)
+Ability: 3.2676
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-1 (0.0%)
 Record vs Top 50 ITA: 0-3 (0.0%)
-Record vs Tutti: 22-16 (57.9%)
+Record vs Tutti: 11-8 (57.9%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Fratm空                    (#232) | 1-0 (w=1.00-0.00) | Loss ≈ 0.203 | Vitt Tot ≈ 0.184 (Med ≈ 0.184) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.184 (Med ≈ 0.184) | Tournaments: Toucan's Fight Club 32
+vs Fratm空                    (#234) | 1-0 (w=1.00-0.00) | Loss ≈ 0.203 | Vitt Tot ≈ 0.184 (Med ≈ 0.184) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.184 (Med ≈ 0.184) | Tournaments: Toucan's Fight Club 32
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.184 (W ≈ 0.184, L ≈ -0.000)
-vs Manhattan                 (#241) | 1-0 (w=1.00-0.00) | Loss ≈ 0.158 | Vitt Tot ≈ 0.146 (Med ≈ 0.146) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.146 (Med ≈ 0.146) | Tournaments: Path to Glory 22
+vs Manhattan                 (#243) | 1-0 (w=1.00-0.00) | Loss ≈ 0.158 | Vitt Tot ≈ 0.146 (Med ≈ 0.146) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.146 (Med ≈ 0.146) | Tournaments: Path to Glory 22
   Tournaments by impact (most -> least):
     - Path to Glory 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.146 (W ≈ 0.146, L ≈ -0.000)
-vs Smeezy                    (#282) | 1-0 (w=1.00-0.00) | Loss ≈ 0.037 | Vitt Tot ≈ 0.037 (Med ≈ 0.037) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.037 (Med ≈ 0.037) | Tournaments: Toucan's Fight Club 32
+vs Smeezy                    (#284) | 1-0 (w=1.00-0.00) | Loss ≈ 0.037 | Vitt Tot ≈ 0.037 (Med ≈ 0.037) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.037 (Med ≈ 0.037) | Tournaments: Toucan's Fight Club 32
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.037 (W ≈ 0.037, L ≈ -0.000)
-vs Lucas (Campania)          (#287) | 1-0 (w=1.00-0.00) | Loss ≈ 0.033 | Vitt Tot ≈ 0.032 (Med ≈ 0.032) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.032 (Med ≈ 0.032) | Tournaments: Toucan's Fight Club 32
+vs Lucas (Campania)          (#289) | 1-0 (w=1.00-0.00) | Loss ≈ 0.033 | Vitt Tot ≈ 0.032 (Med ≈ 0.032) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.032 (Med ≈ 0.032) | Tournaments: Toucan's Fight Club 32
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.032 (W ≈ 0.032, L ≈ -0.000)
-vs SNK                       (#289) | 1-0 (w=1.00-0.00) | Loss ≈ 0.032 | Vitt Tot ≈ 0.031 (Med ≈ 0.031) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.031 (Med ≈ 0.031) | Tournaments: Toucan's Fight Club 32
+vs SNK                       (#291) | 1-0 (w=1.00-0.00) | Loss ≈ 0.032 | Vitt Tot ≈ 0.031 (Med ≈ 0.031) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.031 (Med ≈ 0.031) | Tournaments: Toucan's Fight Club 32
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.031 (W ≈ 0.031, L ≈ -0.000)
-vs Matterhorn                (#323) | 1-0 (w=1.00-0.00) | Loss ≈ 0.006 | Vitt Tot ≈ 0.006 (Med ≈ 0.006) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.006 (Med ≈ 0.006) | Tournaments: Path to Glory 23
+vs Matterhorn                (#325) | 1-0 (w=1.00-0.00) | Loss ≈ 0.006 | Vitt Tot ≈ 0.006 (Med ≈ 0.006) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.006 (Med ≈ 0.006) | Tournaments: Path to Glory 23
   Tournaments by impact (most -> least):
     - Path to Glory 23: 1-0 (w=1.00-0.00) | Tot ≈ 0.006 (W ≈ 0.006, L ≈ -0.000)
-vs Emans                     (#337) | 1-0 (w=1.00-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.003) | Tournaments: Path to Glory 22
+vs Emans                     (#340) | 1-0 (w=1.00-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.003) | Tournaments: Path to Glory 22
   Tournaments by impact (most -> least):
     - Path to Glory 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.003 (W ≈ 0.003, L ≈ -0.000)
-vs Zpapot                    (#348) | 1-0 (w=1.00-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.002) | Tournaments: Path to Glory 25
+vs Zpapot                    (#352) | 1-0 (w=1.00-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.002) | Tournaments: Path to Glory 25
   Tournaments by impact (most -> least):
     - Path to Glory 25: 1-0 (w=1.00-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
-vs Pazzus                    (#421) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Path to Glory 25
+vs Pazzus                    (#423) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Path to Glory 25
   Tournaments by impact (most -> least):
     - Path to Glory 25: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Lorian                    (#462) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Path to Glory 23
+vs Lorian                    (#465) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Path to Glory 23
   Tournaments by impact (most -> least):
     - Path to Glory 23: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs San_balamo52              (#484) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Path to Glory 23
+vs San_balamo52              (#487) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Path to Glory 23
   Tournaments by impact (most -> least):
     - Path to Glory 23: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Jigglypoly                (#16) | 0-1 (w=0.00-1.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.002 (Med ≈ -0.002) | Tot ≈ -0.002 (Med ≈ -0.002) | Tournaments: Toucan's Fight Club 32
@@ -58,13 +58,13 @@ vs burzum                    (#66) | 0-1 (w=0.00-1.00) | Loss ≈ 0.017 | Vitt T
 vs Pal                       (#114) | 0-1 (w=0.00-1.00) | Loss ≈ 0.099 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.094 (Med ≈ -0.094) | Tot ≈ -0.094 (Med ≈ -0.094) | Tournaments: Path to Glory 23
   Tournaments by impact (most -> least):
     - Path to Glory 23: 0-1 (w=0.00-1.00) | Tot ≈ -0.094 (W ≈ 0.000, L ≈ -0.094)
-vs SnakeAckerman             (#125) | 0-1 (w=0.00-1.00) | Loss ≈ 0.111 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.105 (Med ≈ -0.105) | Tot ≈ -0.105 (Med ≈ -0.105) | Tournaments: Path to Glory 25
+vs SnakeAckerman             (#126) | 0-1 (w=0.00-1.00) | Loss ≈ 0.111 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.105 (Med ≈ -0.105) | Tot ≈ -0.105 (Med ≈ -0.105) | Tournaments: Path to Glory 25
   Tournaments by impact (most -> least):
     - Path to Glory 25: 0-1 (w=0.00-1.00) | Tot ≈ -0.105 (W ≈ 0.000, L ≈ -0.105)
-vs Adlo                      (#118) | 0-1 (w=0.00-1.00) | Loss ≈ 0.111 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.105 (Med ≈ -0.105) | Tot ≈ -0.105 (Med ≈ -0.105) | Tournaments: Path to Glory 23
+vs Adlo                      (#119) | 0-1 (w=0.00-1.00) | Loss ≈ 0.111 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.105 (Med ≈ -0.105) | Tot ≈ -0.105 (Med ≈ -0.105) | Tournaments: Path to Glory 23
   Tournaments by impact (most -> least):
     - Path to Glory 23: 0-1 (w=0.00-1.00) | Tot ≈ -0.105 (W ≈ 0.000, L ≈ -0.105)
-vs Bless                     (#126) | 0-1 (w=0.00-1.00) | Loss ≈ 0.114 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.108 (Med ≈ -0.108) | Tot ≈ -0.108 (Med ≈ -0.108) | Tournaments: Toucan's Fight Club 32
+vs Bless                     (#127) | 0-1 (w=0.00-1.00) | Loss ≈ 0.114 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.108 (Med ≈ -0.108) | Tot ≈ -0.108 (Med ≈ -0.108) | Tournaments: Toucan's Fight Club 32
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 32: 0-1 (w=0.00-1.00) | Tot ≈ -0.108 (W ≈ 0.000, L ≈ -0.108)
 

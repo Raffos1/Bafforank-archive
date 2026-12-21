@@ -1,28 +1,28 @@
-Report per DeniSmash (#353)
-Ability: -2.6498
+Report per DeniSmash (#357)
+Ability: -2.6566
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-0 (0.0%)
 Record vs Top 50 ITA: 0-0 (0.0%)
-Record vs Tutti: 2-8 (20.0%)
+Record vs Tutti: 1-4 (20.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs leopetr95                 (#346) | 1-0 (w=1.00-0.00) | Loss ≈ 0.765 | Vitt Tot ≈ 0.535 (Med ≈ 0.535) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.535 (Med ≈ 0.535) | Tournaments: Path to Glory 23
+vs leopetr95                 (#348) | 1-0 (w=1.00-0.00) | Loss ≈ 0.765 | Vitt Tot ≈ 0.535 (Med ≈ 0.535) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.535 (Med ≈ 0.535) | Tournaments: Path to Glory 23
   Tournaments by impact (most -> least):
     - Path to Glory 23: 1-0 (w=1.00-0.00) | Tot ≈ 0.535 (W ≈ 0.535, L ≈ -0.000)
 vs Pal                       (#114) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Path to Glory 25
   Tournaments by impact (most -> least):
     - Path to Glory 25: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Smeezy                    (#282) | 0-1 (w=0.00-1.00) | Loss ≈ 0.047 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.046 (Med ≈ -0.046) | Tot ≈ -0.046 (Med ≈ -0.046) | Tournaments: Path to Glory 23
+vs Smeezy                    (#284) | 0-1 (w=0.00-1.00) | Loss ≈ 0.047 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.046 (Med ≈ -0.046) | Tot ≈ -0.046 (Med ≈ -0.046) | Tournaments: Path to Glory 23
   Tournaments by impact (most -> least):
     - Path to Glory 23: 0-1 (w=0.00-1.00) | Tot ≈ -0.046 (W ≈ 0.000, L ≈ -0.046)
-vs Azel                      (#314) | 0-1 (w=0.00-1.00) | Loss ≈ 0.207 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.187 (Med ≈ -0.187) | Tot ≈ -0.187 (Med ≈ -0.187) | Tournaments: Path to Glory 25
+vs Azel                      (#316) | 0-1 (w=0.00-1.00) | Loss ≈ 0.207 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.187 (Med ≈ -0.187) | Tot ≈ -0.187 (Med ≈ -0.187) | Tournaments: Path to Glory 25
   Tournaments by impact (most -> least):
     - Path to Glory 25: 0-1 (w=0.00-1.00) | Tot ≈ -0.187 (W ≈ 0.000, L ≈ -0.187)
-vs Yadagarasu                (#329) | 0-1 (w=0.00-1.00) | Loss ≈ 0.359 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.302 (Med ≈ -0.302) | Tot ≈ -0.302 (Med ≈ -0.302) | Tournaments: Path to Glory 23
+vs Yadagarasu                (#331) | 0-1 (w=0.00-1.00) | Loss ≈ 0.359 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.302 (Med ≈ -0.302) | Tot ≈ -0.302 (Med ≈ -0.302) | Tournaments: Path to Glory 23
   Tournaments by impact (most -> least):
     - Path to Glory 23: 0-1 (w=0.00-1.00) | Tot ≈ -0.302 (W ≈ 0.000, L ≈ -0.302)
 

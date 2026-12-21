@@ -1,19 +1,19 @@
-Report per Genga (#261)
-Ability: 0.9122
+Report per Genga (#263)
+Ability: 0.9065
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-0 (0.0%)
 Record vs Top 50 ITA: 0-2 (0.0%)
-Record vs Tutti: 4-4 (50.0%)
+Record vs Tutti: 2-2 (50.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Geoffo                    (#404) | 1-0 (w=1.50-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: SUP#34 Spicy Ultimate Party
+vs Geoffo                    (#405) | 1-0 (w=1.50-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: SUP#34 Spicy Ultimate Party
   Tournaments by impact (most -> least):
     - SUP#34 Spicy Ultimate Party: 1-0 (w=1.50-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
-vs GiaOurBoy                 (#416) | 1-0 (w=1.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: SUP#34 Spicy Ultimate Party
+vs GiaOurBoy                 (#418) | 1-0 (w=1.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: SUP#34 Spicy Ultimate Party
   Tournaments by impact (most -> least):
     - SUP#34 Spicy Ultimate Party: 1-0 (w=1.50-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
 vs MVarmata                  (#47) | 0-1 (w=0.00-1.50) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.001) | Tot ≈ -0.001 (Med ≈ -0.001) | Tournaments: SUP#34 Spicy Ultimate Party

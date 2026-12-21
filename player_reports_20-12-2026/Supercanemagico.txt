@@ -1,16 +1,16 @@
-Report per Supercanemagico (#533) (#231)
-Ability: -13.7901
+Report per Supercanemagico (#535) (#233)
+Ability: -13.7956
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-0 (0.0%)
 Record vs Top 50 ITA: 0-2 (0.0%)
-Record vs Tutti: 2-12 (14.3%)
+Record vs Tutti: 1-6 (14.3%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Hikari                    (#542) | 1-0 (w=0.75-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.004) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.004) | Tournaments: Cariddi Smash Reboot A Volte Ritornano
+vs Hikari                    (#544) | 1-0 (w=0.75-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.004) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.004) | Tournaments: Cariddi Smash Reboot A Volte Ritornano
   Tournaments by impact (most -> least):
     - Cariddi Smash Reboot A Volte Ritornano: 1-0 (w=0.75-0.00) | Tot ≈ 0.003 (W ≈ 0.003, L ≈ -0.000)
 vs Ludo                      (#30) | 0-1 (w=0.00-2.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: L'Arena Dei Pupi
@@ -19,16 +19,16 @@ vs Ludo                      (#30) | 0-1 (w=0.00-2.00) | Loss ≈ 0.000 | Vitt T
 vs Lore                      (#60) | 0-1 (w=0.00-2.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
     - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Aether                    (#216) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Cariddi Smash Reboot A Volte Ritornano
+vs Aether                    (#218) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Cariddi Smash Reboot A Volte Ritornano
   Tournaments by impact (most -> least):
     - Cariddi Smash Reboot A Volte Ritornano: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
-vs 70x1c                     (#412) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
+vs 70x1c                     (#414) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
   Tournaments by impact (most -> least):
     - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Noppy                     (#429) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
+vs Noppy                     (#431) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
   Tournaments by impact (most -> least):
     - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
-vs WoodlandCharlie           (#495) | 0-1 (w=0.00-0.75) | Loss ≈ 0.006 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.006 (Med ≈ -0.008) | Tot ≈ -0.006 (Med ≈ -0.008) | Tournaments: Cariddi Smash Reboot A Volte Ritornano
+vs WoodlandCharlie           (#498) | 0-1 (w=0.00-0.75) | Loss ≈ 0.006 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.006 (Med ≈ -0.008) | Tot ≈ -0.006 (Med ≈ -0.008) | Tournaments: Cariddi Smash Reboot A Volte Ritornano
   Tournaments by impact (most -> least):
     - Cariddi Smash Reboot A Volte Ritornano: 0-1 (w=0.00-0.75) | Tot ≈ -0.006 (W ≈ 0.000, L ≈ -0.006)
 

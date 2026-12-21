@@ -1,12 +1,12 @@
 Report per Porké (#14) (#13)
-Ability: 10.0681
+Ability: 10.0608
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 7-10 (41.2%)
 Record vs Top 50 ITA: 17-15 (53.1%)
-Record vs Tutti: 64-30 (68.1%)
+Record vs Tutti: 32-15 (68.1%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
@@ -50,11 +50,11 @@ vs ProMeteor                 (#73) | 1-0 (w=2.20-0.00) | Loss ≈ 0.094 | Vitt T
 vs Zio Al                    (#83) | 1-0 (w=1.50-0.00) | Loss ≈ 0.072 | Vitt Tot ≈ 0.071 (Med ≈ 0.047) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.071 (Med ≈ 0.047) | Tournaments: Winds of Piracy 21
   Tournaments by impact (most -> least):
     - Winds of Piracy 21: 1-0 (w=1.50-0.00) | Tot ≈ 0.071 (W ≈ 0.071, L ≈ -0.000)
-vs Reki                      (#120) | 2-0 (w=3.50-0.00) | Loss ≈ 0.037 | Vitt Tot ≈ 0.037 (Med ≈ 0.011) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.037 (Med ≈ 0.011) | Tournaments: L'Arena Dei Pupi, Winds of Piracy 19
+vs Reki                      (#121) | 2-0 (w=3.50-0.00) | Loss ≈ 0.037 | Vitt Tot ≈ 0.037 (Med ≈ 0.011) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.037 (Med ≈ 0.011) | Tournaments: L'Arena Dei Pupi, Winds of Piracy 19
   Tournaments by impact (most -> least):
     - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.021 (W ≈ 0.021, L ≈ -0.000)
     - Winds of Piracy 19: 1-0 (w=1.50-0.00) | Tot ≈ 0.016 (W ≈ 0.016, L ≈ -0.000)
-vs MisterVreo                (#131) | 1-0 (w=2.20-0.00) | Loss ≈ 0.020 | Vitt Tot ≈ 0.019 (Med ≈ 0.009) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.019 (Med ≈ 0.009) | Tournaments: Ducato Binding Blade
+vs MisterVreo                (#132) | 1-0 (w=2.20-0.00) | Loss ≈ 0.020 | Vitt Tot ≈ 0.019 (Med ≈ 0.009) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.019 (Med ≈ 0.009) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
     - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.019 (W ≈ 0.019, L ≈ -0.000)
 vs Arima                     (#104) | 1-0 (w=1.00-0.00) | Loss ≈ 0.013 | Vitt Tot ≈ 0.012 (Med ≈ 0.012) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.012 (Med ≈ 0.012) | Tournaments: Winds of Piracy 23
@@ -66,29 +66,29 @@ vs Forze                     (#5) | 1-5 (w=1.50-8.20) | Loss ≈ 4.178 | Vitt To
     - Winds of Piracy 19: 0-1 (w=0.00-1.50) | Tot ≈ -0.230 (W ≈ 0.000, L ≈ -0.230)
     - Winds of Piracy 21: 0-1 (w=0.00-1.50) | Tot ≈ -0.230 (W ≈ 0.000, L ≈ -0.230)
     - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -0.337 (W ≈ 0.000, L ≈ -0.337)
-vs Greed                     (#151) | 2-0 (w=2.50-0.00) | Loss ≈ 0.011 | Vitt Tot ≈ 0.011 (Med ≈ 0.004) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.011 (Med ≈ 0.004) | Tournaments: Winds of Piracy 20, Winds of Piracy 23
+vs Greed                     (#152) | 2-0 (w=2.50-0.00) | Loss ≈ 0.011 | Vitt Tot ≈ 0.011 (Med ≈ 0.004) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.011 (Med ≈ 0.004) | Tournaments: Winds of Piracy 20, Winds of Piracy 23
   Tournaments by impact (most -> least):
     - Winds of Piracy 20: 1-0 (w=1.50-0.00) | Tot ≈ 0.006 (W ≈ 0.006, L ≈ -0.000)
     - Winds of Piracy 23: 1-0 (w=1.00-0.00) | Tot ≈ 0.004 (W ≈ 0.004, L ≈ -0.000)
-vs Chrono256                 (#132) | 1-0 (w=1.00-0.00) | Loss ≈ 0.008 | Vitt Tot ≈ 0.008 (Med ≈ 0.008) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.008 (Med ≈ 0.008) | Tournaments: Winds of Piracy 22
+vs Chrono256                 (#133) | 1-0 (w=1.00-0.00) | Loss ≈ 0.008 | Vitt Tot ≈ 0.008 (Med ≈ 0.008) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.008 (Med ≈ 0.008) | Tournaments: Winds of Piracy 22
   Tournaments by impact (most -> least):
     - Winds of Piracy 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.008 (W ≈ 0.008, L ≈ -0.000)
-vs RedXenomorph              (#194) | 1-0 (w=1.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Winds of Piracy 21
+vs RedXenomorph              (#195) | 1-0 (w=1.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Winds of Piracy 21
   Tournaments by impact (most -> least):
     - Winds of Piracy 21: 1-0 (w=1.50-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs ZioJanny                  (#207) | 1-0 (w=1.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Winds of Piracy 19
+vs ZioJanny                  (#208) | 1-0 (w=1.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Winds of Piracy 19
   Tournaments by impact (most -> least):
     - Winds of Piracy 19: 1-0 (w=1.50-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs Marius                    (#254) | 1-0 (w=2.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Masterclass 6
+vs Marius                    (#256) | 1-0 (w=2.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs BAF                       (#435) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Winds of Piracy 20
+vs BAF                       (#437) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Winds of Piracy 20
   Tournaments by impact (most -> least):
     - Winds of Piracy 20: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Frattelino di sangue      (#428) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Winds of Piracy 22
+vs Frattelino di sangue      (#430) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Winds of Piracy 22
   Tournaments by impact (most -> least):
     - Winds of Piracy 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Queen                     (#459) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: L'Arena Dei Pupi
+vs Queen                     (#462) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
     - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Meercko                   (#3) | 0-1 (w=0.00-2.20) | Loss ≈ 0.156 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.150 (Med ≈ -0.068) | Tot ≈ -0.150 (Med ≈ -0.068) | Tournaments: Ducato Binding Blade

@@ -1,5 +1,5 @@
-Report per drybie (GER) (#289.5)
-Ability: -0.0006
+Report per drybie (GER) (#291.5)
+Ability: -0.0001
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:

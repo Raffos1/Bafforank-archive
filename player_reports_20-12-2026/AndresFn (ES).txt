@@ -1,5 +1,5 @@
 Report per AndresFn (ES) (#1.5)
-Ability: 14.2754
+Ability: 14.2691
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:

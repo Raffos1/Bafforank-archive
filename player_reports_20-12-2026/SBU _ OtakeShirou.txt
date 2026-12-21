@@ -1,19 +1,19 @@
-Report per SBU | OtakeShirou (#119)
-Ability: 5.3039
+Report per SBU | OtakeShirou (#120)
+Ability: 5.2973
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-0 (0.0%)
 Record vs Top 50 ITA: 0-0 (0.0%)
-Record vs Tutti: 4-4 (50.0%)
+Record vs Tutti: 2-2 (50.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Draglen                   (#153) | 1-0 (w=2.50-0.00) | Loss ≈ 0.643 | Vitt Tot ≈ 0.567 (Med ≈ 0.227) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.567 (Med ≈ 0.227) | Tournaments: Smash Masterclass 6
+vs Draglen                   (#154) | 1-0 (w=2.50-0.00) | Loss ≈ 0.643 | Vitt Tot ≈ 0.567 (Med ≈ 0.227) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.567 (Med ≈ 0.227) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.567 (W ≈ 0.567, L ≈ -0.000)
-vs Obaf                      (#319) | 1-0 (w=2.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Smash Masterclass 6
+vs Obaf                      (#321) | 1-0 (w=2.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
 vs SOLO (NL)                 (#1.5) | 0-1 (w=0.00-2.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Smash Masterclass 6

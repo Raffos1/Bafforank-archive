@@ -1,28 +1,28 @@
-Report per Andreap (#168)
-Ability: 3.8370
+Report per Andreap (#169)
+Ability: 3.8302
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-0 (0.0%)
 Record vs Top 50 ITA: 0-0 (0.0%)
-Record vs Tutti: 12-8 (60.0%)
+Record vs Tutti: 6-4 (60.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Mr. Octo                  (#180) | 2-0 (w=3.00-0.00) | Loss ≈ 1.540 | Vitt Tot ≈ 1.204 (Med ≈ 0.401) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.204 (Med ≈ 0.401) | Tournaments: Boja Taunt! 1
+vs Mr. Octo                  (#181) | 2-0 (w=3.00-0.00) | Loss ≈ 1.540 | Vitt Tot ≈ 1.204 (Med ≈ 0.401) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.204 (Med ≈ 0.401) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 2-0 (w=3.00-0.00) | Tot ≈ 1.204 (W ≈ 1.204, L ≈ -0.000)
-vs Ink                       (#222) | 1-0 (w=1.50-0.00) | Loss ≈ 0.228 | Vitt Tot ≈ 0.212 (Med ≈ 0.141) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.212 (Med ≈ 0.141) | Tournaments: Boja Taunt! 1
+vs Ink                       (#224) | 1-0 (w=1.50-0.00) | Loss ≈ 0.228 | Vitt Tot ≈ 0.212 (Med ≈ 0.141) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.212 (Med ≈ 0.141) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.212 (W ≈ 0.212, L ≈ -0.000)
-vs Lil Cate                  (#283) | 1-0 (w=1.50-0.00) | Loss ≈ 0.028 | Vitt Tot ≈ 0.027 (Med ≈ 0.018) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.027 (Med ≈ 0.018) | Tournaments: Boja Taunt! 1
+vs Lil Cate                  (#285) | 1-0 (w=1.50-0.00) | Loss ≈ 0.028 | Vitt Tot ≈ 0.027 (Med ≈ 0.018) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.027 (Med ≈ 0.018) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.027 (W ≈ 0.027, L ≈ -0.000)
-vs Riøt                      (#378) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Genova Summer Gauntlet
+vs Riøt                      (#381) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
     - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Peto Astrale              (#379) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Genova Summer Gauntlet
+vs Peto Astrale              (#380) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
     - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Cacca Dura                (#67) | 0-1 (w=0.00-1.70) | Loss ≈ 0.061 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.060 (Med ≈ -0.035) | Tot ≈ -0.060 (Med ≈ -0.035) | Tournaments: Genova Summer Gauntlet
@@ -34,7 +34,7 @@ vs IDK                       (#72) | 0-1 (w=0.00-1.50) | Loss ≈ 0.083 | Vitt T
 vs Phoenix                   (#105) | 0-1 (w=0.00-1.70) | Loss ≈ 0.257 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.238 (Med ≈ -0.140) | Tot ≈ -0.238 (Med ≈ -0.140) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
     - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.238 (W ≈ 0.000, L ≈ -0.238)
-vs Kappa.                    (#193) | 0-1 (w=0.00-1.50) | Loss ≈ 1.854 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.064 (Med ≈ -0.709) | Tot ≈ -1.064 (Med ≈ -0.709) | Tournaments: Boja Taunt! 1
+vs Kappa.                    (#194) | 0-1 (w=0.00-1.50) | Loss ≈ 1.854 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.064 (Med ≈ -0.709) | Tot ≈ -1.064 (Med ≈ -0.709) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -1.064 (W ≈ 0.000, L ≈ -1.064)
 

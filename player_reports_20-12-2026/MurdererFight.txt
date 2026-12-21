@@ -1,44 +1,44 @@
-Report per MurdererFight (#243)
-Ability: 1.5424
+Report per MurdererFight (#245)
+Ability: 1.5356
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-0 (0.0%)
 Record vs Top 50 ITA: 0-1 (0.0%)
-Record vs Tutti: 14-12 (53.8%)
+Record vs Tutti: 7-6 (53.8%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs diegorz                   (#215) | 2-0 (w=1.50-0.00) | Loss ≈ 1.764 | Vitt Tot ≈ 1.037 (Med ≈ 0.691) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.037 (Med ≈ 0.691) | Tournaments: F-air & Balanced Mensile 2
+vs diegorz                   (#217) | 2-0 (w=1.50-0.00) | Loss ≈ 1.764 | Vitt Tot ≈ 1.037 (Med ≈ 0.691) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.037 (Med ≈ 0.691) | Tournaments: F-air & Balanced Mensile 2
   Tournaments by impact (most -> least):
     - F-air & Balanced Mensile 2: 2-0 (w=1.50-0.00) | Tot ≈ 1.037 (W ≈ 1.037, L ≈ -0.000)
-vs Gory                      (#227) | 1-1 (w=0.75-0.75) | Loss ≈ 1.081 | Vitt Tot ≈ 0.461 (Med ≈ 0.615) | Sconf Tot ≈ -0.289 (Med ≈ -0.385) | Tot ≈ 0.173 (Med ≈ 0.115) | Tournaments: F-air & Balanced Mensile 2, Super Smash Brothers Club 2nd Edition
+vs Gory                      (#229) | 1-1 (w=0.75-0.75) | Loss ≈ 1.081 | Vitt Tot ≈ 0.461 (Med ≈ 0.615) | Sconf Tot ≈ -0.289 (Med ≈ -0.385) | Tot ≈ 0.173 (Med ≈ 0.115) | Tournaments: F-air & Balanced Mensile 2, Super Smash Brothers Club 2nd Edition
   Tournaments by impact (most -> least):
     - F-air & Balanced Mensile 2: 1-0 (w=0.75-0.00) | Tot ≈ 0.461 (W ≈ 0.461, L ≈ -0.000)
     - Super Smash Brothers Club 2nd Edition: 0-1 (w=0.00-0.75) | Tot ≈ -0.289 (W ≈ 0.000, L ≈ -0.289)
-vs Tiramisumero              (#330) | 1-0 (w=0.75-0.00) | Loss ≈ 0.018 | Vitt Tot ≈ 0.018 (Med ≈ 0.023) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.018 (Med ≈ 0.023) | Tournaments: Super Smash Brothers Club
+vs Tiramisumero              (#332) | 1-0 (w=0.75-0.00) | Loss ≈ 0.018 | Vitt Tot ≈ 0.018 (Med ≈ 0.023) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.018 (Med ≈ 0.023) | Tournaments: Super Smash Brothers Club
   Tournaments by impact (most -> least):
     - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.018 (W ≈ 0.018, L ≈ -0.000)
-vs Nayru18                   (#364) | 1-0 (w=0.75-0.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.005 (Med ≈ 0.006) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.005 (Med ≈ 0.006) | Tournaments: Super Smash Brothers Club
+vs Nayru18                   (#367) | 1-0 (w=0.75-0.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.005 (Med ≈ 0.006) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.005 (Med ≈ 0.006) | Tournaments: Super Smash Brothers Club
   Tournaments by impact (most -> least):
     - Super Smash Brothers Club: 1-0 (w=0.75-0.00) | Tot ≈ 0.005 (W ≈ 0.005, L ≈ -0.000)
-vs Rowletbello               (#494) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Super Smash Brothers Club 2nd Edition
+vs Rowletbello               (#496) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Super Smash Brothers Club 2nd Edition
   Tournaments by impact (most -> least):
     - Super Smash Brothers Club 2nd Edition: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs BigEma                    (#43) | 0-1 (w=0.00-0.75) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.001) | Tot ≈ -0.001 (Med ≈ -0.001) | Tournaments: F-air & Balanced Mensile 2
   Tournaments by impact (most -> least):
     - F-air & Balanced Mensile 2: 0-1 (w=0.00-0.75) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
-vs logic                     (#169) | 0-1 (w=0.00-0.75) | Loss ≈ 0.064 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.062 (Med ≈ -0.082) | Tot ≈ -0.062 (Med ≈ -0.082) | Tournaments: F-air & Balanced Mensile 2
+vs logic                     (#170) | 0-1 (w=0.00-0.75) | Loss ≈ 0.064 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.062 (Med ≈ -0.082) | Tot ≈ -0.062 (Med ≈ -0.082) | Tournaments: F-air & Balanced Mensile 2
   Tournaments by impact (most -> least):
     - F-air & Balanced Mensile 2: 0-1 (w=0.00-0.75) | Tot ≈ -0.062 (W ≈ 0.000, L ≈ -0.062)
-vs UnderDog                  (#196) | 0-1 (w=0.00-0.75) | Loss ≈ 0.152 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.138 (Med ≈ -0.183) | Tot ≈ -0.138 (Med ≈ -0.183) | Tournaments: Super Smash Brothers Club
+vs UnderDog                  (#197) | 0-1 (w=0.00-0.75) | Loss ≈ 0.152 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.138 (Med ≈ -0.183) | Tot ≈ -0.138 (Med ≈ -0.183) | Tournaments: Super Smash Brothers Club
   Tournaments by impact (most -> least):
     - Super Smash Brothers Club: 0-1 (w=0.00-0.75) | Tot ≈ -0.138 (W ≈ 0.000, L ≈ -0.138)
-vs Cashew                    (#238) | 0-1 (w=0.00-0.75) | Loss ≈ 0.474 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.351 (Med ≈ -0.468) | Tot ≈ -0.351 (Med ≈ -0.468) | Tournaments: Super Smash Brothers Club
+vs Cashew                    (#240) | 0-1 (w=0.00-0.75) | Loss ≈ 0.474 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.351 (Med ≈ -0.468) | Tot ≈ -0.351 (Med ≈ -0.468) | Tournaments: Super Smash Brothers Club
   Tournaments by impact (most -> least):
     - Super Smash Brothers Club: 0-1 (w=0.00-0.75) | Tot ≈ -0.351 (W ≈ 0.000, L ≈ -0.351)
-vs Parapeppe                 (#315) | 1-1 (w=0.75-0.75) | Loss ≈ 2.337 | Vitt Tot ≈ 0.035 (Med ≈ 0.046) | Sconf Tot ≈ -0.715 (Med ≈ -0.954) | Tot ≈ -0.680 (Med ≈ -0.454) | Tournaments: F-air & Balanced Mensile 2, Super Smash Brothers Club 2nd Edition
+vs Parapeppe                 (#317) | 1-1 (w=0.75-0.75) | Loss ≈ 2.337 | Vitt Tot ≈ 0.035 (Med ≈ 0.046) | Sconf Tot ≈ -0.715 (Med ≈ -0.954) | Tot ≈ -0.680 (Med ≈ -0.454) | Tournaments: F-air & Balanced Mensile 2, Super Smash Brothers Club 2nd Edition
   Tournaments by impact (most -> least):
     - F-air & Balanced Mensile 2: 1-0 (w=0.75-0.00) | Tot ≈ 0.035 (W ≈ 0.035, L ≈ -0.000)
     - Super Smash Brothers Club 2nd Edition: 0-1 (w=0.00-0.75) | Tot ≈ -0.715 (W ≈ 0.000, L ≈ -0.715)

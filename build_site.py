@@ -78,6 +78,7 @@ def build_index(players, profile_paths, rankings):
 				for ranking in rankings
 			],
 			"source": app.FILE_NAME,
+			"community_include_map": app.COMMUNITY_INCLUDE_MAP,
 		},
 		ensure_ascii=False,
 		separators=(",", ":"),

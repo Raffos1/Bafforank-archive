@@ -1,22 +1,22 @@
-Report per Leopoldo (#245)
-Ability: 1.4518
+Report per Leopoldo (#247)
+Ability: 1.4452
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-1 (0.0%)
 Record vs Top 50 ITA: 0-1 (0.0%)
-Record vs Tutti: 2-4 (33.3%)
+Record vs Tutti: 1-2 (33.3%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs franceccio                (#262) | 1-0 (w=1.00-0.00) | Loss ≈ 0.418 | Vitt Tot ≈ 0.342 (Med ≈ 0.342) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.342 (Med ≈ 0.342) | Tournaments: StraSmash #21
+vs franceccio                (#264) | 1-0 (w=1.00-0.00) | Loss ≈ 0.418 | Vitt Tot ≈ 0.342 (Med ≈ 0.342) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.342 (Med ≈ 0.342) | Tournaments: StraSmash #21
   Tournaments by impact (most -> least):
     - StraSmash #21: 1-0 (w=1.00-0.00) | Tot ≈ 0.342 (W ≈ 0.342, L ≈ -0.000)
 vs GANDIX                    (#6) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: StraSmash #21
   Tournaments by impact (most -> least):
     - StraSmash #21: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Trenitalia                (#224) | 0-1 (w=0.00-1.00) | Loss ≈ 0.418 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.341 (Med ≈ -0.341) | Tot ≈ -0.341 (Med ≈ -0.341) | Tournaments: StraSmash #21
+vs Trenitalia                (#226) | 0-1 (w=0.00-1.00) | Loss ≈ 0.418 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.341 (Med ≈ -0.341) | Tot ≈ -0.341 (Med ≈ -0.341) | Tournaments: StraSmash #21
   Tournaments by impact (most -> least):
     - StraSmash #21: 0-1 (w=0.00-1.00) | Tot ≈ -0.341 (W ≈ 0.000, L ≈ -0.341)
 

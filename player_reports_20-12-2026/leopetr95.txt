@@ -1,22 +1,22 @@
-Report per leopetr95 (#346)
-Ability: -2.4686
+Report per leopetr95 (#348)
+Ability: -2.4752
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-0 (0.0%)
 Record vs Top 50 ITA: 0-0 (0.0%)
-Record vs Tutti: 2-4 (33.3%)
+Record vs Tutti: 1-2 (33.3%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Trav                      (#332) | 1-0 (w=1.00-0.00) | Loss ≈ 0.954 | Vitt Tot ≈ 0.615 (Med ≈ 0.615) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.615 (Med ≈ 0.615) | Tournaments: Path to Glory 23
+vs Trav                      (#335) | 1-0 (w=1.00-0.00) | Loss ≈ 0.954 | Vitt Tot ≈ 0.615 (Med ≈ 0.615) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.615 (Med ≈ 0.615) | Tournaments: Path to Glory 23
   Tournaments by impact (most -> least):
     - Path to Glory 23: 1-0 (w=1.00-0.00) | Tot ≈ 0.615 (W ≈ 0.615, L ≈ -0.000)
-vs King Gamer                (#298) | 0-1 (w=0.00-1.00) | Loss ≈ 0.084 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.081 (Med ≈ -0.081) | Tot ≈ -0.081 (Med ≈ -0.081) | Tournaments: Path to Glory 23
+vs King Gamer                (#300) | 0-1 (w=0.00-1.00) | Loss ≈ 0.084 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.081 (Med ≈ -0.081) | Tot ≈ -0.081 (Med ≈ -0.081) | Tournaments: Path to Glory 23
   Tournaments by impact (most -> least):
     - Path to Glory 23: 0-1 (w=0.00-1.00) | Tot ≈ -0.081 (W ≈ 0.000, L ≈ -0.081)
-vs DeniSmash                 (#353) | 0-1 (w=0.00-1.00) | Loss ≈ 0.765 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.535 (Med ≈ -0.535) | Tot ≈ -0.535 (Med ≈ -0.535) | Tournaments: Path to Glory 23
+vs DeniSmash                 (#357) | 0-1 (w=0.00-1.00) | Loss ≈ 0.765 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.535 (Med ≈ -0.535) | Tot ≈ -0.535 (Med ≈ -0.535) | Tournaments: Path to Glory 23
   Tournaments by impact (most -> least):
     - Path to Glory 23: 0-1 (w=0.00-1.00) | Tot ≈ -0.535 (W ≈ 0.000, L ≈ -0.535)
 

@@ -1,5 +1,5 @@
 Report per Sisqui (ES) (#0.5)
-Ability: 30.7463
+Ability: 30.7408
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:

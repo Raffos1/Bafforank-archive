@@ -1,19 +1,19 @@
 Report per MVarmata (#47) (#42)
-Ability: 8.0565
+Ability: 8.0491
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 3-6 (33.3%)
 Record vs Top 50 ITA: 5-12 (29.4%)
-Record vs Tutti: 54-30 (64.3%)
+Record vs Tutti: 27-15 (64.3%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
 vs Shad                      (#9) | 1-0 (w=1.70-0.00) | Loss ≈ 5.494 | Vitt Tot ≈ 1.633 (Med ≈ 0.961) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.633 (Med ≈ 0.961) | Tournaments: Smash Class 62
   Tournaments by impact (most -> least):
     - Smash Class 62: 1-0 (w=1.70-0.00) | Tot ≈ 1.633 (W ≈ 1.633, L ≈ -0.000)
-vs RawBean                   (#15) | 2-1 (w=2.00-1.70) | Loss ≈ 4.472 | Vitt Tot ≈ 1.762 (Med ≈ 0.881) | Sconf Tot ≈ -0.202 (Med ≈ -0.119) | Tot ≈ 1.560 (Med ≈ 0.422) | Tournaments: Smash Class 59, Smash Class 62
+vs RawBean                   (#15) | 2-1 (w=2.00-1.70) | Loss ≈ 4.473 | Vitt Tot ≈ 1.762 (Med ≈ 0.881) | Sconf Tot ≈ -0.202 (Med ≈ -0.119) | Tot ≈ 1.560 (Med ≈ 0.422) | Tournaments: Smash Class 59, Smash Class 62
   Tournaments by impact (most -> least):
     - Smash Class 59: 2-0 (w=2.00-0.00) | Tot ≈ 1.762 (W ≈ 1.762, L ≈ -0.000)
     - Smash Class 62: 0-1 (w=0.00-1.70) | Tot ≈ -0.202 (W ≈ 0.000, L ≈ -0.202)
@@ -23,7 +23,7 @@ vs Benzene                   (#51) | 1-0 (w=2.00-0.00) | Loss ≈ 1.755 | Vitt T
 vs DaSquid                   (#61) | 1-0 (w=1.50-0.00) | Loss ≈ 1.113 | Vitt Tot ≈ 0.786 (Med ≈ 0.524) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.786 (Med ≈ 0.524) | Tournaments: SUP#34 Spicy Ultimate Party
   Tournaments by impact (most -> least):
     - SUP#34 Spicy Ultimate Party: 1-0 (w=1.50-0.00) | Tot ≈ 0.786 (W ≈ 0.786, L ≈ -0.000)
-vs Bafio                     (#48) | 1-0 (w=1.50-0.00) | Loss ≈ 0.902 | Vitt Tot ≈ 0.678 (Med ≈ 0.452) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.678 (Med ≈ 0.452) | Tournaments: SUP#34 Spicy Ultimate Party
+vs Bafio                     (#48) | 1-0 (w=1.50-0.00) | Loss ≈ 0.903 | Vitt Tot ≈ 0.678 (Med ≈ 0.452) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.678 (Med ≈ 0.452) | Tournaments: SUP#34 Spicy Ultimate Party
   Tournaments by impact (most -> least):
     - SUP#34 Spicy Ultimate Party: 1-0 (w=1.50-0.00) | Tot ≈ 0.678 (W ≈ 0.678, L ≈ -0.000)
 vs ProMeteor                 (#73) | 1-0 (w=1.70-0.00) | Loss ≈ 0.481 | Vitt Tot ≈ 0.419 (Med ≈ 0.246) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.419 (Med ≈ 0.246) | Tournaments: Smash Class 62
@@ -38,47 +38,47 @@ vs EdgyKing                  (#79) | 1-0 (w=1.00-0.00) | Loss ≈ 0.312 | Vitt T
 vs Keyga                     (#101) | 1-0 (w=1.70-0.00) | Loss ≈ 0.218 | Vitt Tot ≈ 0.205 (Med ≈ 0.120) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.205 (Med ≈ 0.120) | Tournaments: Smash Class 61
   Tournaments by impact (most -> least):
     - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 0.205 (W ≈ 0.205, L ≈ -0.000)
-vs Yggi                      (#130) | 1-0 (w=1.70-0.00) | Loss ≈ 0.101 | Vitt Tot ≈ 0.098 (Med ≈ 0.058) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.098 (Med ≈ 0.058) | Tournaments: Smash Class 61
+vs Yggi                      (#131) | 1-0 (w=1.70-0.00) | Loss ≈ 0.101 | Vitt Tot ≈ 0.098 (Med ≈ 0.058) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.098 (Med ≈ 0.058) | Tournaments: Smash Class 61
   Tournaments by impact (most -> least):
     - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 0.098 (W ≈ 0.098, L ≈ -0.000)
-vs Draglen                   (#153) | 1-0 (w=2.20-0.00) | Loss ≈ 0.068 | Vitt Tot ≈ 0.067 (Med ≈ 0.030) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.067 (Med ≈ 0.030) | Tournaments: Ducato Binding Blade
+vs Draglen                   (#154) | 1-0 (w=2.20-0.00) | Loss ≈ 0.068 | Vitt Tot ≈ 0.067 (Med ≈ 0.030) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.067 (Med ≈ 0.030) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
     - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.067 (W ≈ 0.067, L ≈ -0.000)
-vs Xentor                    (#188) | 2-0 (w=4.20-0.00) | Loss ≈ 0.039 | Vitt Tot ≈ 0.038 (Med ≈ 0.009) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.038 (Med ≈ 0.009) | Tournaments: Smash Class 61, Smash Masterclass 6
+vs Xentor                    (#189) | 2-0 (w=4.20-0.00) | Loss ≈ 0.039 | Vitt Tot ≈ 0.038 (Med ≈ 0.009) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.038 (Med ≈ 0.009) | Tournaments: Smash Class 61, Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.023 (W ≈ 0.023, L ≈ -0.000)
     - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 0.016 (W ≈ 0.016, L ≈ -0.000)
-vs SBEBO                     (#214) | 2-0 (w=2.00-0.00) | Loss ≈ 0.008 | Vitt Tot ≈ 0.008 (Med ≈ 0.004) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.008 (Med ≈ 0.004) | Tournaments: Caveja Smash XX
+vs SBEBO                     (#209) | 2-0 (w=1.50-0.00) | Loss ≈ 0.008 | Vitt Tot ≈ 0.008 (Med ≈ 0.005) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.008 (Med ≈ 0.005) | Tournaments: Caveja Smash XX
   Tournaments by impact (most -> least):
-    - Caveja Smash XX: 2-0 (w=2.00-0.00) | Tot ≈ 0.008 (W ≈ 0.008, L ≈ -0.000)
-vs Manhattan                 (#241) | 1-0 (w=2.00-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.002) | Tournaments: Red Carpet 2026
+    - Caveja Smash XX: 2-0 (w=1.50-0.00) | Tot ≈ 0.008 (W ≈ 0.008, L ≈ -0.000)
+vs Manhattan                 (#243) | 1-0 (w=2.00-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.002) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
     - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.003 (W ≈ 0.003, L ≈ -0.000)
-vs Tatte                     (#246) | 1-0 (w=1.70-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: Smash Class 62
+vs Tatte                     (#248) | 1-0 (w=1.70-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: Smash Class 62
   Tournaments by impact (most -> least):
     - Smash Class 62: 1-0 (w=1.70-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
-vs Chardz                    (#255) | 1-0 (w=2.00-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: Red Carpet 2026
+vs Chardz                    (#257) | 1-0 (w=2.00-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
     - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
-vs Genga                     (#261) | 1-0 (w=1.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: SUP#34 Spicy Ultimate Party
+vs Genga                     (#263) | 1-0 (w=1.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: SUP#34 Spicy Ultimate Party
   Tournaments by impact (most -> least):
     - SUP#34 Spicy Ultimate Party: 1-0 (w=1.50-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs Gallax                    (#281) | 1-0 (w=1.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: SUP#34 Spicy Ultimate Party
+vs Gallax                    (#283) | 1-0 (w=1.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: SUP#34 Spicy Ultimate Party
   Tournaments by impact (most -> least):
     - SUP#34 Spicy Ultimate Party: 1-0 (w=1.50-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs Matterhorn                (#323) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
+vs Matterhorn                (#325) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
     - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Obaf                      (#319) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 60
+vs Obaf                      (#321) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 60
   Tournaments by impact (most -> least):
     - Smash Class 60: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Paolinazzo                (#357) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Caveja Smash XX
+vs Paolinazzo                (#350) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Caveja Smash XX
   Tournaments by impact (most -> least):
-    - Caveja Smash XX: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs MLXV                      (#465) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Caveja Smash XX
+    - Caveja Smash XX: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs MLXV                      (#451) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Caveja Smash XX
   Tournaments by impact (most -> least):
-    - Caveja Smash XX: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Alba                      (#506) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 59
+    - Caveja Smash XX: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Alba                      (#508) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 59
   Tournaments by impact (most -> least):
     - Smash Class 59: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Soud03 (ES)               (#1.5) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Trifulca Tropical 5
@@ -90,7 +90,7 @@ vs RaffoBaffo                (#10) | 0-2 (w=0.00-3.00) | Loss ≈ 0.154 | Vitt T
 vs Siron                     (#12) | 0-1 (w=0.00-1.70) | Loss ≈ 0.172 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.163 (Med ≈ -0.096) | Tot ≈ -0.163 (Med ≈ -0.096) | Tournaments: Smash Class 61
   Tournaments by impact (most -> least):
     - Smash Class 61: 0-1 (w=0.00-1.70) | Tot ≈ -0.163 (W ≈ 0.000, L ≈ -0.163)
-vs Midoriss                  (#28) | 1-2 (w=1.00-3.70) | Loss ≈ 2.476 | Vitt Tot ≈ 0.729 (Med ≈ 0.729) | Sconf Tot ≈ -1.004 (Med ≈ -0.271) | Tot ≈ -0.276 (Med ≈ -0.059) | Tournaments: Red Carpet 2026, Smash Class 59, Smash Class 61
+vs Midoriss                  (#28) | 1-2 (w=1.00-3.70) | Loss ≈ 2.476 | Vitt Tot ≈ 0.729 (Med ≈ 0.729) | Sconf Tot ≈ -1.004 (Med ≈ -0.271) | Tot ≈ -0.275 (Med ≈ -0.059) | Tournaments: Red Carpet 2026, Smash Class 59, Smash Class 61
   Tournaments by impact (most -> least):
     - Smash Class 59: 1-0 (w=1.00-0.00) | Tot ≈ 0.729 (W ≈ 0.729, L ≈ -0.000)
     - Smash Class 61: 0-1 (w=0.00-1.70) | Tot ≈ -0.461 (W ≈ 0.000, L ≈ -0.461)
@@ -111,7 +111,7 @@ vs Sadler                    (#35) | 0-1 (w=0.00-2.50) | Loss ≈ 0.875 | Vitt T
 vs Jix                       (#70) | 0-1 (w=0.00-1.50) | Loss ≈ 1.987 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.101 (Med ≈ -0.734) | Tot ≈ -1.101 (Med ≈ -0.734) | Tournaments: Smash Class 60
   Tournaments by impact (most -> least):
     - Smash Class 60: 0-1 (w=0.00-1.50) | Tot ≈ -1.101 (W ≈ 0.000, L ≈ -1.101)
-vs Loewe                     (#55) | 0-1 (w=0.00-2.20) | Loss ≈ 2.207 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.393 (Med ≈ -0.633) | Tot ≈ -1.393 (Med ≈ -0.633) | Tournaments: Ducato Binding Blade
+vs Loewe                     (#55) | 0-1 (w=0.00-2.20) | Loss ≈ 2.206 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.393 (Med ≈ -0.633) | Tot ≈ -1.393 (Med ≈ -0.633) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
     - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -1.393 (W ≈ 0.000, L ≈ -1.393)
 vs Diragon                   (#64) | 0-1 (w=0.00-2.50) | Loss ≈ 2.891 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.713 (Med ≈ -0.685) | Tot ≈ -1.713 (Med ≈ -0.685) | Tournaments: Smash Masterclass 6
@@ -123,19 +123,19 @@ Tournament summary (by absolute impact):
   - Smash Class 62: 3-2 (w=5.10-3.40) | Abs ≈ 2.566 | Signed ≈ 1.543
   - Ducato Binding Blade: 2-2 (w=4.40-4.40) | Abs ≈ 2.538 | Signed ≈ -1.591
   - Smash Masterclass 6: 1-2 (w=2.50-5.00) | Abs ≈ 2.475 | Signed ≈ -2.429
-  - Red Carpet 2026: 4-2 (w=8.00-4.00) | Abs ≈ 2.271 | Signed ≈ 0.077
+  - Red Carpet 2026: 4-2 (w=8.00-4.00) | Abs ≈ 2.270 | Signed ≈ 0.077
   - SUP#34 Spicy Ultimate Party: 4-2 (w=6.00-3.00) | Abs ≈ 1.616 | Signed ≈ 1.315
   - Smash Class 60: 1-2 (w=1.50-3.00) | Abs ≈ 1.374 | Signed ≈ -1.374
   - Smash Class 61: 3-2 (w=5.10-3.40) | Abs ≈ 0.943 | Signed ≈ -0.306
-  - Caveja Smash XX: 4-0 (w=4.00-0.00) | Abs ≈ 0.008 | Signed ≈ 0.008
+  - Caveja Smash XX: 4-0 (w=3.00-0.00) | Abs ≈ 0.008 | Signed ≈ 0.008
   - Trifulca Tropical 5: 0-1 (w=0.00-1.00) | Abs ≈ 0.000 | Signed ≈ -0.000
-Total sets across tournaments: 42 | Total signed impact ≈ 0.002 | Total abs impact ≈ 16.550
+Total sets across tournaments: 42 | Total signed impact ≈ 0.002 | Total abs impact ≈ 16.549
 
 Tournaments by signed impact (best -> worst):
   - Smash Class 59: 5-0 | Signed ≈ 2.759 | Abs ≈ 2.759
   - Smash Class 62: 3-2 | Signed ≈ 1.543 | Abs ≈ 2.566
   - SUP#34 Spicy Ultimate Party: 4-2 | Signed ≈ 1.315 | Abs ≈ 1.616
-  - Red Carpet 2026: 4-2 | Signed ≈ 0.077 | Abs ≈ 2.271
+  - Red Carpet 2026: 4-2 | Signed ≈ 0.077 | Abs ≈ 2.270
   - Caveja Smash XX: 4-0 | Signed ≈ 0.008 | Abs ≈ 0.008
   - Trifulca Tropical 5: 0-1 | Signed ≈ -0.000 | Abs ≈ 0.000
   - Smash Class 61: 3-2 | Signed ≈ -0.306 | Abs ≈ 0.943

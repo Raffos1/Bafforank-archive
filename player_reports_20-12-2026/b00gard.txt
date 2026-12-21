@@ -1,31 +1,31 @@
-Report per b00gard (#220)
-Ability: 2.1986
+Report per b00gard (#222)
+Ability: 2.1919
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-1 (0.0%)
 Record vs Top 50 ITA: 0-1 (0.0%)
-Record vs Tutti: 4-8 (33.3%)
+Record vs Tutti: 2-4 (33.3%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Kapra                     (#252) | 1-0 (w=1.00-0.00) | Loss ≈ 0.286 | Vitt Tot ≈ 0.249 (Med ≈ 0.249) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.249 (Med ≈ 0.249) | Tournaments: Victory Road 45
+vs Kapra                     (#254) | 1-0 (w=1.00-0.00) | Loss ≈ 0.286 | Vitt Tot ≈ 0.249 (Med ≈ 0.249) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.249 (Med ≈ 0.249) | Tournaments: Victory Road 45
   Tournaments by impact (most -> least):
     - Victory Road 45: 1-0 (w=1.00-0.00) | Tot ≈ 0.249 (W ≈ 0.249, L ≈ -0.000)
-vs narice furibonda          (#385) | 1-0 (w=1.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Victory Road 45
+vs narice furibonda          (#387) | 1-0 (w=1.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Victory Road 45
   Tournaments by impact (most -> least):
     - Victory Road 45: 1-0 (w=1.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
 vs Shad                      (#9) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Victory Road 45
   Tournaments by impact (most -> least):
     - Victory Road 45: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Roxas2305                 (#124) | 0-1 (w=0.00-1.00) | Loss ≈ 0.041 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.040 (Med ≈ -0.040) | Tot ≈ -0.040 (Med ≈ -0.040) | Tournaments: Victory Road 43
+vs Roxas2305                 (#125) | 0-1 (w=0.00-1.00) | Loss ≈ 0.041 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.040 (Med ≈ -0.040) | Tot ≈ -0.040 (Med ≈ -0.040) | Tournaments: Victory Road 43
   Tournaments by impact (most -> least):
     - Victory Road 43: 0-1 (w=0.00-1.00) | Tot ≈ -0.040 (W ≈ 0.000, L ≈ -0.040)
-vs Yggi                      (#130) | 0-1 (w=0.00-1.00) | Loss ≈ 0.053 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.052 (Med ≈ -0.052) | Tot ≈ -0.052 (Med ≈ -0.052) | Tournaments: Victory Road 45
+vs Yggi                      (#131) | 0-1 (w=0.00-1.00) | Loss ≈ 0.053 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.052 (Med ≈ -0.052) | Tot ≈ -0.052 (Med ≈ -0.052) | Tournaments: Victory Road 45
   Tournaments by impact (most -> least):
     - Victory Road 45: 0-1 (w=0.00-1.00) | Tot ≈ -0.052 (W ≈ 0.000, L ≈ -0.052)
-vs Edo (Veneto)              (#173) | 0-1 (w=0.00-1.00) | Loss ≈ 0.171 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.157 (Med ≈ -0.157) | Tot ≈ -0.157 (Med ≈ -0.157) | Tournaments: Victory Road 43
+vs Edo (Veneto)              (#174) | 0-1 (w=0.00-1.00) | Loss ≈ 0.171 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.157 (Med ≈ -0.157) | Tot ≈ -0.157 (Med ≈ -0.157) | Tournaments: Victory Road 43
   Tournaments by impact (most -> least):
     - Victory Road 43: 0-1 (w=0.00-1.00) | Tot ≈ -0.157 (W ≈ 0.000, L ≈ -0.157)
 

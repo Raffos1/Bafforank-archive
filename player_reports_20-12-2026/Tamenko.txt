@@ -1,12 +1,12 @@
 Report per Tamenko (#77) (#63)
-Ability: 6.8090
+Ability: 6.8017
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-6 (0.0%)
 Record vs Top 50 ITA: 3-14 (17.6%)
-Record vs Tutti: 70-48 (59.3%)
+Record vs Tutti: 35-24 (59.3%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
@@ -35,7 +35,7 @@ vs Liuk Lemon                (#111) | 1-0 (w=2.50-0.00) | Loss ≈ 0.912 | Vitt 
 vs Mattroid                  (#96) | 1-0 (w=1.70-0.00) | Loss ≈ 0.819 | Vitt Tot ≈ 0.650 (Med ≈ 0.382) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.650 (Med ≈ 0.382) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
     - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.650 (W ≈ 0.650, L ≈ -0.000)
-vs NatuCliff                 (#117) | 1-0 (w=1.50-0.00) | Loss ≈ 0.411 | Vitt Tot ≈ 0.359 (Med ≈ 0.239) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.359 (Med ≈ 0.239) | Tournaments: Boja Taunt! 1
+vs NatuCliff                 (#118) | 1-0 (w=1.50-0.00) | Loss ≈ 0.411 | Vitt Tot ≈ 0.359 (Med ≈ 0.239) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.359 (Med ≈ 0.239) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.359 (W ≈ 0.359, L ≈ -0.000)
 vs Syren                     (#99) | 1-0 (w=1.00-0.00) | Loss ≈ 0.434 | Vitt Tot ≈ 0.352 (Med ≈ 0.352) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.352 (Med ≈ 0.352) | Tournaments: Judikes Brawl IX
@@ -47,62 +47,62 @@ vs Pol                       (#116) | 1-0 (w=1.50-0.00) | Loss ≈ 0.399 | Vitt 
 vs Sweet Dreams II           (#110) | 1-0 (w=1.00-0.00) | Loss ≈ 0.322 | Vitt Tot ≈ 0.275 (Med ≈ 0.275) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.275 (Med ≈ 0.275) | Tournaments: Judikes Brawl IX
   Tournaments by impact (most -> least):
     - Judikes Brawl IX: 1-0 (w=1.00-0.00) | Tot ≈ 0.275 (W ≈ 0.275, L ≈ -0.000)
-vs AeroPancake               (#135) | 1-0 (w=1.50-0.00) | Loss ≈ 0.274 | Vitt Tot ≈ 0.251 (Med ≈ 0.167) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.251 (Med ≈ 0.167) | Tournaments: Next Level - Chapter 5
+vs AeroPancake               (#136) | 1-0 (w=1.50-0.00) | Loss ≈ 0.274 | Vitt Tot ≈ 0.251 (Med ≈ 0.167) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.251 (Med ≈ 0.167) | Tournaments: Next Level - Chapter 5
   Tournaments by impact (most -> least):
     - Next Level - Chapter 5: 1-0 (w=1.50-0.00) | Tot ≈ 0.251 (W ≈ 0.251, L ≈ -0.000)
-vs Zante                     (#139) | 1-0 (w=1.50-0.00) | Loss ≈ 0.245 | Vitt Tot ≈ 0.226 (Med ≈ 0.151) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.226 (Med ≈ 0.151) | Tournaments: Next Level - Chapter 5
+vs Zante                     (#140) | 1-0 (w=1.50-0.00) | Loss ≈ 0.245 | Vitt Tot ≈ 0.226 (Med ≈ 0.151) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.226 (Med ≈ 0.151) | Tournaments: Next Level - Chapter 5
   Tournaments by impact (most -> least):
     - Next Level - Chapter 5: 1-0 (w=1.50-0.00) | Tot ≈ 0.226 (W ≈ 0.226, L ≈ -0.000)
-vs genyo                     (#141) | 1-0 (w=1.50-0.00) | Loss ≈ 0.235 | Vitt Tot ≈ 0.217 (Med ≈ 0.145) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.217 (Med ≈ 0.145) | Tournaments: Milano Smash District - XXXVII
+vs genyo                     (#142) | 1-0 (w=1.50-0.00) | Loss ≈ 0.235 | Vitt Tot ≈ 0.217 (Med ≈ 0.145) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.217 (Med ≈ 0.145) | Tournaments: Milano Smash District - XXXVII
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXVII: 1-0 (w=1.50-0.00) | Tot ≈ 0.217 (W ≈ 0.217, L ≈ -0.000)
-vs Jungle                    (#137) | 1-0 (w=1.50-0.00) | Loss ≈ 0.215 | Vitt Tot ≈ 0.201 (Med ≈ 0.134) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.201 (Med ≈ 0.134) | Tournaments: Judikes Brawl VIII
+vs Jungle                    (#138) | 1-0 (w=1.50-0.00) | Loss ≈ 0.215 | Vitt Tot ≈ 0.201 (Med ≈ 0.134) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.201 (Med ≈ 0.134) | Tournaments: Judikes Brawl VIII
   Tournaments by impact (most -> least):
     - Judikes Brawl VIII: 1-0 (w=1.50-0.00) | Tot ≈ 0.201 (W ≈ 0.201, L ≈ -0.000)
-vs Bula Bula                 (#155) | 1-0 (w=1.70-0.00) | Loss ≈ 0.208 | Vitt Tot ≈ 0.196 (Med ≈ 0.115) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.196 (Med ≈ 0.115) | Tournaments: Smash Class 61
+vs Bula Bula                 (#156) | 1-0 (w=1.70-0.00) | Loss ≈ 0.208 | Vitt Tot ≈ 0.196 (Med ≈ 0.115) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.196 (Med ≈ 0.115) | Tournaments: Smash Class 61
   Tournaments by impact (most -> least):
     - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 0.196 (W ≈ 0.196, L ≈ -0.000)
-vs Draglen                   (#153) | 1-0 (w=1.70-0.00) | Loss ≈ 0.175 | Vitt Tot ≈ 0.167 (Med ≈ 0.098) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.167 (Med ≈ 0.098) | Tournaments: Smash Class 61
+vs Draglen                   (#154) | 1-0 (w=1.70-0.00) | Loss ≈ 0.175 | Vitt Tot ≈ 0.167 (Med ≈ 0.098) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.167 (Med ≈ 0.098) | Tournaments: Smash Class 61
   Tournaments by impact (most -> least):
     - Smash Class 61: 1-0 (w=1.70-0.00) | Tot ≈ 0.167 (W ≈ 0.167, L ≈ -0.000)
-vs Foxelby                   (#162) | 1-0 (w=1.50-0.00) | Loss ≈ 0.116 | Vitt Tot ≈ 0.112 (Med ≈ 0.074) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.112 (Med ≈ 0.074) | Tournaments: Milano Smash District - XXXVII
+vs Foxelby                   (#163) | 1-0 (w=1.50-0.00) | Loss ≈ 0.116 | Vitt Tot ≈ 0.112 (Med ≈ 0.074) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.112 (Med ≈ 0.074) | Tournaments: Milano Smash District - XXXVII
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXVII: 1-0 (w=1.50-0.00) | Tot ≈ 0.112 (W ≈ 0.112, L ≈ -0.000)
-vs AlphYx311                 (#192) | 2-0 (w=3.20-0.00) | Loss ≈ 0.080 | Vitt Tot ≈ 0.079 (Med ≈ 0.025) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.079 (Med ≈ 0.025) | Tournaments: Milano Smash District - XXXV, Milano Smash District - XXXVI
+vs AlphYx311                 (#193) | 2-0 (w=3.20-0.00) | Loss ≈ 0.080 | Vitt Tot ≈ 0.079 (Med ≈ 0.025) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.079 (Med ≈ 0.025) | Tournaments: Milano Smash District - XXXV, Milano Smash District - XXXVI
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.042 (W ≈ 0.042, L ≈ -0.000)
     - Milano Smash District - XXXV: 1-0 (w=1.50-0.00) | Tot ≈ 0.037 (W ≈ 0.037, L ≈ -0.000)
-vs wingdings                 (#201) | 1-0 (w=2.50-0.00) | Loss ≈ 0.050 | Vitt Tot ≈ 0.050 (Med ≈ 0.020) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.050 (Med ≈ 0.020) | Tournaments: Smash Masterclass 6
+vs wingdings                 (#202) | 1-0 (w=2.50-0.00) | Loss ≈ 0.050 | Vitt Tot ≈ 0.050 (Med ≈ 0.020) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.050 (Med ≈ 0.020) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.050 (W ≈ 0.050, L ≈ -0.000)
-vs Efisio                    (#179) | 1-0 (w=1.00-0.00) | Loss ≈ 0.044 | Vitt Tot ≈ 0.043 (Med ≈ 0.043) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.043 (Med ≈ 0.043) | Tournaments: Judikes Brawl IX
+vs Efisio                    (#180) | 1-0 (w=1.00-0.00) | Loss ≈ 0.044 | Vitt Tot ≈ 0.043 (Med ≈ 0.043) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.043 (Med ≈ 0.043) | Tournaments: Judikes Brawl IX
   Tournaments by impact (most -> least):
     - Judikes Brawl IX: 1-0 (w=1.00-0.00) | Tot ≈ 0.043 (W ≈ 0.043, L ≈ -0.000)
-vs Kappa.                    (#193) | 1-0 (w=1.50-0.00) | Loss ≈ 0.041 | Vitt Tot ≈ 0.041 (Med ≈ 0.027) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.041 (Med ≈ 0.027) | Tournaments: Boja Taunt! 1
+vs Kappa.                    (#194) | 1-0 (w=1.50-0.00) | Loss ≈ 0.041 | Vitt Tot ≈ 0.041 (Med ≈ 0.027) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.041 (Med ≈ 0.027) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.041 (W ≈ 0.041, L ≈ -0.000)
-vs Ink                       (#222) | 1-0 (w=1.50-0.00) | Loss ≈ 0.017 | Vitt Tot ≈ 0.017 (Med ≈ 0.011) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.017 (Med ≈ 0.011) | Tournaments: Boja Taunt! 1
+vs Ink                       (#224) | 1-0 (w=1.50-0.00) | Loss ≈ 0.017 | Vitt Tot ≈ 0.017 (Med ≈ 0.011) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.017 (Med ≈ 0.011) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.017 (W ≈ 0.017, L ≈ -0.000)
-vs Ale Deidda                (#213) | 1-0 (w=1.00-0.00) | Loss ≈ 0.014 | Vitt Tot ≈ 0.014 (Med ≈ 0.014) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.014 (Med ≈ 0.014) | Tournaments: Judikes Brawl IX
+vs Ale Deidda                (#216) | 1-0 (w=1.00-0.00) | Loss ≈ 0.014 | Vitt Tot ≈ 0.014 (Med ≈ 0.014) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.014 (Med ≈ 0.014) | Tournaments: Judikes Brawl IX
   Tournaments by impact (most -> least):
     - Judikes Brawl IX: 1-0 (w=1.00-0.00) | Tot ≈ 0.014 (W ≈ 0.014, L ≈ -0.000)
-vs Picchiatore Rapagnetta    (#236) | 1-0 (w=1.70-0.00) | Loss ≈ 0.012 | Vitt Tot ≈ 0.012 (Med ≈ 0.007) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.012 (Med ≈ 0.007) | Tournaments: Genova Summer Gauntlet
+vs Picchiatore Rapagnetta    (#238) | 1-0 (w=1.70-0.00) | Loss ≈ 0.012 | Vitt Tot ≈ 0.012 (Med ≈ 0.007) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.012 (Med ≈ 0.007) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
     - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.012 (W ≈ 0.012, L ≈ -0.000)
-vs Sognoko                   (#250) | 1-0 (w=1.50-0.00) | Loss ≈ 0.007 | Vitt Tot ≈ 0.007 (Med ≈ 0.005) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.007 (Med ≈ 0.005) | Tournaments: Milano Smash District - XXXIV
+vs Sognoko                   (#252) | 1-0 (w=1.50-0.00) | Loss ≈ 0.007 | Vitt Tot ≈ 0.007 (Med ≈ 0.005) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.007 (Med ≈ 0.005) | Tournaments: Milano Smash District - XXXIV
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.007 (W ≈ 0.007, L ≈ -0.000)
-vs Lil Cate                  (#283) | 1-0 (w=1.70-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: Genova Summer Gauntlet
+vs Lil Cate                  (#285) | 1-0 (w=1.70-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
     - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
-vs Marco 17                  (#288) | 1-0 (w=1.50-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: Milano Smash District - XXXV
+vs Marco 17                  (#290) | 1-0 (w=1.50-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: Milano Smash District - XXXV
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXV: 1-0 (w=1.50-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
-vs PostPolante               (#344) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Judikes Brawl VIII
+vs PostPolante               (#346) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Judikes Brawl VIII
   Tournaments by impact (most -> least):
     - Judikes Brawl VIII: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs kubzon                    (#371) | 1-0 (w=2.20-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Ducato Binding Blade
+vs kubzon                    (#373) | 1-0 (w=2.20-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
     - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Shad                      (#9) | 0-1 (w=0.00-1.50) | Loss ≈ 0.018 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.018 (Med ≈ -0.012) | Tot ≈ -0.018 (Med ≈ -0.012) | Tournaments: Judikes Brawl VIII
@@ -137,7 +137,7 @@ vs BRZ_Bald                  (#98) | 1-1 (w=1.50-1.50) | Loss ≈ 2.189 | Vitt T
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.551 (W ≈ 0.551, L ≈ -0.000)
     - Milano Smash District - XXXV: 0-1 (w=0.00-1.50) | Tot ≈ -0.949 (W ≈ 0.000, L ≈ -0.949)
-vs Loewe                     (#55) | 0-1 (w=0.00-1.70) | Loss ≈ 0.685 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.564 (Med ≈ -0.331) | Tot ≈ -0.564 (Med ≈ -0.331) | Tournaments: Smash Class 61
+vs Loewe                     (#55) | 0-1 (w=0.00-1.70) | Loss ≈ 0.685 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.564 (Med ≈ -0.332) | Tot ≈ -0.564 (Med ≈ -0.332) | Tournaments: Smash Class 61
   Tournaments by impact (most -> least):
     - Smash Class 61: 0-1 (w=0.00-1.70) | Tot ≈ -0.564 (W ≈ 0.000, L ≈ -0.564)
 vs Deerd333                  (#86) | 0-1 (w=0.00-1.50) | Loss ≈ 0.815 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.629 (Med ≈ -0.419) | Tot ≈ -0.629 (Med ≈ -0.419) | Tournaments: Boja Taunt! 1
@@ -163,7 +163,7 @@ vs IDK                       (#72) | 0-2 (w=0.00-3.00) | Loss ≈ 1.826 | Vitt T
 vs Bublée (AT)               (#106.5) | 0-1 (w=0.00-2.50) | Loss ≈ 2.566 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.604 (Med ≈ -0.642) | Tot ≈ -1.604 (Med ≈ -0.642) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -1.604 (W ≈ 0.000, L ≈ -1.604)
-vs Señor Murder              (#212) | 0-1 (w=0.00-2.20) | Loss ≈ 9.537 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -2.171 (Med ≈ -0.987) | Tot ≈ -2.171 (Med ≈ -0.987) | Tournaments: Ducato Binding Blade
+vs Señor Murder              (#215) | 0-1 (w=0.00-2.20) | Loss ≈ 9.537 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -2.171 (Med ≈ -0.987) | Tot ≈ -2.171 (Med ≈ -0.987) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
     - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -2.171 (W ≈ 0.000, L ≈ -2.171)
 

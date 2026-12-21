@@ -1,5 +1,5 @@
 Report per Joni (AT) (#15.5)
-Ability: 9.9389
+Ability: 9.9321
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
@@ -34,10 +34,10 @@ vs Loewe                     (#55) | 1-0 (w=2.20-0.00) | Loss ≈ 0.091 | Vitt T
 vs Extrick                   (#88) | 1-0 (w=2.50-0.00) | Loss ≈ 0.034 | Vitt Tot ≈ 0.034 (Med ≈ 0.014) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.034 (Med ≈ 0.014) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.034 (W ≈ 0.034, L ≈ -0.000)
-vs Foxelby                   (#162) | 1-0 (w=2.20-0.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.004 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.004 (Med ≈ 0.002) | Tournaments: Ducato Binding Blade
+vs Foxelby                   (#163) | 1-0 (w=2.20-0.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.004 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.004 (Med ≈ 0.002) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
     - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.004 (W ≈ 0.004, L ≈ -0.000)
-vs RADU                      (#171) | 1-0 (w=2.50-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.001) | Tournaments: Smash Masterclass 6
+vs RADU                      (#172) | 1-0 (w=2.50-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.001) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.003 (W ≈ 0.003, L ≈ -0.000)
 vs Meercko                   (#3) | 0-2 (w=0.00-4.40) | Loss ≈ 0.554 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.521 (Med ≈ -0.118) | Tot ≈ -0.521 (Med ≈ -0.118) | Tournaments: Ducato Binding Blade

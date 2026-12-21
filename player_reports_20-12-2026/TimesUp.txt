@@ -1,25 +1,25 @@
-Report per TimesUp (#177)
-Ability: 3.6015
+Report per TimesUp (#178)
+Ability: 3.5947
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-1 (0.0%)
 Record vs Top 50 ITA: 0-1 (0.0%)
-Record vs Tutti: 8-8 (50.0%)
+Record vs Tutti: 4-4 (50.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs KennyOrnitorinco          (#178) | 1-0 (w=1.50-0.00) | Loss ≈ 1.000 | Vitt Tot ≈ 0.730 (Med ≈ 0.486) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.730 (Med ≈ 0.486) | Tournaments: The Great Office Onslaught - Domenica
+vs KennyOrnitorinco          (#179) | 1-0 (w=1.50-0.00) | Loss ≈ 1.000 | Vitt Tot ≈ 0.730 (Med ≈ 0.486) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.730 (Med ≈ 0.486) | Tournaments: The Great Office Onslaught - Domenica
   Tournaments by impact (most -> least):
     - The Great Office Onslaught - Domenica: 1-0 (w=1.50-0.00) | Tot ≈ 0.730 (W ≈ 0.730, L ≈ -0.000)
-vs Prodepon                  (#229) | 1-0 (w=0.75-0.00) | Loss ≈ 0.123 | Vitt Tot ≈ 0.114 (Med ≈ 0.152) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.114 (Med ≈ 0.152) | Tournaments: StraSmash #24
+vs Prodepon                  (#231) | 1-0 (w=0.75-0.00) | Loss ≈ 0.123 | Vitt Tot ≈ 0.114 (Med ≈ 0.152) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.114 (Med ≈ 0.152) | Tournaments: StraSmash #24
   Tournaments by impact (most -> least):
     - StraSmash #24: 1-0 (w=0.75-0.00) | Tot ≈ 0.114 (W ≈ 0.114, L ≈ -0.000)
-vs Mongoose                  (#260) | 1-0 (w=1.50-0.00) | Loss ≈ 0.080 | Vitt Tot ≈ 0.078 (Med ≈ 0.052) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.078 (Med ≈ 0.052) | Tournaments: The Great Office Onslaught - Domenica
+vs Mongoose                  (#262) | 1-0 (w=1.50-0.00) | Loss ≈ 0.080 | Vitt Tot ≈ 0.078 (Med ≈ 0.052) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.078 (Med ≈ 0.052) | Tournaments: The Great Office Onslaught - Domenica
   Tournaments by impact (most -> least):
     - The Great Office Onslaught - Domenica: 1-0 (w=1.50-0.00) | Tot ≈ 0.078 (W ≈ 0.078, L ≈ -0.000)
-vs Ale (Marche)              (#247) | 1-0 (w=0.75-0.00) | Loss ≈ 0.066 | Vitt Tot ≈ 0.064 (Med ≈ 0.085) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.064 (Med ≈ 0.085) | Tournaments: StraSmash #24
+vs Ale (Marche)              (#249) | 1-0 (w=0.75-0.00) | Loss ≈ 0.066 | Vitt Tot ≈ 0.064 (Med ≈ 0.085) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.064 (Med ≈ 0.085) | Tournaments: StraSmash #24
   Tournaments by impact (most -> least):
     - StraSmash #24: 1-0 (w=0.75-0.00) | Tot ≈ 0.064 (W ≈ 0.064, L ≈ -0.000)
 vs GANDIX                    (#6) | 0-1 (w=0.00-1.50) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.001) | Tot ≈ -0.001 (Med ≈ -0.001) | Tournaments: The Great Office Onslaught - Domenica
@@ -28,10 +28,10 @@ vs GANDIX                    (#6) | 0-1 (w=0.00-1.50) | Loss ≈ 0.001 | Vitt To
 vs Orochix                   (#68) | 0-1 (w=0.00-1.50) | Loss ≈ 0.058 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.057 (Med ≈ -0.038) | Tot ≈ -0.057 (Med ≈ -0.038) | Tournaments: The Great Office Onslaught - Domenica
   Tournaments by impact (most -> least):
     - The Great Office Onslaught - Domenica: 0-1 (w=0.00-1.50) | Tot ≈ -0.057 (W ≈ 0.000, L ≈ -0.057)
-vs Tiger                     (#145) | 0-1 (w=0.00-0.75) | Loss ≈ 0.252 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.214 (Med ≈ -0.286) | Tot ≈ -0.214 (Med ≈ -0.286) | Tournaments: StraSmash #24
+vs Tiger                     (#147) | 0-1 (w=0.00-0.75) | Loss ≈ 0.252 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.214 (Med ≈ -0.286) | Tot ≈ -0.214 (Med ≈ -0.286) | Tournaments: StraSmash #24
   Tournaments by impact (most -> least):
     - StraSmash #24: 0-1 (w=0.00-0.75) | Tot ≈ -0.214 (W ≈ 0.000, L ≈ -0.214)
-vs franceccio                (#262) | 0-1 (w=0.00-0.75) | Loss ≈ 2.237 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.712 (Med ≈ -0.949) | Tot ≈ -0.712 (Med ≈ -0.949) | Tournaments: StraSmash #24
+vs franceccio                (#264) | 0-1 (w=0.00-0.75) | Loss ≈ 2.237 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.712 (Med ≈ -0.949) | Tot ≈ -0.712 (Med ≈ -0.949) | Tournaments: StraSmash #24
   Tournaments by impact (most -> least):
     - StraSmash #24: 0-1 (w=0.00-0.75) | Tot ≈ -0.712 (W ≈ 0.000, L ≈ -0.712)
 

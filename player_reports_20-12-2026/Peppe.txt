@@ -1,22 +1,22 @@
-Report per Peppe (#170) (#119)
-Ability: 3.7648
+Report per Peppe (#171) (#120)
+Ability: 3.7579
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-0 (0.0%)
 Record vs Top 50 ITA: 0-2 (0.0%)
-Record vs Tutti: 6-12 (33.3%)
+Record vs Tutti: 3-6 (33.3%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs KLead                     (#167) | 1-0 (w=1.00-0.00) | Loss ≈ 0.715 | Vitt Tot ≈ 0.511 (Med ≈ 0.511) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.511 (Med ≈ 0.511) | Tournaments: Judikes Brawl XI
+vs KLead                     (#168) | 1-0 (w=1.00-0.00) | Loss ≈ 0.715 | Vitt Tot ≈ 0.511 (Med ≈ 0.511) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.511 (Med ≈ 0.511) | Tournaments: Judikes Brawl XI
   Tournaments by impact (most -> least):
     - Judikes Brawl XI: 1-0 (w=1.00-0.00) | Tot ≈ 0.511 (W ≈ 0.511, L ≈ -0.000)
-vs From                      (#512) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Judikes Brawl X
+vs From                      (#514) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Judikes Brawl X
   Tournaments by impact (most -> least):
     - Judikes Brawl X: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Efisio                    (#179) | 1-1 (w=1.00-0.75) | Loss ≈ 1.195 | Vitt Tot ≈ 0.425 (Med ≈ 0.425) | Sconf Tot ≈ -0.432 (Med ≈ -0.575) | Tot ≈ -0.007 (Med ≈ -0.004) | Tournaments: Judikes Brawl X, Judikes Brawl XI
+vs Efisio                    (#180) | 1-1 (w=1.00-0.75) | Loss ≈ 1.195 | Vitt Tot ≈ 0.425 (Med ≈ 0.425) | Sconf Tot ≈ -0.432 (Med ≈ -0.575) | Tot ≈ -0.007 (Med ≈ -0.004) | Tournaments: Judikes Brawl X, Judikes Brawl XI
   Tournaments by impact (most -> least):
     - Judikes Brawl XI: 1-0 (w=1.00-0.00) | Tot ≈ 0.425 (W ≈ 0.425, L ≈ -0.000)
     - Judikes Brawl X: 0-1 (w=0.00-0.75) | Tot ≈ -0.432 (W ≈ 0.000, L ≈ -0.432)

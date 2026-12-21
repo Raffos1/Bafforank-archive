@@ -1,22 +1,22 @@
-Report per King Gamer (#298) (#189)
-Ability: -0.2600
+Report per King Gamer (#300) (#191)
+Ability: -0.2668
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-0 (0.0%)
 Record vs Top 50 ITA: 0-1 (0.0%)
-Record vs Tutti: 8-12 (40.0%)
+Record vs Tutti: 4-6 (40.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs ToasterDani               (#299) | 1-0 (w=1.00-0.00) | Loss ≈ 0.664 | Vitt Tot ≈ 0.485 (Med ≈ 0.485) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.485 (Med ≈ 0.485) | Tournaments: Path to Glory 22
+vs ToasterDani               (#301) | 1-0 (w=1.00-0.00) | Loss ≈ 0.664 | Vitt Tot ≈ 0.485 (Med ≈ 0.485) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.485 (Med ≈ 0.485) | Tournaments: Path to Glory 22
   Tournaments by impact (most -> least):
     - Path to Glory 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.485 (W ≈ 0.485, L ≈ -0.000)
-vs Azel                      (#314) | 1-0 (w=1.00-0.00) | Loss ≈ 0.287 | Vitt Tot ≈ 0.250 (Med ≈ 0.250) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.250 (Med ≈ 0.250) | Tournaments: Path to Glory 22
+vs Azel                      (#316) | 1-0 (w=1.00-0.00) | Loss ≈ 0.287 | Vitt Tot ≈ 0.250 (Med ≈ 0.250) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.250 (Med ≈ 0.250) | Tournaments: Path to Glory 22
   Tournaments by impact (most -> least):
     - Path to Glory 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.250 (W ≈ 0.250, L ≈ -0.000)
-vs leopetr95                 (#346) | 1-0 (w=1.00-0.00) | Loss ≈ 0.084 | Vitt Tot ≈ 0.081 (Med ≈ 0.081) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.081 (Med ≈ 0.081) | Tournaments: Path to Glory 23
+vs leopetr95                 (#348) | 1-0 (w=1.00-0.00) | Loss ≈ 0.084 | Vitt Tot ≈ 0.081 (Med ≈ 0.081) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.081 (Med ≈ 0.081) | Tournaments: Path to Glory 23
   Tournaments by impact (most -> least):
     - Path to Glory 23: 1-0 (w=1.00-0.00) | Tot ≈ 0.081 (W ≈ 0.081, L ≈ -0.000)
 vs Otrebor                   (#31) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Path to Glory 22
@@ -25,16 +25,16 @@ vs Otrebor                   (#31) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt T
 vs Pal                       (#114) | 0-1 (w=0.00-1.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.003 (Med ≈ -0.003) | Tot ≈ -0.003 (Med ≈ -0.003) | Tournaments: Path to Glory 23
   Tournaments by impact (most -> least):
     - Path to Glory 23: 0-1 (w=0.00-1.00) | Tot ≈ -0.003 (W ≈ 0.000, L ≈ -0.003)
-vs Adlo                      (#118) | 0-1 (w=0.00-1.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.003 (Med ≈ -0.003) | Tot ≈ -0.003 (Med ≈ -0.003) | Tournaments: Path to Glory 25
+vs Adlo                      (#119) | 0-1 (w=0.00-1.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.003 (Med ≈ -0.003) | Tot ≈ -0.003 (Med ≈ -0.003) | Tournaments: Path to Glory 25
   Tournaments by impact (most -> least):
     - Path to Glory 25: 0-1 (w=0.00-1.00) | Tot ≈ -0.003 (W ≈ 0.000, L ≈ -0.003)
-vs D3kuu                     (#129) | 0-1 (w=0.00-1.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.003 (Med ≈ -0.003) | Tot ≈ -0.003 (Med ≈ -0.003) | Tournaments: Path to Glory 25
+vs D3kuu                     (#130) | 0-1 (w=0.00-1.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.003 (Med ≈ -0.003) | Tot ≈ -0.003 (Med ≈ -0.003) | Tournaments: Path to Glory 25
   Tournaments by impact (most -> least):
     - Path to Glory 25: 0-1 (w=0.00-1.00) | Tot ≈ -0.003 (W ≈ 0.000, L ≈ -0.003)
-vs B.Garry                   (#157) | 0-1 (w=0.00-1.00) | Loss ≈ 0.009 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.009 (Med ≈ -0.009) | Tot ≈ -0.009 (Med ≈ -0.009) | Tournaments: Path to Glory 22
+vs B.Garry                   (#158) | 0-1 (w=0.00-1.00) | Loss ≈ 0.009 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.009 (Med ≈ -0.009) | Tot ≈ -0.009 (Med ≈ -0.009) | Tournaments: Path to Glory 22
   Tournaments by impact (most -> least):
     - Path to Glory 22: 0-1 (w=0.00-1.00) | Tot ≈ -0.009 (W ≈ 0.000, L ≈ -0.009)
-vs DOStcg                    (#340) | 1-1 (w=1.00-1.00) | Loss ≈ 2.402 | Vitt Tot ≈ 0.101 (Med ≈ 0.101) | Sconf Tot ≈ -0.899 (Med ≈ -0.899) | Tot ≈ -0.799 (Med ≈ -0.399) | Tournaments: Path to Glory 22, Path to Glory 23
+vs DOStcg                    (#343) | 1-1 (w=1.00-1.00) | Loss ≈ 2.402 | Vitt Tot ≈ 0.101 (Med ≈ 0.101) | Sconf Tot ≈ -0.899 (Med ≈ -0.899) | Tot ≈ -0.799 (Med ≈ -0.399) | Tournaments: Path to Glory 22, Path to Glory 23
   Tournaments by impact (most -> least):
     - Path to Glory 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.101 (W ≈ 0.101, L ≈ -0.000)
     - Path to Glory 23: 0-1 (w=0.00-1.00) | Tot ≈ -0.899 (W ≈ 0.000, L ≈ -0.899)

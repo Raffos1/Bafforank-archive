@@ -1,28 +1,28 @@
 Report per Tjson (#90)
-Ability: 6.3518
+Ability: 6.3450
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-0 (0.0%)
 Record vs Top 50 ITA: 0-0 (0.0%)
-Record vs Tutti: 10-8 (55.6%)
+Record vs Tutti: 5-4 (55.6%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
 vs Kurabu                    (#53) | 1-0 (w=0.75-0.00) | Loss ≈ 1.206 | Vitt Tot ≈ 0.600 (Med ≈ 0.800) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.600 (Med ≈ 0.800) | Tournaments: Puglia FGC - Round 15
   Tournaments by impact (most -> least):
     - Puglia FGC - Round 15: 1-0 (w=0.75-0.00) | Tot ≈ 0.600 (W ≈ 0.600, L ≈ -0.000)
-vs Giova776                  (#233) | 1-0 (w=0.75-0.00) | Loss ≈ 0.006 | Vitt Tot ≈ 0.006 (Med ≈ 0.008) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.006 (Med ≈ 0.008) | Tournaments: Puglia FGC - Round 15
+vs Giova776                  (#235) | 1-0 (w=0.75-0.00) | Loss ≈ 0.006 | Vitt Tot ≈ 0.006 (Med ≈ 0.008) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.006 (Med ≈ 0.008) | Tournaments: Puglia FGC - Round 15
   Tournaments by impact (most -> least):
     - Puglia FGC - Round 15: 1-0 (w=0.75-0.00) | Tot ≈ 0.006 (W ≈ 0.006, L ≈ -0.000)
-vs metasaint                 (#327) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Puglia FGC - Round 16
+vs metasaint                 (#329) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Puglia FGC - Round 16
   Tournaments by impact (most -> least):
     - Puglia FGC - Round 16: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs yarde                     (#335) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Puglia FGC - Round 16
+vs yarde                     (#338) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Puglia FGC - Round 16
   Tournaments by impact (most -> least):
     - Puglia FGC - Round 16: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs dany                      (#338) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Puglia FGC - Round 16
+vs dany                      (#341) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Puglia FGC - Round 16
   Tournaments by impact (most -> least):
     - Puglia FGC - Round 16: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Miiky                     (#46) | 0-2 (w=0.00-1.50) | Loss ≈ 0.212 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.198 (Med ≈ -0.132) | Tot ≈ -0.198 (Med ≈ -0.132) | Tournaments: Puglia FGC - Round 15, Puglia FGC - Round 16

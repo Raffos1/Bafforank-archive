@@ -1,12 +1,12 @@
 Report per ggentlemenn (#34) (#31)
-Ability: 8.7628
+Ability: 8.7556
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-2 (0.0%)
 Record vs Top 50 ITA: 4-4 (50.0%)
-Record vs Tutti: 20-8 (71.4%)
+Record vs Tutti: 10-4 (71.4%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
@@ -16,25 +16,25 @@ vs Hale_17                   (#29) | 2-0 (w=2.00-0.00) | Loss ≈ 1.462 | Vitt T
 vs Leagh                     (#39) | 1-0 (w=1.00-0.00) | Loss ≈ 0.535 | Vitt Tot ≈ 0.414 (Med ≈ 0.414) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.414 (Med ≈ 0.414) | Tournaments: Path to Glory 25
   Tournaments by impact (most -> least):
     - Path to Glory 25: 1-0 (w=1.00-0.00) | Tot ≈ 0.414 (W ≈ 0.414, L ≈ -0.000)
-vs Chrono256                 (#132) | 1-0 (w=2.00-0.00) | Loss ≈ 0.051 | Vitt Tot ≈ 0.051 (Med ≈ 0.025) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.051 (Med ≈ 0.025) | Tournaments: L'Arena Dei Pupi
+vs Chrono256                 (#133) | 1-0 (w=2.00-0.00) | Loss ≈ 0.051 | Vitt Tot ≈ 0.051 (Med ≈ 0.025) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.051 (Med ≈ 0.025) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
     - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.051 (W ≈ 0.051, L ≈ -0.000)
 vs PigoPreacher              (#113) | 1-0 (w=1.00-0.00) | Loss ≈ 0.047 | Vitt Tot ≈ 0.046 (Med ≈ 0.046) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.046 (Med ≈ 0.046) | Tournaments: Path to Glory 25
   Tournaments by impact (most -> least):
     - Path to Glory 25: 1-0 (w=1.00-0.00) | Tot ≈ 0.046 (W ≈ 0.046, L ≈ -0.000)
-vs D3kuu                     (#129) | 1-0 (w=1.00-0.00) | Loss ≈ 0.034 | Vitt Tot ≈ 0.033 (Med ≈ 0.033) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.033 (Med ≈ 0.033) | Tournaments: Path to Glory 25
+vs D3kuu                     (#130) | 1-0 (w=1.00-0.00) | Loss ≈ 0.034 | Vitt Tot ≈ 0.033 (Med ≈ 0.033) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.033 (Med ≈ 0.033) | Tournaments: Path to Glory 25
   Tournaments by impact (most -> least):
     - Path to Glory 25: 1-0 (w=1.00-0.00) | Tot ≈ 0.033 (W ≈ 0.033, L ≈ -0.000)
 vs Otrebor                   (#31) | 1-1 (w=1.00-1.00) | Loss ≈ 1.387 | Vitt Tot ≈ 0.507 (Med ≈ 0.507) | Sconf Tot ≈ -0.493 (Med ≈ -0.493) | Tot ≈ 0.015 (Med ≈ 0.007) | Tournaments: Toucan's Fight Club 32
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 32: 1-1 (w=1.00-1.00) | Tot ≈ 0.015 (W ≈ 0.507, L ≈ -0.493)
-vs Lil Cate                  (#283) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: L'Arena Dei Pupi
+vs Lil Cate                  (#285) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
     - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Smeezy                    (#282) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 32
+vs Smeezy                    (#284) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 32
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Entony                    (#313) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 32
+vs Entony                    (#315) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 32
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Jigglypoly                (#16) | 0-1 (w=0.00-1.00) | Loss ≈ 0.328 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.279 (Med ≈ -0.279) | Tot ≈ -0.279 (Med ≈ -0.279) | Tournaments: Toucan's Fight Club 32

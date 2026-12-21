@@ -1,12 +1,12 @@
 Report per D.I.B.L. (#71) (#58)
-Ability: 7.0042
+Ability: 6.9973
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 1-2 (33.3%)
 Record vs Top 50 ITA: 1-3 (25.0%)
-Record vs Tutti: 20-12 (62.5%)
+Record vs Tutti: 10-6 (62.5%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
@@ -23,19 +23,19 @@ vs Deerd333                  (#86) | 1-0 (w=1.50-0.00) | Loss ≈ 0.826 | Vitt T
 vs Voix                      (#103) | 1-0 (w=1.50-0.00) | Loss ≈ 0.309 | Vitt Tot ≈ 0.279 (Med ≈ 0.186) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.279 (Med ≈ 0.186) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.279 (W ≈ 0.279, L ≈ -0.000)
-vs MisterVreo                (#131) | 1-0 (w=2.20-0.00) | Loss ≈ 0.255 | Vitt Tot ≈ 0.241 (Med ≈ 0.109) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.241 (Med ≈ 0.109) | Tournaments: Ducato Binding Blade
+vs MisterVreo                (#132) | 1-0 (w=2.20-0.00) | Loss ≈ 0.255 | Vitt Tot ≈ 0.241 (Med ≈ 0.109) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.241 (Med ≈ 0.109) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
     - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.241 (W ≈ 0.241, L ≈ -0.000)
-vs Fede64                    (#123) | 1-0 (w=1.70-0.00) | Loss ≈ 0.217 | Vitt Tot ≈ 0.203 (Med ≈ 0.120) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.203 (Med ≈ 0.120) | Tournaments: Genova Summer Gauntlet
+vs Fede64                    (#124) | 1-0 (w=1.70-0.00) | Loss ≈ 0.217 | Vitt Tot ≈ 0.203 (Med ≈ 0.120) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.203 (Med ≈ 0.120) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
     - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.203 (W ≈ 0.203, L ≈ -0.000)
-vs Suor Genoveffa            (#136) | 1-0 (w=1.50-0.00) | Loss ≈ 0.151 | Vitt Tot ≈ 0.144 (Med ≈ 0.096) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.144 (Med ≈ 0.096) | Tournaments: Boja Taunt! 1
+vs Suor Genoveffa            (#137) | 1-0 (w=1.50-0.00) | Loss ≈ 0.151 | Vitt Tot ≈ 0.144 (Med ≈ 0.096) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.144 (Med ≈ 0.096) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.144 (W ≈ 0.144, L ≈ -0.000)
-vs Lil Cate                  (#283) | 1-0 (w=1.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Boja Taunt! 1
+vs Lil Cate                  (#285) | 1-0 (w=1.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs il socio..                (#360) | 1-0 (w=2.20-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Ducato Binding Blade
+vs il socio..                (#363) | 1-0 (w=2.20-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
     - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs y0lT                      (#4) | 0-1 (w=0.00-1.70) | Loss ≈ 0.012 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.012 (Med ≈ -0.007) | Tot ≈ -0.012 (Med ≈ -0.007) | Tournaments: Genova Summer Gauntlet

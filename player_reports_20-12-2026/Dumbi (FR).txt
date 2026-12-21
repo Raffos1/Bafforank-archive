@@ -1,19 +1,19 @@
-Report per Dumbi (FR) (#228)
-Ability: 2.0215
+Report per Dumbi (FR) (#230)
+Ability: 2.0147
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-0 (0.0%)
 Record vs Top 50 ITA: 0-1 (0.0%)
-Record vs Tutti: 6-8 (42.9%)
+Record vs Tutti: 3-4 (42.9%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Smeezy                    (#282) | 1-0 (w=1.00-0.00) | Loss ≈ 0.128 | Vitt Tot ≈ 0.120 (Med ≈ 0.120) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.120 (Med ≈ 0.120) | Tournaments: Path to Glory 25
+vs Smeezy                    (#284) | 1-0 (w=1.00-0.00) | Loss ≈ 0.128 | Vitt Tot ≈ 0.120 (Med ≈ 0.120) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.120 (Med ≈ 0.120) | Tournaments: Path to Glory 25
   Tournaments by impact (most -> least):
     - Path to Glory 25: 1-0 (w=1.00-0.00) | Tot ≈ 0.120 (W ≈ 0.120, L ≈ -0.000)
-vs Yadagarasu                (#329) | 2-0 (w=2.00-0.00) | Loss ≈ 0.030 | Vitt Tot ≈ 0.030 (Med ≈ 0.015) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.030 (Med ≈ 0.015) | Tournaments: Path to Glory 24, Path to Glory 25
+vs Yadagarasu                (#331) | 2-0 (w=2.00-0.00) | Loss ≈ 0.030 | Vitt Tot ≈ 0.030 (Med ≈ 0.015) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.030 (Med ≈ 0.015) | Tournaments: Path to Glory 24, Path to Glory 25
   Tournaments by impact (most -> least):
     - Path to Glory 24: 1-0 (w=1.00-0.00) | Tot ≈ 0.015 (W ≈ 0.015, L ≈ -0.000)
     - Path to Glory 25: 1-0 (w=1.00-0.00) | Tot ≈ 0.015 (W ≈ 0.015, L ≈ -0.000)
@@ -24,7 +24,7 @@ vs Pal                       (#114) | 0-2 (w=0.00-2.00) | Loss ≈ 0.058 | Vitt 
   Tournaments by impact (most -> least):
     - Path to Glory 24: 0-1 (w=0.00-1.00) | Tot ≈ -0.028 (W ≈ 0.000, L ≈ -0.028)
     - Path to Glory 25: 0-1 (w=0.00-1.00) | Tot ≈ -0.028 (W ≈ 0.000, L ≈ -0.028)
-vs B.Garry                   (#157) | 0-1 (w=0.00-1.00) | Loss ≈ 0.097 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.092 (Med ≈ -0.092) | Tot ≈ -0.092 (Med ≈ -0.092) | Tournaments: Path to Glory 24
+vs B.Garry                   (#158) | 0-1 (w=0.00-1.00) | Loss ≈ 0.097 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.092 (Med ≈ -0.092) | Tot ≈ -0.092 (Med ≈ -0.092) | Tournaments: Path to Glory 24
   Tournaments by impact (most -> least):
     - Path to Glory 24: 0-1 (w=0.00-1.00) | Tot ≈ -0.092 (W ≈ 0.000, L ≈ -0.092)
 

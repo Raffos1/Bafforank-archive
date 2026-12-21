@@ -1,12 +1,12 @@
 Report per Phoenix (#105) (#79)
-Ability: 5.6972
+Ability: 5.6902
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-1 (0.0%)
 Record vs Top 50 ITA: 1-6 (14.3%)
-Record vs Tutti: 34-30 (53.1%)
+Record vs Tutti: 17-15 (53.1%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
@@ -14,44 +14,44 @@ vs Oshawott2206              (#37) | 1-1 (w=2.20-0.75) | Loss ≈ 6.084 | Vitt T
   Tournaments by impact (most -> least):
     - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 2.058 (W ≈ 2.058, L ≈ -0.000)
     - Dehscension XLIV: 0-1 (w=0.00-0.75) | Tot ≈ -0.048 (W ≈ 0.000, L ≈ -0.048)
-vs LorenzoMS                 (#122) | 1-0 (w=2.50-0.00) | Loss ≈ 1.300 | Vitt Tot ≈ 1.014 (Med ≈ 0.405) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.014 (Med ≈ 0.405) | Tournaments: Smash Masterclass 6
+vs LorenzoMS                 (#123) | 1-0 (w=2.50-0.00) | Loss ≈ 1.300 | Vitt Tot ≈ 1.014 (Med ≈ 0.405) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.014 (Med ≈ 0.405) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 1.014 (W ≈ 1.014, L ≈ -0.000)
-vs Tiger                     (#145) | 1-0 (w=2.50-0.00) | Loss ≈ 0.687 | Vitt Tot ≈ 0.601 (Med ≈ 0.240) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.601 (Med ≈ 0.240) | Tournaments: Smash Masterclass 6
+vs Tiger                     (#147) | 1-0 (w=2.50-0.00) | Loss ≈ 0.687 | Vitt Tot ≈ 0.601 (Med ≈ 0.240) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.601 (Med ≈ 0.240) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.601 (W ≈ 0.601, L ≈ -0.000)
-vs Ndrept                    (#165) | 3-0 (w=3.00-0.00) | Loss ≈ 0.467 | Vitt Tot ≈ 0.433 (Med ≈ 0.144) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.433 (Med ≈ 0.144) | Tournaments: Dehscension XLV, Dehscension XLVII, Dehtour III
+vs Ndrept                    (#166) | 3-0 (w=3.00-0.00) | Loss ≈ 0.467 | Vitt Tot ≈ 0.433 (Med ≈ 0.144) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.433 (Med ≈ 0.144) | Tournaments: Dehscension XLV, Dehscension XLVII, Dehtour III
   Tournaments by impact (most -> least):
     - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.144 (W ≈ 0.144, L ≈ -0.000)
     - Dehscension XLVII: 1-0 (w=1.00-0.00) | Tot ≈ 0.144 (W ≈ 0.144, L ≈ -0.000)
     - Dehtour III: 1-0 (w=1.00-0.00) | Tot ≈ 0.144 (W ≈ 0.144, L ≈ -0.000)
-vs Fede64                    (#123) | 3-1 (w=2.50-1.00) | Loss ≈ 2.164 | Vitt Tot ≈ 0.953 (Med ≈ 0.381) | Sconf Tot ≈ -0.619 (Med ≈ -0.619) | Tot ≈ 0.334 (Med ≈ 0.095) | Tournaments: Dehscension XLIV, Dehscension XLVII, Dehtour III
+vs Fede64                    (#124) | 3-1 (w=2.50-1.00) | Loss ≈ 2.164 | Vitt Tot ≈ 0.953 (Med ≈ 0.381) | Sconf Tot ≈ -0.619 (Med ≈ -0.619) | Tot ≈ 0.334 (Med ≈ 0.095) | Tournaments: Dehscension XLIV, Dehscension XLVII, Dehtour III
   Tournaments by impact (most -> least):
     - Dehscension XLIV: 2-0 (w=1.50-0.00) | Tot ≈ 0.572 (W ≈ 0.572, L ≈ -0.000)
     - Dehscension XLVII: 1-0 (w=1.00-0.00) | Tot ≈ 0.381 (W ≈ 0.381, L ≈ -0.000)
     - Dehtour III: 0-1 (w=0.00-1.00) | Tot ≈ -0.619 (W ≈ 0.000, L ≈ -0.619)
-vs RADU                      (#171) | 1-0 (w=2.20-0.00) | Loss ≈ 0.272 | Vitt Tot ≈ 0.256 (Med ≈ 0.116) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.256 (Med ≈ 0.116) | Tournaments: Ducato Binding Blade
+vs RADU                      (#172) | 1-0 (w=2.20-0.00) | Loss ≈ 0.272 | Vitt Tot ≈ 0.256 (Med ≈ 0.116) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.256 (Med ≈ 0.116) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
     - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.256 (W ≈ 0.256, L ≈ -0.000)
-vs Sig. Cell                 (#154) | 1-0 (w=1.00-0.00) | Loss ≈ 0.274 | Vitt Tot ≈ 0.239 (Med ≈ 0.239) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.239 (Med ≈ 0.239) | Tournaments: Dehscension XLV
+vs Sig. Cell                 (#155) | 1-0 (w=1.00-0.00) | Loss ≈ 0.274 | Vitt Tot ≈ 0.239 (Med ≈ 0.239) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.239 (Med ≈ 0.239) | Tournaments: Dehscension XLV
   Tournaments by impact (most -> least):
     - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.239 (W ≈ 0.239, L ≈ -0.000)
-vs Andreap                   (#168) | 1-0 (w=1.70-0.00) | Loss ≈ 0.257 | Vitt Tot ≈ 0.238 (Med ≈ 0.140) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.238 (Med ≈ 0.140) | Tournaments: Genova Summer Gauntlet
+vs Andreap                   (#169) | 1-0 (w=1.70-0.00) | Loss ≈ 0.257 | Vitt Tot ≈ 0.238 (Med ≈ 0.140) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.238 (Med ≈ 0.140) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
     - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.238 (W ≈ 0.238, L ≈ -0.000)
-vs Rana                      (#242) | 1-0 (w=2.50-0.00) | Loss ≈ 0.036 | Vitt Tot ≈ 0.036 (Med ≈ 0.014) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.036 (Med ≈ 0.014) | Tournaments: Smash Masterclass 6
+vs Rana                      (#244) | 1-0 (w=2.50-0.00) | Loss ≈ 0.036 | Vitt Tot ≈ 0.036 (Med ≈ 0.014) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.036 (Med ≈ 0.014) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.036 (W ≈ 0.036, L ≈ -0.000)
-vs Marco 17                  (#288) | 1-0 (w=2.20-0.00) | Loss ≈ 0.006 | Vitt Tot ≈ 0.006 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.006 (Med ≈ 0.003) | Tournaments: Ducato Binding Blade
+vs Marco 17                  (#290) | 1-0 (w=2.20-0.00) | Loss ≈ 0.006 | Vitt Tot ≈ 0.006 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.006 (Med ≈ 0.003) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
     - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.006 (W ≈ 0.006, L ≈ -0.000)
-vs Kid Caos                  (#352) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Dehscension XLIV
+vs Kid Caos                  (#356) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Dehscension XLIV
   Tournaments by impact (most -> least):
     - Dehscension XLIV: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs ILoveBJs                  (#426) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Genova Summer Gauntlet
+vs ILoveBJs                  (#428) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
     - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Slowflake                 (#477) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Dehscension XLV
+vs Slowflake                 (#479) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Dehscension XLV
   Tournaments by impact (most -> least):
     - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Signor_Lei                (#8) | 0-1 (w=0.00-2.20) | Loss ≈ 0.011 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.011 (Med ≈ -0.005) | Tot ≈ -0.011 (Med ≈ -0.005) | Tournaments: Ducato Binding Blade
@@ -76,7 +76,7 @@ vs Raicuta                   (#42) | 0-2 (w=0.00-4.20) | Loss ≈ 0.367 | Vitt T
   Tournaments by impact (most -> least):
     - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.142 (W ≈ 0.000, L ≈ -0.142)
     - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.209 (W ≈ 0.000, L ≈ -0.209)
-vs Dannykrueger              (#138) | 0-1 (w=0.00-1.00) | Loss ≈ 1.137 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.679 (Med ≈ -0.679) | Tot ≈ -0.679 (Med ≈ -0.679) | Tournaments: Dehscension XLV
+vs Dannykrueger              (#139) | 0-1 (w=0.00-1.00) | Loss ≈ 1.137 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.679 (Med ≈ -0.679) | Tot ≈ -0.679 (Med ≈ -0.679) | Tournaments: Dehscension XLV
   Tournaments by impact (most -> least):
     - Dehscension XLV: 0-1 (w=0.00-1.00) | Tot ≈ -0.679 (W ≈ 0.000, L ≈ -0.679)
 vs Burzof                    (#94) | 0-1 (w=0.00-2.50) | Loss ≈ 1.060 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.864 (Med ≈ -0.346) | Tot ≈ -0.864 (Med ≈ -0.346) | Tournaments: Smash Masterclass 6
@@ -85,7 +85,7 @@ vs Burzof                    (#94) | 0-1 (w=0.00-2.50) | Loss ≈ 1.060 | Vitt T
 vs Macho                     (#100) | 0-1 (w=0.00-2.20) | Loss ≈ 1.372 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.021 (Med ≈ -0.464) | Tot ≈ -1.021 (Med ≈ -0.464) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
     - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -1.021 (W ≈ 0.000, L ≈ -1.021)
-vs Hell shake                (#127) | 0-2 (w=0.00-1.75) | Loss ≈ 1.737 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.102 (Med ≈ -0.629) | Tot ≈ -1.102 (Med ≈ -0.629) | Tournaments: Dehscension XLIV, Dehscension XLVII
+vs Hell shake                (#128) | 0-2 (w=0.00-1.75) | Loss ≈ 1.737 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.102 (Med ≈ -0.629) | Tot ≈ -1.102 (Med ≈ -0.629) | Tournaments: Dehscension XLIV, Dehscension XLVII
   Tournaments by impact (most -> least):
     - Dehscension XLIV: 0-1 (w=0.00-0.75) | Tot ≈ -0.472 (W ≈ 0.000, L ≈ -0.472)
     - Dehscension XLVII: 0-1 (w=0.00-1.00) | Tot ≈ -0.629 (W ≈ 0.000, L ≈ -0.629)

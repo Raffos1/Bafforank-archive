@@ -1,12 +1,12 @@
 Report per Ghendai (#25) (#23)
-Ability: 9.2524
+Ability: 9.2451
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 4-8 (33.3%)
 Record vs Top 50 ITA: 12-10 (54.5%)
-Record vs Tutti: 56-28 (66.7%)
+Record vs Tutti: 28-14 (66.7%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
@@ -57,28 +57,28 @@ vs Macho                     (#100) | 1-0 (w=1.50-0.00) | Loss ≈ 0.061 | Vitt 
 vs Picio                     (#22) | 1-1 (w=1.50-1.50) | Loss ≈ 2.081 | Vitt Tot ≈ 0.773 (Med ≈ 0.515) | Sconf Tot ≈ -0.727 (Med ≈ -0.485) | Tot ≈ 0.046 (Med ≈ 0.015) | Tournaments: Genova Christmas Gauntlet 2026
   Tournaments by impact (most -> least):
     - Genova Christmas Gauntlet 2026: 1-1 (w=1.50-1.50) | Tot ≈ 0.046 (W ≈ 0.773, L ≈ -0.727)
-vs Genarog                   (#133) | 1-0 (w=2.20-0.00) | Loss ≈ 0.041 | Vitt Tot ≈ 0.041 (Med ≈ 0.019) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.041 (Med ≈ 0.019) | Tournaments: Ducato Binding Blade
+vs Genarog                   (#134) | 1-0 (w=2.20-0.00) | Loss ≈ 0.041 | Vitt Tot ≈ 0.041 (Med ≈ 0.019) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.041 (Med ≈ 0.019) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
     - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.041 (W ≈ 0.041, L ≈ -0.000)
-vs Jungle                    (#137) | 1-0 (w=1.50-0.00) | Loss ≈ 0.020 | Vitt Tot ≈ 0.020 (Med ≈ 0.013) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.020 (Med ≈ 0.013) | Tournaments: Milano Smash District - XXXIV
+vs Jungle                    (#138) | 1-0 (w=1.50-0.00) | Loss ≈ 0.020 | Vitt Tot ≈ 0.020 (Med ≈ 0.013) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.020 (Med ≈ 0.013) | Tournaments: Milano Smash District - XXXIV
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.020 (W ≈ 0.020, L ≈ -0.000)
-vs RADU                      (#171) | 1-0 (w=1.50-0.00) | Loss ≈ 0.007 | Vitt Tot ≈ 0.007 (Med ≈ 0.005) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.007 (Med ≈ 0.005) | Tournaments: Milano Smash District - XXXIV
+vs RADU                      (#172) | 1-0 (w=1.50-0.00) | Loss ≈ 0.007 | Vitt Tot ≈ 0.007 (Med ≈ 0.005) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.007 (Med ≈ 0.005) | Tournaments: Milano Smash District - XXXIV
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.007 (W ≈ 0.007, L ≈ -0.000)
-vs LilSeba                   (#184) | 1-0 (w=1.50-0.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.005 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.005 (Med ≈ 0.003) | Tournaments: Genova Christmas Gauntlet 2026
+vs LilSeba                   (#185) | 1-0 (w=1.50-0.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.005 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.005 (Med ≈ 0.003) | Tournaments: Genova Christmas Gauntlet 2026
   Tournaments by impact (most -> least):
     - Genova Christmas Gauntlet 2026: 1-0 (w=1.50-0.00) | Tot ≈ 0.005 (W ≈ 0.005, L ≈ -0.000)
-vs Emerillion                (#204) | 1-0 (w=2.00-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.001) | Tournaments: L'Arena Dei Pupi
+vs Emerillion                (#205) | 1-0 (w=2.00-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.001) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
     - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.003 (W ≈ 0.003, L ≈ -0.000)
-vs ShiYa                     (#226) | 1-0 (w=2.50-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: Smash Masterclass 6
+vs ShiYa                     (#228) | 1-0 (w=2.50-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
-vs micmiky                   (#278) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Milano Smash District - XXXV
+vs micmiky                   (#280) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Milano Smash District - XXXV
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXV: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Tinda                     (#507) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Genova Summer Gauntlet
+vs Tinda                     (#509) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
     - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Osamudiame                (#45) | 1-1 (w=1.50-1.50) | Loss ≈ 2.095 | Vitt Tot ≈ 0.675 (Med ≈ 0.450) | Sconf Tot ≈ -0.825 (Med ≈ -0.550) | Tot ≈ -0.150 (Med ≈ -0.050) | Tournaments: Genova Christmas Gauntlet 2026

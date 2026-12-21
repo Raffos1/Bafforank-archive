@@ -1,28 +1,28 @@
 Report per Magri96 (#97)
-Ability: 6.0611
+Ability: 6.0544
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-1 (0.0%)
 Record vs Top 50 ITA: 1-1 (50.0%)
-Record vs Tutti: 6-4 (60.0%)
+Record vs Tutti: 3-2 (60.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
 vs Loewe                     (#55) | 1-0 (w=1.00-0.00) | Loss ≈ 1.216 | Vitt Tot ≈ 0.704 (Med ≈ 0.704) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.704 (Med ≈ 0.704) | Tournaments: Victory Road 43
   Tournaments by impact (most -> least):
     - Victory Road 43: 1-0 (w=1.00-0.00) | Tot ≈ 0.704 (W ≈ 0.704, L ≈ -0.000)
-vs Draglen                   (#153) | 1-0 (w=1.00-0.00) | Loss ≈ 0.120 | Vitt Tot ≈ 0.113 (Med ≈ 0.113) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.113 (Med ≈ 0.113) | Tournaments: Victory Road 43
+vs Draglen                   (#154) | 1-0 (w=1.00-0.00) | Loss ≈ 0.120 | Vitt Tot ≈ 0.113 (Med ≈ 0.113) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.113 (Med ≈ 0.113) | Tournaments: Victory Road 43
   Tournaments by impact (most -> least):
     - Victory Road 43: 1-0 (w=1.00-0.00) | Tot ≈ 0.113 (W ≈ 0.113, L ≈ -0.000)
-vs bingus                    (#399) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Victory Road 43
+vs bingus                    (#401) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Victory Road 43
   Tournaments by impact (most -> least):
     - Victory Road 43: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs firstbones                (#13) | 0-1 (w=0.00-1.00) | Loss ≈ 0.031 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.030 (Med ≈ -0.030) | Tot ≈ -0.030 (Med ≈ -0.030) | Tournaments: Victory Road 43
   Tournaments by impact (most -> least):
     - Victory Road 43: 0-1 (w=0.00-1.00) | Tot ≈ -0.030 (W ≈ 0.000, L ≈ -0.030)
-vs MisterVreo                (#131) | 0-1 (w=0.00-1.00) | Loss ≈ 1.539 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.785 (Med ≈ -0.785) | Tot ≈ -0.785 (Med ≈ -0.785) | Tournaments: Victory Road 43
+vs MisterVreo                (#132) | 0-1 (w=0.00-1.00) | Loss ≈ 1.539 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.785 (Med ≈ -0.785) | Tot ≈ -0.785 (Med ≈ -0.785) | Tournaments: Victory Road 43
   Tournaments by impact (most -> least):
     - Victory Road 43: 0-1 (w=0.00-1.00) | Tot ≈ -0.785 (W ≈ 0.000, L ≈ -0.785)
 

@@ -1,43 +1,43 @@
-Report per Adlo (#118) (#86)
-Ability: 5.3105
+Report per Adlo (#119) (#87)
+Ability: 5.3035
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-1 (0.0%)
 Record vs Top 50 ITA: 0-6 (0.0%)
-Record vs Tutti: 20-16 (55.6%)
+Record vs Tutti: 10-8 (55.6%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs SnakeAckerman             (#125) | 1-0 (w=1.00-0.00) | Loss ≈ 0.693 | Vitt Tot ≈ 0.500 (Med ≈ 0.500) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.500 (Med ≈ 0.500) | Tournaments: Path to Glory 25
+vs SnakeAckerman             (#126) | 1-0 (w=1.00-0.00) | Loss ≈ 0.693 | Vitt Tot ≈ 0.500 (Med ≈ 0.500) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.500 (Med ≈ 0.500) | Tournaments: Path to Glory 25
   Tournaments by impact (most -> least):
     - Path to Glory 25: 1-0 (w=1.00-0.00) | Tot ≈ 0.500 (W ≈ 0.500, L ≈ -0.000)
-vs D3kuu                     (#129) | 1-0 (w=1.00-0.00) | Loss ≈ 0.683 | Vitt Tot ≈ 0.495 (Med ≈ 0.495) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.495 (Med ≈ 0.495) | Tournaments: Path to Glory 25
+vs D3kuu                     (#130) | 1-0 (w=1.00-0.00) | Loss ≈ 0.683 | Vitt Tot ≈ 0.495 (Med ≈ 0.495) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.495 (Med ≈ 0.495) | Tournaments: Path to Glory 25
   Tournaments by impact (most -> least):
     - Path to Glory 25: 1-0 (w=1.00-0.00) | Tot ≈ 0.495 (W ≈ 0.495, L ≈ -0.000)
-vs KennyOrnitorinco          (#178) | 1-0 (w=2.00-0.00) | Loss ≈ 0.313 | Vitt Tot ≈ 0.290 (Med ≈ 0.145) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.290 (Med ≈ 0.145) | Tournaments: Red Carpet 2026
+vs KennyOrnitorinco          (#179) | 1-0 (w=2.00-0.00) | Loss ≈ 0.313 | Vitt Tot ≈ 0.290 (Med ≈ 0.145) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.290 (Med ≈ 0.145) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
     - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.290 (W ≈ 0.290, L ≈ -0.000)
-vs Lync                      (#185) | 1-0 (w=1.00-0.00) | Loss ≈ 0.121 | Vitt Tot ≈ 0.114 (Med ≈ 0.114) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.114 (Med ≈ 0.114) | Tournaments: Path to Glory 25
+vs Lync                      (#186) | 1-0 (w=1.00-0.00) | Loss ≈ 0.121 | Vitt Tot ≈ 0.114 (Med ≈ 0.114) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.114 (Med ≈ 0.114) | Tournaments: Path to Glory 25
   Tournaments by impact (most -> least):
     - Path to Glory 25: 1-0 (w=1.00-0.00) | Tot ≈ 0.114 (W ≈ 0.114, L ≈ -0.000)
-vs Shadey                    (#186) | 1-0 (w=1.00-0.00) | Loss ≈ 0.111 | Vitt Tot ≈ 0.105 (Med ≈ 0.105) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.105 (Med ≈ 0.105) | Tournaments: Path to Glory 23
+vs Shadey                    (#187) | 1-0 (w=1.00-0.00) | Loss ≈ 0.111 | Vitt Tot ≈ 0.105 (Med ≈ 0.105) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.105 (Med ≈ 0.105) | Tournaments: Path to Glory 23
   Tournaments by impact (most -> least):
     - Path to Glory 23: 1-0 (w=1.00-0.00) | Tot ≈ 0.105 (W ≈ 0.105, L ≈ -0.000)
-vs Lil Cate                  (#283) | 1-0 (w=2.50-0.00) | Loss ≈ 0.011 | Vitt Tot ≈ 0.011 (Med ≈ 0.004) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.011 (Med ≈ 0.004) | Tournaments: Smash Masterclass 6
+vs Lil Cate                  (#285) | 1-0 (w=2.50-0.00) | Loss ≈ 0.011 | Vitt Tot ≈ 0.011 (Med ≈ 0.004) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.011 (Med ≈ 0.004) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.011 (W ≈ 0.011, L ≈ -0.000)
-vs Kereven                   (#306) | 1-0 (w=2.50-0.00) | Loss ≈ 0.006 | Vitt Tot ≈ 0.006 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.006 (Med ≈ 0.002) | Tournaments: Smash Masterclass 6
+vs Kereven                   (#308) | 1-0 (w=2.50-0.00) | Loss ≈ 0.006 | Vitt Tot ≈ 0.006 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.006 (Med ≈ 0.002) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.006 (W ≈ 0.006, L ≈ -0.000)
-vs King Gamer                (#298) | 1-0 (w=1.00-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.003) | Tournaments: Path to Glory 25
+vs King Gamer                (#300) | 1-0 (w=1.00-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.003) | Tournaments: Path to Glory 25
   Tournaments by impact (most -> least):
     - Path to Glory 25: 1-0 (w=1.00-0.00) | Tot ≈ 0.003 (W ≈ 0.003, L ≈ -0.000)
-vs Azel                      (#314) | 1-0 (w=2.00-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: Red Carpet 2026
+vs Azel                      (#316) | 1-0 (w=2.00-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
     - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
-vs Yadagarasu                (#329) | 1-0 (w=1.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Path to Glory 23
+vs Yadagarasu                (#331) | 1-0 (w=1.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Path to Glory 23
   Tournaments by impact (most -> least):
     - Path to Glory 23: 1-0 (w=1.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
 vs Shad                      (#9) | 0-1 (w=0.00-2.00) | Loss ≈ 0.007 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.007 (Med ≈ -0.003) | Tot ≈ -0.007 (Med ≈ -0.003) | Tournaments: Red Carpet 2026
@@ -59,7 +59,7 @@ vs TunaLink                  (#36) | 0-1 (w=0.00-2.50) | Loss ≈ 0.103 | Vitt T
 vs EdgyKing                  (#79) | 0-1 (w=0.00-2.50) | Loss ≈ 0.520 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.469 (Med ≈ -0.188) | Tot ≈ -0.469 (Med ≈ -0.188) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.469 (W ≈ 0.000, L ≈ -0.469)
-vs B.Garry                   (#157) | 0-1 (w=0.00-1.00) | Loss ≈ 1.411 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.756 (Med ≈ -0.756) | Tot ≈ -0.756 (Med ≈ -0.756) | Tournaments: Path to Glory 23
+vs B.Garry                   (#158) | 0-1 (w=0.00-1.00) | Loss ≈ 1.411 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.756 (Med ≈ -0.756) | Tot ≈ -0.756 (Med ≈ -0.756) | Tournaments: Path to Glory 23
   Tournaments by impact (most -> least):
     - Path to Glory 23: 0-1 (w=0.00-1.00) | Tot ≈ -0.756 (W ≈ 0.000, L ≈ -0.756)
 

@@ -1,25 +1,25 @@
-Report per Abrah_ (#386)
-Ability: -4.4695
+Report per Abrah_ (#388)
+Ability: -4.4750
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-0 (0.0%)
 Record vs Top 50 ITA: 0-0 (0.0%)
-Record vs Tutti: 4-4 (50.0%)
+Record vs Tutti: 2-2 (50.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Ace                       (#489) | 1-0 (w=0.75-0.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.005 (Med ≈ 0.007) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.005 (Med ≈ 0.007) | Tournaments: Caprato con la Salsa! #3
+vs Ace                       (#491) | 1-0 (w=0.75-0.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.005 (Med ≈ 0.007) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.005 (Med ≈ 0.007) | Tournaments: Caprato con la Salsa! #3
   Tournaments by impact (most -> least):
     - Caprato con la Salsa! #3: 1-0 (w=0.75-0.00) | Tot ≈ 0.005 (W ≈ 0.005, L ≈ -0.000)
-vs Daniov54                  (#499) | 1-0 (w=0.75-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.003) | Tournaments: Caprato con la Salsa! #3
+vs Daniov54                  (#501) | 1-0 (w=0.75-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.003) | Tournaments: Caprato con la Salsa! #3
   Tournaments by impact (most -> least):
     - Caprato con la Salsa! #3: 1-0 (w=0.75-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
-vs Greed                     (#151) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Caprato con la Salsa! #3
+vs Greed                     (#152) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Caprato con la Salsa! #3
   Tournaments by impact (most -> least):
     - Caprato con la Salsa! #3: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Alon                      (#300) | 0-1 (w=0.00-0.75) | Loss ≈ 0.008 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.008 (Med ≈ -0.011) | Tot ≈ -0.008 (Med ≈ -0.011) | Tournaments: Caprato con la Salsa! #3
+vs Alon                      (#302) | 0-1 (w=0.00-0.75) | Loss ≈ 0.008 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.008 (Med ≈ -0.011) | Tot ≈ -0.008 (Med ≈ -0.011) | Tournaments: Caprato con la Salsa! #3
   Tournaments by impact (most -> least):
     - Caprato con la Salsa! #3: 0-1 (w=0.00-0.75) | Tot ≈ -0.008 (W ≈ 0.000, L ≈ -0.008)
 

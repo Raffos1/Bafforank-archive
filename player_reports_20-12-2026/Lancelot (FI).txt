@@ -1,5 +1,5 @@
 Report per Lancelot (FI) (#0.5)
-Ability: 25.6536
+Ability: 25.6479
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
@@ -13,7 +13,7 @@ Head-to-Head dettagliati (modello Bradley-Terry):
 vs SOLO (NL)                 (#1.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.006 | Vitt Tot ≈ 0.006 (Med ≈ 0.006) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.006 (Med ≈ 0.006) | Tournaments: CENTER STAGE 2
   Tournaments by impact (most -> least):
     - CENTER STAGE 2: 1-0 (w=1.00-0.00) | Tot ≈ 0.006 (W ≈ 0.006, L ≈ -0.000)
-vs drybie (GER)              (#289.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: CENTER STAGE 2
+vs drybie (GER)              (#291.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: CENTER STAGE 2
   Tournaments by impact (most -> least):
     - CENTER STAGE 2: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 

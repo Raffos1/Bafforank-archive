@@ -1,16 +1,16 @@
-Report per DxK (#230)
-Ability: 1.9864
+Report per DxK (#232)
+Ability: 1.9796
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-0 (0.0%)
 Record vs Top 50 ITA: 0-2 (0.0%)
-Record vs Tutti: 2-12 (14.3%)
+Record vs Tutti: 1-6 (14.3%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Dannykrueger              (#138) | 1-0 (w=0.75-0.00) | Loss ≈ 2.323 | Vitt Tot ≈ 0.716 (Med ≈ 0.955) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.716 (Med ≈ 0.955) | Tournaments: Dehscension XLVI
+vs Dannykrueger              (#139) | 1-0 (w=0.75-0.00) | Loss ≈ 2.323 | Vitt Tot ≈ 0.716 (Med ≈ 0.955) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.716 (Med ≈ 0.955) | Tournaments: Dehscension XLVI
   Tournaments by impact (most -> least):
     - Dehscension XLVI: 1-0 (w=0.75-0.00) | Tot ≈ 0.716 (W ≈ 0.716, L ≈ -0.000)
 vs Oshawott2206              (#37) | 0-1 (w=0.00-0.75) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.002) | Tot ≈ -0.001 (Med ≈ -0.002) | Tournaments: Dehscension XLIV
@@ -22,13 +22,13 @@ vs Fyze                      (#62) | 0-1 (w=0.00-0.75) | Loss ≈ 0.004 | Vitt T
 vs Ragazzo Sam               (#92) | 0-1 (w=0.00-0.75) | Loss ≈ 0.008 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.008 (Med ≈ -0.011) | Tot ≈ -0.008 (Med ≈ -0.011) | Tournaments: Dehscension XLIV
   Tournaments by impact (most -> least):
     - Dehscension XLIV: 0-1 (w=0.00-0.75) | Tot ≈ -0.008 (W ≈ 0.000, L ≈ -0.008)
-vs Fede64                    (#123) | 0-1 (w=0.00-0.75) | Loss ≈ 0.027 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.026 (Med ≈ -0.035) | Tot ≈ -0.026 (Med ≈ -0.035) | Tournaments: Dehscension XLIV
+vs Fede64                    (#124) | 0-1 (w=0.00-0.75) | Loss ≈ 0.027 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.026 (Med ≈ -0.035) | Tot ≈ -0.026 (Med ≈ -0.035) | Tournaments: Dehscension XLIV
   Tournaments by impact (most -> least):
     - Dehscension XLIV: 0-1 (w=0.00-0.75) | Tot ≈ -0.026 (W ≈ 0.000, L ≈ -0.026)
-vs Ndrept                    (#165) | 0-1 (w=0.00-0.75) | Loss ≈ 0.093 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.088 (Med ≈ -0.117) | Tot ≈ -0.088 (Med ≈ -0.117) | Tournaments: Dehscension XLIV
+vs Ndrept                    (#166) | 0-1 (w=0.00-0.75) | Loss ≈ 0.093 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.088 (Med ≈ -0.117) | Tot ≈ -0.088 (Med ≈ -0.117) | Tournaments: Dehscension XLIV
   Tournaments by impact (most -> least):
     - Dehscension XLIV: 0-1 (w=0.00-0.75) | Tot ≈ -0.088 (W ≈ 0.000, L ≈ -0.088)
-vs Spettrofotometro          (#265) | 0-1 (w=0.00-0.75) | Loss ≈ 1.151 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.588 (Med ≈ -0.785) | Tot ≈ -0.588 (Med ≈ -0.785) | Tournaments: Dehscension XLVI
+vs Spettrofotometro          (#267) | 0-1 (w=0.00-0.75) | Loss ≈ 1.151 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.588 (Med ≈ -0.785) | Tot ≈ -0.588 (Med ≈ -0.785) | Tournaments: Dehscension XLVI
   Tournaments by impact (most -> least):
     - Dehscension XLVI: 0-1 (w=0.00-0.75) | Tot ≈ -0.588 (W ≈ 0.000, L ≈ -0.588)
 

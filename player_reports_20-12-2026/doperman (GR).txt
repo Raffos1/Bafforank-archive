@@ -1,5 +1,5 @@
-Report per doperman (GR) (#345.5)
-Ability: -2.4549
+Report per doperman (GR) (#347.5)
+Ability: -2.4598
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
@@ -16,7 +16,7 @@ vs KHS (GR)                  (#70.5) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt
 vs Cacca Dura                (#67) | 0-2 (w=0.00-2.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Big Blue 15
   Tournaments by impact (most -> least):
     - Big Blue 15: 0-2 (w=0.00-2.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Krya patata (GR)          (#137.5) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Big Blue 18
+vs Krya patata (GR)          (#138.5) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Big Blue 18
   Tournaments by impact (most -> least):
     - Big Blue 18: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
 

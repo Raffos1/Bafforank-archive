@@ -1,40 +1,40 @@
-Report per Mr. Octo (#180) (#126)
-Ability: 3.5006
+Report per Mr. Octo (#181) (#127)
+Ability: 3.4937
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-0 (0.0%)
 Record vs Top 50 ITA: 0-2 (0.0%)
-Record vs Tutti: 18-16 (52.9%)
+Record vs Tutti: 9-8 (52.9%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Foxelby                   (#162) | 1-0 (w=1.50-0.00) | Loss ≈ 1.524 | Vitt Tot ≈ 0.957 (Med ≈ 0.638) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.957 (Med ≈ 0.638) | Tournaments: Milano Smash District - XMAS
+vs Foxelby                   (#163) | 1-0 (w=1.50-0.00) | Loss ≈ 1.524 | Vitt Tot ≈ 0.957 (Med ≈ 0.638) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.957 (Med ≈ 0.638) | Tournaments: Milano Smash District - XMAS
   Tournaments by impact (most -> least):
     - Milano Smash District - XMAS: 1-0 (w=1.50-0.00) | Tot ≈ 0.957 (W ≈ 0.957, L ≈ -0.000)
-vs DonCascone                (#190) | 1-0 (w=1.50-0.00) | Loss ≈ 0.755 | Vitt Tot ≈ 0.593 (Med ≈ 0.395) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.593 (Med ≈ 0.395) | Tournaments: Milano Smash District - XMAS
+vs DonCascone                (#191) | 1-0 (w=1.50-0.00) | Loss ≈ 0.755 | Vitt Tot ≈ 0.593 (Med ≈ 0.395) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.593 (Med ≈ 0.395) | Tournaments: Milano Smash District - XMAS
   Tournaments by impact (most -> least):
     - Milano Smash District - XMAS: 1-0 (w=1.50-0.00) | Tot ≈ 0.593 (W ≈ 0.593, L ≈ -0.000)
-vs Kappa.                    (#193) | 1-0 (w=1.50-0.00) | Loss ≈ 0.715 | Vitt Tot ≈ 0.569 (Med ≈ 0.379) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.569 (Med ≈ 0.379) | Tournaments: Boja Taunt! 1
+vs Kappa.                    (#194) | 1-0 (w=1.50-0.00) | Loss ≈ 0.715 | Vitt Tot ≈ 0.569 (Med ≈ 0.379) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.569 (Med ≈ 0.379) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.569 (W ≈ 0.569, L ≈ -0.000)
-vs neeedle                   (#198) | 1-0 (w=1.50-0.00) | Loss ≈ 0.584 | Vitt Tot ≈ 0.484 (Med ≈ 0.323) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.484 (Med ≈ 0.323) | Tournaments: Boja Taunt! 1
+vs neeedle                   (#199) | 1-0 (w=1.50-0.00) | Loss ≈ 0.584 | Vitt Tot ≈ 0.484 (Med ≈ 0.323) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.484 (Med ≈ 0.323) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.484 (W ≈ 0.484, L ≈ -0.000)
-vs Picchiatore Rapagnetta    (#236) | 1-0 (w=1.50-0.00) | Loss ≈ 0.213 | Vitt Tot ≈ 0.199 (Med ≈ 0.133) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.199 (Med ≈ 0.133) | Tournaments: Boja Taunt! 1
+vs Picchiatore Rapagnetta    (#238) | 1-0 (w=1.50-0.00) | Loss ≈ 0.213 | Vitt Tot ≈ 0.199 (Med ≈ 0.133) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.199 (Med ≈ 0.133) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.199 (W ≈ 0.199, L ≈ -0.000)
-vs Marco 17                  (#288) | 1-0 (w=1.50-0.00) | Loss ≈ 0.037 | Vitt Tot ≈ 0.036 (Med ≈ 0.024) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.036 (Med ≈ 0.024) | Tournaments: Milano Smash District - XMAS
+vs Marco 17                  (#290) | 1-0 (w=1.50-0.00) | Loss ≈ 0.037 | Vitt Tot ≈ 0.036 (Med ≈ 0.024) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.036 (Med ≈ 0.024) | Tournaments: Milano Smash District - XMAS
   Tournaments by impact (most -> least):
     - Milano Smash District - XMAS: 1-0 (w=1.50-0.00) | Tot ≈ 0.036 (W ≈ 0.036, L ≈ -0.000)
-vs Ayona                     (#354) | 1-0 (w=1.50-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: Boja Taunt! 1
+vs Ayona                     (#358) | 1-0 (w=1.50-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.001) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
-vs Catafriumt                (#388) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Boja Taunt! 1
+vs Catafriumt                (#390) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Luci-Belmont              (#444) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Milano Smash District - XXXVI
+vs Luci-Belmont              (#446) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Milano Smash District - XXXVI
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Zhab                      (#38) | 0-1 (w=0.00-1.70) | Loss ≈ 0.014 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.014 (Med ≈ -0.008) | Tot ≈ -0.014 (Med ≈ -0.008) | Tournaments: Milano Smash District - XXXVI
@@ -50,10 +50,10 @@ vs Extrick                   (#88) | 0-2 (w=0.00-3.00) | Loss ≈ 0.202 | Vitt T
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.097 (W ≈ 0.000, L ≈ -0.097)
     - Milano Smash District - XMAS: 0-1 (w=0.00-1.50) | Tot ≈ -0.097 (W ≈ 0.000, L ≈ -0.097)
-vs Andreap                   (#168) | 0-2 (w=0.00-3.00) | Loss ≈ 1.540 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.204 (Med ≈ -0.401) | Tot ≈ -1.204 (Med ≈ -0.401) | Tournaments: Boja Taunt! 1
+vs Andreap                   (#169) | 0-2 (w=0.00-3.00) | Loss ≈ 1.540 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.204 (Med ≈ -0.401) | Tot ≈ -1.204 (Med ≈ -0.401) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 0-2 (w=0.00-3.00) | Tot ≈ -1.204 (W ≈ 0.000, L ≈ -1.204)
-vs psyvern                   (#231) | 0-1 (w=0.00-1.50) | Loss ≈ 2.629 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.240 (Med ≈ -0.827) | Tot ≈ -1.240 (Med ≈ -0.827) | Tournaments: Boja Taunt! 1
+vs psyvern                   (#233) | 0-1 (w=0.00-1.50) | Loss ≈ 2.629 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.240 (Med ≈ -0.827) | Tot ≈ -1.240 (Med ≈ -0.827) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -1.240 (W ≈ 0.000, L ≈ -1.240)
 

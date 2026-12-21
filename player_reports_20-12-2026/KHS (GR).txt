@@ -1,5 +1,5 @@
 Report per KHS (GR) (#70.5)
-Ability: 7.0268
+Ability: 7.0200
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
@@ -10,11 +10,11 @@ Record vs Tutti: 0-0 (0.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Krya patata (GR)          (#137.5) | 2-0 (w=2.00-0.00) | Loss ≈ 0.179 | Vitt Tot ≈ 0.171 (Med ≈ 0.085) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.171 (Med ≈ 0.085) | Tournaments: Big Blue 18, Limit Break 2026
+vs Krya patata (GR)          (#138.5) | 2-0 (w=2.00-0.00) | Loss ≈ 0.179 | Vitt Tot ≈ 0.171 (Med ≈ 0.085) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.171 (Med ≈ 0.085) | Tournaments: Big Blue 18, Limit Break 2026
   Tournaments by impact (most -> least):
     - Big Blue 18: 1-0 (w=1.00-0.00) | Tot ≈ 0.085 (W ≈ 0.085, L ≈ -0.000)
     - Limit Break 2026: 1-0 (w=1.00-0.00) | Tot ≈ 0.085 (W ≈ 0.085, L ≈ -0.000)
-vs doperman (GR)             (#345.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Big Blue 18
+vs doperman (GR)             (#347.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Big Blue 18
   Tournaments by impact (most -> least):
     - Big Blue 18: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Cacca Dura                (#67) | 3-3 (w=3.00-3.00) | Loss ≈ 4.168 | Vitt Tot ≈ 1.415 (Med ≈ 0.472) | Sconf Tot ≈ -1.585 (Med ≈ -0.528) | Tot ≈ -0.169 (Med ≈ -0.028) | Tournaments: Big Blue 18, Limit Break 2026

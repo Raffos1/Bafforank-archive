@@ -1,12 +1,12 @@
 Report per EdgyKing (#79) (#65)
-Ability: 6.7030
+Ability: 6.6961
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 1-3 (25.0%)
 Record vs Top 50 ITA: 1-6 (14.3%)
-Record vs Tutti: 18-16 (52.9%)
+Record vs Tutti: 9-8 (52.9%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
@@ -16,25 +16,25 @@ vs Picio                     (#22) | 1-0 (w=1.70-0.00) | Loss ≈ 4.013 | Vitt T
 vs Extrick                   (#88) | 1-0 (w=1.70-0.00) | Loss ≈ 0.705 | Vitt Tot ≈ 0.577 (Med ≈ 0.339) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.577 (Med ≈ 0.339) | Tournaments: Smash Class 62
   Tournaments by impact (most -> least):
     - Smash Class 62: 1-0 (w=1.70-0.00) | Tot ≈ 0.577 (W ≈ 0.577, L ≈ -0.000)
-vs Adlo                      (#118) | 1-0 (w=2.50-0.00) | Loss ≈ 0.520 | Vitt Tot ≈ 0.469 (Med ≈ 0.188) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.469 (Med ≈ 0.188) | Tournaments: Smash Masterclass 6
+vs Adlo                      (#119) | 1-0 (w=2.50-0.00) | Loss ≈ 0.520 | Vitt Tot ≈ 0.469 (Med ≈ 0.188) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.469 (Med ≈ 0.188) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.469 (W ≈ 0.469, L ≈ -0.000)
-vs Genarog                   (#133) | 1-0 (w=2.50-0.00) | Loss ≈ 0.396 | Vitt Tot ≈ 0.366 (Med ≈ 0.146) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.366 (Med ≈ 0.146) | Tournaments: Smash Masterclass 6
+vs Genarog                   (#134) | 1-0 (w=2.50-0.00) | Loss ≈ 0.396 | Vitt Tot ≈ 0.366 (Med ≈ 0.146) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.366 (Med ≈ 0.146) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.366 (W ≈ 0.366, L ≈ -0.000)
-vs Holiday Ougi              (#134) | 1-0 (w=2.50-0.00) | Loss ≈ 0.368 | Vitt Tot ≈ 0.343 (Med ≈ 0.137) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.343 (Med ≈ 0.137) | Tournaments: Smash Masterclass 6
+vs Holiday Ougi              (#135) | 1-0 (w=2.50-0.00) | Loss ≈ 0.368 | Vitt Tot ≈ 0.343 (Med ≈ 0.137) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.343 (Med ≈ 0.137) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.343 (W ≈ 0.343, L ≈ -0.000)
-vs Ink                       (#222) | 1-0 (w=2.20-0.00) | Loss ≈ 0.019 | Vitt Tot ≈ 0.019 (Med ≈ 0.009) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.019 (Med ≈ 0.009) | Tournaments: Ducato Binding Blade
+vs Ink                       (#224) | 1-0 (w=2.20-0.00) | Loss ≈ 0.019 | Vitt Tot ≈ 0.019 (Med ≈ 0.009) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.019 (Med ≈ 0.009) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
     - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.019 (W ≈ 0.019, L ≈ -0.000)
-vs Ashura                    (#280) | 1-0 (w=1.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Smash Class 59
+vs Ashura                    (#282) | 1-0 (w=1.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Smash Class 59
   Tournaments by impact (most -> least):
     - Smash Class 59: 1-0 (w=1.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs Sprite                    (#400) | 1-0 (w=2.20-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Ducato Binding Blade
+vs Sprite                    (#402) | 1-0 (w=2.20-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
     - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Zackos                    (#389) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 59
+vs Zackos                    (#391) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Class 59
   Tournaments by impact (most -> least):
     - Smash Class 59: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Shad                      (#9) | 0-1 (w=0.00-1.70) | Loss ≈ 0.025 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.025 (Med ≈ -0.015) | Tot ≈ -0.025 (Med ≈ -0.015) | Tournaments: Smash Class 62

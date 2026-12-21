@@ -1,22 +1,22 @@
-Report per Ma T_T eO (#150)
-Ability: 4.6283
+Report per Ma T_T eO (#151)
+Ability: 4.6215
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-1 (0.0%)
 Record vs Top 50 ITA: 1-2 (33.3%)
-Record vs Tutti: 8-8 (50.0%)
+Record vs Tutti: 4-4 (50.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
 vs Omega                     (#24) | 1-1 (w=0.75-0.75) | Loss ≈ 3.268 | Vitt Tot ≈ 0.740 (Med ≈ 0.987) | Sconf Tot ≈ -0.010 (Med ≈ -0.013) | Tot ≈ 0.731 (Med ≈ 0.487) | Tournaments: StraSmash #24
   Tournaments by impact (most -> least):
     - StraSmash #24: 1-1 (w=0.75-0.75) | Tot ≈ 0.731 (W ≈ 0.740, L ≈ -0.010)
-vs Trenitalia                (#224) | 1-0 (w=1.00-0.00) | Loss ≈ 0.064 | Vitt Tot ≈ 0.062 (Med ≈ 0.062) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.062 (Med ≈ 0.062) | Tournaments: StraSmash #21
+vs Trenitalia                (#226) | 1-0 (w=1.00-0.00) | Loss ≈ 0.064 | Vitt Tot ≈ 0.062 (Med ≈ 0.062) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.062 (Med ≈ 0.062) | Tournaments: StraSmash #21
   Tournaments by impact (most -> least):
     - StraSmash #21: 1-0 (w=1.00-0.00) | Tot ≈ 0.062 (W ≈ 0.062, L ≈ -0.000)
-vs JB                        (#469) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: StraSmash #24
+vs JB                        (#471) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: StraSmash #24
   Tournaments by impact (most -> least):
     - StraSmash #24: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs GANDIX                    (#6) | 0-1 (w=0.00-1.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.002 (Med ≈ -0.002) | Tot ≈ -0.002 (Med ≈ -0.002) | Tournaments: StraSmash #21
@@ -25,7 +25,7 @@ vs GANDIX                    (#6) | 0-1 (w=0.00-1.00) | Loss ≈ 0.002 | Vitt To
 vs Orochix                   (#68) | 0-1 (w=0.00-0.75) | Loss ≈ 0.085 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.080 (Med ≈ -0.107) | Tot ≈ -0.080 (Med ≈ -0.107) | Tournaments: StraSmash #24
   Tournaments by impact (most -> least):
     - StraSmash #24: 0-1 (w=0.00-0.75) | Tot ≈ -0.080 (W ≈ 0.000, L ≈ -0.080)
-vs StillEx                   (#189) | 1-1 (w=0.75-1.00) | Loss ≈ 1.932 | Vitt Tot ≈ 0.124 (Med ≈ 0.166) | Sconf Tot ≈ -0.834 (Med ≈ -0.834) | Tot ≈ -0.710 (Med ≈ -0.406) | Tournaments: StraSmash #21, StraSmash #24
+vs StillEx                   (#190) | 1-1 (w=0.75-1.00) | Loss ≈ 1.932 | Vitt Tot ≈ 0.124 (Med ≈ 0.166) | Sconf Tot ≈ -0.834 (Med ≈ -0.834) | Tot ≈ -0.710 (Med ≈ -0.406) | Tournaments: StraSmash #21, StraSmash #24
   Tournaments by impact (most -> least):
     - StraSmash #24: 1-0 (w=0.75-0.00) | Tot ≈ 0.124 (W ≈ 0.124, L ≈ -0.000)
     - StraSmash #21: 0-1 (w=0.00-1.00) | Tot ≈ -0.834 (W ≈ 0.000, L ≈ -0.834)

@@ -1,12 +1,12 @@
 Report per Cadlyy (#89)
-Ability: 6.3724
+Ability: 6.3657
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-0 (0.0%)
 Record vs Top 50 ITA: 0-1 (0.0%)
-Record vs Tutti: 6-4 (60.0%)
+Record vs Tutti: 3-2 (60.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
@@ -16,7 +16,7 @@ vs Serra                     (#81) | 1-0 (w=1.50-0.00) | Loss ≈ 1.126 | Vitt T
 vs Sweet Dreams II           (#110) | 1-0 (w=1.50-0.00) | Loss ≈ 0.414 | Vitt Tot ≈ 0.362 (Med ≈ 0.241) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.362 (Med ≈ 0.241) | Tournaments: Judikes Brawl VIII
   Tournaments by impact (most -> least):
     - Judikes Brawl VIII: 1-0 (w=1.50-0.00) | Tot ≈ 0.362 (W ≈ 0.362, L ≈ -0.000)
-vs Efisio                    (#179) | 1-0 (w=1.50-0.00) | Loss ≈ 0.055 | Vitt Tot ≈ 0.054 (Med ≈ 0.036) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.054 (Med ≈ 0.036) | Tournaments: Judikes Brawl VIII
+vs Efisio                    (#180) | 1-0 (w=1.50-0.00) | Loss ≈ 0.055 | Vitt Tot ≈ 0.054 (Med ≈ 0.036) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.054 (Med ≈ 0.036) | Tournaments: Judikes Brawl VIII
   Tournaments by impact (most -> least):
     - Judikes Brawl VIII: 1-0 (w=1.50-0.00) | Tot ≈ 0.054 (W ≈ 0.054, L ≈ -0.000)
 vs Kartina                   (#32) | 0-1 (w=0.00-1.50) | Loss ≈ 0.211 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.197 (Med ≈ -0.131) | Tot ≈ -0.197 (Med ≈ -0.131) | Tournaments: Judikes Brawl VIII

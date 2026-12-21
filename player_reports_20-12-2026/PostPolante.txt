@@ -1,12 +1,12 @@
-Report per PostPolante (#344)
-Ability: -2.3791
+Report per PostPolante (#346)
+Ability: -2.3838
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-0 (0.0%)
 Record vs Top 50 ITA: 0-0 (0.0%)
-Record vs Tutti: 0-4 (0.0%)
+Record vs Tutti: 0-2 (0.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------

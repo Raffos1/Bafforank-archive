@@ -1,12 +1,12 @@
 Report per Ven (#75) (#62)
-Ability: 6.8936
+Ability: 6.8867
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-2 (0.0%)
 Record vs Top 50 ITA: 2-4 (33.3%)
-Record vs Tutti: 18-12 (60.0%)
+Record vs Tutti: 9-6 (60.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
@@ -25,16 +25,16 @@ vs Mattyus                   (#80) | 1-0 (w=2.00-0.00) | Loss ≈ 1.162 | Vitt T
 vs Yazbat                    (#91) | 1-0 (w=1.70-0.00) | Loss ≈ 0.524 | Vitt Tot ≈ 0.451 (Med ≈ 0.265) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.451 (Med ≈ 0.265) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
     - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.451 (W ≈ 0.451, L ≈ -0.000)
-vs Señor Murder              (#212) | 1-0 (w=1.70-0.00) | Loss ≈ 0.013 | Vitt Tot ≈ 0.013 (Med ≈ 0.008) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.013 (Med ≈ 0.008) | Tournaments: Genova Summer Gauntlet
+vs Señor Murder              (#215) | 1-0 (w=1.70-0.00) | Loss ≈ 0.013 | Vitt Tot ≈ 0.013 (Med ≈ 0.008) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.013 (Med ≈ 0.008) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
     - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.013 (W ≈ 0.013, L ≈ -0.000)
-vs Rezer                     (#303) | 1-0 (w=2.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
+vs Rezer                     (#305) | 1-0 (w=2.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
     - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs Franchecc0                (#401) | 1-0 (w=2.20-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Ducato Binding Blade
+vs Franchecc0                (#403) | 1-0 (w=2.20-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
     - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs San_balamo52              (#484) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
+vs San_balamo52              (#487) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
     - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Shad                      (#9) | 0-2 (w=0.00-3.40) | Loss ≈ 0.067 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.066 (Med ≈ -0.019) | Tot ≈ -0.066 (Med ≈ -0.019) | Tournaments: Genova Summer Gauntlet
@@ -49,7 +49,7 @@ vs Oshawott2206              (#37) | 0-1 (w=0.00-2.00) | Loss ≈ 0.489 | Vitt T
 vs Macho                     (#100) | 0-1 (w=0.00-2.20) | Loss ≈ 3.303 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.710 (Med ≈ -0.777) | Tot ≈ -1.710 (Med ≈ -0.777) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
     - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -1.710 (W ≈ 0.000, L ≈ -1.710)
-vs LionelBell                (#290) | 0-1 (w=0.00-2.20) | Loss ≈ 16.155 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -2.199 (Med ≈ -0.999) | Tot ≈ -2.199 (Med ≈ -0.999) | Tournaments: Ducato Binding Blade
+vs LionelBell                (#292) | 0-1 (w=0.00-2.20) | Loss ≈ 16.155 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -2.199 (Med ≈ -0.999) | Tot ≈ -2.199 (Med ≈ -0.999) | Tournaments: Ducato Binding Blade
   Tournaments by impact (most -> least):
     - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -2.199 (W ≈ 0.000, L ≈ -2.199)
 

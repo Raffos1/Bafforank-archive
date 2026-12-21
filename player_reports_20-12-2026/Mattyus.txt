@@ -1,12 +1,12 @@
 Report per Mattyus (#80) (#66)
-Ability: 6.6692
+Ability: 6.6623
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-0 (0.0%)
 Record vs Top 50 ITA: 1-4 (20.0%)
-Record vs Tutti: 16-12 (57.1%)
+Record vs Tutti: 8-6 (57.1%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
@@ -17,22 +17,22 @@ vs Roxie                     (#26) | 1-2 (w=1.00-2.00) | Loss ≈ 2.424 | Vitt T
 vs burzum                    (#66) | 1-0 (w=1.00-0.00) | Loss ≈ 0.926 | Vitt Tot ≈ 0.604 (Med ≈ 0.604) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.604 (Med ≈ 0.604) | Tournaments: Path to Glory 24
   Tournaments by impact (most -> least):
     - Path to Glory 24: 1-0 (w=1.00-0.00) | Tot ≈ 0.604 (W ≈ 0.604, L ≈ -0.000)
-vs Holiday Ougi              (#134) | 1-0 (w=2.00-0.00) | Loss ≈ 0.285 | Vitt Tot ≈ 0.266 (Med ≈ 0.133) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.266 (Med ≈ 0.133) | Tournaments: Red Carpet 2026
+vs Holiday Ougi              (#135) | 1-0 (w=2.00-0.00) | Loss ≈ 0.285 | Vitt Tot ≈ 0.266 (Med ≈ 0.133) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.266 (Med ≈ 0.133) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
     - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.266 (W ≈ 0.266, L ≈ -0.000)
 vs PigoPreacher              (#113) | 1-0 (w=1.00-0.00) | Loss ≈ 0.266 | Vitt Tot ≈ 0.234 (Med ≈ 0.234) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.234 (Med ≈ 0.234) | Tournaments: Path to Glory 25
   Tournaments by impact (most -> least):
     - Path to Glory 25: 1-0 (w=1.00-0.00) | Tot ≈ 0.234 (W ≈ 0.234, L ≈ -0.000)
-vs SnakeAckerman             (#125) | 1-0 (w=1.00-0.00) | Loss ≈ 0.201 | Vitt Tot ≈ 0.182 (Med ≈ 0.182) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.182 (Med ≈ 0.182) | Tournaments: Path to Glory 25
+vs SnakeAckerman             (#126) | 1-0 (w=1.00-0.00) | Loss ≈ 0.201 | Vitt Tot ≈ 0.182 (Med ≈ 0.182) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.182 (Med ≈ 0.182) | Tournaments: Path to Glory 25
   Tournaments by impact (most -> least):
     - Path to Glory 25: 1-0 (w=1.00-0.00) | Tot ≈ 0.182 (W ≈ 0.182, L ≈ -0.000)
-vs B.Garry                   (#157) | 1-0 (w=1.00-0.00) | Loss ≈ 0.069 | Vitt Tot ≈ 0.067 (Med ≈ 0.067) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.067 (Med ≈ 0.067) | Tournaments: Path to Glory 25
+vs B.Garry                   (#158) | 1-0 (w=1.00-0.00) | Loss ≈ 0.069 | Vitt Tot ≈ 0.067 (Med ≈ 0.067) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.067 (Med ≈ 0.067) | Tournaments: Path to Glory 25
   Tournaments by impact (most -> least):
     - Path to Glory 25: 1-0 (w=1.00-0.00) | Tot ≈ 0.067 (W ≈ 0.067, L ≈ -0.000)
-vs McFreaky (HN)             (#239) | 1-0 (w=1.00-0.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.005 (Med ≈ 0.005) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.005 (Med ≈ 0.005) | Tournaments: Path to Glory 24
+vs McFreaky (HN)             (#241) | 1-0 (w=1.00-0.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.005 (Med ≈ 0.005) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.005 (Med ≈ 0.005) | Tournaments: Path to Glory 24
   Tournaments by impact (most -> least):
     - Path to Glory 24: 1-0 (w=1.00-0.00) | Tot ≈ 0.005 (W ≈ 0.005, L ≈ -0.000)
-vs Relakiin                  (#351) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
+vs Relakiin                  (#355) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
     - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Hale_17                   (#29) | 0-1 (w=0.00-1.00) | Loss ≈ 0.136 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.127 (Med ≈ -0.127) | Tot ≈ -0.127 (Med ≈ -0.127) | Tournaments: Path to Glory 25
@@ -51,12 +51,12 @@ vs Ven                       (#75) | 0-1 (w=0.00-2.00) | Loss ≈ 1.162 | Vitt T
 Tournament summary (by absolute impact):
   - Red Carpet 2026: 2-2 (w=4.00-4.00) | Abs ≈ 1.977 | Signed ≈ -1.445
   - Path to Glory 24: 3-2 (w=3.00-2.00) | Abs ≈ 1.566 | Signed ≈ 1.203
-  - Path to Glory 25: 3-2 (w=3.00-2.00) | Abs ≈ 0.722 | Signed ≈ 0.244
+  - Path to Glory 25: 3-2 (w=3.00-2.00) | Abs ≈ 0.723 | Signed ≈ 0.244
 Total sets across tournaments: 14 | Total signed impact ≈ 0.001 | Total abs impact ≈ 4.265
 
 Tournaments by signed impact (best -> worst):
   - Path to Glory 24: 3-2 | Signed ≈ 1.203 | Abs ≈ 1.566
-  - Path to Glory 25: 3-2 | Signed ≈ 0.244 | Abs ≈ 0.722
+  - Path to Glory 25: 3-2 | Signed ≈ 0.244 | Abs ≈ 0.723
   - Red Carpet 2026: 2-2 | Signed ≈ -1.445 | Abs ≈ 1.977
 
 Quick summary:

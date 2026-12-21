@@ -1,16 +1,16 @@
 Report per Climax (#84) (#67)
-Ability: 6.5605
+Ability: 6.5536
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-2 (0.0%)
 Record vs Top 50 ITA: 1-4 (20.0%)
-Record vs Tutti: 28-16 (63.6%)
+Record vs Tutti: 14-8 (63.6%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Hell shake                (#127) | 2-0 (w=3.50-0.00) | Loss ≈ 0.706 | Vitt Tot ≈ 0.639 (Med ≈ 0.183) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.639 (Med ≈ 0.183) | Tournaments: Dehtour III, Smash Masterclass 6
+vs Hell shake                (#128) | 2-0 (w=3.50-0.00) | Loss ≈ 0.706 | Vitt Tot ≈ 0.639 (Med ≈ 0.183) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.639 (Med ≈ 0.183) | Tournaments: Dehtour III, Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.457 (W ≈ 0.457, L ≈ -0.000)
     - Dehtour III: 1-0 (w=1.00-0.00) | Tot ≈ 0.183 (W ≈ 0.183, L ≈ -0.000)
@@ -20,24 +20,24 @@ vs Fyze                      (#62) | 1-0 (w=1.00-0.00) | Loss ≈ 0.924 | Vitt T
 vs Tenma                     (#95) | 1-0 (w=1.00-0.00) | Loss ≈ 0.556 | Vitt Tot ≈ 0.426 (Med ≈ 0.426) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.426 (Med ≈ 0.426) | Tournaments: Dehtour III
   Tournaments by impact (most -> least):
     - Dehtour III: 1-0 (w=1.00-0.00) | Tot ≈ 0.426 (W ≈ 0.426, L ≈ -0.000)
-vs Yggi                      (#130) | 1-0 (w=2.50-0.00) | Loss ≈ 0.443 | Vitt Tot ≈ 0.406 (Med ≈ 0.162) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.406 (Med ≈ 0.162) | Tournaments: Smash Masterclass 6
+vs Yggi                      (#131) | 1-0 (w=2.50-0.00) | Loss ≈ 0.443 | Vitt Tot ≈ 0.406 (Med ≈ 0.162) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.406 (Med ≈ 0.162) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.406 (W ≈ 0.406, L ≈ -0.000)
 vs MIG                       (#63) | 1-1 (w=1.00-1.00) | Loss ≈ 1.427 | Vitt Tot ≈ 0.600 (Med ≈ 0.600) | Sconf Tot ≈ -0.400 (Med ≈ -0.400) | Tot ≈ 0.200 (Med ≈ 0.100) | Tournaments: Dehscension XLV, Dehtour III
   Tournaments by impact (most -> least):
     - Dehtour III: 1-0 (w=1.00-0.00) | Tot ≈ 0.600 (W ≈ 0.600, L ≈ -0.000)
     - Dehscension XLV: 0-1 (w=0.00-1.00) | Tot ≈ -0.400 (W ≈ 0.000, L ≈ -0.400)
-vs Rio-ST                    (#163) | 2-0 (w=2.00-0.00) | Loss ≈ 0.137 | Vitt Tot ≈ 0.133 (Med ≈ 0.066) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.133 (Med ≈ 0.066) | Tournaments: Dehscension XLV, Dehscension XLVII
+vs Rio-ST                    (#164) | 2-0 (w=2.00-0.00) | Loss ≈ 0.137 | Vitt Tot ≈ 0.133 (Med ≈ 0.066) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.133 (Med ≈ 0.066) | Tournaments: Dehscension XLV, Dehscension XLVII
   Tournaments by impact (most -> least):
     - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.066 (W ≈ 0.066, L ≈ -0.000)
     - Dehscension XLVII: 1-0 (w=1.00-0.00) | Tot ≈ 0.066 (W ≈ 0.066, L ≈ -0.000)
-vs Totem                     (#172) | 1-0 (w=2.50-0.00) | Loss ≈ 0.122 | Vitt Tot ≈ 0.119 (Med ≈ 0.048) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.119 (Med ≈ 0.048) | Tournaments: Smash Masterclass 6
+vs Totem                     (#173) | 1-0 (w=2.50-0.00) | Loss ≈ 0.122 | Vitt Tot ≈ 0.119 (Med ≈ 0.048) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.119 (Med ≈ 0.048) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.119 (W ≈ 0.119, L ≈ -0.000)
-vs Spettrofotometro          (#265) | 1-0 (w=1.00-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.002) | Tournaments: Dehtour III
+vs Spettrofotometro          (#267) | 1-0 (w=1.00-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.002) | Tournaments: Dehtour III
   Tournaments by impact (most -> least):
     - Dehtour III: 1-0 (w=1.00-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
-vs Sir Pistak                (#324) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Dehscension XLVII
+vs Sir Pistak                (#326) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Dehscension XLVII
   Tournaments by impact (most -> least):
     - Dehscension XLVII: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Otrebor                   (#31) | 0-1 (w=0.00-1.00) | Loss ≈ 0.119 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.112 (Med ≈ -0.112) | Tot ≈ -0.112 (Med ≈ -0.112) | Tournaments: Dehscension XLV
@@ -52,15 +52,15 @@ vs Oshawott2206              (#37) | 0-1 (w=0.00-1.00) | Loss ≈ 0.167 | Vitt T
 vs Sasyzza                   (#20) | 0-1 (w=0.00-2.50) | Loss ≈ 0.180 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.174 (Med ≈ -0.070) | Tot ≈ -0.174 (Med ≈ -0.070) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.174 (W ≈ 0.000, L ≈ -0.174)
-vs Fede64                    (#123) | 2-1 (w=2.00-1.00) | Loss ≈ 2.084 | Vitt Tot ≈ 0.379 (Med ≈ 0.189) | Sconf Tot ≈ -0.811 (Med ≈ -0.811) | Tot ≈ -0.432 (Med ≈ -0.144) | Tournaments: Dehscension XLV, Dehtour III
+vs Fede64                    (#124) | 2-1 (w=2.00-1.00) | Loss ≈ 2.084 | Vitt Tot ≈ 0.379 (Med ≈ 0.189) | Sconf Tot ≈ -0.811 (Med ≈ -0.811) | Tot ≈ -0.432 (Med ≈ -0.144) | Tournaments: Dehscension XLV, Dehtour III
   Tournaments by impact (most -> least):
     - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.189 (W ≈ 0.189, L ≈ -0.000)
     - Dehtour III: 1-1 (w=1.00-1.00) | Tot ≈ -0.621 (W ≈ 0.189, L ≈ -0.811)
-vs Holiday Ougi              (#134) | 1-1 (w=1.00-1.00) | Loss ≈ 2.029 | Vitt Tot ≈ 0.156 (Med ≈ 0.156) | Sconf Tot ≈ -0.844 (Med ≈ -0.844) | Tot ≈ -0.688 (Med ≈ -0.344) | Tournaments: Dehscension XLV, Dehscension XLVII
+vs Holiday Ougi              (#135) | 1-1 (w=1.00-1.00) | Loss ≈ 2.029 | Vitt Tot ≈ 0.156 (Med ≈ 0.156) | Sconf Tot ≈ -0.844 (Med ≈ -0.844) | Tot ≈ -0.688 (Med ≈ -0.344) | Tournaments: Dehscension XLV, Dehscension XLVII
   Tournaments by impact (most -> least):
     - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.156 (W ≈ 0.156, L ≈ -0.000)
     - Dehscension XLVII: 0-1 (w=0.00-1.00) | Tot ≈ -0.844 (W ≈ 0.000, L ≈ -0.844)
-vs Dannykrueger              (#138) | 0-1 (w=0.00-1.00) | Loss ≈ 1.883 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.848 (Med ≈ -0.848) | Tot ≈ -0.848 (Med ≈ -0.848) | Tournaments: Dehscension XLVII
+vs Dannykrueger              (#139) | 0-1 (w=0.00-1.00) | Loss ≈ 1.883 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.848 (Med ≈ -0.848) | Tot ≈ -0.848 (Med ≈ -0.848) | Tournaments: Dehscension XLVII
   Tournaments by impact (most -> least):
     - Dehscension XLVII: 0-1 (w=0.00-1.00) | Tot ≈ -0.848 (W ≈ 0.000, L ≈ -0.848)
 

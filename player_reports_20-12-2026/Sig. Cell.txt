@@ -1,16 +1,16 @@
-Report per Sig. Cell (#154)
-Ability: 4.3578
+Report per Sig. Cell (#155)
+Ability: 4.3512
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-0 (0.0%)
 Record vs Top 50 ITA: 0-1 (0.0%)
-Record vs Tutti: 2-4 (33.3%)
+Record vs Tutti: 1-2 (33.3%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs ForzaPanino               (#181) | 1-0 (w=1.00-0.00) | Loss ≈ 0.303 | Vitt Tot ≈ 0.262 (Med ≈ 0.262) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.262 (Med ≈ 0.262) | Tournaments: Dehscension XLV
+vs ForzaPanino               (#182) | 1-0 (w=1.00-0.00) | Loss ≈ 0.303 | Vitt Tot ≈ 0.262 (Med ≈ 0.262) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.262 (Med ≈ 0.262) | Tournaments: Dehscension XLV
   Tournaments by impact (most -> least):
     - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.262 (W ≈ 0.262, L ≈ -0.000)
 vs Oshawott2206              (#37) | 0-1 (w=0.00-1.00) | Loss ≈ 0.021 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.021 (Med ≈ -0.021) | Tot ≈ -0.021 (Med ≈ -0.021) | Tournaments: Dehscension XLV

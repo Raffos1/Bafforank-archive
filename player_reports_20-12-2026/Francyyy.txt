@@ -1,12 +1,12 @@
 Report per Francyyy (#44) (#41)
-Ability: 8.2670
+Ability: 8.2597
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 2-6 (25.0%)
 Record vs Top 50 ITA: 3-10 (23.1%)
-Record vs Tutti: 32-22 (59.3%)
+Record vs Tutti: 16-11 (59.3%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
@@ -38,19 +38,19 @@ vs Macho                     (#100) | 1-0 (w=1.70-0.00) | Loss ≈ 0.181 | Vitt 
 vs Liuk Lemon                (#111) | 1-0 (w=1.50-0.00) | Loss ≈ 0.146 | Vitt Tot ≈ 0.139 (Med ≈ 0.093) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.139 (Med ≈ 0.093) | Tournaments: Next Level - Chapter 5
   Tournaments by impact (most -> least):
     - Next Level - Chapter 5: 1-0 (w=1.50-0.00) | Tot ≈ 0.139 (W ≈ 0.139, L ≈ -0.000)
-vs AeroPancake               (#135) | 1-0 (w=1.50-0.00) | Loss ≈ 0.068 | Vitt Tot ≈ 0.067 (Med ≈ 0.045) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.067 (Med ≈ 0.045) | Tournaments: Next Level - Chapter 5
+vs AeroPancake               (#136) | 1-0 (w=1.50-0.00) | Loss ≈ 0.068 | Vitt Tot ≈ 0.067 (Med ≈ 0.045) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.067 (Med ≈ 0.045) | Tournaments: Next Level - Chapter 5
   Tournaments by impact (most -> least):
     - Next Level - Chapter 5: 1-0 (w=1.50-0.00) | Tot ≈ 0.067 (W ≈ 0.067, L ≈ -0.000)
-vs Zante                     (#139) | 1-0 (w=1.50-0.00) | Loss ≈ 0.061 | Vitt Tot ≈ 0.059 (Med ≈ 0.040) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.059 (Med ≈ 0.040) | Tournaments: Next Level - Chapter 5
+vs Zante                     (#140) | 1-0 (w=1.50-0.00) | Loss ≈ 0.061 | Vitt Tot ≈ 0.059 (Med ≈ 0.040) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.059 (Med ≈ 0.040) | Tournaments: Next Level - Chapter 5
   Tournaments by impact (most -> least):
     - Next Level - Chapter 5: 1-0 (w=1.50-0.00) | Tot ≈ 0.059 (W ≈ 0.059, L ≈ -0.000)
-vs genyo                     (#141) | 1-0 (w=1.50-0.00) | Loss ≈ 0.058 | Vitt Tot ≈ 0.057 (Med ≈ 0.038) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.057 (Med ≈ 0.038) | Tournaments: Milano Smash District - XXXVII
+vs genyo                     (#142) | 1-0 (w=1.50-0.00) | Loss ≈ 0.058 | Vitt Tot ≈ 0.057 (Med ≈ 0.038) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.057 (Med ≈ 0.038) | Tournaments: Milano Smash District - XXXVII
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXVII: 1-0 (w=1.50-0.00) | Tot ≈ 0.057 (W ≈ 0.057, L ≈ -0.000)
-vs Alienh                    (#272) | 1-0 (w=2.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
+vs Alienh                    (#274) | 1-0 (w=2.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
     - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs Smeezy                    (#282) | 1-0 (w=2.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
+vs Smeezy                    (#284) | 1-0 (w=2.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
     - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
 vs y0lT                      (#4) | 0-2 (w=0.00-3.00) | Loss ≈ 0.047 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.047 (Med ≈ -0.016) | Tot ≈ -0.047 (Med ≈ -0.016) | Tournaments: Milano Smash District - XXXVII
@@ -78,7 +78,7 @@ vs Zhab                      (#38) | 0-1 (w=0.00-1.70) | Loss ≈ 0.967 | Vitt T
 vs ? (US)                    (#40) | 0-1 (w=0.00-2.50) | Loss ≈ 1.341 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.038 (Med ≈ -0.415) | Tot ≈ -1.038 (Med ≈ -0.415) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -1.038 (W ≈ 0.000, L ≈ -1.038)
-vs ArrobAbgius               (#209) | 0-1 (w=0.00-1.50) | Loss ≈ 8.531 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.495 (Med ≈ -0.997) | Tot ≈ -1.495 (Med ≈ -0.997) | Tournaments: Judikes Brawl VIII
+vs ArrobAbgius               (#211) | 0-1 (w=0.00-1.50) | Loss ≈ 8.531 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.495 (Med ≈ -0.997) | Tot ≈ -1.495 (Med ≈ -0.997) | Tournaments: Judikes Brawl VIII
   Tournaments by impact (most -> least):
     - Judikes Brawl VIII: 0-1 (w=0.00-1.50) | Tot ≈ -1.495 (W ≈ 0.000, L ≈ -1.495)
 

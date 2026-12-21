@@ -1,12 +1,12 @@
 Report per Spazio (#56)
-Ability: 7.5011
+Ability: 7.4943
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-1 (0.0%)
 Record vs Top 50 ITA: 1-4 (20.0%)
-Record vs Tutti: 10-8 (55.6%)
+Record vs Tutti: 5-4 (55.6%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
@@ -17,13 +17,13 @@ vs Ghendai                   (#25) | 1-1 (w=1.70-1.50) | Loss ≈ 2.880 | Vitt T
 vs Tamenko                   (#77) | 1-0 (w=1.70-0.00) | Loss ≈ 0.430 | Vitt Tot ≈ 0.380 (Med ≈ 0.223) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.380 (Med ≈ 0.223) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
     - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.380 (W ≈ 0.380, L ≈ -0.000)
-vs Suor Genoveffa            (#136) | 1-0 (w=1.50-0.00) | Loss ≈ 0.084 | Vitt Tot ≈ 0.082 (Med ≈ 0.054) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.082 (Med ≈ 0.054) | Tournaments: Genova Christmas Gauntlet 2026
+vs Suor Genoveffa            (#137) | 1-0 (w=1.50-0.00) | Loss ≈ 0.084 | Vitt Tot ≈ 0.082 (Med ≈ 0.054) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.082 (Med ≈ 0.054) | Tournaments: Genova Christmas Gauntlet 2026
   Tournaments by impact (most -> least):
     - Genova Christmas Gauntlet 2026: 1-0 (w=1.50-0.00) | Tot ≈ 0.082 (W ≈ 0.082, L ≈ -0.000)
-vs Corien                    (#382) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Genova Christmas Gauntlet 2026
+vs Corien                    (#384) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Genova Christmas Gauntlet 2026
   Tournaments by impact (most -> least):
     - Genova Christmas Gauntlet 2026: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Crazy Stranger            (#418) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Genova Summer Gauntlet
+vs Crazy Stranger            (#420) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
     - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Shad                      (#9) | 0-1 (w=0.00-1.70) | Loss ≈ 0.068 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.067 (Med ≈ -0.039) | Tot ≈ -0.067 (Med ≈ -0.039) | Tournaments: Genova Summer Gauntlet

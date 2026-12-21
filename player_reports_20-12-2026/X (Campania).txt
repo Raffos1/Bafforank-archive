@@ -1,31 +1,31 @@
-Report per X (Campania) (#248)
-Ability: 1.3896
+Report per X (Campania) (#250)
+Ability: 1.3830
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-0 (0.0%)
 Record vs Top 50 ITA: 0-0 (0.0%)
-Record vs Tutti: 8-4 (66.7%)
+Record vs Tutti: 4-2 (66.7%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Fratm空                    (#232) | 1-0 (w=1.00-0.00) | Loss ≈ 0.933 | Vitt Tot ≈ 0.606 (Med ≈ 0.606) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.606 (Med ≈ 0.606) | Tournaments: Toucan's Fight Club 30
+vs Fratm空                    (#234) | 1-0 (w=1.00-0.00) | Loss ≈ 0.933 | Vitt Tot ≈ 0.606 (Med ≈ 0.606) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.606 (Med ≈ 0.606) | Tournaments: Toucan's Fight Club 30
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 30: 1-0 (w=1.00-0.00) | Tot ≈ 0.606 (W ≈ 0.606, L ≈ -0.000)
-vs SNK                       (#289) | 1-0 (w=1.00-0.00) | Loss ≈ 0.200 | Vitt Tot ≈ 0.181 (Med ≈ 0.181) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.181 (Med ≈ 0.181) | Tournaments: Toucan's Fight Club 30
+vs SNK                       (#291) | 1-0 (w=1.00-0.00) | Loss ≈ 0.200 | Vitt Tot ≈ 0.181 (Med ≈ 0.181) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.181 (Med ≈ 0.181) | Tournaments: Toucan's Fight Club 30
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 30: 1-0 (w=1.00-0.00) | Tot ≈ 0.181 (W ≈ 0.181, L ≈ -0.000)
-vs Kereven                   (#306) | 1-0 (w=1.00-0.00) | Loss ≈ 0.127 | Vitt Tot ≈ 0.119 (Med ≈ 0.119) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.119 (Med ≈ 0.119) | Tournaments: Toucan's Fight Club 30
+vs Kereven                   (#308) | 1-0 (w=1.00-0.00) | Loss ≈ 0.127 | Vitt Tot ≈ 0.119 (Med ≈ 0.119) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.119 (Med ≈ 0.119) | Tournaments: Toucan's Fight Club 30
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 30: 1-0 (w=1.00-0.00) | Tot ≈ 0.119 (W ≈ 0.119, L ≈ -0.000)
-vs Cubrick                   (#505) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 30
+vs Cubrick                   (#507) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 30
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 30: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Ryusei                    (#221) | 0-1 (w=0.00-1.00) | Loss ≈ 0.382 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.318 (Med ≈ -0.318) | Tot ≈ -0.318 (Med ≈ -0.318) | Tournaments: Toucan's Fight Club 30
+vs Ryusei                    (#223) | 0-1 (w=0.00-1.00) | Loss ≈ 0.382 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.318 (Med ≈ -0.318) | Tot ≈ -0.318 (Med ≈ -0.318) | Tournaments: Toucan's Fight Club 30
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 30: 0-1 (w=0.00-1.00) | Tot ≈ -0.318 (W ≈ 0.000, L ≈ -0.318)
-vs Marius                    (#254) | 0-1 (w=0.00-1.00) | Loss ≈ 0.890 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.589 (Med ≈ -0.589) | Tot ≈ -0.589 (Med ≈ -0.589) | Tournaments: Toucan's Fight Club 30
+vs Marius                    (#256) | 0-1 (w=0.00-1.00) | Loss ≈ 0.890 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.589 (Med ≈ -0.589) | Tot ≈ -0.589 (Med ≈ -0.589) | Tournaments: Toucan's Fight Club 30
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 30: 0-1 (w=0.00-1.00) | Tot ≈ -0.589 (W ≈ 0.000, L ≈ -0.589)
 

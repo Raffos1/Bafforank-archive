@@ -1,22 +1,22 @@
 Report per Naked_Sora (#109)
-Ability: 5.6239
+Ability: 5.6173
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-1 (0.0%)
 Record vs Top 50 ITA: 0-2 (0.0%)
-Record vs Tutti: 6-4 (60.0%)
+Record vs Tutti: 3-2 (60.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Ligrefet                  (#174) | 1-0 (w=1.00-0.00) | Loss ≈ 0.097 | Vitt Tot ≈ 0.093 (Med ≈ 0.093) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.093 (Med ≈ 0.093) | Tournaments: StraSmash #21
+vs Ligrefet                  (#175) | 1-0 (w=1.00-0.00) | Loss ≈ 0.097 | Vitt Tot ≈ 0.093 (Med ≈ 0.093) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.093 (Med ≈ 0.093) | Tournaments: StraSmash #21
   Tournaments by impact (most -> least):
     - StraSmash #21: 1-0 (w=1.00-0.00) | Tot ≈ 0.093 (W ≈ 0.093, L ≈ -0.000)
-vs StillEx                   (#189) | 1-0 (w=1.00-0.00) | Loss ≈ 0.058 | Vitt Tot ≈ 0.057 (Med ≈ 0.057) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.057 (Med ≈ 0.057) | Tournaments: StraSmash #21
+vs StillEx                   (#190) | 1-0 (w=1.00-0.00) | Loss ≈ 0.058 | Vitt Tot ≈ 0.057 (Med ≈ 0.057) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.057 (Med ≈ 0.057) | Tournaments: StraSmash #21
   Tournaments by impact (most -> least):
     - StraSmash #21: 1-0 (w=1.00-0.00) | Tot ≈ 0.057 (W ≈ 0.057, L ≈ -0.000)
-vs Trenitalia                (#224) | 1-0 (w=1.00-0.00) | Loss ≈ 0.020 | Vitt Tot ≈ 0.019 (Med ≈ 0.019) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.019 (Med ≈ 0.019) | Tournaments: StraSmash #21
+vs Trenitalia                (#226) | 1-0 (w=1.00-0.00) | Loss ≈ 0.020 | Vitt Tot ≈ 0.019 (Med ≈ 0.019) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.019 (Med ≈ 0.019) | Tournaments: StraSmash #21
   Tournaments by impact (most -> least):
     - StraSmash #21: 1-0 (w=1.00-0.00) | Tot ≈ 0.019 (W ≈ 0.019, L ≈ -0.000)
 vs Ryng                      (#11) | 0-1 (w=0.00-1.00) | Loss ≈ 0.013 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.013 (Med ≈ -0.013) | Tot ≈ -0.013 (Med ≈ -0.013) | Tournaments: StraSmash #21

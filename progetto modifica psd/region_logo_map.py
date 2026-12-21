@@ -338,6 +338,7 @@ REGION_LOGO_MAP = {
 
     # Lazio (Roma)
 	"M4E": {"regione": "roma2.png", "personaggio": "Sephiroth 0.png"},
+	"wally raccoon": {"regione": "roma2.png", "personaggio": "Zelda 2.png"},
 	"Roxie": {"regione": "roma2.png", "personaggio": "Ridley 1.png"},
 	"Karma": {"regione": "roma2.png", "personaggio": "Bayonetta 0.png"},
 	"Shining Diamond": {"regione": "roma2.png", "personaggio": "Sonic 4.png"},
@@ -618,8 +619,8 @@ REGION_LOGO_MAP = {
     "Lievito Padre": {"regione": "dasquid.png", "personaggio": "Kazuya 2.png"},
     "DaSquid": {"regione": "dasquid.png", "personaggio": "Kazuya 2.png"},
     "Mia Nonna": {"regione": "dasquid.png", "personaggio": "Kazuya 2.png"},
+    "Lievito Padre": {"regione": "dasquid.png", "personaggio": "Kazuya 2.png"},
     "Cloudgigapoppe": {"regione": "dasquid.png", "personaggio": "Cloud 0.png"},
-	"wally raccoon": {"regione": "wally2.png", "personaggio": "Zelda 2.png"},
     "Deerd333": {"regione": "deerd.png", "personaggio": "Pikachu 1.png"},
     "Signor_Lei": {"regione": "sig_lei.png", "personaggio": "Min Min 4.png"},
 	"LoSciista": {"regione": "losciista.png", "personaggio": "Wolf 0.png"},
@@ -632,14 +633,14 @@ REGION_LOGO_MAP = {
 }
 
 COMMUNITY_INCLUDE_MAP = {
-    "marche.png": ["marche.png", "weijie.png", "suntitan.png", "dasquid.png", "wally2.png", "losciista.png"],
-    "milano.png": ["milano.png", "weijie.png"],
+    "marche.png": ["marche.png", "marche abruzzo.png", "dasquid.png", "losciista.png"],
+    "milano.png": ["milano.png", "marche abruzzo.png"],
     "roma2.png": ["roma2.png", "wally2.png"],
     "liguria.png": ["liguria.png", "pipwolf.png"],
     "emilia.png": ["emilia.png", "sig_lei.png", "dasquid.png"],
     "sicilia.png": ["sicilia.png", "sig_lei.png"],
     "campania.png": ["campania.png", "seahorse.png", "ndrept.png"],
-    "sardegna.png": ["sardegna.png", "sardegna nord.png", "francyyy.png", "deerd.png"],
+    "sardegna.png": ["sardegna.png", "sardegna nord.png", "ichnokarali.png", "deerd.png"],
     "puglia.png": ["puglia.png", "beto.png"],
     "toscana.png": ["toscana.png", "deception.png", "ndrept.png"],
     "veneto e friuli.png": ["veneto e friuli.png", "balaos.png", "losciista.png"],

@@ -1,19 +1,19 @@
-Report per chetter99 (#524)
-Ability: -12.6110
+Report per chetter99 (#528)
+Ability: -12.6156
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-0 (0.0%)
 Record vs Top 50 ITA: 0-0 (0.0%)
-Record vs Tutti: 0-4 (0.0%)
+Record vs Tutti: 0-2 (0.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
 vs reverseZ                  (#58) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Puglia FGC - Round 17
   Tournaments by impact (most -> least):
     - Puglia FGC - Round 17: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
-vs gransex                   (#472) | 0-1 (w=0.00-0.75) | Loss ≈ 0.003 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.003 (Med ≈ -0.004) | Tot ≈ -0.003 (Med ≈ -0.004) | Tournaments: Puglia FGC - Round 17
+vs gransex                   (#474) | 0-1 (w=0.00-0.75) | Loss ≈ 0.003 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.003 (Med ≈ -0.004) | Tot ≈ -0.003 (Med ≈ -0.004) | Tournaments: Puglia FGC - Round 17
   Tournaments by impact (most -> least):
     - Puglia FGC - Round 17: 0-1 (w=0.00-0.75) | Tot ≈ -0.003 (W ≈ 0.000, L ≈ -0.003)
 

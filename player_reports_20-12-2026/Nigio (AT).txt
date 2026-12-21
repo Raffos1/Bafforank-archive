@@ -1,5 +1,5 @@
 Report per Nigio (AT) (#39.5)
-Ability: 8.4602
+Ability: 8.4535
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
@@ -19,7 +19,7 @@ vs Andre                     (#76) | 1-0 (w=2.50-0.00) | Loss ≈ 0.335 | Vitt T
 vs Burzof                    (#94) | 1-0 (w=2.50-0.00) | Loss ≈ 0.162 | Vitt Tot ≈ 0.157 (Med ≈ 0.063) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.157 (Med ≈ 0.063) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.157 (W ≈ 0.157, L ≈ -0.000)
-vs Rana                      (#242) | 1-0 (w=2.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Smash Masterclass 6
+vs Rana                      (#244) | 1-0 (w=2.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
 vs Siron                     (#12) | 0-1 (w=0.00-2.50) | Loss ≈ 0.769 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.662 (Med ≈ -0.265) | Tot ≈ -0.662 (Med ≈ -0.265) | Tournaments: Smash Masterclass 6

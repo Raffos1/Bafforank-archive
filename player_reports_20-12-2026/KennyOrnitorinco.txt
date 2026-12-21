@@ -1,37 +1,37 @@
-Report per KennyOrnitorinco (#178)
-Ability: 3.5509
+Report per KennyOrnitorinco (#179)
+Ability: 3.5441
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-0 (0.0%)
 Record vs Top 50 ITA: 0-0 (0.0%)
-Record vs Tutti: 8-8 (50.0%)
+Record vs Tutti: 4-4 (50.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs TheSunTitan               (#156) | 1-0 (w=2.00-0.00) | Loss ≈ 2.165 | Vitt Tot ≈ 1.323 (Med ≈ 0.661) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.323 (Med ≈ 0.661) | Tournaments: Red Carpet 2026
+vs TheSunTitan               (#157) | 1-0 (w=2.00-0.00) | Loss ≈ 2.165 | Vitt Tot ≈ 1.323 (Med ≈ 0.661) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.323 (Med ≈ 0.661) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
     - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 1.323 (W ≈ 1.323, L ≈ -0.000)
-vs Trenitalia                (#224) | 1-0 (w=1.50-0.00) | Loss ≈ 0.285 | Vitt Tot ≈ 0.259 (Med ≈ 0.173) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.259 (Med ≈ 0.173) | Tournaments: The Great Office Onslaught - Domenica
+vs Trenitalia                (#226) | 1-0 (w=1.50-0.00) | Loss ≈ 0.285 | Vitt Tot ≈ 0.259 (Med ≈ 0.173) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.259 (Med ≈ 0.173) | Tournaments: The Great Office Onslaught - Domenica
   Tournaments by impact (most -> least):
     - The Great Office Onslaught - Domenica: 1-0 (w=1.50-0.00) | Tot ≈ 0.259 (W ≈ 0.259, L ≈ -0.000)
-vs Danren                    (#328) | 1-0 (w=1.50-0.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.004 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.004 (Med ≈ 0.003) | Tournaments: The Great Office Onslaught - Domenica
+vs Danren                    (#330) | 1-0 (w=1.50-0.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.004 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.004 (Med ≈ 0.003) | Tournaments: The Great Office Onslaught - Domenica
   Tournaments by impact (most -> least):
     - The Great Office Onslaught - Domenica: 1-0 (w=1.50-0.00) | Tot ≈ 0.004 (W ≈ 0.004, L ≈ -0.000)
-vs Cagnazzo                  (#372) | 1-0 (w=2.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
+vs Cagnazzo                  (#374) | 1-0 (w=2.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
     - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
 vs Atlante                   (#102) | 0-1 (w=0.00-2.00) | Loss ≈ 0.161 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.155 (Med ≈ -0.077) | Tot ≈ -0.155 (Med ≈ -0.077) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
     - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.155 (W ≈ 0.000, L ≈ -0.155)
-vs Adlo                      (#118) | 0-1 (w=0.00-2.00) | Loss ≈ 0.313 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.290 (Med ≈ -0.145) | Tot ≈ -0.290 (Med ≈ -0.145) | Tournaments: Red Carpet 2026
+vs Adlo                      (#119) | 0-1 (w=0.00-2.00) | Loss ≈ 0.313 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.290 (Med ≈ -0.145) | Tot ≈ -0.290 (Med ≈ -0.145) | Tournaments: Red Carpet 2026
   Tournaments by impact (most -> least):
     - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.290 (W ≈ 0.000, L ≈ -0.290)
-vs Tiger                     (#145) | 0-1 (w=0.00-1.50) | Loss ≈ 0.482 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.412 (Med ≈ -0.275) | Tot ≈ -0.412 (Med ≈ -0.275) | Tournaments: The Great Office Onslaught - Domenica
+vs Tiger                     (#147) | 0-1 (w=0.00-1.50) | Loss ≈ 0.482 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.412 (Med ≈ -0.275) | Tot ≈ -0.412 (Med ≈ -0.275) | Tournaments: The Great Office Onslaught - Domenica
   Tournaments by impact (most -> least):
     - The Great Office Onslaught - Domenica: 0-1 (w=0.00-1.50) | Tot ≈ -0.412 (W ≈ 0.000, L ≈ -0.412)
-vs TimesUp                   (#177) | 0-1 (w=0.00-1.50) | Loss ≈ 1.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.730 (Med ≈ -0.486) | Tot ≈ -0.730 (Med ≈ -0.486) | Tournaments: The Great Office Onslaught - Domenica
+vs TimesUp                   (#178) | 0-1 (w=0.00-1.50) | Loss ≈ 1.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.730 (Med ≈ -0.486) | Tot ≈ -0.730 (Med ≈ -0.486) | Tournaments: The Great Office Onslaught - Domenica
   Tournaments by impact (most -> least):
     - The Great Office Onslaught - Domenica: 0-1 (w=0.00-1.50) | Tot ≈ -0.730 (W ≈ 0.000, L ≈ -0.730)
 

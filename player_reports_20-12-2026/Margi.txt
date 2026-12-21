@@ -1,31 +1,31 @@
-Report per Margi (#273) (#175)
-Ability: 0.3326
+Report per Margi (#275) (#177)
+Ability: 0.3258
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-0 (0.0%)
 Record vs Top 50 ITA: 0-3 (0.0%)
-Record vs Tutti: 14-12 (53.8%)
+Record vs Tutti: 7-6 (53.8%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Marius                    (#254) | 1-0 (w=0.75-0.00) | Loss ≈ 0.883 | Vitt Tot ≈ 0.519 (Med ≈ 0.692) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.519 (Med ≈ 0.692) | Tournaments: Toucan's Fight Club 29
+vs Marius                    (#256) | 1-0 (w=0.75-0.00) | Loss ≈ 0.883 | Vitt Tot ≈ 0.519 (Med ≈ 0.692) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.519 (Med ≈ 0.692) | Tournaments: Toucan's Fight Club 29
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 29: 1-0 (w=0.75-0.00) | Tot ≈ 0.519 (W ≈ 0.519, L ≈ -0.000)
-vs Smeezy                    (#282) | 1-0 (w=0.75-0.00) | Loss ≈ 0.457 | Vitt Tot ≈ 0.342 (Med ≈ 0.457) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.342 (Med ≈ 0.457) | Tournaments: Toucan's Fight Club 27 - 2
+vs Smeezy                    (#284) | 1-0 (w=0.75-0.00) | Loss ≈ 0.457 | Vitt Tot ≈ 0.342 (Med ≈ 0.457) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.342 (Med ≈ 0.457) | Tournaments: Toucan's Fight Club 27 - 2
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 27 - 2: 1-0 (w=0.75-0.00) | Tot ≈ 0.342 (W ≈ 0.342, L ≈ -0.000)
-vs TheCrimsonKing            (#325) | 1-0 (w=0.75-0.00) | Loss ≈ 0.078 | Vitt Tot ≈ 0.074 (Med ≈ 0.099) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.074 (Med ≈ 0.099) | Tournaments: Toucan's Fight Club 27 - 2
+vs TheCrimsonKing            (#327) | 1-0 (w=0.75-0.00) | Loss ≈ 0.078 | Vitt Tot ≈ 0.074 (Med ≈ 0.099) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.074 (Med ≈ 0.099) | Tournaments: Toucan's Fight Club 27 - 2
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 27 - 2: 1-0 (w=0.75-0.00) | Tot ≈ 0.074 (W ≈ 0.074, L ≈ -0.000)
-vs Goanh247                  (#414) | 1-0 (w=0.75-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.002) | Tournaments: Toucan's Fight Club 27 - 2
+vs Goanh247                  (#416) | 1-0 (w=0.75-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.002) | Tournaments: Toucan's Fight Club 27 - 2
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 27 - 2: 1-0 (w=0.75-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs Nils                      (#492) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 29
+vs Nils                      (#494) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 29
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 29: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Red Tiger                 (#536) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 31
+vs Red Tiger                 (#538) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 31
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 31: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Otrebor                   (#31) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Toucan's Fight Club 29
@@ -37,14 +37,14 @@ vs Raicuta                   (#42) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt T
 vs Raffaele                  (#59) | 0-1 (w=0.00-1.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.001) | Tot ≈ -0.001 (Med ≈ -0.001) | Tournaments: Toucan's Fight Club 31
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 31: 0-1 (w=0.00-1.00) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
-vs Ryusei                    (#221) | 0-1 (w=0.00-1.00) | Loss ≈ 0.135 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.126 (Med ≈ -0.126) | Tot ≈ -0.126 (Med ≈ -0.126) | Tournaments: Toucan's Fight Club 31
+vs Ryusei                    (#223) | 0-1 (w=0.00-1.00) | Loss ≈ 0.135 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.126 (Med ≈ -0.126) | Tot ≈ -0.126 (Med ≈ -0.126) | Tournaments: Toucan's Fight Club 31
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 31: 0-1 (w=0.00-1.00) | Tot ≈ -0.126 (W ≈ 0.000, L ≈ -0.126)
-vs Entony                    (#313) | 1-1 (w=1.00-0.75) | Loss ≈ 1.416 | Vitt Tot ≈ 0.206 (Med ≈ 0.206) | Sconf Tot ≈ -0.596 (Med ≈ -0.794) | Tot ≈ -0.390 (Med ≈ -0.223) | Tournaments: Toucan's Fight Club 27 - 2, Toucan's Fight Club 31
+vs Entony                    (#315) | 1-1 (w=1.00-0.75) | Loss ≈ 1.416 | Vitt Tot ≈ 0.206 (Med ≈ 0.206) | Sconf Tot ≈ -0.596 (Med ≈ -0.794) | Tot ≈ -0.390 (Med ≈ -0.223) | Tournaments: Toucan's Fight Club 27 - 2, Toucan's Fight Club 31
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 31: 1-0 (w=1.00-0.00) | Tot ≈ 0.206 (W ≈ 0.206, L ≈ -0.000)
     - Toucan's Fight Club 27 - 2: 0-1 (w=0.00-0.75) | Tot ≈ -0.596 (W ≈ 0.000, L ≈ -0.596)
-vs DKSB84                    (#284) | 0-1 (w=0.00-0.75) | Loss ≈ 0.616 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.420 (Med ≈ -0.560) | Tot ≈ -0.420 (Med ≈ -0.560) | Tournaments: Toucan's Fight Club 29
+vs DKSB84                    (#286) | 0-1 (w=0.00-0.75) | Loss ≈ 0.616 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.420 (Med ≈ -0.560) | Tot ≈ -0.420 (Med ≈ -0.560) | Tournaments: Toucan's Fight Club 29
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 29: 0-1 (w=0.00-0.75) | Tot ≈ -0.420 (W ≈ 0.000, L ≈ -0.420)
 

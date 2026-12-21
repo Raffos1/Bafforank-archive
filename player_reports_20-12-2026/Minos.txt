@@ -1,22 +1,22 @@
-Report per Minos (#268) (#172)
-Ability: 0.6979
+Report per Minos (#270) (#174)
+Ability: 0.6911
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-1 (0.0%)
 Record vs Top 50 ITA: 0-1 (0.0%)
-Record vs Tutti: 6-12 (33.3%)
+Record vs Tutti: 3-6 (33.3%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs psyvern                   (#231) | 1-0 (w=1.50-0.00) | Loss ≈ 2.450 | Vitt Tot ≈ 1.207 (Med ≈ 0.805) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.207 (Med ≈ 0.805) | Tournaments: Boja Taunt! 1
+vs psyvern                   (#233) | 1-0 (w=1.50-0.00) | Loss ≈ 2.450 | Vitt Tot ≈ 1.207 (Med ≈ 0.805) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.207 (Med ≈ 0.805) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 1.207 (W ≈ 1.207, L ≈ -0.000)
-vs Giu                       (#317) | 1-0 (w=1.50-0.00) | Loss ≈ 0.133 | Vitt Tot ≈ 0.127 (Med ≈ 0.085) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.127 (Med ≈ 0.085) | Tournaments: Boja Taunt! 1
+vs Giu                       (#319) | 1-0 (w=1.50-0.00) | Loss ≈ 0.133 | Vitt Tot ≈ 0.127 (Med ≈ 0.085) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.127 (Med ≈ 0.085) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.127 (W ≈ 0.127, L ≈ -0.000)
-vs ILoveBJs                  (#426) | 1-0 (w=1.70-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Genova Summer Gauntlet
+vs ILoveBJs                  (#428) | 1-0 (w=1.70-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
     - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
 vs Picio                     (#22) | 0-1 (w=0.00-1.70) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Genova Summer Gauntlet
@@ -28,13 +28,13 @@ vs Mattroid                  (#96) | 0-1 (w=0.00-1.50) | Loss ≈ 0.006 | Vitt T
 vs Voix                      (#103) | 0-1 (w=0.00-1.50) | Loss ≈ 0.008 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.008 (Med ≈ -0.005) | Tot ≈ -0.008 (Med ≈ -0.005) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.008 (W ≈ 0.000, L ≈ -0.008)
-vs genyo                     (#141) | 0-1 (w=0.00-1.50) | Loss ≈ 0.020 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.020 (Med ≈ -0.013) | Tot ≈ -0.020 (Med ≈ -0.013) | Tournaments: Boja Taunt! 1
+vs genyo                     (#142) | 0-1 (w=0.00-1.50) | Loss ≈ 0.020 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.020 (Med ≈ -0.013) | Tot ≈ -0.020 (Med ≈ -0.013) | Tournaments: Boja Taunt! 1
   Tournaments by impact (most -> least):
     - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.020 (W ≈ 0.000, L ≈ -0.020)
-vs LilSeba                   (#184) | 0-1 (w=0.00-1.70) | Loss ≈ 0.098 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.095 (Med ≈ -0.056) | Tot ≈ -0.095 (Med ≈ -0.056) | Tournaments: Genova Summer Gauntlet
+vs LilSeba                   (#185) | 0-1 (w=0.00-1.70) | Loss ≈ 0.098 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.095 (Med ≈ -0.056) | Tot ≈ -0.095 (Med ≈ -0.056) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
     - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.095 (W ≈ 0.000, L ≈ -0.095)
-vs Ixumy                     (#309) | 0-1 (w=0.00-1.50) | Loss ≈ 2.446 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.206 (Med ≈ -0.804) | Tot ≈ -1.206 (Med ≈ -0.804) | Tournaments: Genova Christmas Gauntlet 2026
+vs Ixumy                     (#311) | 0-1 (w=0.00-1.50) | Loss ≈ 2.446 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.206 (Med ≈ -0.804) | Tot ≈ -1.206 (Med ≈ -0.804) | Tournaments: Genova Christmas Gauntlet 2026
   Tournaments by impact (most -> least):
     - Genova Christmas Gauntlet 2026: 0-1 (w=0.00-1.50) | Tot ≈ -1.206 (W ≈ 0.000, L ≈ -1.206)
 

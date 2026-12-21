@@ -1,25 +1,25 @@
-Report per Edo (Veneto) (#173)
-Ability: 3.6877
+Report per Edo (Veneto) (#174)
+Ability: 3.6811
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-0 (0.0%)
 Record vs Top 50 ITA: 0-0 (0.0%)
-Record vs Tutti: 4-4 (50.0%)
+Record vs Tutti: 2-2 (50.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Foxelby                   (#162) | 1-0 (w=1.00-0.00) | Loss ≈ 0.822 | Vitt Tot ≈ 0.561 (Med ≈ 0.561) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.561 (Med ≈ 0.561) | Tournaments: Victory Road 43
+vs Foxelby                   (#163) | 1-0 (w=1.00-0.00) | Loss ≈ 0.822 | Vitt Tot ≈ 0.561 (Med ≈ 0.561) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.561 (Med ≈ 0.561) | Tournaments: Victory Road 43
   Tournaments by impact (most -> least):
     - Victory Road 43: 1-0 (w=1.00-0.00) | Tot ≈ 0.561 (W ≈ 0.561, L ≈ -0.000)
-vs b00gard                   (#220) | 1-0 (w=1.00-0.00) | Loss ≈ 0.171 | Vitt Tot ≈ 0.157 (Med ≈ 0.157) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.157 (Med ≈ 0.157) | Tournaments: Victory Road 43
+vs b00gard                   (#222) | 1-0 (w=1.00-0.00) | Loss ≈ 0.171 | Vitt Tot ≈ 0.157 (Med ≈ 0.157) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.157 (Med ≈ 0.157) | Tournaments: Victory Road 43
   Tournaments by impact (most -> least):
     - Victory Road 43: 1-0 (w=1.00-0.00) | Tot ≈ 0.157 (W ≈ 0.157, L ≈ -0.000)
 vs Olaf                      (#115) | 0-1 (w=0.00-1.00) | Loss ≈ 0.181 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.165 (Med ≈ -0.165) | Tot ≈ -0.165 (Med ≈ -0.165) | Tournaments: Victory Road 43
   Tournaments by impact (most -> least):
     - Victory Road 43: 0-1 (w=0.00-1.00) | Tot ≈ -0.165 (W ≈ 0.000, L ≈ -0.165)
-vs Ribal                     (#175) | 0-1 (w=0.00-1.00) | Loss ≈ 0.801 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.551 (Med ≈ -0.551) | Tot ≈ -0.551 (Med ≈ -0.551) | Tournaments: Victory Road 43
+vs Ribal                     (#176) | 0-1 (w=0.00-1.00) | Loss ≈ 0.801 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.551 (Med ≈ -0.551) | Tot ≈ -0.551 (Med ≈ -0.551) | Tournaments: Victory Road 43
   Tournaments by impact (most -> least):
     - Victory Road 43: 0-1 (w=0.00-1.00) | Tot ≈ -0.551 (W ≈ 0.000, L ≈ -0.551)
 

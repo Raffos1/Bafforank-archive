@@ -1,12 +1,12 @@
 Report per Miiky (#46)
-Ability: 8.1900
+Ability: 8.1832
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-0 (0.0%)
 Record vs Top 50 ITA: 0-0 (0.0%)
-Record vs Tutti: 20-4 (83.3%)
+Record vs Tutti: 10-2 (83.3%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
@@ -14,11 +14,11 @@ vs Tjson                     (#90) | 2-0 (w=1.50-0.00) | Loss ≈ 0.212 | Vitt T
   Tournaments by impact (most -> least):
     - Puglia FGC - Round 15: 1-0 (w=0.75-0.00) | Tot ≈ 0.099 (W ≈ 0.099, L ≈ -0.000)
     - Puglia FGC - Round 16: 1-0 (w=0.75-0.00) | Tot ≈ 0.099 (W ≈ 0.099, L ≈ -0.000)
-vs metasaint                 (#327) | 3-0 (w=2.25-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Puglia FGC - Round 15, Puglia FGC - Round 17
+vs metasaint                 (#329) | 3-0 (w=2.25-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Puglia FGC - Round 15, Puglia FGC - Round 17
   Tournaments by impact (most -> least):
     - Puglia FGC - Round 17: 2-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
     - Puglia FGC - Round 15: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs GenericBonk               (#493) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Puglia FGC - Round 17
+vs GenericBonk               (#495) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Puglia FGC - Round 17
   Tournaments by impact (most -> least):
     - Puglia FGC - Round 17: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs reverseZ                  (#58) | 4-2 (w=3.00-1.50) | Loss ≈ 2.885 | Vitt Tot ≈ 0.869 (Med ≈ 0.290) | Sconf Tot ≈ -1.065 (Med ≈ -0.710) | Tot ≈ -0.196 (Med ≈ -0.044) | Tournaments: Puglia FGC - Round 15, Puglia FGC - Round 16, Puglia FGC - Round 17

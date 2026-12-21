@@ -1,34 +1,34 @@
-Report per Retribis (#202) (#137)
-Ability: 2.7071
+Report per Retribis (#203) (#138)
+Ability: 2.7003
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-1 (0.0%)
 Record vs Top 50 ITA: 0-2 (0.0%)
-Record vs Tutti: 14-12 (53.8%)
+Record vs Tutti: 7-6 (53.8%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs ZioJanny                  (#207) | 1-0 (w=1.50-0.00) | Loss ≈ 0.878 | Vitt Tot ≈ 0.664 (Med ≈ 0.443) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.664 (Med ≈ 0.443) | Tournaments: Winds of Piracy 20
+vs ZioJanny                  (#208) | 1-0 (w=1.50-0.00) | Loss ≈ 0.878 | Vitt Tot ≈ 0.664 (Med ≈ 0.443) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.664 (Med ≈ 0.443) | Tournaments: Winds of Piracy 20
   Tournaments by impact (most -> least):
     - Winds of Piracy 20: 1-0 (w=1.50-0.00) | Tot ≈ 0.664 (W ≈ 0.664, L ≈ -0.000)
-vs Cashew                    (#238) | 1-0 (w=1.50-0.00) | Loss ≈ 0.427 | Vitt Tot ≈ 0.371 (Med ≈ 0.248) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.371 (Med ≈ 0.248) | Tournaments: Winds of Piracy 19
+vs Cashew                    (#240) | 1-0 (w=1.50-0.00) | Loss ≈ 0.427 | Vitt Tot ≈ 0.371 (Med ≈ 0.248) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.371 (Med ≈ 0.248) | Tournaments: Winds of Piracy 19
   Tournaments by impact (most -> least):
     - Winds of Piracy 19: 1-0 (w=1.50-0.00) | Tot ≈ 0.371 (W ≈ 0.371, L ≈ -0.000)
-vs Oli :3                    (#361) | 1-0 (w=1.50-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.002) | Tournaments: Winds of Piracy 20
+vs Oli :3                    (#364) | 1-0 (w=1.50-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.002) | Tournaments: Winds of Piracy 20
   Tournaments by impact (most -> least):
     - Winds of Piracy 20: 1-0 (w=1.50-0.00) | Tot ≈ 0.003 (W ≈ 0.003, L ≈ -0.000)
-vs Sir Pammer                (#381) | 1-0 (w=2.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: L'Arena Dei Pupi
+vs Sir Pammer                (#383) | 1-0 (w=2.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
     - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs Astro                     (#398) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Winds of Piracy 19
+vs Astro                     (#400) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Winds of Piracy 19
   Tournaments by impact (most -> least):
     - Winds of Piracy 19: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs ale (Siciliia)            (#434) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Winds of Piracy 19
+vs ale (Siciliia)            (#436) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Winds of Piracy 19
   Tournaments by impact (most -> least):
     - Winds of Piracy 19: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Coree                     (#540) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: L'Arena Dei Pupi
+vs Coree                     (#542) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
     - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Signor_Lei                (#8) | 0-1 (w=0.00-1.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Winds of Piracy 20
@@ -40,13 +40,13 @@ vs Lore                      (#60) | 0-1 (w=0.00-2.00) | Loss ≈ 0.021 | Vitt T
 vs Vingé                     (#74) | 0-1 (w=0.00-1.50) | Loss ≈ 0.026 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.026 (Med ≈ -0.017) | Tot ≈ -0.026 (Med ≈ -0.017) | Tournaments: Winds of Piracy 20
   Tournaments by impact (most -> least):
     - Winds of Piracy 20: 0-1 (w=0.00-1.50) | Tot ≈ -0.026 (W ≈ 0.000, L ≈ -0.026)
-vs Reki                      (#120) | 0-1 (w=0.00-1.50) | Loss ≈ 0.103 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.099 (Med ≈ -0.066) | Tot ≈ -0.099 (Med ≈ -0.066) | Tournaments: Winds of Piracy 19
+vs Reki                      (#121) | 0-1 (w=0.00-1.50) | Loss ≈ 0.103 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.099 (Med ≈ -0.066) | Tot ≈ -0.099 (Med ≈ -0.066) | Tournaments: Winds of Piracy 19
   Tournaments by impact (most -> least):
     - Winds of Piracy 19: 0-1 (w=0.00-1.50) | Tot ≈ -0.099 (W ≈ 0.000, L ≈ -0.099)
-vs Greed                     (#151) | 0-1 (w=0.00-1.50) | Loss ≈ 0.246 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.227 (Med ≈ -0.151) | Tot ≈ -0.227 (Med ≈ -0.151) | Tournaments: Winds of Piracy 19
+vs Greed                     (#152) | 0-1 (w=0.00-1.50) | Loss ≈ 0.246 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.227 (Med ≈ -0.151) | Tot ≈ -0.227 (Med ≈ -0.151) | Tournaments: Winds of Piracy 19
   Tournaments by impact (most -> least):
     - Winds of Piracy 19: 0-1 (w=0.00-1.50) | Tot ≈ -0.227 (W ≈ 0.000, L ≈ -0.227)
-vs LilSeba                   (#184) | 0-1 (w=0.00-2.00) | Loss ≈ 0.811 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.667 (Med ≈ -0.333) | Tot ≈ -0.667 (Med ≈ -0.333) | Tournaments: L'Arena Dei Pupi
+vs LilSeba                   (#185) | 0-1 (w=0.00-2.00) | Loss ≈ 0.811 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.667 (Med ≈ -0.333) | Tot ≈ -0.667 (Med ≈ -0.333) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
     - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.667 (W ≈ 0.000, L ≈ -0.667)
 

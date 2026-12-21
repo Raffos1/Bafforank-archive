@@ -1,34 +1,34 @@
-Report per Rio-ST (#163) (#114)
-Ability: 4.0473
+Report per Rio-ST (#164) (#115)
+Ability: 4.0404
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-0 (0.0%)
 Record vs Top 50 ITA: 0-2 (0.0%)
-Record vs Tutti: 14-16 (46.7%)
+Record vs Tutti: 7-8 (46.7%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Dannykrueger              (#138) | 1-0 (w=1.00-0.00) | Loss ≈ 1.260 | Vitt Tot ≈ 0.716 (Med ≈ 0.716) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.716 (Med ≈ 0.716) | Tournaments: Dehscension XLV
+vs Dannykrueger              (#139) | 1-0 (w=1.00-0.00) | Loss ≈ 1.260 | Vitt Tot ≈ 0.716 (Med ≈ 0.716) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.716 (Med ≈ 0.716) | Tournaments: Dehscension XLV
   Tournaments by impact (most -> least):
     - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.716 (W ≈ 0.716, L ≈ -0.000)
-vs Phantom_D                 (#200) | 1-0 (w=2.50-0.00) | Loss ≈ 0.611 | Vitt Tot ≈ 0.542 (Med ≈ 0.217) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.542 (Med ≈ 0.217) | Tournaments: Smash Masterclass 6
+vs Phantom_D                 (#201) | 1-0 (w=2.50-0.00) | Loss ≈ 0.611 | Vitt Tot ≈ 0.542 (Med ≈ 0.217) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.542 (Med ≈ 0.217) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.542 (W ≈ 0.542, L ≈ -0.000)
-vs rolly                     (#304) | 1-0 (w=1.70-0.00) | Loss ≈ 0.016 | Vitt Tot ≈ 0.016 (Med ≈ 0.009) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.016 (Med ≈ 0.009) | Tournaments: Genova Summer Gauntlet
+vs rolly                     (#306) | 1-0 (w=1.70-0.00) | Loss ≈ 0.016 | Vitt Tot ≈ 0.016 (Med ≈ 0.009) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.016 (Med ≈ 0.009) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
     - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.016 (W ≈ 0.016, L ≈ -0.000)
-vs Ixumy                     (#309) | 1-0 (w=1.70-0.00) | Loss ≈ 0.012 | Vitt Tot ≈ 0.012 (Med ≈ 0.007) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.012 (Med ≈ 0.007) | Tournaments: Genova Summer Gauntlet
+vs Ixumy                     (#311) | 1-0 (w=1.70-0.00) | Loss ≈ 0.012 | Vitt Tot ≈ 0.012 (Med ≈ 0.007) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.012 (Med ≈ 0.007) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
     - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.012 (W ≈ 0.012, L ≈ -0.000)
-vs Toon Meth                 (#362) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Dehscension XLV
+vs Toon Meth                 (#365) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Dehscension XLV
   Tournaments by impact (most -> least):
     - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Shizu                     (#456) | 1-0 (w=2.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Masterclass 6
+vs Shizu                     (#459) | 1-0 (w=2.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Slowflake                 (#477) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Dehscension XLVII
+vs Slowflake                 (#479) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Dehscension XLVII
   Tournaments by impact (most -> least):
     - Dehscension XLVII: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Ludo                      (#30) | 0-1 (w=0.00-2.50) | Loss ≈ 0.022 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.022 (Med ≈ -0.009) | Tot ≈ -0.022 (Med ≈ -0.009) | Tournaments: Smash Masterclass 6
@@ -47,10 +47,10 @@ vs Climax                    (#84) | 0-2 (w=0.00-2.00) | Loss ≈ 0.137 | Vitt T
 vs Mattroid                  (#96) | 0-1 (w=0.00-1.70) | Loss ≈ 0.202 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.190 (Med ≈ -0.112) | Tot ≈ -0.190 (Med ≈ -0.112) | Tournaments: Genova Summer Gauntlet
   Tournaments by impact (most -> least):
     - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.190 (W ≈ 0.000, L ≈ -0.190)
-vs Hell shake                (#127) | 0-1 (w=0.00-1.00) | Loss ≈ 0.276 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.241 (Med ≈ -0.241) | Tot ≈ -0.241 (Med ≈ -0.241) | Tournaments: Dehscension XLVII
+vs Hell shake                (#128) | 0-1 (w=0.00-1.00) | Loss ≈ 0.276 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.241 (Med ≈ -0.241) | Tot ≈ -0.241 (Med ≈ -0.241) | Tournaments: Dehscension XLVII
   Tournaments by impact (most -> least):
     - Dehscension XLVII: 0-1 (w=0.00-1.00) | Tot ≈ -0.241 (W ≈ 0.000, L ≈ -0.241)
-vs Ndrept                    (#165) | 0-1 (w=0.00-1.00) | Loss ≈ 0.747 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.526 (Med ≈ -0.526) | Tot ≈ -0.526 (Med ≈ -0.526) | Tournaments: Dehscension XLV
+vs Ndrept                    (#166) | 0-1 (w=0.00-1.00) | Loss ≈ 0.747 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.526 (Med ≈ -0.526) | Tot ≈ -0.526 (Med ≈ -0.526) | Tournaments: Dehscension XLV
   Tournaments by impact (most -> least):
     - Dehscension XLV: 0-1 (w=0.00-1.00) | Tot ≈ -0.526 (W ≈ 0.000, L ≈ -0.526)
 

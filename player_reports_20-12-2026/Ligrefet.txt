@@ -1,35 +1,35 @@
-Report per Ligrefet (#174) (#122)
-Ability: 3.6573
+Report per Ligrefet (#175) (#123)
+Ability: 3.6504
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-0 (0.0%)
 Record vs Top 50 ITA: 0-1 (0.0%)
-Record vs Tutti: 14-12 (53.8%)
+Record vs Tutti: 7-6 (53.8%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Jarre Blanche (FR)        (#192.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.423 | Vitt Tot ≈ 0.345 (Med ≈ 0.345) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.345 (Med ≈ 0.345) | Tournaments: The Great Office Onslaught - Sabato
+vs Jarre Blanche (FR)        (#193.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.423 | Vitt Tot ≈ 0.345 (Med ≈ 0.345) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.345 (Med ≈ 0.345) | Tournaments: The Great Office Onslaught - Sabato
   Tournaments by impact (most -> least):
     - The Great Office Onslaught - Sabato: 1-0 (w=1.00-0.00) | Tot ≈ 0.345 (W ≈ 0.345, L ≈ -0.000)
-vs Tiger                     (#145) | 1-1 (w=1.00-1.50) | Loss ≈ 1.752 | Vitt Tot ≈ 0.710 (Med ≈ 0.710) | Sconf Tot ≈ -0.435 (Med ≈ -0.290) | Tot ≈ 0.276 (Med ≈ 0.110) | Tournaments: StraSmash #21, The Great Office Onslaught - Domenica
+vs Tiger                     (#147) | 1-1 (w=1.00-1.50) | Loss ≈ 1.752 | Vitt Tot ≈ 0.710 (Med ≈ 0.710) | Sconf Tot ≈ -0.435 (Med ≈ -0.290) | Tot ≈ 0.276 (Med ≈ 0.110) | Tournaments: StraSmash #21, The Great Office Onslaught - Domenica
   Tournaments by impact (most -> least):
     - StraSmash #21: 1-0 (w=1.00-0.00) | Tot ≈ 0.710 (W ≈ 0.710, L ≈ -0.000)
     - The Great Office Onslaught - Domenica: 0-1 (w=0.00-1.50) | Tot ≈ -0.435 (W ≈ 0.000, L ≈ -0.435)
-vs ShiYa                     (#226) | 1-0 (w=1.00-0.00) | Loss ≈ 0.160 | Vitt Tot ≈ 0.148 (Med ≈ 0.148) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.148 (Med ≈ 0.148) | Tournaments: StraSmash #21
+vs ShiYa                     (#228) | 1-0 (w=1.00-0.00) | Loss ≈ 0.160 | Vitt Tot ≈ 0.148 (Med ≈ 0.148) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.148 (Med ≈ 0.148) | Tournaments: StraSmash #21
   Tournaments by impact (most -> least):
     - StraSmash #21: 1-0 (w=1.00-0.00) | Tot ≈ 0.148 (W ≈ 0.148, L ≈ -0.000)
-vs Ringo_                    (#267) | 1-0 (w=1.00-0.00) | Loss ≈ 0.043 | Vitt Tot ≈ 0.042 (Med ≈ 0.042) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.042 (Med ≈ 0.042) | Tournaments: StraSmash #21
+vs Ringo_                    (#269) | 1-0 (w=1.00-0.00) | Loss ≈ 0.043 | Vitt Tot ≈ 0.042 (Med ≈ 0.042) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.042 (Med ≈ 0.042) | Tournaments: StraSmash #21
   Tournaments by impact (most -> least):
     - StraSmash #21: 1-0 (w=1.00-0.00) | Tot ≈ 0.042 (W ≈ 0.042, L ≈ -0.000)
-vs Toto                      (#326) | 1-0 (w=1.00-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.003) | Tournaments: The Great Office Onslaught - Sabato
+vs Toto                      (#328) | 1-0 (w=1.00-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.003) | Tournaments: The Great Office Onslaught - Sabato
   Tournaments by impact (most -> least):
     - The Great Office Onslaught - Sabato: 1-0 (w=1.00-0.00) | Tot ≈ 0.003 (W ≈ 0.003, L ≈ -0.000)
-vs JB                        (#469) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: The Great Office Onslaught - Domenica
+vs JB                        (#471) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: The Great Office Onslaught - Domenica
   Tournaments by impact (most -> least):
     - The Great Office Onslaught - Domenica: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs spiderdeus                (#521) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: StraSmash #21
+vs spiderdeus                (#524) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: StraSmash #21
   Tournaments by impact (most -> least):
     - StraSmash #21: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Bafio                     (#48) | 0-1 (w=0.00-1.00) | Loss ≈ 0.019 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.018 (Med ≈ -0.018) | Tot ≈ -0.018 (Med ≈ -0.018) | Tournaments: The Great Office Onslaught - Sabato
@@ -44,7 +44,7 @@ vs Naked_Sora                (#109) | 0-1 (w=0.00-1.00) | Loss ≈ 0.097 | Vitt 
 vs Monald                    (#146) | 0-1 (w=0.00-1.50) | Loss ≈ 0.343 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.307 (Med ≈ -0.205) | Tot ≈ -0.307 (Med ≈ -0.205) | Tournaments: The Great Office Onslaught - Domenica
   Tournaments by impact (most -> least):
     - The Great Office Onslaught - Domenica: 0-1 (w=0.00-1.50) | Tot ≈ -0.307 (W ≈ 0.000, L ≈ -0.307)
-vs TheSunTitan               (#156) | 0-1 (w=0.00-1.00) | Loss ≈ 0.439 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.356 (Med ≈ -0.356) | Tot ≈ -0.356 (Med ≈ -0.356) | Tournaments: The Great Office Onslaught - Sabato
+vs TheSunTitan               (#157) | 0-1 (w=0.00-1.00) | Loss ≈ 0.439 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.356 (Med ≈ -0.356) | Tot ≈ -0.356 (Med ≈ -0.356) | Tournaments: The Great Office Onslaught - Sabato
   Tournaments by impact (most -> least):
     - The Great Office Onslaught - Sabato: 0-1 (w=0.00-1.00) | Tot ≈ -0.356 (W ≈ 0.000, L ≈ -0.356)
 

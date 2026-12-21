@@ -1,22 +1,22 @@
 Report per Djekooo (#85)
-Ability: 6.5353
+Ability: 6.5286
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-2 (0.0%)
 Record vs Top 50 ITA: 0-2 (0.0%)
-Record vs Tutti: 6-4 (60.0%)
+Record vs Tutti: 3-2 (60.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Greed                     (#151) | 1-0 (w=2.00-0.00) | Loss ≈ 0.148 | Vitt Tot ≈ 0.143 (Med ≈ 0.072) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.143 (Med ≈ 0.072) | Tournaments: L'Arena Dei Pupi
+vs Greed                     (#152) | 1-0 (w=2.00-0.00) | Loss ≈ 0.148 | Vitt Tot ≈ 0.143 (Med ≈ 0.072) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.143 (Med ≈ 0.072) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
     - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.143 (W ≈ 0.143, L ≈ -0.000)
-vs Emerillion                (#204) | 1-0 (w=2.00-0.00) | Loss ≈ 0.023 | Vitt Tot ≈ 0.023 (Med ≈ 0.011) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.023 (Med ≈ 0.011) | Tournaments: L'Arena Dei Pupi
+vs Emerillion                (#205) | 1-0 (w=2.00-0.00) | Loss ≈ 0.023 | Vitt Tot ≈ 0.023 (Med ≈ 0.011) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.023 (Med ≈ 0.011) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
     - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.023 (W ≈ 0.023, L ≈ -0.000)
-vs Roxas81                   (#296) | 1-0 (w=2.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: L'Arena Dei Pupi
+vs Roxas81                   (#298) | 1-0 (w=2.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: L'Arena Dei Pupi
   Tournaments by impact (most -> least):
     - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
 vs RaffoBaffo                (#10) | 0-1 (w=0.00-2.00) | Loss ≈ 0.043 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.042 (Med ≈ -0.021) | Tot ≈ -0.042 (Med ≈ -0.021) | Tournaments: L'Arena Dei Pupi

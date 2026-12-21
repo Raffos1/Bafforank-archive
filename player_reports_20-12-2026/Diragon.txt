@@ -1,12 +1,12 @@
 Report per Diragon (#64) (#52)
-Ability: 7.2779
+Ability: 7.2705
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-2 (0.0%)
 Record vs Top 50 ITA: 6-10 (37.5%)
-Record vs Tutti: 66-36 (64.7%)
+Record vs Tutti: 33-18 (64.7%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
@@ -37,64 +37,64 @@ vs Mattroid                  (#96) | 1-0 (w=1.50-0.00) | Loss ≈ 0.491 | Vitt T
 vs Raffaele                  (#59) | 1-1 (w=1.00-1.00) | Loss ≈ 1.489 | Vitt Tot ≈ 0.656 (Med ≈ 0.656) | Sconf Tot ≈ -0.344 (Med ≈ -0.344) | Tot ≈ 0.313 (Med ≈ 0.156) | Tournaments: Toucan's Fight Club 31
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 31: 1-1 (w=1.00-1.00) | Tot ≈ 0.313 (W ≈ 0.656, L ≈ -0.344)
-vs genyo                     (#141) | 2-0 (w=3.20-0.00) | Loss ≈ 0.322 | Vitt Tot ≈ 0.307 (Med ≈ 0.096) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.307 (Med ≈ 0.096) | Tournaments: Milano Smash District - XMAS, Milano Smash District - XXXVI
+vs genyo                     (#142) | 2-0 (w=3.20-0.00) | Loss ≈ 0.322 | Vitt Tot ≈ 0.307 (Med ≈ 0.096) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.307 (Med ≈ 0.096) | Tournaments: Milano Smash District - XMAS, Milano Smash District - XXXVI
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.163 (W ≈ 0.163, L ≈ -0.000)
     - Milano Smash District - XMAS: 1-0 (w=1.50-0.00) | Tot ≈ 0.144 (W ≈ 0.144, L ≈ -0.000)
-vs Yggi                      (#130) | 1-0 (w=2.50-0.00) | Loss ≈ 0.313 | Vitt Tot ≈ 0.294 (Med ≈ 0.118) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.294 (Med ≈ 0.118) | Tournaments: Smash Masterclass 6
+vs Yggi                      (#131) | 1-0 (w=2.50-0.00) | Loss ≈ 0.313 | Vitt Tot ≈ 0.294 (Med ≈ 0.118) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.294 (Med ≈ 0.118) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.294 (W ≈ 0.294, L ≈ -0.000)
-vs Suor Genoveffa            (#136) | 1-0 (w=1.50-0.00) | Loss ≈ 0.177 | Vitt Tot ≈ 0.167 (Med ≈ 0.111) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.167 (Med ≈ 0.111) | Tournaments: Milano Smash District - XXXV
+vs Suor Genoveffa            (#137) | 1-0 (w=1.50-0.00) | Loss ≈ 0.177 | Vitt Tot ≈ 0.167 (Med ≈ 0.111) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.167 (Med ≈ 0.111) | Tournaments: Milano Smash District - XXXV
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXV: 1-0 (w=1.50-0.00) | Tot ≈ 0.167 (W ≈ 0.167, L ≈ -0.000)
-vs Greed                     (#151) | 1-0 (w=2.50-0.00) | Loss ≈ 0.166 | Vitt Tot ≈ 0.161 (Med ≈ 0.064) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.161 (Med ≈ 0.064) | Tournaments: Smash Masterclass 6
+vs Greed                     (#152) | 1-0 (w=2.50-0.00) | Loss ≈ 0.167 | Vitt Tot ≈ 0.161 (Med ≈ 0.064) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.161 (Med ≈ 0.064) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.161 (W ≈ 0.161, L ≈ -0.000)
-vs Ikleos                    (#166) | 2-0 (w=3.00-0.00) | Loss ≈ 0.116 | Vitt Tot ≈ 0.114 (Med ≈ 0.038) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.114 (Med ≈ 0.038) | Tournaments: Milano Smash District - XXXIV, Milano Smash District - XXXVII
+vs Ikleos                    (#167) | 2-0 (w=3.00-0.00) | Loss ≈ 0.116 | Vitt Tot ≈ 0.114 (Med ≈ 0.038) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.114 (Med ≈ 0.038) | Tournaments: Milano Smash District - XXXIV, Milano Smash District - XXXVII
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.057 (W ≈ 0.057, L ≈ -0.000)
     - Milano Smash District - XXXVII: 1-0 (w=1.50-0.00) | Tot ≈ 0.057 (W ≈ 0.057, L ≈ -0.000)
-vs Fede64                    (#123) | 1-0 (w=0.75-0.00) | Loss ≈ 0.112 | Vitt Tot ≈ 0.104 (Med ≈ 0.138) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.104 (Med ≈ 0.138) | Tournaments: Dehscension XLVI
+vs Fede64                    (#124) | 1-0 (w=0.75-0.00) | Loss ≈ 0.112 | Vitt Tot ≈ 0.104 (Med ≈ 0.138) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.104 (Med ≈ 0.138) | Tournaments: Dehscension XLVI
   Tournaments by impact (most -> least):
     - Dehscension XLVI: 1-0 (w=0.75-0.00) | Tot ≈ 0.104 (W ≈ 0.104, L ≈ -0.000)
-vs Holiday Ougi              (#134) | 1-0 (w=0.75-0.00) | Loss ≈ 0.090 | Vitt Tot ≈ 0.084 (Med ≈ 0.113) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.084 (Med ≈ 0.113) | Tournaments: Dehscension XLVI
+vs Holiday Ougi              (#135) | 1-0 (w=0.75-0.00) | Loss ≈ 0.090 | Vitt Tot ≈ 0.084 (Med ≈ 0.113) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.084 (Med ≈ 0.113) | Tournaments: Dehscension XLVI
   Tournaments by impact (most -> least):
     - Dehscension XLVI: 1-0 (w=0.75-0.00) | Tot ≈ 0.084 (W ≈ 0.084, L ≈ -0.000)
-vs Foxelby                   (#162) | 1-0 (w=1.50-0.00) | Loss ≈ 0.074 | Vitt Tot ≈ 0.072 (Med ≈ 0.048) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.072 (Med ≈ 0.048) | Tournaments: Milano Smash District - XXXV
+vs Foxelby                   (#163) | 1-0 (w=1.50-0.00) | Loss ≈ 0.074 | Vitt Tot ≈ 0.072 (Med ≈ 0.048) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.072 (Med ≈ 0.048) | Tournaments: Milano Smash District - XXXV
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXV: 1-0 (w=1.50-0.00) | Tot ≈ 0.072 (W ≈ 0.072, L ≈ -0.000)
-vs Xentor                    (#188) | 2-0 (w=3.20-0.00) | Loss ≈ 0.064 | Vitt Tot ≈ 0.063 (Med ≈ 0.020) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.063 (Med ≈ 0.020) | Tournaments: Milano Smash District - XXXIV, Milano Smash District - XXXVI
+vs Xentor                    (#189) | 2-0 (w=3.20-0.00) | Loss ≈ 0.064 | Vitt Tot ≈ 0.063 (Med ≈ 0.020) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.063 (Med ≈ 0.020) | Tournaments: Milano Smash District - XXXIV, Milano Smash District - XXXVI
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.034 (W ≈ 0.034, L ≈ -0.000)
     - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.030 (W ≈ 0.030, L ≈ -0.000)
-vs Señor Murder              (#212) | 1-0 (w=1.50-0.00) | Loss ≈ 0.012 | Vitt Tot ≈ 0.012 (Med ≈ 0.008) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.012 (Med ≈ 0.008) | Tournaments: Milano Smash District - XXXVII
+vs Señor Murder              (#215) | 1-0 (w=1.50-0.00) | Loss ≈ 0.012 | Vitt Tot ≈ 0.012 (Med ≈ 0.008) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.012 (Med ≈ 0.008) | Tournaments: Milano Smash District - XXXVII
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXVII: 1-0 (w=1.50-0.00) | Tot ≈ 0.012 (W ≈ 0.012, L ≈ -0.000)
-vs Dr. Ivo                   (#240) | 1-0 (w=1.50-0.00) | Loss ≈ 0.006 | Vitt Tot ≈ 0.006 (Med ≈ 0.004) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.006 (Med ≈ 0.004) | Tournaments: Milano Smash District - XXXV
+vs Dr. Ivo                   (#242) | 1-0 (w=1.50-0.00) | Loss ≈ 0.006 | Vitt Tot ≈ 0.006 (Med ≈ 0.004) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.006 (Med ≈ 0.004) | Tournaments: Milano Smash District - XXXV
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXV: 1-0 (w=1.50-0.00) | Tot ≈ 0.006 (W ≈ 0.006, L ≈ -0.000)
-vs Fratm空                    (#232) | 1-0 (w=1.00-0.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.005 (Med ≈ 0.005) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.005 (Med ≈ 0.005) | Tournaments: Toucan's Fight Club 31
+vs Fratm空                    (#234) | 1-0 (w=1.00-0.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.005 (Med ≈ 0.005) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.005 (Med ≈ 0.005) | Tournaments: Toucan's Fight Club 31
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 31: 1-0 (w=1.00-0.00) | Tot ≈ 0.005 (W ≈ 0.005, L ≈ -0.000)
-vs Clouddo                   (#253) | 1-0 (w=1.50-0.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.004 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.004 (Med ≈ 0.002) | Tournaments: Milano Smash District - XMAS
+vs Clouddo                   (#255) | 1-0 (w=1.50-0.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.004 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.004 (Med ≈ 0.002) | Tournaments: Milano Smash District - XMAS
   Tournaments by impact (most -> least):
     - Milano Smash District - XMAS: 1-0 (w=1.50-0.00) | Tot ≈ 0.004 (W ≈ 0.004, L ≈ -0.000)
-vs Ealot Van Zieks           (#285) | 1-0 (w=1.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Toucan's Fight Club 31
+vs Ealot Van Zieks           (#287) | 1-0 (w=1.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Toucan's Fight Club 31
   Tournaments by impact (most -> least):
     - Toucan's Fight Club 31: 1-0 (w=1.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs Entony                    (#313) | 1-0 (w=2.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Smash Masterclass 6
+vs Entony                    (#315) | 1-0 (w=2.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs Ixumy                     (#309) | 1-0 (w=1.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Genova Christmas Gauntlet 2026
+vs Ixumy                     (#311) | 1-0 (w=1.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Genova Christmas Gauntlet 2026
   Tournaments by impact (most -> least):
     - Genova Christmas Gauntlet 2026: 1-0 (w=1.50-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
-vs Merula                    (#345) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Dehscension XLVI
+vs Merula                    (#347) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Dehscension XLVI
   Tournaments by impact (most -> least):
     - Dehscension XLVI: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs 3rM4tt0                   (#466) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Milano Smash District - XXXVII
+vs 3rM4tt0                   (#468) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Milano Smash District - XXXVII
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXVII: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs Slowflake                 (#477) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Dehscension XLVI
+vs Slowflake                 (#479) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Dehscension XLVI
   Tournaments by impact (most -> least):
     - Dehscension XLVI: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Jigglypoly                (#16) | 0-1 (w=0.00-1.00) | Loss ≈ 0.071 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.068 (Med ≈ -0.068) | Tot ≈ -0.068 (Med ≈ -0.068) | Tournaments: Toucan's Fight Club 31
@@ -119,7 +119,7 @@ vs MIG                       (#63) | 0-1 (w=0.00-0.75) | Loss ≈ 0.508 | Vitt T
 vs Mettyu                    (#65) | 0-1 (w=0.00-1.50) | Loss ≈ 0.753 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.592 (Med ≈ -0.395) | Tot ≈ -0.592 (Med ≈ -0.395) | Tournaments: Genova Christmas Gauntlet 2026
   Tournaments by impact (most -> least):
     - Genova Christmas Gauntlet 2026: 0-1 (w=0.00-1.50) | Tot ≈ -0.592 (W ≈ 0.000, L ≈ -0.592)
-vs Ndrept                    (#165) | 1-1 (w=1.70-0.75) | Loss ≈ 2.448 | Vitt Tot ≈ 0.072 (Med ≈ 0.042) | Sconf Tot ≈ -0.718 (Med ≈ -0.958) | Tot ≈ -0.647 (Med ≈ -0.264) | Tournaments: Dehscension XLVI, Milano Smash District - XXXVI
+vs Ndrept                    (#166) | 1-1 (w=1.70-0.75) | Loss ≈ 2.448 | Vitt Tot ≈ 0.072 (Med ≈ 0.042) | Sconf Tot ≈ -0.718 (Med ≈ -0.958) | Tot ≈ -0.647 (Med ≈ -0.264) | Tournaments: Dehscension XLVI, Milano Smash District - XXXVI
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.072 (W ≈ 0.072, L ≈ -0.000)
     - Dehscension XLVI: 0-1 (w=0.00-0.75) | Tot ≈ -0.718 (W ≈ 0.000, L ≈ -0.718)
@@ -133,7 +133,7 @@ vs DpAndrew                  (#41) | 0-3 (w=0.00-4.50) | Loss ≈ 1.302 | Vitt T
 vs Tamenko                   (#77) | 0-2 (w=0.00-3.00) | Loss ≈ 2.864 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.845 (Med ≈ -0.615) | Tot ≈ -1.845 (Med ≈ -0.615) | Tournaments: Milano Smash District - XXXIV
   Tournaments by impact (most -> least):
     - Milano Smash District - XXXIV: 0-2 (w=0.00-3.00) | Tot ≈ -1.845 (W ≈ 0.000, L ≈ -1.845)
-vs DonCascone                (#190) | 0-1 (w=0.00-2.50) | Loss ≈ 10.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -2.454 (Med ≈ -0.982) | Tot ≈ -2.454 (Med ≈ -0.982) | Tournaments: Smash Masterclass 6
+vs DonCascone                (#191) | 0-1 (w=0.00-2.50) | Loss ≈ 10.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -2.454 (Med ≈ -0.982) | Tot ≈ -2.454 (Med ≈ -0.982) | Tournaments: Smash Masterclass 6
   Tournaments by impact (most -> least):
     - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -2.454 (W ≈ 0.000, L ≈ -2.454)
 

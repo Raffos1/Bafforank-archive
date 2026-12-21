@@ -1,28 +1,28 @@
-Report per ForzaPanino (#181)
-Ability: 3.4829
+Report per ForzaPanino (#182)
+Ability: 3.4761
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:
 ----------------------
 Record vs Top 20 ITA: 0-0 (0.0%)
 Record vs Top 50 ITA: 0-0 (0.0%)
-Record vs Tutti: 2-8 (20.0%)
+Record vs Tutti: 1-4 (20.0%)
 
 Head-to-Head dettagliati (modello Bradley-Terry):
 ------------------------------------------------------
-vs Ndrept                    (#165) | 1-0 (w=1.00-0.00) | Loss ≈ 0.921 | Vitt Tot ≈ 0.602 (Med ≈ 0.602) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.602 (Med ≈ 0.602) | Tournaments: Dehtour III
+vs Ndrept                    (#166) | 1-0 (w=1.00-0.00) | Loss ≈ 0.921 | Vitt Tot ≈ 0.602 (Med ≈ 0.602) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.602 (Med ≈ 0.602) | Tournaments: Dehtour III
   Tournaments by impact (most -> least):
     - Dehtour III: 1-0 (w=1.00-0.00) | Tot ≈ 0.602 (W ≈ 0.602, L ≈ -0.000)
 vs MIG                       (#63) | 0-1 (w=0.00-1.00) | Loss ≈ 0.028 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.027 (Med ≈ -0.027) | Tot ≈ -0.027 (Med ≈ -0.027) | Tournaments: Dehtour III
   Tournaments by impact (most -> least):
     - Dehtour III: 0-1 (w=0.00-1.00) | Tot ≈ -0.027 (W ≈ 0.000, L ≈ -0.027)
-vs Fede64                    (#123) | 0-1 (w=0.00-1.00) | Loss ≈ 0.166 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.153 (Med ≈ -0.153) | Tot ≈ -0.153 (Med ≈ -0.153) | Tournaments: Dehscension XLV
+vs Fede64                    (#124) | 0-1 (w=0.00-1.00) | Loss ≈ 0.166 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.153 (Med ≈ -0.153) | Tot ≈ -0.153 (Med ≈ -0.153) | Tournaments: Dehscension XLV
   Tournaments by impact (most -> least):
     - Dehscension XLV: 0-1 (w=0.00-1.00) | Tot ≈ -0.153 (W ≈ 0.000, L ≈ -0.153)
-vs Hell shake                (#127) | 0-1 (w=0.00-1.00) | Loss ≈ 0.173 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.159 (Med ≈ -0.159) | Tot ≈ -0.159 (Med ≈ -0.159) | Tournaments: Dehtour III
+vs Hell shake                (#128) | 0-1 (w=0.00-1.00) | Loss ≈ 0.173 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.159 (Med ≈ -0.159) | Tot ≈ -0.159 (Med ≈ -0.159) | Tournaments: Dehtour III
   Tournaments by impact (most -> least):
     - Dehtour III: 0-1 (w=0.00-1.00) | Tot ≈ -0.159 (W ≈ 0.000, L ≈ -0.159)
-vs Sig. Cell                 (#154) | 0-1 (w=0.00-1.00) | Loss ≈ 0.303 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.262 (Med ≈ -0.262) | Tot ≈ -0.262 (Med ≈ -0.262) | Tournaments: Dehscension XLV
+vs Sig. Cell                 (#155) | 0-1 (w=0.00-1.00) | Loss ≈ 0.303 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.262 (Med ≈ -0.262) | Tot ≈ -0.262 (Med ≈ -0.262) | Tournaments: Dehscension XLV
   Tournaments by impact (most -> least):
     - Dehscension XLV: 0-1 (w=0.00-1.00) | Tot ≈ -0.262 (W ≈ 0.000, L ≈ -0.262)
 
