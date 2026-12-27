@@ -1,5 +1,5 @@
 Report per ILoveBJs (#428)
-Ability: -5.8855
+Ability: -5.8856
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:

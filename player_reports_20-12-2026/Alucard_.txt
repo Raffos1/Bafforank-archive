@@ -1,5 +1,5 @@
 Report per Alucard_ (#518)
-Ability: -11.8665
+Ability: -11.8664
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:

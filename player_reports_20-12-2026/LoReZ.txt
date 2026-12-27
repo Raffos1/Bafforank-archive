@@ -1,5 +1,5 @@
 Report per LoReZ (#510)
-Ability: -10.6327
+Ability: -10.6328
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:

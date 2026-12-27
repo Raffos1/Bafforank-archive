@@ -1,5 +1,5 @@
 Report per Jix (#70) (#57)
-Ability: 7.0334
+Ability: 7.0335
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:

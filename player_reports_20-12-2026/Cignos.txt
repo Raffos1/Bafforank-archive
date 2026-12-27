@@ -1,5 +1,5 @@
 Report per Cignos (#448)
-Ability: -6.5236
+Ability: -6.5235
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:

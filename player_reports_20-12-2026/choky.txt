@@ -1,5 +1,5 @@
 Report per choky (#353)
-Ability: -2.5341
+Ability: -2.5340
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:

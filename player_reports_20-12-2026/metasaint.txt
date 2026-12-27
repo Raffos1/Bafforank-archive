@@ -1,5 +1,5 @@
 Report per metasaint (#329)
-Ability: -1.8674
+Ability: -1.8673
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:

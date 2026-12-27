@@ -1,5 +1,5 @@
 Report per Dav (#349)
-Ability: -2.4907
+Ability: -2.4908
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:

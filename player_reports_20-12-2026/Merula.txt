@@ -1,5 +1,5 @@
 Report per Merula (#347)
-Ability: -2.3888
+Ability: -2.3887
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:

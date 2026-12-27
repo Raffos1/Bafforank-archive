@@ -1,5 +1,5 @@
 Report per Fratm空 (#234) (#154)
-Ability: 1.8523
+Ability: 1.8524
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:

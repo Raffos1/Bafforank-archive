@@ -1,5 +1,5 @@
 Report per Relakiin (#355)
-Ability: -2.5531
+Ability: -2.5530
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:

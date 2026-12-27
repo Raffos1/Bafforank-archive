@@ -17,9 +17,14 @@ not committed; GitHub Actions builds and deploys it automatically on pushes to
 pages, with player names linking back to available profiles.
 Player profiles also include each matching historical placement from
 `progetto modifica psd/prev ranking.txt`, including honorable mentions.
-The homepage keeps dated `player_rankings DD MM YYYY.txt` snapshots, lets
-visitors switch between them, and shows movement against the preceding
-snapshot; the earliest available ranking has no movement indicators.
+The homepage keeps dated `player_rankings DD MM YYYY.txt` snapshots (including
+labeled editions such as `FINE SEASON`), lets visitors switch between them, and
+shows movement against the preceding snapshot; the earliest available ranking
+has no movement indicators.
+Player profiles also link to placements from the two final-season tournament
+standings when those events are not yet included in the player reports. Their
+participant counts are included in the final-season tournament totals without
+changing earlier ranking snapshots.
 Tournament CSVs in matrix form use their listed player order for placements,
 with played matches counted from non-zero head-to-head results.
 The Bafforank logo is used in the home and player headers and as the site

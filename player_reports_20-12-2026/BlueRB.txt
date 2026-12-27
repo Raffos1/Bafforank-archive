@@ -1,5 +1,5 @@
 Report per BlueRB (#382)
-Ability: -4.2786
+Ability: -4.2785
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:

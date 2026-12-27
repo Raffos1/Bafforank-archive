@@ -1,5 +1,5 @@
 Report per JackSbirrow (#344)
-Ability: -2.3322
+Ability: -2.3321
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:

@@ -1,5 +1,5 @@
 Report per Greg065 (#547)
-Ability: -24.0708
+Ability: -24.0709
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:

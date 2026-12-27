@@ -1,5 +1,5 @@
 Report per Generic Bonk (#525)
-Ability: -12.4421
+Ability: -12.4420
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:

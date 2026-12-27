@@ -14,13 +14,17 @@ import json
 import os
 import re
 
-FILE_NAME = "player_rankings 21 12 2026.txt"
+FILE_NAME = "player_rankings 27 12 2026 FINE SEASON.txt"
 REPORT_DIR = Path(__file__).with_name("player_reports_20-12-2026")
 CHARACTER_MAP_FILE = Path(__file__).with_name("progetto modifica psd") / "region_logo_map.py"
 CHARACTER_ICON_DIR = Path(__file__).with_name("characters")
 REGION_ICON_DIR = Path(__file__).with_name("progetto modifica psd") / "regioni"
 TOURNAMENT_ICON_DIR = Path(__file__).with_name("progetto modifica psd") / "icone"
 STANDINGS_DIR = Path(__file__).with_name("progetto modifica psd") / "standings"
+PROFILE_STANDINGS_ONLY_TOURNAMENTS = (
+	"Cariddi Smash Reboot ReScarponi Di Babbo Natale",
+	"Judikes Brawl XII",
+)
 PREVIOUS_RANKING_FILE = Path(__file__).with_name("progetto modifica psd") / "prev ranking.txt"
 BRAND_LOGO_FILE = Path(__file__).with_name("bafforank-logo.png")
 MAJOR_TOURNAMENTS = (
@@ -715,20 +719,58 @@ def opponent_link_markup(name, report_keys):
 def load_ranking_snapshots():
 	snapshots = []
 	for path in Path(__file__).parent.glob("player_rankings *.txt"):
-		match = re.fullmatch(r"player_rankings (\d{2} \d{2} \d{4})", path.stem)
+		match = re.fullmatch(r"player_rankings (\d{2} \d{2} \d{4})(?: (.+))?", path.stem)
 		if not match:
 			continue
 		ranking_date = datetime.strptime(match.group(1), "%d %m %Y").date()
+		date_label = ranking_date.strftime("%d/%m/%Y")
+		if match.group(2):
+			date_label = f"{date_label} - {match.group(2)}"
 		players = parse_data(path.read_text(encoding="utf-8-sig"))
 		for player in players:
 			player["comparison_keys"] = previous_ranking_name_keys(player["name"])
 		snapshots.append({
 			"date": ranking_date.isoformat(),
-			"date_label": ranking_date.strftime("%d/%m/%Y"),
+			"date_label": date_label,
 			"source": path.name,
 			"players": players,
 		})
-	return sorted(snapshots, key=lambda snapshot: snapshot["date"])
+	snapshots.sort(key=lambda snapshot: snapshot["date"])
+	if snapshots and snapshots[-1]["source"] == FILE_NAME:
+		all_standings = load_tournament_standings()
+		new_standings = []
+		for tournament_name in PROFILE_STANDINGS_ONLY_TOURNAMENTS:
+			event = all_standings.get(tournament_key(tournament_name))
+			if event is None:
+				raise FileNotFoundError(STANDINGS_DIR / f"{tournament_name}.csv")
+			new_standings.append(event["entries"])
+		for player in snapshots[-1]["players"]:
+			report_path = find_player_report(player["name"])
+			report_tournaments = (
+				parse_tournament_summary(report_path.read_text(encoding="utf-8-sig"))
+				if report_path else []
+			)
+			reported_keys = {
+				tournament_key(tournament["name"])
+				for tournament in report_tournaments
+			}
+			additional_tournaments = sum(
+				tournament_key(tournament_name) not in reported_keys
+				and standing_for_player(entries, player["name"]) is not None
+				for tournament_name, entries in zip(
+					PROFILE_STANDINGS_ONLY_TOURNAMENTS,
+					new_standings,
+				)
+			)
+			expected_tournaments = len(report_tournaments) + additional_tournaments
+			tournament_count = re.fullmatch(r"(\d+)(\*)?", player["tournaments"])
+			if tournament_count is None:
+				raise ValueError(f"Invalid tournament count for {player['name']!r}")
+			if expected_tournaments > int(tournament_count.group(1)):
+				player["tournaments"] = (
+					f"{expected_tournaments}{tournament_count.group(2) or ''}"
+				)
+	return snapshots
 
 
 def parse_tournament_summary(report_text):
@@ -828,6 +870,51 @@ def tournament_rows_html(tournaments, player_name):
 	return "".join(rows) or '<tr><td colspan="6" class="muted">Nessun torneo registrato.</td></tr>'
 
 
+def standings_only_tournaments_html(player_name, report_tournaments):
+	all_standings = load_tournament_standings()
+	reported_keys = {tournament_key(tournament["name"]) for tournament in report_tournaments}
+	rows = []
+	for tournament_name in PROFILE_STANDINGS_ONLY_TOURNAMENTS:
+		key = tournament_key(tournament_name)
+		if key in reported_keys:
+			continue
+		event = all_standings.get(key)
+		if event is None:
+			raise FileNotFoundError(STANDINGS_DIR / f"{tournament_name}.csv")
+		placing_result = standing_for_player(event["entries"], player_name)
+		if placing_result is None:
+			continue
+		icon_name = tournament_icon_for(tournament_name)
+		icon_html = (
+			f'<img class="tournament-row-icon" src="/tournament-icons/{quote(icon_name, safe="")}" '
+			f'alt="" loading="lazy">'
+			if icon_name else ""
+		)
+		tournament_href = html.escape(
+			tournament_detail_href(tournament_name, player_name),
+			quote=True,
+		)
+		rows.append(
+			"<tr>"
+			f'<td class="tournament-name-cell"><a class="tournament-link" href="{tournament_href}">'
+			f'{icon_html}<span>{html.escape(tournament_name)}</span></a></td>'
+			f'<td>{placing_result["matches"]}</td>'
+			f'<td class="{placing_css_class(placing_result["rank"])}">'
+			f'{ordinal_place(placing_result["rank"])}</td>'
+			"</tr>"
+		)
+	if not rows:
+		return ""
+	return (
+		'<section class="tournament-list standings-only-list">'
+		'<header class="tournament-list-heading"><h3>Piazzamenti nei nuovi tornei</h3>'
+		'<p>Dati standings; impatti non presenti nel report</p></header>'
+		'<div class="table-scroll"><table class="result-table tournament-table">'
+		'<thead><tr><th>Torneo</th><th>Set</th><th>Placing</th></tr></thead>'
+		f'<tbody>{"".join(rows)}</tbody></table></div></section>'
+	)
+
+
 def previous_rankings_markup(player_name):
 	rankings = previous_rankings_for_player(player_name)
 	if not rankings:
@@ -873,6 +960,10 @@ def render_player_page(player, report_text):
 		tournament_results,
 		key=lambda item: (item["absolute_impact"], item["signed_impact"]),
 		reverse=True,
+	)
+	standings_only_tournaments = standings_only_tournaments_html(
+		profile_name,
+		tournament_results,
 	)
 	region_html = ""
 	if player.get("region_icon"):
@@ -1020,10 +1111,11 @@ def render_player_page(player, report_text):
 		"__TOURNAMENT_COUNT__": str(len(tournament_results)),
 		"__TOURNAMENT_SIGNED_ROWS__": tournament_rows_html(tournaments_by_signed, profile_name),
 		"__TOURNAMENT_ABS_ROWS__": tournament_rows_html(tournaments_by_absolute, profile_name),
+		"__STANDINGS_ONLY_TOURNAMENTS__": standings_only_tournaments,
 		"__FULL_REPORT__": escaped_report,
 	}
 	page = re.sub(
-		r"__(?:PLAYER_AVATAR|PLAYER_TITLE|PREVIOUS_RANKINGS_NAV|PREVIOUS_RANKINGS|PLAYER_RANK|PLAYER_RATING|PLAYER_RATING_MARKER|PLAYER_STATS|AGGREGATE_CARDS|BEST_WINS|WORST_LOSSES|MAJOR_RESULTS|TOURNAMENT_HIGHLIGHTS|TOURNAMENT_COUNT|TOURNAMENT_SIGNED_ROWS|TOURNAMENT_ABS_ROWS|FULL_REPORT)__",
+		r"__(?:PLAYER_AVATAR|PLAYER_TITLE|PREVIOUS_RANKINGS_NAV|PREVIOUS_RANKINGS|PLAYER_RANK|PLAYER_RATING|PLAYER_RATING_MARKER|PLAYER_STATS|AGGREGATE_CARDS|BEST_WINS|WORST_LOSSES|MAJOR_RESULTS|TOURNAMENT_HIGHLIGHTS|TOURNAMENT_COUNT|TOURNAMENT_SIGNED_ROWS|TOURNAMENT_ABS_ROWS|STANDINGS_ONLY_TOURNAMENTS|FULL_REPORT)__",
 		lambda match: replacements[match.group(0)],
 		PLAYER_PAGE,
 	)
@@ -1225,7 +1317,7 @@ body{margin:0;background:radial-gradient(ellipse at 50% -18%,#20303b 0,transpare
 </style></head><body><main class="wrap">
 <header class="sitebar"><a class="back" href="/"><span aria-hidden="true">←</span> Torna alla classifica</a><a class="brand-home" href="/"><img class="brand-logo" src="/bafforank-logo.png" alt="Bafforank"><span class="brand">PLAYER INDEX<small>COMPETITIVE PLAYER DATA</small></span></a></header>
 <section class="profile-hero">
-<div class="identity"><div class="player-avatar">__PLAYER_AVATAR__</div><div class="identity-copy"><div class="eyebrow">Player profile · 14 dicembre 2026</div><h1 class="profile-title">__PLAYER_TITLE__</h1></div></div>
+<div class="identity"><div class="player-avatar">__PLAYER_AVATAR__</div><div class="identity-copy"><div class="eyebrow">Player profile · 27 dicembre 2026</div><h1 class="profile-title">__PLAYER_TITLE__</h1></div></div>
 <div class="hero-side"><div class="rank-chip"><span>Placement</span><strong>__PLAYER_RANK__</strong></div><div class="score-card"><span>Rating</span><strong>__PLAYER_RATING____PLAYER_RATING_MARKER__</strong></div></div>
 </section>
 <nav class="section-nav" aria-label="Sezioni profilo"><a href="#overview">Overview</a>__PREVIOUS_RANKINGS_NAV__<a href="#wins">Vittorie</a><a href="#losses">Sconfitte</a><a href="#majors">Major</a><a href="#tournaments">Tornei</a><a href="#full-report">Report completo</a></nav>
@@ -1237,6 +1329,7 @@ __PREVIOUS_RANKINGS__
 <section class="panel" id="tournaments"><header class="section-heading"><div><div class="eyebrow">Event history</div><h2>Rendimento nei tornei</h2></div><p>__TOURNAMENT_COUNT__ tornei nel report</p></header><div class="highlights">__TOURNAMENT_HIGHLIGHTS__</div><div class="tournament-lists">
 <section class="tournament-list"><header class="tournament-list-heading"><h3>Impatto firmato · dal migliore al peggiore</h3><p>Ordine per impatto netto</p></header><div class="table-scroll"><table class="result-table tournament-table"><thead><tr><th>Torneo</th><th>Record</th><th>Tier</th><th>Placing</th><th>Signed</th><th>Abs</th></tr></thead><tbody>__TOURNAMENT_SIGNED_ROWS__</tbody></table></div></section>
 <section class="tournament-list"><header class="tournament-list-heading"><h3>Impatto assoluto · dal maggiore al minore</h3><p>Ordine per volume totale dell'impatto</p></header><div class="table-scroll"><table class="result-table tournament-table"><thead><tr><th>Torneo</th><th>Record</th><th>Tier</th><th>Placing</th><th>Signed</th><th>Abs</th></tr></thead><tbody>__TOURNAMENT_ABS_ROWS__</tbody></table></div></section>
+__STANDINGS_ONLY_TOURNAMENTS__
 </div></section>
 <details class="panel report-panel" id="full-report"><summary>Report completo <span class="muted">Dati originali</span></summary><pre>__FULL_REPORT__</pre></details>
 </main></body></html>'''
@@ -1351,12 +1444,12 @@ class App(BaseHTTPRequestHandler):
 			body, kind = BRAND_LOGO_FILE.read_bytes(), "image/png"
 		elif path == "/player":
 			name = parse_qs(urlparse(self.path).query).get("name", [""])[0]
-			text = uploaded_text
-			if text is None:
-				candidates = [Path(__file__).with_name(FILE_NAME)]
-				found = next((p for p in candidates if p.is_file()), None)
-				text = found.read_text(encoding="utf-8-sig", errors="replace") if found else ""
-			player = next((item for item in parse_data(text) if item["name"] == name), None)
+			if uploaded_text is None:
+				rankings = load_ranking_snapshots()
+				players = rankings[-1]["players"] if rankings else []
+			else:
+				players = parse_data(uploaded_text)
+			player = next((item for item in players if item["name"] == name), None)
 			report_path = find_player_report(name)
 			if player is None or report_path is None:
 				self.send_error(404, "Player report not found")

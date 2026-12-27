@@ -1,5 +1,5 @@
 Report per Luci-Belmont (#446) (#218)
-Ability: -6.3882
+Ability: -6.3881
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:

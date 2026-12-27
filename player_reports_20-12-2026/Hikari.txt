@@ -1,5 +1,5 @@
 Report per Hikari (#544)
-Ability: -18.7466
+Ability: -18.7467
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:

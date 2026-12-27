@@ -1,5 +1,5 @@
 Report per Kappa. (#194)
-Ability: 2.9372
+Ability: 2.9373
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:

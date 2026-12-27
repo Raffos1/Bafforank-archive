@@ -1,5 +1,5 @@
 Report per Genarog (#134) (#96)
-Ability: 5.0201
+Ability: 5.0202
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:

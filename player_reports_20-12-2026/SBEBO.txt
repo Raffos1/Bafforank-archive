@@ -1,5 +1,5 @@
 Report per SBEBO (#209)
-Ability: 2.5231
+Ability: 2.5232
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:

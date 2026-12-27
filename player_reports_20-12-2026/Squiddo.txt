@@ -1,5 +1,5 @@
 Report per Squiddo (#454)
-Ability: -6.8187
+Ability: -6.8186
 Data head-to-head: 21-12-2026
 
 Statistiche Aggregate:

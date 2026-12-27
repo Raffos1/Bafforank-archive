@@ -63,7 +63,7 @@ vs GenericBonk               (#495) | 2-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt 
   Tournaments by impact (most -> least):
     - Puglia FGC - Round 14: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
     - Puglia FGC - Round 18: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
-vs chetter99                 (#528) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Puglia FGC - Round 17
+vs chetter99                 (#527) | 1-0 (w=0.75-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Puglia FGC - Round 17
   Tournaments by impact (most -> least):
     - Puglia FGC - Round 17: 1-0 (w=0.75-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
 vs Trejohn6 (US)             (#18.5) | 0-2 (w=0.00-1.50) | Loss ≈ 0.119 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.114 (Med ≈ -0.076) | Tot ≈ -0.114 (Med ≈ -0.076) | Tournaments: Puglia FGC - Round 13
