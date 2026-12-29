@@ -14,8 +14,8 @@ import json
 import os
 import re
 
-FILE_NAME = "player_rankings 27 12 2026 FINE SEASON.txt"
-REPORT_DIR = Path(__file__).with_name("player_reports_20-12-2026")
+FILE_NAME = "player_rankings 29 12 2026 FINE SEASON.txt"
+REPORT_DIR = Path(__file__).with_name("player_reports_29-12-2026")
 CHARACTER_MAP_FILE = Path(__file__).with_name("progetto modifica psd") / "region_logo_map.py"
 CHARACTER_ICON_DIR = Path(__file__).with_name("characters")
 REGION_ICON_DIR = Path(__file__).with_name("progetto modifica psd") / "regioni"
@@ -212,14 +212,21 @@ STANDING_NAME_ALIAS_GROUPS = (
 	("Cacca Dura", "Katai Unko", "硬いうんこ Katai Unko", "硬いうんこ"),
 	("StillEx", "Ex_IlLeone", "Ex_Castagnaro"),
 	("Phantom_D", "怪盗Ｄ"),
+	("Roxie", "Drapion"),
+	("geno2205", "genyo"),
+	("Trav", "Charlie Kirk"),
 	("Serra", "Gorgonserra"),
 	("Cadlyy", "4AVARELLO", "Pane Carasau", "LA BUBINA REVENGE 2"),
 	("Sparkyy", "| Sparkyy"),
 	("AlanFir3", "| AlanFir3"),
 	("ArrobAbgius", "ArrobAbgus"),
+	("MVarmata", "Nutty Professor", "Armata di Allah"),
 	("Mattyus", "Carlo Conti"),
-	("wally raccooon", "Valerio"),
+	("wally raccooon", "Carlo Conti"),
+	("Valerio", "wally raccooon"),
+	("Mettyu", "xMettyu"),
 	("Rekiroth", "Reki"),
+	("Totem", "pentol"),
 	("Skydago", "Bad Dreams"),
 	("Tamenko", "Diddyblud"),
 	("LionelBell", "Lionel Bell"),
@@ -833,12 +840,8 @@ def tournament_rows_html(tournaments, player_name):
 				(tournament["weighted_wins"] + tournament["weighted_losses"]) / total_sets,
 				2,
 			)
-			try:
-				tier = TOURNAMENT_WEIGHT_TIERS[set_weight]
-			except KeyError as error:
-				raise ValueError(
-					f"Unrecognized set weight {set_weight:.2f} in {tournament['name']}"
-				) from error
+			closest_weight = min(TOURNAMENT_WEIGHT_TIERS, key=lambda weight: abs(weight - set_weight))
+			tier = TOURNAMENT_WEIGHT_TIERS[closest_weight]
 		icon_name = tournament_icon_for(tournament["name"])
 		icon_html = (
 			f'<img class="tournament-row-icon" src="/tournament-icons/{quote(icon_name, safe="")}" '

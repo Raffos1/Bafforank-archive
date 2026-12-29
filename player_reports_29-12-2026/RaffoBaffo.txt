@@ -1,0 +1,124 @@
+Report per RaffoBaffo (#10) (#10)
+Ability: 10.1292
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 11-10 (52.4%)
+Record vs Top 50 ITA: 17-10 (63.0%)
+Record vs Tutti: 32-10 (76.2%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs GANDIX                    (#6) | 4-3 (w=6.00-4.50) | Loss ≈ 7.827 | Vitt Tot ≈ 3.624 (Med ≈ 0.604) | Sconf Tot ≈ -1.782 (Med ≈ -0.396) | Tot ≈ 1.843 (Med ≈ 0.176) | Tournaments: SUP#34 Spicy Ultimate Party, StraSmash #22, The Great Office Onslaught - Domenica
+  Tournaments by impact (most -> least):
+    - The Great Office Onslaught - Domenica: 2-1 (w=3.00-1.50) | Tot ≈ 1.218 (W ≈ 1.812, L ≈ -0.594)
+    - StraSmash #22: 1-0 (w=1.50-0.00) | Tot ≈ 0.906 (W ≈ 0.906, L ≈ -0.000)
+    - SUP#34 Spicy Ultimate Party: 1-2 (w=1.50-3.00) | Tot ≈ -0.282 (W ≈ 0.906, L ≈ -1.188)
+vs Ryng                      (#11) | 4-1 (w=5.00-1.00) | Loss ≈ 3.347 | Vitt Tot ≈ 1.890 (Med ≈ 0.378) | Sconf Tot ≈ -0.622 (Med ≈ -0.622) | Tot ≈ 1.268 (Med ≈ 0.211) | Tournaments: StraSmash #22, The Great Office Onslaught - Domenica, The Great Office Onslaught - Sabato
+  Tournaments by impact (most -> least):
+    - StraSmash #22: 1-0 (w=1.50-0.00) | Tot ≈ 0.567 (W ≈ 0.567, L ≈ -0.000)
+    - The Great Office Onslaught - Domenica: 1-0 (w=1.50-0.00) | Tot ≈ 0.567 (W ≈ 0.567, L ≈ -0.000)
+    - The Great Office Onslaught - Sabato: 2-1 (w=2.00-1.00) | Tot ≈ 0.134 (W ≈ 0.756, L ≈ -0.622)
+vs Paky                      (#8) | 1-0 (w=1.50-0.00) | Loss ≈ 1.329 | Vitt Tot ≈ 0.881 (Med ≈ 0.588) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.881 (Med ≈ 0.588) | Tournaments: StraSmash #22
+  Tournaments by impact (most -> least):
+    - StraSmash #22: 1-0 (w=1.50-0.00) | Tot ≈ 0.881 (W ≈ 0.881, L ≈ -0.000)
+vs firstbones                (#13) | 1-0 (w=1.50-0.00) | Loss ≈ 0.533 | Vitt Tot ≈ 0.449 (Med ≈ 0.299) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.449 (Med ≈ 0.299) | Tournaments: Next Level - Chapter 5
+  Tournaments by impact (most -> least):
+    - Next Level - Chapter 5: 1-0 (w=1.50-0.00) | Tot ≈ 0.449 (W ≈ 0.449, L ≈ -0.000)
+vs Bosco                     (#20) | 1-0 (w=1.50-0.00) | Loss ≈ 0.298 | Vitt Tot ≈ 0.270 (Med ≈ 0.180) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.270 (Med ≈ 0.180) | Tournaments: Next Level - Chapter 5
+  Tournaments by impact (most -> least):
+    - Next Level - Chapter 5: 1-0 (w=1.50-0.00) | Tot ≈ 0.270 (W ≈ 0.270, L ≈ -0.000)
+vs Ghendai                   (#24) | 1-0 (w=1.50-0.00) | Loss ≈ 0.253 | Vitt Tot ≈ 0.233 (Med ≈ 0.155) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.233 (Med ≈ 0.155) | Tournaments: Milano Smash District - XXXIV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.233 (W ≈ 0.233, L ≈ -0.000)
+vs Omega                     (#25) | 1-0 (w=1.00-0.00) | Loss ≈ 0.167 | Vitt Tot ≈ 0.154 (Med ≈ 0.154) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.154 (Med ≈ 0.154) | Tournaments: The Great Office Onslaught - Sabato
+  Tournaments by impact (most -> least):
+    - The Great Office Onslaught - Sabato: 1-0 (w=1.00-0.00) | Tot ≈ 0.154 (W ≈ 0.154, L ≈ -0.000)
+vs MVarmata                  (#48) | 2-0 (w=3.00-0.00) | Loss ≈ 0.151 | Vitt Tot ≈ 0.147 (Med ≈ 0.049) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.147 (Med ≈ 0.049) | Tournaments: SUP#34 Spicy Ultimate Party
+  Tournaments by impact (most -> least):
+    - SUP#34 Spicy Ultimate Party: 2-0 (w=3.00-0.00) | Tot ≈ 0.147 (W ≈ 0.147, L ≈ -0.000)
+vs Loewe                     (#56) | 1-0 (w=1.50-0.00) | Loss ≈ 0.055 | Vitt Tot ≈ 0.054 (Med ≈ 0.036) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.054 (Med ≈ 0.036) | Tournaments: Next Level - Chapter 5
+  Tournaments by impact (most -> least):
+    - Next Level - Chapter 5: 1-0 (w=1.50-0.00) | Tot ≈ 0.054 (W ≈ 0.054, L ≈ -0.000)
+vs Tamenko                   (#81) | 2-0 (w=3.00-0.00) | Loss ≈ 0.049 | Vitt Tot ≈ 0.049 (Med ≈ 0.016) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.049 (Med ≈ 0.016) | Tournaments: Milano Smash District - XXXIV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXIV: 2-0 (w=3.00-0.00) | Tot ≈ 0.049 (W ≈ 0.049, L ≈ -0.000)
+vs Djekooo                   (#86) | 1-0 (w=2.00-0.00) | Loss ≈ 0.043 | Vitt Tot ≈ 0.043 (Med ≈ 0.021) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.043 (Med ≈ 0.021) | Tournaments: L'Arena Dei Pupi
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.043 (W ≈ 0.043, L ≈ -0.000)
+vs Bafio                     (#50) | 1-0 (w=1.00-0.00) | Loss ≈ 0.043 | Vitt Tot ≈ 0.042 (Med ≈ 0.042) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.042 (Med ≈ 0.042) | Tournaments: The Great Office Onslaught - Sabato
+  Tournaments by impact (most -> least):
+    - The Great Office Onslaught - Sabato: 1-0 (w=1.00-0.00) | Tot ≈ 0.042 (W ≈ 0.042, L ≈ -0.000)
+vs Vingé                     (#79) | 1-0 (w=2.00-0.00) | Loss ≈ 0.035 | Vitt Tot ≈ 0.034 (Med ≈ 0.017) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.034 (Med ≈ 0.017) | Tournaments: L'Arena Dei Pupi
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.034 (W ≈ 0.034, L ≈ -0.000)
+vs Orochix                   (#72) | 1-0 (w=1.50-0.00) | Loss ≈ 0.030 | Vitt Tot ≈ 0.030 (Med ≈ 0.020) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.030 (Med ≈ 0.020) | Tournaments: The Great Office Onslaught - Domenica
+  Tournaments by impact (most -> least):
+    - The Great Office Onslaught - Domenica: 1-0 (w=1.50-0.00) | Tot ≈ 0.030 (W ≈ 0.030, L ≈ -0.000)
+vs genyo                     (#140) | 1-0 (w=1.50-0.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.004 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.004 (Med ≈ 0.003) | Tournaments: Milano Smash District - XXXIV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.004 (W ≈ 0.004, L ≈ -0.000)
+vs Tiger                     (#148) | 1-0 (w=1.50-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.002) | Tournaments: SUP#34 Spicy Ultimate Party
+  Tournaments by impact (most -> least):
+    - SUP#34 Spicy Ultimate Party: 1-0 (w=1.50-0.00) | Tot ≈ 0.003 (W ≈ 0.003, L ≈ -0.000)
+vs TheSunTitan               (#159) | 1-0 (w=1.50-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.002) | Tournaments: StraSmash #22
+  Tournaments by impact (most -> least):
+    - StraSmash #22: 1-0 (w=1.50-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
+vs Xentor                    (#188) | 1-0 (w=1.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Next Level - Chapter 5
+  Tournaments by impact (most -> least):
+    - Next Level - Chapter 5: 1-0 (w=1.50-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs Ale (Marche)              (#252) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: SUP#34 Spicy Ultimate Party
+  Tournaments by impact (most -> least):
+    - SUP#34 Spicy Ultimate Party: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Mongoose                  (#265) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: StraSmash #22
+  Tournaments by impact (most -> least):
+    - StraSmash #22: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs franceccio                (#267) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: The Great Office Onslaught - Domenica
+  Tournaments by impact (most -> least):
+    - The Great Office Onslaught - Domenica: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs micmiky                   (#282) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Milano Smash District - XXXIV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Toto                      (#329) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: The Great Office Onslaught - Sabato
+  Tournaments by impact (most -> least):
+    - The Great Office Onslaught - Sabato: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Tsuki                     (#361) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: L'Arena Dei Pupi
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Forze                     (#5) | 0-1 (w=0.00-2.00) | Loss ≈ 0.801 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.660 (Med ≈ -0.330) | Tot ≈ -0.660 (Med ≈ -0.330) | Tournaments: L'Arena Dei Pupi
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.660 (W ≈ 0.000, L ≈ -0.660)
+vs Shad                      (#7) | 0-2 (w=0.00-3.00) | Loss ≈ 1.649 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.268 (Med ≈ -0.423) | Tot ≈ -1.268 (Med ≈ -0.423) | Tournaments: Next Level - Chapter 5
+  Tournaments by impact (most -> least):
+    - Next Level - Chapter 5: 0-2 (w=0.00-3.00) | Tot ≈ -1.268 (W ≈ 0.000, L ≈ -1.268)
+vs Ben97                     (#18) | 0-1 (w=0.00-2.00) | Loss ≈ 3.119 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.579 (Med ≈ -0.790) | Tot ≈ -1.579 (Med ≈ -0.790) | Tournaments: L'Arena Dei Pupi
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -1.579 (W ≈ 0.000, L ≈ -1.579)
+vs Siron                     (#12) | 0-2 (w=0.00-3.00) | Loss ≈ 3.289 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.998 (Med ≈ -0.666) | Tot ≈ -1.998 (Med ≈ -0.666) | Tournaments: Milano Smash District - XXXIV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXIV: 0-2 (w=0.00-3.00) | Tot ≈ -1.998 (W ≈ 0.000, L ≈ -1.998)
+
+Tournament summary (by absolute impact):
+  - StraSmash #22: 5-0 (w=7.50-0.00) | Abs ≈ 2.357 | Signed ≈ 2.357
+  - L'Arena Dei Pupi: 3-2 (w=6.00-4.00) | Abs ≈ 2.316 | Signed ≈ -2.162
+  - Milano Smash District - XXXIV: 5-2 (w=7.50-3.00) | Abs ≈ 2.284 | Signed ≈ -1.712
+  - Next Level - Chapter 5: 4-2 (w=6.00-3.00) | Abs ≈ 2.042 | Signed ≈ -0.494
+  - The Great Office Onslaught - Domenica: 5-1 (w=7.50-1.50) | Abs ≈ 1.815 | Signed ≈ 1.815
+  - SUP#34 Spicy Ultimate Party: 5-2 (w=7.50-3.00) | Abs ≈ 0.432 | Signed ≈ -0.131
+  - The Great Office Onslaught - Sabato: 5-1 (w=5.00-1.00) | Abs ≈ 0.330 | Signed ≈ 0.330
+Total sets across tournaments: 42 | Total signed impact ≈ 0.002 | Total abs impact ≈ 11.576
+
+Tournaments by signed impact (best -> worst):
+  - StraSmash #22: 5-0 | Signed ≈ 2.357 | Abs ≈ 2.357
+  - The Great Office Onslaught - Domenica: 5-1 | Signed ≈ 1.815 | Abs ≈ 1.815
+  - The Great Office Onslaught - Sabato: 5-1 | Signed ≈ 0.330 | Abs ≈ 0.330
+  - SUP#34 Spicy Ultimate Party: 5-2 | Signed ≈ -0.131 | Abs ≈ 0.432
+  - Next Level - Chapter 5: 4-2 | Signed ≈ -0.494 | Abs ≈ 2.042
+  - Milano Smash District - XXXIV: 5-2 | Signed ≈ -1.712 | Abs ≈ 2.284
+  - L'Arena Dei Pupi: 3-2 | Signed ≈ -2.162 | Abs ≈ 2.316
+
+Quick summary:
+  - Most impactful (by Abs): StraSmash #22.csv -> 5-0 | Abs ≈ 2.357 | Signed ≈ 2.357
+  - Best tournament (by Signed): StraSmash #22.csv -> 5-0 | Signed ≈ 2.357 | Abs ≈ 2.357
+  - Worst tournament (by Signed): L'Arena Dei Pupi.csv -> 3-2 | Signed ≈ -2.162 | Abs ≈ 2.316

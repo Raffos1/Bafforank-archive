@@ -1,0 +1,36 @@
+Report per Tbird530 (#297)
+Ability: -0.8628
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-1 (0.0%)
+Record vs Tutti: 2-2 (50.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Azel                      (#317) | 1-0 (w=1.00-0.00) | Loss ≈ 0.264 | Vitt Tot ≈ 0.232 (Med ≈ 0.232) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.232 (Med ≈ 0.232) | Tournaments: Path to Glory 22
+  Tournaments by impact (most -> least):
+    - Path to Glory 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.232 (W ≈ 0.232, L ≈ -0.000)
+vs Matterhorn                (#325) | 1-0 (w=1.00-0.00) | Loss ≈ 0.196 | Vitt Tot ≈ 0.178 (Med ≈ 0.178) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.178 (Med ≈ 0.178) | Tournaments: Path to Glory 22
+  Tournaments by impact (most -> least):
+    - Path to Glory 22: 1-0 (w=1.00-0.00) | Tot ≈ 0.178 (W ≈ 0.178, L ≈ -0.000)
+vs Roxie                     (#26) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Path to Glory 22
+  Tournaments by impact (most -> least):
+    - Path to Glory 22: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Smeezy                    (#284) | 0-1 (w=0.00-1.00) | Loss ≈ 0.528 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.410 (Med ≈ -0.410) | Tot ≈ -0.410 (Med ≈ -0.410) | Tournaments: Path to Glory 22
+  Tournaments by impact (most -> least):
+    - Path to Glory 22: 0-1 (w=0.00-1.00) | Tot ≈ -0.410 (W ≈ 0.000, L ≈ -0.410)
+
+Tournament summary (by absolute impact):
+  - Path to Glory 22: 2-2 (w=2.00-2.00) | Abs ≈ 0.820 | Signed ≈ -0.000
+Total sets across tournaments: 4 | Total signed impact ≈ -0.000 | Total abs impact ≈ 0.820
+
+Tournaments by signed impact (best -> worst):
+  - Path to Glory 22: 2-2 | Signed ≈ -0.000 | Abs ≈ 0.820
+
+Quick summary:
+  - Most impactful (by Abs): Path to Glory 22.csv -> 2-2 | Abs ≈ 0.820 | Signed ≈ -0.000
+  - Best tournament (by Signed): Path to Glory 22.csv -> 2-2 | Signed ≈ -0.000 | Abs ≈ 0.820
+  - Worst tournament (by Signed): Path to Glory 22.csv -> 2-2 | Signed ≈ -0.000 | Abs ≈ 0.820

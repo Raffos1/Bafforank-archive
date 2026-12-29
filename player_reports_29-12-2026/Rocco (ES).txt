@@ -1,0 +1,45 @@
+Report per Rocco (ES) (#13.5)
+Ability: 9.2637
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 0-0 (0.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Sir Nacho (ES)            (#12.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.667 | Vitt Tot ≈ 0.487 (Med ≈ 0.487) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.487 (Med ≈ 0.487) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.487 (W ≈ 0.487, L ≈ -0.000)
+vs Dras (ES)                 (#16.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.472 | Vitt Tot ≈ 0.376 (Med ≈ 0.376) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.376 (Med ≈ 0.376) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.376 (W ≈ 0.376, L ≈ -0.000)
+vs Zelgius (ES)              (#23.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.293 | Vitt Tot ≈ 0.254 (Med ≈ 0.254) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.254 (Med ≈ 0.254) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.254 (W ≈ 0.254, L ≈ -0.000)
+vs JorgitoDetonator (ES)     (#204.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Kaminari (ES)             (#381.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Narf (ES)                 (#13.5) | 0-1 (w=0.00-1.00) | Loss ≈ 0.693 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.500 (Med ≈ -0.500) | Tot ≈ -0.500 (Med ≈ -0.500) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 0-1 (w=0.00-1.00) | Tot ≈ -0.500 (W ≈ 0.000, L ≈ -0.500)
+vs DAC power (ES)            (#17.5) | 0-1 (w=0.00-1.00) | Loss ≈ 0.953 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.615 (Med ≈ -0.615) | Tot ≈ -0.615 (Med ≈ -0.615) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 0-1 (w=0.00-1.00) | Tot ≈ -0.615 (W ≈ 0.000, L ≈ -0.615)
+
+Tournament summary (by absolute impact):
+  - Spanish C tiers: 5-2 (w=5.00-2.00) | Abs ≈ 2.231 | Signed ≈ 0.002
+Total sets across tournaments: 7 | Total signed impact ≈ 0.002 | Total abs impact ≈ 2.231
+
+Tournaments by signed impact (best -> worst):
+  - Spanish C tiers: 5-2 | Signed ≈ 0.002 | Abs ≈ 2.231
+
+Quick summary:
+  - Most impactful (by Abs): Spanish C tiers.csv -> 5-2 | Abs ≈ 2.231 | Signed ≈ 0.002
+  - Best tournament (by Signed): Spanish C tiers.csv -> 5-2 | Signed ≈ 0.002 | Abs ≈ 2.231
+  - Worst tournament (by Signed): Spanish C tiers.csv -> 5-2 | Signed ≈ 0.002 | Abs ≈ 2.231

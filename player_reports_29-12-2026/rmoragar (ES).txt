@@ -1,0 +1,35 @@
+Report per rmoragar (ES) (#55.5)
+Ability: 6.8478
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 0-0 (0.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Julious (ES)              (#56.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.682 | Vitt Tot ≈ 0.494 (Med ≈ 0.494) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.494 (Med ≈ 0.494) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.494 (W ≈ 0.494, L ≈ -0.000)
+vs MVL (ES)                  (#5.5) | 0-1 (w=0.00-1.00) | Loss ≈ 0.011 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.011 (Med ≈ -0.011) | Tot ≈ -0.011 (Med ≈ -0.011) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 0-1 (w=0.00-1.00) | Tot ≈ -0.011 (W ≈ 0.000, L ≈ -0.011)
+vs JupiNya (ES)              (#37.5) | 0-1 (w=0.00-1.70) | Loss ≈ 0.566 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.482 (Med ≈ -0.283) | Tot ≈ -0.482 (Med ≈ -0.283) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 0-1 (w=0.00-1.70) | Tot ≈ -0.482 (W ≈ 0.000, L ≈ -0.482)
+
+Tournament summary (by absolute impact):
+  - Spanish C tiers: 1-1 (w=1.00-1.00) | Abs ≈ 0.505 | Signed ≈ 0.483
+  - Trifulca Tropical 5: 0-1 (w=0.00-1.70) | Abs ≈ 0.482 | Signed ≈ -0.482
+Total sets across tournaments: 3 | Total signed impact ≈ 0.001 | Total abs impact ≈ 0.987
+
+Tournaments by signed impact (best -> worst):
+  - Spanish C tiers: 1-1 | Signed ≈ 0.483 | Abs ≈ 0.505
+  - Trifulca Tropical 5: 0-1 | Signed ≈ -0.482 | Abs ≈ 0.482
+
+Quick summary:
+  - Most impactful (by Abs): Spanish C tiers.csv -> 1-1 | Abs ≈ 0.505 | Signed ≈ 0.483
+  - Best tournament (by Signed): Spanish C tiers.csv -> 1-1 | Signed ≈ 0.483 | Abs ≈ 0.505
+  - Worst tournament (by Signed): Trifulca Tropical 5.csv -> 0-1 | Signed ≈ -0.482 | Abs ≈ 0.482

@@ -1,0 +1,61 @@
+Report per Burzof (#95) (#73)
+Ability: 5.4342
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-3 (0.0%)
+Record vs Tutti: 5-6 (45.5%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Extrick                   (#89) | 1-0 (w=2.20-0.00) | Loss ≈ 1.366 | Vitt Tot ≈ 1.018 (Med ≈ 0.463) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.018 (Med ≈ 0.463) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 1.018 (W ≈ 1.018, L ≈ -0.000)
+vs Phoenix                   (#106) | 1-0 (w=2.50-0.00) | Loss ≈ 1.066 | Vitt Tot ≈ 0.868 (Med ≈ 0.347) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.868 (Med ≈ 0.347) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.868 (W ≈ 0.868, L ≈ -0.000)
+vs Jungle                    (#139) | 1-0 (w=2.50-0.00) | Loss ≈ 0.461 | Vitt Tot ≈ 0.421 (Med ≈ 0.168) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.421 (Med ≈ 0.168) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.421 (W ≈ 0.421, L ≈ -0.000)
+vs LilSeba                   (#185) | 1-0 (w=2.20-0.00) | Loss ≈ 0.110 | Vitt Tot ≈ 0.107 (Med ≈ 0.049) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.107 (Med ≈ 0.049) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.107 (W ≈ 0.107, L ≈ -0.000)
+vs Kermit                    (#260) | 1-0 (w=1.70-0.00) | Loss ≈ 0.007 | Vitt Tot ≈ 0.007 (Med ≈ 0.004) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.007 (Med ≈ 0.004) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.007 (W ≈ 0.007, L ≈ -0.000)
+vs Ghendai                   (#24) | 0-1 (w=0.00-1.70) | Loss ≈ 0.115 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.111 (Med ≈ -0.066) | Tot ≈ -0.111 (Med ≈ -0.066) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.111 (W ≈ 0.000, L ≈ -0.111)
+vs Nigio (AT)                (#36.5) | 0-1 (w=0.00-2.50) | Loss ≈ 0.156 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.152 (Med ≈ -0.061) | Tot ≈ -0.152 (Med ≈ -0.061) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.152 (W ≈ 0.000, L ≈ -0.152)
+vs Pato                      (#49) | 0-1 (w=0.00-2.20) | Loss ≈ 0.379 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.348 (Med ≈ -0.158) | Tot ≈ -0.348 (Med ≈ -0.158) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -0.348 (W ≈ 0.000, L ≈ -0.348)
+vs MVarmata                  (#48) | 0-1 (w=0.00-2.20) | Loss ≈ 0.491 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.440 (Med ≈ -0.200) | Tot ≈ -0.440 (Med ≈ -0.200) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -0.440 (W ≈ 0.000, L ≈ -0.440)
+vs Fyze                      (#64) | 0-1 (w=0.00-1.70) | Loss ≈ 0.675 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.557 (Med ≈ -0.328) | Tot ≈ -0.557 (Med ≈ -0.328) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.557 (W ≈ 0.000, L ≈ -0.557)
+vs MIG                       (#71) | 0-1 (w=0.00-2.50) | Loss ≈ 0.981 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.812 (Med ≈ -0.325) | Tot ≈ -0.812 (Med ≈ -0.325) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.812 (W ≈ 0.000, L ≈ -0.812)
+
+Tournament summary (by absolute impact):
+  - Smash Masterclass 6: 2-2 (w=5.00-5.00) | Abs ≈ 2.252 | Signed ≈ 0.325
+  - Ducato Binding Blade: 2-2 (w=4.40-4.40) | Abs ≈ 1.912 | Signed ≈ 0.337
+  - Genova Summer Gauntlet: 1-2 (w=1.70-3.40) | Abs ≈ 0.675 | Signed ≈ -0.661
+Total sets across tournaments: 11 | Total signed impact ≈ 0.001 | Total abs impact ≈ 4.840
+
+Tournaments by signed impact (best -> worst):
+  - Ducato Binding Blade: 2-2 | Signed ≈ 0.337 | Abs ≈ 1.912
+  - Smash Masterclass 6: 2-2 | Signed ≈ 0.325 | Abs ≈ 2.252
+  - Genova Summer Gauntlet: 1-2 | Signed ≈ -0.661 | Abs ≈ 0.675
+
+Quick summary:
+  - Most impactful (by Abs): Smash Masterclass 6.csv -> 2-2 | Abs ≈ 2.252 | Signed ≈ 0.325
+  - Best tournament (by Signed): Ducato Binding Blade.csv -> 2-2 | Signed ≈ 0.337 | Abs ≈ 1.912
+  - Worst tournament (by Signed): Genova Summer Gauntlet.csv -> 1-2 | Signed ≈ -0.661 | Abs ≈ 0.675

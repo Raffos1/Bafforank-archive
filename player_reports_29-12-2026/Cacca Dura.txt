@@ -1,0 +1,110 @@
+Report per Cacca Dura (#53) (#46)
+Ability: 6.9296
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 1-6 (14.3%)
+Record vs Tutti: 19-12 (61.3%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs gafce (ES)                (#11.5) | 1-0 (w=1.70-0.00) | Loss ≈ 5.214 | Vitt Tot ≈ 1.621 (Med ≈ 0.953) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.621 (Med ≈ 0.953) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 1-0 (w=1.70-0.00) | Tot ≈ 1.621 (W ≈ 1.621, L ≈ -0.000)
+vs Ghendai                   (#24) | 1-1 (w=1.70-1.50) | Loss ≈ 2.897 | Vitt Tot ≈ 1.311 (Med ≈ 0.771) | Sconf Tot ≈ -0.343 (Med ≈ -0.229) | Tot ≈ 0.968 (Med ≈ 0.303) | Tournaments: Genova Christmas Gauntlet 2026, Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 1.311 (W ≈ 1.311, L ≈ -0.000)
+    - Genova Christmas Gauntlet 2026: 0-1 (w=0.00-1.50) | Tot ≈ -0.343 (W ≈ 0.000, L ≈ -0.343)
+vs FabioStraface (ES)        (#61.5) | 1-0 (w=1.70-0.00) | Loss ≈ 1.037 | Vitt Tot ≈ 0.776 (Med ≈ 0.457) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.776 (Med ≈ 0.457) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 1-0 (w=1.70-0.00) | Tot ≈ 0.776 (W ≈ 0.776, L ≈ -0.000)
+vs Mattyus                   (#80) | 1-0 (w=2.00-0.00) | Loss ≈ 0.734 | Vitt Tot ≈ 0.614 (Med ≈ 0.307) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.614 (Med ≈ 0.307) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.614 (W ≈ 0.614, L ≈ -0.000)
+vs Extrick                   (#89) | 1-0 (w=1.50-0.00) | Loss ≈ 0.278 | Vitt Tot ≈ 0.254 (Med ≈ 0.169) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.254 (Med ≈ 0.169) | Tournaments: Genova Christmas Gauntlet 2026
+  Tournaments by impact (most -> least):
+    - Genova Christmas Gauntlet 2026: 1-0 (w=1.50-0.00) | Tot ≈ 0.254 (W ≈ 0.254, L ≈ -0.000)
+vs Suor Genoveffa            (#136) | 1-0 (w=2.50-0.00) | Loss ≈ 0.153 | Vitt Tot ≈ 0.148 (Med ≈ 0.059) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.148 (Med ≈ 0.059) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.148 (W ≈ 0.148, L ≈ -0.000)
+vs Krya patata (GR)          (#132.5) | 2-0 (w=2.00-0.00) | Loss ≈ 0.133 | Vitt Tot ≈ 0.129 (Med ≈ 0.064) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.129 (Med ≈ 0.064) | Tournaments: Big Blue 15, Big Blue 18
+  Tournaments by impact (most -> least):
+    - Big Blue 15: 1-0 (w=1.00-0.00) | Tot ≈ 0.064 (W ≈ 0.064, L ≈ -0.000)
+    - Big Blue 18: 1-0 (w=1.00-0.00) | Tot ≈ 0.064 (W ≈ 0.064, L ≈ -0.000)
+vs KHS (GR)                  (#56.5) | 3-3 (w=3.00-3.00) | Loss ≈ 4.164 | Vitt Tot ≈ 1.559 (Med ≈ 0.520) | Sconf Tot ≈ -1.441 (Med ≈ -0.480) | Tot ≈ 0.118 (Med ≈ 0.020) | Tournaments: Big Blue 18, Limit Break 2026
+  Tournaments by impact (most -> least):
+    - Big Blue 18: 2-1 (w=2.00-1.00) | Tot ≈ 0.559 (W ≈ 1.039, L ≈ -0.480)
+    - Limit Break 2026: 1-2 (w=1.00-2.00) | Tot ≈ -0.441 (W ≈ 0.520, L ≈ -0.961)
+vs Greed                     (#154) | 1-0 (w=2.50-0.00) | Loss ≈ 0.084 | Vitt Tot ≈ 0.082 (Med ≈ 0.033) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.082 (Med ≈ 0.033) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.082 (W ≈ 0.082, L ≈ -0.000)
+vs Andreap                   (#172) | 1-0 (w=1.70-0.00) | Loss ≈ 0.036 | Vitt Tot ≈ 0.036 (Med ≈ 0.021) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.036 (Med ≈ 0.021) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.036 (W ≈ 0.036, L ≈ -0.000)
+vs RADU                      (#170) | 1-0 (w=1.50-0.00) | Loss ≈ 0.026 | Vitt Tot ≈ 0.026 (Med ≈ 0.017) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.026 (Med ≈ 0.017) | Tournaments: Genova Christmas Gauntlet 2026
+  Tournaments by impact (most -> least):
+    - Genova Christmas Gauntlet 2026: 1-0 (w=1.50-0.00) | Tot ≈ 0.026 (W ≈ 0.026, L ≈ -0.000)
+vs DonCascone                (#190) | 1-0 (w=2.50-0.00) | Loss ≈ 0.023 | Vitt Tot ≈ 0.023 (Med ≈ 0.009) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.023 (Med ≈ 0.009) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.023 (W ≈ 0.023, L ≈ -0.000)
+vs LilSeba                   (#185) | 1-0 (w=1.70-0.00) | Loss ≈ 0.020 | Vitt Tot ≈ 0.020 (Med ≈ 0.012) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.020 (Med ≈ 0.012) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.020 (W ≈ 0.020, L ≈ -0.000)
+vs doperman (GR)             (#339.5) | 2-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Big Blue 15
+  Tournaments by impact (most -> least):
+    - Big Blue 15: 2-0 (w=2.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Luci-Belmont              (#451) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Genova Christmas Gauntlet 2026
+  Tournaments by impact (most -> least):
+    - Genova Christmas Gauntlet 2026: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Xabi (ES)                 (#1.5) | 0-1 (w=0.00-1.70) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 0-1 (w=0.00-1.70) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Jigglypoly                (#17) | 0-1 (w=0.00-2.50) | Loss ≈ 0.418 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.385 (Med ≈ -0.154) | Tot ≈ -0.385 (Med ≈ -0.154) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.385 (W ≈ 0.000, L ≈ -0.385)
+vs Doki                      (#52) | 0-1 (w=0.00-1.50) | Loss ≈ 0.767 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.600 (Med ≈ -0.400) | Tot ≈ -0.600 (Med ≈ -0.400) | Tournaments: Genova Christmas Gauntlet 2026
+  Tournaments by impact (most -> least):
+    - Genova Christmas Gauntlet 2026: 0-1 (w=0.00-1.50) | Tot ≈ -0.600 (W ≈ 0.000, L ≈ -0.600)
+vs Midoriss                  (#27) | 0-1 (w=0.00-2.50) | Loss ≈ 0.730 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.633 (Med ≈ -0.253) | Tot ≈ -0.633 (Med ≈ -0.253) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.633 (W ≈ 0.000, L ≈ -0.633)
+vs Oshawott2206              (#35) | 0-1 (w=0.00-2.00) | Loss ≈ 0.856 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.696 (Med ≈ -0.348) | Tot ≈ -0.696 (Med ≈ -0.348) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.696 (W ≈ 0.000, L ≈ -0.696)
+vs Leagh                     (#37) | 0-1 (w=0.00-2.00) | Loss ≈ 0.872 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.707 (Med ≈ -0.353) | Tot ≈ -0.707 (Med ≈ -0.353) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.707 (W ≈ 0.000, L ≈ -0.707)
+vs Pato                      (#49) | 0-1 (w=0.00-1.70) | Loss ≈ 0.994 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.753 (Med ≈ -0.443) | Tot ≈ -0.753 (Med ≈ -0.443) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.753 (W ≈ 0.000, L ≈ -0.753)
+vs D.I.B.L.                  (#68) | 0-1 (w=0.00-1.70) | Loss ≈ 1.611 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.041 (Med ≈ -0.612) | Tot ≈ -1.041 (Med ≈ -0.612) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -1.041 (W ≈ 0.000, L ≈ -1.041)
+
+Tournament summary (by absolute impact):
+  - Genova Summer Gauntlet: 3-2 (w=5.10-3.40) | Abs ≈ 3.161 | Signed ≈ -0.427
+  - Trifulca Tropical 5: 2-1 (w=3.40-1.70) | Abs ≈ 2.397 | Signed ≈ 2.397
+  - Red Carpet 2026: 1-2 (w=2.00-4.00) | Abs ≈ 2.018 | Signed ≈ -0.789
+  - Smash Masterclass 6: 3-2 (w=7.50-5.00) | Abs ≈ 1.271 | Signed ≈ -0.763
+  - Genova Christmas Gauntlet 2026: 3-2 (w=4.50-3.00) | Abs ≈ 1.223 | Signed ≈ -0.664
+  - Big Blue 18: 3-1 (w=3.00-1.00) | Abs ≈ 0.624 | Signed ≈ 0.624
+  - Limit Break 2026: 1-2 (w=1.00-2.00) | Abs ≈ 0.441 | Signed ≈ -0.441
+  - Big Blue 15: 3-0 (w=3.00-0.00) | Abs ≈ 0.065 | Signed ≈ 0.065
+Total sets across tournaments: 31 | Total signed impact ≈ 0.001 | Total abs impact ≈ 11.199
+
+Tournaments by signed impact (best -> worst):
+  - Trifulca Tropical 5: 2-1 | Signed ≈ 2.397 | Abs ≈ 2.397
+  - Big Blue 18: 3-1 | Signed ≈ 0.624 | Abs ≈ 0.624
+  - Big Blue 15: 3-0 | Signed ≈ 0.065 | Abs ≈ 0.065
+  - Genova Summer Gauntlet: 3-2 | Signed ≈ -0.427 | Abs ≈ 3.161
+  - Limit Break 2026: 1-2 | Signed ≈ -0.441 | Abs ≈ 0.441
+  - Genova Christmas Gauntlet 2026: 3-2 | Signed ≈ -0.664 | Abs ≈ 1.223
+  - Smash Masterclass 6: 3-2 | Signed ≈ -0.763 | Abs ≈ 1.271
+  - Red Carpet 2026: 1-2 | Signed ≈ -0.789 | Abs ≈ 2.018
+
+Quick summary:
+  - Most impactful (by Abs): Genova Summer Gauntlet.csv -> 3-2 | Abs ≈ 3.161 | Signed ≈ -0.427
+  - Best tournament (by Signed): Trifulca Tropical 5.csv -> 2-1 | Signed ≈ 2.397 | Abs ≈ 2.397
+  - Worst tournament (by Signed): Red Carpet 2026.csv -> 1-2 | Signed ≈ -0.789 | Abs ≈ 2.018

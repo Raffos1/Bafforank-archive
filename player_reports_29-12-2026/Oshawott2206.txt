@@ -1,0 +1,145 @@
+Report per Oshawott2206 (#35) (#34)
+Ability: 7.8456
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 1-3 (25.0%)
+Record vs Top 50 ITA: 4-8 (33.3%)
+Record vs Tutti: 32-12 (72.7%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Ben97                     (#18) | 1-0 (w=2.50-0.00) | Loss ≈ 3.211 | Vitt Tot ≈ 1.808 (Med ≈ 0.723) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.808 (Med ≈ 0.723) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 1.808 (W ≈ 1.808, L ≈ -0.000)
+vs Midoriss                  (#27) | 1-0 (w=2.00-0.00) | Loss ≈ 1.892 | Vitt Tot ≈ 1.224 (Med ≈ 0.612) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.224 (Med ≈ 0.612) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 1.224 (W ≈ 1.224, L ≈ -0.000)
+vs Cacca Dura                (#53) | 1-0 (w=2.00-0.00) | Loss ≈ 0.856 | Vitt Tot ≈ 0.696 (Med ≈ 0.348) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.696 (Med ≈ 0.348) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.696 (W ≈ 0.696, L ≈ -0.000)
+vs Doki                      (#52) | 1-0 (w=1.50-0.00) | Loss ≈ 0.882 | Vitt Tot ≈ 0.667 (Med ≈ 0.444) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.667 (Med ≈ 0.444) | Tournaments: Genova Christmas Gauntlet 2026
+  Tournaments by impact (most -> least):
+    - Genova Christmas Gauntlet 2026: 1-0 (w=1.50-0.00) | Tot ≈ 0.667 (W ≈ 0.667, L ≈ -0.000)
+vs MIG                       (#71) | 3-0 (w=3.00-0.00) | Loss ≈ 0.699 | Vitt Tot ≈ 0.624 (Med ≈ 0.208) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.624 (Med ≈ 0.208) | Tournaments: Dehscension XLV, Dehscension XLVII, Dehtour III
+  Tournaments by impact (most -> least):
+    - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.208 (W ≈ 0.208, L ≈ -0.000)
+    - Dehscension XLVII: 1-0 (w=1.00-0.00) | Tot ≈ 0.208 (W ≈ 0.208, L ≈ -0.000)
+    - Dehtour III: 1-0 (w=1.00-0.00) | Tot ≈ 0.208 (W ≈ 0.208, L ≈ -0.000)
+vs Ven                       (#76) | 1-0 (w=2.00-0.00) | Loss ≈ 0.498 | Vitt Tot ≈ 0.440 (Med ≈ 0.220) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.440 (Med ≈ 0.220) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.440 (W ≈ 0.440, L ≈ -0.000)
+vs Mettyu                    (#63) | 1-0 (w=1.50-0.00) | Loss ≈ 0.505 | Vitt Tot ≈ 0.429 (Med ≈ 0.286) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.429 (Med ≈ 0.286) | Tournaments: Genova Christmas Gauntlet 2026
+  Tournaments by impact (most -> least):
+    - Genova Christmas Gauntlet 2026: 1-0 (w=1.50-0.00) | Tot ≈ 0.429 (W ≈ 0.429, L ≈ -0.000)
+vs Ragazzo Sam               (#93) | 2-0 (w=1.50-0.00) | Loss ≈ 0.195 | Vitt Tot ≈ 0.183 (Med ≈ 0.122) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.183 (Med ≈ 0.122) | Tournaments: Dehscension XLIV
+  Tournaments by impact (most -> least):
+    - Dehscension XLIV: 2-0 (w=1.50-0.00) | Tot ≈ 0.183 (W ≈ 0.183, L ≈ -0.000)
+vs Climax                    (#85) | 1-0 (w=1.00-0.00) | Loss ≈ 0.159 | Vitt Tot ≈ 0.147 (Med ≈ 0.147) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.147 (Med ≈ 0.147) | Tournaments: Dehtour III
+  Tournaments by impact (most -> least):
+    - Dehtour III: 1-0 (w=1.00-0.00) | Tot ≈ 0.147 (W ≈ 0.147, L ≈ -0.000)
+vs Tenma                     (#96) | 1-0 (w=1.00-0.00) | Loss ≈ 0.122 | Vitt Tot ≈ 0.115 (Med ≈ 0.115) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.115 (Med ≈ 0.115) | Tournaments: Dehtour III
+  Tournaments by impact (most -> least):
+    - Dehtour III: 1-0 (w=1.00-0.00) | Tot ≈ 0.115 (W ≈ 0.115, L ≈ -0.000)
+vs Zante                     (#141) | 1-0 (w=2.50-0.00) | Loss ≈ 0.072 | Vitt Tot ≈ 0.071 (Med ≈ 0.028) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.071 (Med ≈ 0.028) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.071 (W ≈ 0.071, L ≈ -0.000)
+vs Holiday Ougi              (#137) | 2-0 (w=1.75-0.00) | Loss ≈ 0.057 | Vitt Tot ≈ 0.056 (Med ≈ 0.032) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.056 (Med ≈ 0.032) | Tournaments: Dehscension XLVI, Dehtour III
+  Tournaments by impact (most -> least):
+    - Dehtour III: 1-0 (w=1.00-0.00) | Tot ≈ 0.032 (W ≈ 0.032, L ≈ -0.000)
+    - Dehscension XLVI: 1-0 (w=0.75-0.00) | Tot ≈ 0.024 (W ≈ 0.024, L ≈ -0.000)
+vs Suor Genoveffa            (#136) | 1-0 (w=1.50-0.00) | Loss ≈ 0.050 | Vitt Tot ≈ 0.049 (Med ≈ 0.033) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.049 (Med ≈ 0.033) | Tournaments: Genova Christmas Gauntlet 2026
+  Tournaments by impact (most -> least):
+    - Genova Christmas Gauntlet 2026: 1-0 (w=1.50-0.00) | Tot ≈ 0.049 (W ≈ 0.049, L ≈ -0.000)
+vs Hell shake                (#128) | 1-0 (w=1.00-0.00) | Loss ≈ 0.038 | Vitt Tot ≈ 0.038 (Med ≈ 0.038) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.038 (Med ≈ 0.038) | Tournaments: Dehscension XLVII
+  Tournaments by impact (most -> least):
+    - Dehscension XLVII: 1-0 (w=1.00-0.00) | Tot ≈ 0.038 (W ≈ 0.038, L ≈ -0.000)
+vs Dannykrueger              (#142) | 1-0 (w=1.00-0.00) | Loss ≈ 0.031 | Vitt Tot ≈ 0.030 (Med ≈ 0.030) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.030 (Med ≈ 0.030) | Tournaments: Dehscension XLV
+  Tournaments by impact (most -> least):
+    - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.030 (W ≈ 0.030, L ≈ -0.000)
+vs Sig. Cell                 (#158) | 1-0 (w=1.00-0.00) | Loss ≈ 0.021 | Vitt Tot ≈ 0.021 (Med ≈ 0.021) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.021 (Med ≈ 0.021) | Tournaments: Dehscension XLV
+  Tournaments by impact (most -> least):
+    - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.021 (W ≈ 0.021, L ≈ -0.000)
+vs Ndrept                    (#166) | 2-0 (w=1.50-0.00) | Loss ≈ 0.018 | Vitt Tot ≈ 0.017 (Med ≈ 0.012) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.017 (Med ≈ 0.012) | Tournaments: Dehscension XLIV
+  Tournaments by impact (most -> least):
+    - Dehscension XLIV: 2-0 (w=1.50-0.00) | Tot ≈ 0.017 (W ≈ 0.017, L ≈ -0.000)
+vs LilSeba                   (#185) | 1-0 (w=1.50-0.00) | Loss ≈ 0.010 | Vitt Tot ≈ 0.010 (Med ≈ 0.006) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.010 (Med ≈ 0.006) | Tournaments: Genova Christmas Gauntlet 2026
+  Tournaments by impact (most -> least):
+    - Genova Christmas Gauntlet 2026: 1-0 (w=1.50-0.00) | Tot ≈ 0.010 (W ≈ 0.010, L ≈ -0.000)
+vs DxK                       (#230) | 1-0 (w=0.75-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.002) | Tournaments: Dehscension XLIV
+  Tournaments by impact (most -> least):
+    - Dehscension XLIV: 1-0 (w=0.75-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs Lil Cate                  (#286) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Genova Christmas Gauntlet 2026
+  Tournaments by impact (most -> least):
+    - Genova Christmas Gauntlet 2026: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Famedoro                  (#312) | 1-0 (w=2.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Monikka                   (#471) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Dehtour III
+  Tournaments by impact (most -> least):
+    - Dehtour III: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Slowflake                 (#483) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Dehscension XLVII
+  Tournaments by impact (most -> least):
+    - Dehscension XLVII: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs y0lT                      (#4) | 0-1 (w=0.00-2.00) | Loss ≈ 0.052 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.051 (Med ≈ -0.026) | Tot ≈ -0.051 (Med ≈ -0.026) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.051 (W ≈ 0.000, L ≈ -0.051)
+vs GANDIX                    (#6) | 0-1 (w=0.00-2.50) | Loss ≈ 0.162 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.157 (Med ≈ -0.063) | Tot ≈ -0.157 (Med ≈ -0.063) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.157 (W ≈ 0.000, L ≈ -0.157)
+vs Fyze                      (#64) | 2-1 (w=2.00-0.75) | Loss ≈ 1.646 | Vitt Tot ≈ 0.412 (Med ≈ 0.206) | Sconf Tot ≈ -0.596 (Med ≈ -0.794) | Tot ≈ -0.184 (Med ≈ -0.067) | Tournaments: Dehscension XLVI, Dehscension XLVII
+  Tournaments by impact (most -> least):
+    - Dehscension XLVII: 2-0 (w=2.00-0.00) | Tot ≈ 0.412 (W ≈ 0.412, L ≈ -0.000)
+    - Dehscension XLVI: 0-1 (w=0.00-0.75) | Tot ≈ -0.596 (W ≈ 0.000, L ≈ -0.596)
+vs Siron                     (#12) | 0-1 (w=0.00-2.00) | Loss ≈ 0.370 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.338 (Med ≈ -0.169) | Tot ≈ -0.338 (Med ≈ -0.169) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.338 (W ≈ 0.000, L ≈ -0.338)
+vs Ghendai                   (#24) | 0-1 (w=0.00-1.50) | Loss ≈ 0.663 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.536 (Med ≈ -0.357) | Tot ≈ -0.536 (Med ≈ -0.357) | Tournaments: Genova Christmas Gauntlet 2026
+  Tournaments by impact (most -> least):
+    - Genova Christmas Gauntlet 2026: 0-1 (w=0.00-1.50) | Tot ≈ -0.536 (W ≈ 0.000, L ≈ -0.536)
+vs Diragon                   (#66) | 0-1 (w=0.00-0.75) | Loss ≈ 1.199 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.598 (Med ≈ -0.798) | Tot ≈ -0.598 (Med ≈ -0.798) | Tournaments: Dehscension XLVI
+  Tournaments by impact (most -> least):
+    - Dehscension XLVI: 0-1 (w=0.00-0.75) | Tot ≈ -0.598 (W ≈ 0.000, L ≈ -0.598)
+vs Picio                     (#22) | 1-3 (w=1.00-4.50) | Loss ≈ 2.933 | Vitt Tot ≈ 0.664 (Med ≈ 0.664) | Sconf Tot ≈ -1.511 (Med ≈ -0.336) | Tot ≈ -0.847 (Med ≈ -0.154) | Tournaments: Dehscension XLV, Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Dehscension XLV: 1-2 (w=1.00-2.00) | Tot ≈ -0.008 (W ≈ 0.664, L ≈ -0.672)
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.840 (W ≈ 0.000, L ≈ -0.840)
+vs DpAndrew                  (#41) | 0-1 (w=0.00-1.50) | Loss ≈ 1.289 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.865 (Med ≈ -0.577) | Tot ≈ -0.865 (Med ≈ -0.577) | Tournaments: Genova Christmas Gauntlet 2026
+  Tournaments by impact (most -> least):
+    - Genova Christmas Gauntlet 2026: 0-1 (w=0.00-1.50) | Tot ≈ -0.865 (W ≈ 0.000, L ≈ -0.865)
+vs Marty2000 (FR)            (#47.5) | 0-1 (w=0.00-2.20) | Loss ≈ 1.396 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.034 (Med ≈ -0.470) | Tot ≈ -1.034 (Med ≈ -0.470) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -1.034 (W ≈ 0.000, L ≈ -1.034)
+vs Phoenix                   (#106) | 1-1 (w=0.75-2.20) | Loss ≈ 6.135 | Vitt Tot ≈ 0.047 (Med ≈ 0.063) | Sconf Tot ≈ -2.062 (Med ≈ -0.937) | Tot ≈ -2.014 (Med ≈ -0.683) | Tournaments: Dehscension XLIV, Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Dehscension XLIV: 1-0 (w=0.75-0.00) | Tot ≈ 0.047 (W ≈ 0.047, L ≈ -0.000)
+    - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -2.062 (W ≈ 0.000, L ≈ -2.062)
+
+Tournament summary (by absolute impact):
+  - Ducato Binding Blade: 0-2 (w=0.00-4.40) | Abs ≈ 3.095 | Signed ≈ -3.095
+  - Smash Masterclass 6: 2-2 (w=5.00-5.00) | Abs ≈ 2.875 | Signed ≈ 0.882
+  - Red Carpet 2026: 4-2 (w=8.00-4.00) | Abs ≈ 2.750 | Signed ≈ 1.971
+  - Genova Christmas Gauntlet 2026: 5-2 (w=7.50-3.00) | Abs ≈ 2.554 | Signed ≈ -0.246
+  - Dehscension XLVI: 1-2 (w=0.75-1.50) | Abs ≈ 1.218 | Signed ≈ -1.170
+  - Dehscension XLVII: 5-0 (w=5.00-0.00) | Abs ≈ 0.657 | Signed ≈ 0.657
+  - Dehtour III: 5-0 (w=5.00-0.00) | Abs ≈ 0.502 | Signed ≈ 0.502
+  - Dehscension XLV: 4-2 (w=4.00-2.00) | Abs ≈ 0.267 | Signed ≈ 0.252
+  - Dehscension XLIV: 6-0 (w=4.50-0.00) | Abs ≈ 0.248 | Signed ≈ 0.248
+Total sets across tournaments: 44 | Total signed impact ≈ 0.002 | Total abs impact ≈ 14.167
+
+Tournaments by signed impact (best -> worst):
+  - Red Carpet 2026: 4-2 | Signed ≈ 1.971 | Abs ≈ 2.750
+  - Smash Masterclass 6: 2-2 | Signed ≈ 0.882 | Abs ≈ 2.875
+  - Dehscension XLVII: 5-0 | Signed ≈ 0.657 | Abs ≈ 0.657
+  - Dehtour III: 5-0 | Signed ≈ 0.502 | Abs ≈ 0.502
+  - Dehscension XLV: 4-2 | Signed ≈ 0.252 | Abs ≈ 0.267
+  - Dehscension XLIV: 6-0 | Signed ≈ 0.248 | Abs ≈ 0.248
+  - Genova Christmas Gauntlet 2026: 5-2 | Signed ≈ -0.246 | Abs ≈ 2.554
+  - Dehscension XLVI: 1-2 | Signed ≈ -1.170 | Abs ≈ 1.218
+  - Ducato Binding Blade: 0-2 | Signed ≈ -3.095 | Abs ≈ 3.095
+
+Quick summary:
+  - Most impactful (by Abs): Ducato Binding Blade.csv -> 0-2 | Abs ≈ 3.095 | Signed ≈ -3.095
+  - Best tournament (by Signed): Red Carpet 2026.csv -> 4-2 | Signed ≈ 1.971 | Abs ≈ 2.750
+  - Worst tournament (by Signed): Ducato Binding Blade.csv -> 0-2 | Signed ≈ -3.095 | Abs ≈ 3.095

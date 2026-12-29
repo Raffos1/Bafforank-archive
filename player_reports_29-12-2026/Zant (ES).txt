@@ -1,0 +1,33 @@
+Report per Zant (ES) (#48.5)
+Ability: 7.0430
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 0-0 (0.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Otrebor                   (#33) | 1-0 (w=1.70-0.00) | Loss ≈ 1.318 | Vitt Tot ≈ 0.917 (Med ≈ 0.539) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.917 (Med ≈ 0.539) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 1-0 (w=1.70-0.00) | Tot ≈ 0.917 (W ≈ 0.917, L ≈ -0.000)
+vs Raarchyor (FR)            (#2.5) | 0-1 (w=0.00-1.70) | Loss ≈ 0.016 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.016 (Med ≈ -0.009) | Tot ≈ -0.016 (Med ≈ -0.009) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 0-1 (w=0.00-1.70) | Tot ≈ -0.016 (W ≈ 0.000, L ≈ -0.016)
+vs Francyyy                  (#40) | 0-1 (w=0.00-1.70) | Loss ≈ 1.281 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.900 (Med ≈ -0.529) | Tot ≈ -0.900 (Med ≈ -0.529) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 0-1 (w=0.00-1.70) | Tot ≈ -0.900 (W ≈ 0.000, L ≈ -0.900)
+
+Tournament summary (by absolute impact):
+  - Trifulca Tropical 5: 1-2 (w=1.70-3.40) | Abs ≈ 1.833 | Signed ≈ 0.002
+Total sets across tournaments: 3 | Total signed impact ≈ 0.002 | Total abs impact ≈ 1.833
+
+Tournaments by signed impact (best -> worst):
+  - Trifulca Tropical 5: 1-2 | Signed ≈ 0.002 | Abs ≈ 1.833
+
+Quick summary:
+  - Most impactful (by Abs): Trifulca Tropical 5.csv -> 1-2 | Abs ≈ 1.833 | Signed ≈ 0.002
+  - Best tournament (by Signed): Trifulca Tropical 5.csv -> 1-2 | Signed ≈ 0.002 | Abs ≈ 1.833
+  - Worst tournament (by Signed): Trifulca Tropical 5.csv -> 1-2 | Signed ≈ 0.002 | Abs ≈ 1.833

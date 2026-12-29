@@ -1,0 +1,36 @@
+Report per Kirb0 (UK) (#0.5)
+Ability: 22.3125
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 0-0 (0.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs M4E                       (#1) | 1-0 (w=1.70-0.00) | Loss ≈ 0.007 | Vitt Tot ≈ 0.007 (Med ≈ 0.004) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.007 (Med ≈ 0.004) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 1-0 (w=1.70-0.00) | Tot ≈ 0.007 (W ≈ 0.007, L ≈ -0.000)
+vs Réhann (FR)               (#1.5) | 1-0 (w=1.70-0.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.004 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.004 (Med ≈ 0.002) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 1-0 (w=1.70-0.00) | Tot ≈ 0.004 (W ≈ 0.004, L ≈ -0.000)
+vs Paquito (ES)              (#10.5) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Sisqui (ES)               (#0.5) | 0-2 (w=0.00-3.40) | Loss ≈ 0.006 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.006 (Med ≈ -0.002) | Tot ≈ -0.006 (Med ≈ -0.002) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 0-2 (w=0.00-3.40) | Tot ≈ -0.006 (W ≈ 0.000, L ≈ -0.006)
+
+Tournament summary (by absolute impact):
+  - Trifulca Tropical 5: 3-2 (w=5.10-3.40) | Abs ≈ 0.017 | Signed ≈ 0.005
+Total sets across tournaments: 5 | Total signed impact ≈ 0.005 | Total abs impact ≈ 0.017
+
+Tournaments by signed impact (best -> worst):
+  - Trifulca Tropical 5: 3-2 | Signed ≈ 0.005 | Abs ≈ 0.017
+
+Quick summary:
+  - Most impactful (by Abs): Trifulca Tropical 5.csv -> 3-2 | Abs ≈ 0.017 | Signed ≈ 0.005
+  - Best tournament (by Signed): Trifulca Tropical 5.csv -> 3-2 | Signed ≈ 0.005 | Abs ≈ 0.017
+  - Worst tournament (by Signed): Trifulca Tropical 5.csv -> 3-2 | Signed ≈ 0.005 | Abs ≈ 0.017

@@ -1,0 +1,84 @@
+Report per eltonif79 (ES) (#4.5)
+Ability: 11.1776
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 0-0 (0.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Azalea (UK)               (#2.5) | 1-0 (w=2.00-0.00) | Loss ≈ 1.935 | Vitt Tot ≈ 1.240 (Med ≈ 0.620) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.240 (Med ≈ 0.620) | Tournaments: Clashmania 2026
+  Tournaments by impact (most -> least):
+    - Clashmania 2026: 1-0 (w=2.00-0.00) | Tot ≈ 1.240 (W ≈ 1.240, L ≈ -0.000)
+vs MVL (ES)                  (#5.5) | 2-0 (w=2.00-0.00) | Loss ≈ 1.353 | Vitt Tot ≈ 0.983 (Med ≈ 0.491) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.983 (Med ≈ 0.491) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 2-0 (w=2.00-0.00) | Tot ≈ 0.983 (W ≈ 0.983, L ≈ -0.000)
+vs Paquito (ES)              (#10.5) | 2-0 (w=2.70-0.00) | Loss ≈ 0.820 | Vitt Tot ≈ 0.707 (Med ≈ 0.262) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.707 (Med ≈ 0.262) | Tournaments: Spanish C tiers, Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 1-0 (w=1.70-0.00) | Tot ≈ 0.445 (W ≈ 0.445, L ≈ -0.000)
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.262 (W ≈ 0.262, L ≈ -0.000)
+vs YunaLaPuffa (ES)          (#5.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.510 | Vitt Tot ≈ 0.400 (Med ≈ 0.400) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.400 (Med ≈ 0.400) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.400 (W ≈ 0.400, L ≈ -0.000)
+vs AndresFn (ES)             (#11.5) | 1-0 (w=1.70-0.00) | Loss ≈ 0.348 | Vitt Tot ≈ 0.314 (Med ≈ 0.185) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.314 (Med ≈ 0.185) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 1-0 (w=1.70-0.00) | Tot ≈ 0.314 (W ≈ 0.314, L ≈ -0.000)
+vs Narf (ES)                 (#13.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.164 | Vitt Tot ≈ 0.151 (Med ≈ 0.151) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.151 (Med ≈ 0.151) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.151 (W ≈ 0.151, L ≈ -0.000)
+vs EvilYaka (ES)             (#15.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.128 | Vitt Tot ≈ 0.120 (Med ≈ 0.120) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.120 (Med ≈ 0.120) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.120 (W ≈ 0.120, L ≈ -0.000)
+vs bertoleo                  (#16) | 1-0 (w=1.70-0.00) | Loss ≈ 0.094 | Vitt Tot ≈ 0.092 (Med ≈ 0.054) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.092 (Med ≈ 0.054) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 1-0 (w=1.70-0.00) | Tot ≈ 0.092 (W ≈ 0.092, L ≈ -0.000)
+vs Owdy btw (FR)             (#19.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.085 | Vitt Tot ≈ 0.082 (Med ≈ 0.082) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.082 (Med ≈ 0.082) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.082 (W ≈ 0.082, L ≈ -0.000)
+vs JupiNya (ES)              (#37.5) | 2-0 (w=2.00-0.00) | Loss ≈ 0.054 | Vitt Tot ≈ 0.053 (Med ≈ 0.027) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.053 (Med ≈ 0.027) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 2-0 (w=2.00-0.00) | Tot ≈ 0.053 (W ≈ 0.053, L ≈ -0.000)
+vs Raptor (ES)               (#28.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.045 | Vitt Tot ≈ 0.044 (Med ≈ 0.044) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.044 (Med ≈ 0.044) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.044 (W ≈ 0.044, L ≈ -0.000)
+vs Mischmisch (ES)           (#47.5) | 1-0 (w=1.70-0.00) | Loss ≈ 0.032 | Vitt Tot ≈ 0.032 (Med ≈ 0.019) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.032 (Med ≈ 0.019) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 1-0 (w=1.70-0.00) | Tot ≈ 0.032 (W ≈ 0.032, L ≈ -0.000)
+vs Nub (ES)                  (#202.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Vidad (ES)                (#1.5) | 0-2 (w=0.00-2.70) | Loss ≈ 0.310 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.293 (Med ≈ -0.108) | Tot ≈ -0.293 (Med ≈ -0.108) | Tournaments: Spanish C tiers, Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 0-1 (w=0.00-1.00) | Tot ≈ -0.108 (W ≈ 0.000, L ≈ -0.108)
+    - Trifulca Tropical 5: 0-1 (w=0.00-1.70) | Tot ≈ -0.184 (W ≈ 0.000, L ≈ -0.184)
+vs Age (ES)                  (#10.5) | 1-1 (w=1.00-1.00) | Loss ≈ 1.715 | Vitt Tot ≈ 0.235 (Med ≈ 0.235) | Sconf Tot ≈ -0.765 (Med ≈ -0.765) | Tot ≈ -0.529 (Med ≈ -0.265) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-1 (w=1.00-1.00) | Tot ≈ -0.529 (W ≈ 0.235, L ≈ -0.765)
+vs Dras (ES)                 (#16.5) | 0-1 (w=0.00-1.00) | Loss ≈ 2.332 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.903 (Med ≈ -0.903) | Tot ≈ -0.903 (Med ≈ -0.903) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 0-1 (w=0.00-1.00) | Tot ≈ -0.903 (W ≈ 0.000, L ≈ -0.903)
+vs Utop-ian (ES)             (#4.5) | 0-2 (w=0.00-2.00) | Loss ≈ 1.479 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.045 (Med ≈ -0.523) | Tot ≈ -1.045 (Med ≈ -0.523) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 0-2 (w=0.00-2.00) | Tot ≈ -1.045 (W ≈ 0.000, L ≈ -1.045)
+vs Tachyon (ES)              (#11.5) | 0-1 (w=0.00-1.70) | Loss ≈ 3.229 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.446 (Med ≈ -0.850) | Tot ≈ -1.446 (Med ≈ -0.850) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 0-1 (w=0.00-1.70) | Tot ≈ -1.446 (W ≈ 0.000, L ≈ -1.446)
+
+Tournament summary (by absolute impact):
+  - Spanish C tiers: 12-5 (w=12.00-5.00) | Abs ≈ 4.681 | Signed ≈ -0.491
+  - Trifulca Tropical 5: 4-2 (w=6.80-3.40) | Abs ≈ 2.514 | Signed ≈ -0.746
+  - Clashmania 2026: 1-0 (w=2.00-0.00) | Abs ≈ 1.240 | Signed ≈ 1.240
+Total sets across tournaments: 24 | Total signed impact ≈ 0.002 | Total abs impact ≈ 8.434
+
+Tournaments by signed impact (best -> worst):
+  - Clashmania 2026: 1-0 | Signed ≈ 1.240 | Abs ≈ 1.240
+  - Spanish C tiers: 12-5 | Signed ≈ -0.491 | Abs ≈ 4.681
+  - Trifulca Tropical 5: 4-2 | Signed ≈ -0.746 | Abs ≈ 2.514
+
+Quick summary:
+  - Most impactful (by Abs): Spanish C tiers.csv -> 12-5 | Abs ≈ 4.681 | Signed ≈ -0.491
+  - Best tournament (by Signed): Clashmania 2026.csv -> 1-0 | Signed ≈ 1.240 | Abs ≈ 1.240
+  - Worst tournament (by Signed): Trifulca Tropical 5.csv -> 4-2 | Signed ≈ -0.746 | Abs ≈ 2.514

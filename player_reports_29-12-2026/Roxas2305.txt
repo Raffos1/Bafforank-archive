@@ -1,0 +1,73 @@
+Report per Roxas2305 (#123) (#90)
+Ability: 4.4894
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 0-2 (0.0%)
+Record vs Tutti: 10-6 (62.5%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Jungle                    (#139) | 1-0 (w=2.20-0.00) | Loss ≈ 0.968 | Vitt Tot ≈ 0.783 (Med ≈ 0.356) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.783 (Med ≈ 0.356) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.783 (W ≈ 0.783, L ≈ -0.000)
+vs MisterVreo                (#132) | 1-0 (w=1.00-0.00) | Loss ≈ 0.608 | Vitt Tot ≈ 0.456 (Med ≈ 0.456) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.456 (Med ≈ 0.456) | Tournaments: Victory Road 43
+  Tournaments by impact (most -> least):
+    - Victory Road 43: 1-0 (w=1.00-0.00) | Tot ≈ 0.456 (W ≈ 0.456, L ≈ -0.000)
+vs Sparkyy                   (#151) | 1-0 (w=1.00-0.00) | Loss ≈ 0.421 | Vitt Tot ≈ 0.344 (Med ≈ 0.344) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.344 (Med ≈ 0.344) | Tournaments: Victory Road 43
+  Tournaments by impact (most -> least):
+    - Victory Road 43: 1-0 (w=1.00-0.00) | Tot ≈ 0.344 (W ≈ 0.344, L ≈ -0.000)
+vs Draglen                   (#155) | 1-0 (w=1.00-0.00) | Loss ≈ 0.329 | Vitt Tot ≈ 0.281 (Med ≈ 0.281) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.281 (Med ≈ 0.281) | Tournaments: Victory Road 43
+  Tournaments by impact (most -> least):
+    - Victory Road 43: 1-0 (w=1.00-0.00) | Tot ≈ 0.281 (W ≈ 0.281, L ≈ -0.000)
+vs Xentor                    (#188) | 1-0 (w=1.00-0.00) | Loss ≈ 0.110 | Vitt Tot ≈ 0.104 (Med ≈ 0.104) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.104 (Med ≈ 0.104) | Tournaments: Victory Road 43
+  Tournaments by impact (most -> least):
+    - Victory Road 43: 1-0 (w=1.00-0.00) | Tot ≈ 0.104 (W ≈ 0.104, L ≈ -0.000)
+vs Pizzayolo                 (#225) | 1-0 (w=2.20-0.00) | Loss ≈ 0.078 | Vitt Tot ≈ 0.077 (Med ≈ 0.035) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.077 (Med ≈ 0.035) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 1-0 (w=2.20-0.00) | Tot ≈ 0.077 (W ≈ 0.077, L ≈ -0.000)
+vs Olaf                      (#114) | 1-1 (w=1.00-1.00) | Loss ≈ 1.391 | Vitt Tot ≈ 0.534 (Med ≈ 0.534) | Sconf Tot ≈ -0.466 (Med ≈ -0.466) | Tot ≈ 0.069 (Med ≈ 0.034) | Tournaments: Victory Road 43
+  Tournaments by impact (most -> least):
+    - Victory Road 43: 1-1 (w=1.00-1.00) | Tot ≈ 0.069 (W ≈ 0.534, L ≈ -0.466)
+vs b00gard                   (#220) | 1-0 (w=1.00-0.00) | Loss ≈ 0.042 | Vitt Tot ≈ 0.041 (Med ≈ 0.041) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.041 (Med ≈ 0.041) | Tournaments: Victory Road 43
+  Tournaments by impact (most -> least):
+    - Victory Road 43: 1-0 (w=1.00-0.00) | Tot ≈ 0.041 (W ≈ 0.041, L ≈ -0.000)
+vs ErenSans99                (#298) | 1-0 (w=2.50-0.00) | Loss ≈ 0.008 | Vitt Tot ≈ 0.008 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.008 (Med ≈ 0.003) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.008 (W ≈ 0.008, L ≈ -0.000)
+vs bingus                    (#406) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Victory Road 43
+  Tournaments by impact (most -> least):
+    - Victory Road 43: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs firstbones                (#13) | 0-1 (w=0.00-1.00) | Loss ≈ 0.011 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.011 (Med ≈ -0.011) | Tot ≈ -0.011 (Med ≈ -0.011) | Tournaments: Victory Road 43
+  Tournaments by impact (most -> least):
+    - Victory Road 43: 0-1 (w=0.00-1.00) | Tot ≈ -0.011 (W ≈ 0.000, L ≈ -0.011)
+vs Malex                     (#54) | 0-1 (w=0.00-2.20) | Loss ≈ 0.192 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.184 (Med ≈ -0.084) | Tot ≈ -0.184 (Med ≈ -0.084) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -0.184 (W ≈ 0.000, L ≈ -0.184)
+vs Hylien                    (#67) | 0-1 (w=0.00-2.20) | Loss ≈ 0.263 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.248 (Med ≈ -0.113) | Tot ≈ -0.248 (Med ≈ -0.113) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -0.248 (W ≈ 0.000, L ≈ -0.248)
+vs Ragazzo Sam               (#93) | 0-1 (w=0.00-2.50) | Loss ≈ 0.720 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.626 (Med ≈ -0.250) | Tot ≈ -0.626 (Med ≈ -0.250) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.626 (W ≈ 0.000, L ≈ -0.626)
+vs Mapiz                     (#119) | 0-1 (w=0.00-2.50) | Loss ≈ 1.435 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.092 (Med ≈ -0.437) | Tot ≈ -1.092 (Med ≈ -0.437) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -1.092 (W ≈ 0.000, L ≈ -1.092)
+
+Tournament summary (by absolute impact):
+  - Smash Masterclass 6: 1-2 (w=2.50-5.00) | Abs ≈ 1.726 | Signed ≈ -1.709
+  - Victory Road 43: 7-2 (w=7.00-2.00) | Abs ≈ 1.304 | Signed ≈ 1.282
+  - Ducato Binding Blade: 2-2 (w=4.40-4.40) | Abs ≈ 1.292 | Signed ≈ 0.428
+Total sets across tournaments: 16 | Total signed impact ≈ 0.001 | Total abs impact ≈ 4.322
+
+Tournaments by signed impact (best -> worst):
+  - Victory Road 43: 7-2 | Signed ≈ 1.282 | Abs ≈ 1.304
+  - Ducato Binding Blade: 2-2 | Signed ≈ 0.428 | Abs ≈ 1.292
+  - Smash Masterclass 6: 1-2 | Signed ≈ -1.709 | Abs ≈ 1.726
+
+Quick summary:
+  - Most impactful (by Abs): Smash Masterclass 6.csv -> 1-2 | Abs ≈ 1.726 | Signed ≈ -1.709
+  - Best tournament (by Signed): Victory Road 43.csv -> 7-2 | Signed ≈ 1.282 | Abs ≈ 1.304
+  - Worst tournament (by Signed): Smash Masterclass 6.csv -> 1-2 | Signed ≈ -1.709 | Abs ≈ 1.726

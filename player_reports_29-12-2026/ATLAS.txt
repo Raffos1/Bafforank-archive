@@ -1,0 +1,36 @@
+Report per ATLAS (#161)
+Ability: 3.4549
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 2-2 (50.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Foxelby                   (#162) | 1-0 (w=1.00-0.00) | Loss ≈ 0.575 | Vitt Tot ≈ 0.437 (Med ≈ 0.437) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.437 (Med ≈ 0.437) | Tournaments: Victory Road 44
+  Tournaments by impact (most -> least):
+    - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.437 (W ≈ 0.437, L ≈ -0.000)
+vs Synterface                (#277) | 1-0 (w=1.00-0.00) | Loss ≈ 0.016 | Vitt Tot ≈ 0.016 (Med ≈ 0.016) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.016 (Med ≈ 0.016) | Tournaments: Victory Road 44
+  Tournaments by impact (most -> least):
+    - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.016 (W ≈ 0.016, L ≈ -0.000)
+vs IDK                       (#74) | 0-1 (w=0.00-1.00) | Loss ≈ 0.085 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.081 (Med ≈ -0.081) | Tot ≈ -0.081 (Med ≈ -0.081) | Tournaments: Victory Road 44
+  Tournaments by impact (most -> least):
+    - Victory Road 44: 0-1 (w=0.00-1.00) | Tot ≈ -0.081 (W ≈ 0.000, L ≈ -0.081)
+vs genyo                     (#140) | 0-1 (w=0.00-1.00) | Loss ≈ 0.464 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.371 (Med ≈ -0.371) | Tot ≈ -0.371 (Med ≈ -0.371) | Tournaments: Victory Road 44
+  Tournaments by impact (most -> least):
+    - Victory Road 44: 0-1 (w=0.00-1.00) | Tot ≈ -0.371 (W ≈ 0.000, L ≈ -0.371)
+
+Tournament summary (by absolute impact):
+  - Victory Road 44: 2-2 (w=2.00-2.00) | Abs ≈ 0.905 | Signed ≈ 0.001
+Total sets across tournaments: 4 | Total signed impact ≈ 0.001 | Total abs impact ≈ 0.905
+
+Tournaments by signed impact (best -> worst):
+  - Victory Road 44: 2-2 | Signed ≈ 0.001 | Abs ≈ 0.905
+
+Quick summary:
+  - Most impactful (by Abs): Victory Road 44.csv -> 2-2 | Abs ≈ 0.905 | Signed ≈ 0.001
+  - Best tournament (by Signed): Victory Road 44.csv -> 2-2 | Signed ≈ 0.001 | Abs ≈ 0.905
+  - Worst tournament (by Signed): Victory Road 44.csv -> 2-2 | Signed ≈ 0.001 | Abs ≈ 0.905

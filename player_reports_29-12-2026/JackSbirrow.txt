@@ -1,0 +1,36 @@
+Report per JackSbirrow (#351)
+Ability: -3.0520
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 2-2 (50.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs GioBo                     (#455) | 1-0 (w=0.75-0.00) | Loss ≈ 0.009 | Vitt Tot ≈ 0.009 (Med ≈ 0.011) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.009 (Med ≈ 0.011) | Tournaments: F-air & Balanced Mensile 1
+  Tournaments by impact (most -> least):
+    - F-air & Balanced Mensile 1: 1-0 (w=0.75-0.00) | Tot ≈ 0.009 (W ≈ 0.009, L ≈ -0.000)
+vs Delta                     (#485) | 1-0 (w=0.75-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.002) | Tournaments: F-air & Balanced Mensile 1
+  Tournaments by impact (most -> least):
+    - F-air & Balanced Mensile 1: 1-0 (w=0.75-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
+vs diegorz                   (#219) | 0-1 (w=0.00-0.75) | Loss ≈ 0.005 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.005 (Med ≈ -0.007) | Tot ≈ -0.005 (Med ≈ -0.007) | Tournaments: F-air & Balanced Mensile 1
+  Tournaments by impact (most -> least):
+    - F-air & Balanced Mensile 1: 0-1 (w=0.00-0.75) | Tot ≈ -0.005 (W ≈ 0.000, L ≈ -0.005)
+vs YestaChronos              (#222) | 0-1 (w=0.00-0.75) | Loss ≈ 0.005 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.005 (Med ≈ -0.007) | Tot ≈ -0.005 (Med ≈ -0.007) | Tournaments: F-air & Balanced Mensile 1
+  Tournaments by impact (most -> least):
+    - F-air & Balanced Mensile 1: 0-1 (w=0.00-0.75) | Tot ≈ -0.005 (W ≈ 0.000, L ≈ -0.005)
+
+Tournament summary (by absolute impact):
+  - F-air & Balanced Mensile 1: 2-2 (w=1.50-1.50) | Abs ≈ 0.021 | Signed ≈ -0.001
+Total sets across tournaments: 4 | Total signed impact ≈ -0.001 | Total abs impact ≈ 0.021
+
+Tournaments by signed impact (best -> worst):
+  - F-air & Balanced Mensile 1: 2-2 | Signed ≈ -0.001 | Abs ≈ 0.021
+
+Quick summary:
+  - Most impactful (by Abs): F-air & Balanced Mensile 1.csv -> 2-2 | Abs ≈ 0.021 | Signed ≈ -0.001
+  - Best tournament (by Signed): F-air & Balanced Mensile 1.csv -> 2-2 | Signed ≈ -0.001 | Abs ≈ 0.021
+  - Worst tournament (by Signed): F-air & Balanced Mensile 1.csv -> 2-2 | Signed ≈ -0.001 | Abs ≈ 0.021

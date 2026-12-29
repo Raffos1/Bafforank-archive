@@ -1,0 +1,47 @@
+Report per Pizzayolo (#225) (#152)
+Ability: 1.3654
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 0-1 (0.0%)
+Record vs Tutti: 1-6 (14.3%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Spettrofotometro          (#269) | 1-0 (w=2.50-0.00) | Loss ≈ 0.566 | Vitt Tot ≈ 0.507 (Med ≈ 0.203) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.507 (Med ≈ 0.203) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.507 (W ≈ 0.507, L ≈ -0.000)
+vs Paky                      (#8) | 0-1 (w=0.00-2.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs QK (SLV)                  (#115) | 0-1 (w=0.00-1.50) | Loss ≈ 0.043 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.042 (Med ≈ -0.028) | Tot ≈ -0.042 (Med ≈ -0.028) | Tournaments: Milano Smash District - XXXVII
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVII: 0-1 (w=0.00-1.50) | Tot ≈ -0.042 (W ≈ 0.000, L ≈ -0.042)
+vs Roxas2305                 (#123) | 0-1 (w=0.00-2.20) | Loss ≈ 0.078 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.077 (Med ≈ -0.035) | Tot ≈ -0.077 (Med ≈ -0.035) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -0.077 (W ≈ 0.000, L ≈ -0.077)
+vs Foxelby                   (#162) | 0-1 (w=0.00-1.50) | Loss ≈ 0.176 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.166 (Med ≈ -0.111) | Tot ≈ -0.166 (Med ≈ -0.111) | Tournaments: Milano Smash District - XXXVII
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVII: 0-1 (w=0.00-1.50) | Tot ≈ -0.166 (W ≈ 0.000, L ≈ -0.166)
+vs AeroPancake               (#135) | 0-2 (w=0.00-4.70) | Loss ≈ 0.227 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.221 (Med ≈ -0.047) | Tot ≈ -0.221 (Med ≈ -0.047) | Tournaments: Ducato Binding Blade, Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -0.104 (W ≈ 0.000, L ≈ -0.104)
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.118 (W ≈ 0.000, L ≈ -0.118)
+
+Tournament summary (by absolute impact):
+  - Smash Masterclass 6: 1-2 (w=2.50-5.00) | Abs ≈ 0.625 | Signed ≈ 0.388
+  - Milano Smash District - XXXVII: 0-2 (w=0.00-3.00) | Abs ≈ 0.208 | Signed ≈ -0.208
+  - Ducato Binding Blade: 0-2 (w=0.00-4.40) | Abs ≈ 0.180 | Signed ≈ -0.180
+Total sets across tournaments: 7 | Total signed impact ≈ 0.000 | Total abs impact ≈ 1.013
+
+Tournaments by signed impact (best -> worst):
+  - Smash Masterclass 6: 1-2 | Signed ≈ 0.388 | Abs ≈ 0.625
+  - Ducato Binding Blade: 0-2 | Signed ≈ -0.180 | Abs ≈ 0.180
+  - Milano Smash District - XXXVII: 0-2 | Signed ≈ -0.208 | Abs ≈ 0.208
+
+Quick summary:
+  - Most impactful (by Abs): Smash Masterclass 6.csv -> 1-2 | Abs ≈ 0.625 | Signed ≈ 0.388
+  - Best tournament (by Signed): Smash Masterclass 6.csv -> 1-2 | Signed ≈ 0.388 | Abs ≈ 0.625
+  - Worst tournament (by Signed): Milano Smash District - XXXVII.csv -> 0-2 | Signed ≈ -0.208 | Abs ≈ 0.208

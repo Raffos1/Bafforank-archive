@@ -1,0 +1,47 @@
+Report per Lancelot (FI) (#0.5)
+Ability: 22.0734
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 0-0 (0.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs SOLO (NL)                 (#1.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.005 (Med ≈ 0.005) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.005 (Med ≈ 0.005) | Tournaments: CENTER STAGE 2
+  Tournaments by impact (most -> least):
+    - CENTER STAGE 2: 1-0 (w=1.00-0.00) | Tot ≈ 0.005 (W ≈ 0.005, L ≈ -0.000)
+vs Vidad (ES)                (#1.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Utop-ian (ES)             (#4.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs YunaLaPuffa (ES)          (#5.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Age (ES)                  (#10.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Sir Nacho (ES)            (#12.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs drybie (GER)              (#269.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: CENTER STAGE 2
+  Tournaments by impact (most -> least):
+    - CENTER STAGE 2: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+
+Tournament summary (by absolute impact):
+  - CENTER STAGE 2: 2-0 (w=2.00-0.00) | Abs ≈ 0.005 | Signed ≈ 0.005
+  - Spanish C tiers: 5-0 (w=5.00-0.00) | Abs ≈ 0.000 | Signed ≈ 0.000
+Total sets across tournaments: 7 | Total signed impact ≈ 0.005 | Total abs impact ≈ 0.005
+
+Tournaments by signed impact (best -> worst):
+  - CENTER STAGE 2: 2-0 | Signed ≈ 0.005 | Abs ≈ 0.005
+  - Spanish C tiers: 5-0 | Signed ≈ 0.000 | Abs ≈ 0.000
+
+Quick summary:
+  - Most impactful (by Abs): CENTER STAGE 2.csv -> 2-0 | Abs ≈ 0.005 | Signed ≈ 0.005
+  - Best tournament (by Signed): CENTER STAGE 2.csv -> 2-0 | Signed ≈ 0.005 | Abs ≈ 0.005
+  - Worst tournament (by Signed): Spanish C tiers.csv -> 5-0 | Signed ≈ 0.000 | Abs ≈ 0.000

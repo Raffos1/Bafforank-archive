@@ -1,0 +1,54 @@
+Report per Vidad (ES) (#1.5)
+Ability: 13.0250
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 0-0 (0.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Kendrick Olimar (UK)      (#2.5) | 1-0 (w=1.70-0.00) | Loss ≈ 0.483 | Vitt Tot ≈ 0.420 (Med ≈ 0.247) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.420 (Med ≈ 0.247) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 1-0 (w=1.70-0.00) | Tot ≈ 0.420 (W ≈ 0.420, L ≈ -0.000)
+vs eltonif79 (ES)            (#4.5) | 2-0 (w=2.70-0.00) | Loss ≈ 0.310 | Vitt Tot ≈ 0.293 (Med ≈ 0.108) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.293 (Med ≈ 0.108) | Tournaments: Spanish C tiers, Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 1-0 (w=1.70-0.00) | Tot ≈ 0.184 (W ≈ 0.184, L ≈ -0.000)
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.108 (W ≈ 0.108, L ≈ -0.000)
+vs MVL (ES)                  (#5.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.111 | Vitt Tot ≈ 0.105 (Med ≈ 0.105) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.105 (Med ≈ 0.105) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.105 (W ≈ 0.105, L ≈ -0.000)
+vs Utop-ian (ES)             (#4.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.105 | Vitt Tot ≈ 0.100 (Med ≈ 0.100) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.100 (Med ≈ 0.100) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.100 (W ≈ 0.100, L ≈ -0.000)
+vs king (ES)                 (#22.5) | 1-0 (w=1.70-0.00) | Loss ≈ 0.013 | Vitt Tot ≈ 0.013 (Med ≈ 0.008) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.013 (Med ≈ 0.008) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 1-0 (w=1.70-0.00) | Tot ≈ 0.013 (W ≈ 0.013, L ≈ -0.000)
+vs [PS] JAVIELRICO (ES)      (#47.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.002 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.002 (Med ≈ 0.002) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.002 (W ≈ 0.002, L ≈ -0.000)
+vs Lancelot (FI)             (#0.5) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs KID (FR)                  (#1.5) | 0-1 (w=0.00-1.70) | Loss ≈ 0.003 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.003 (Med ≈ -0.002) | Tot ≈ -0.003 (Med ≈ -0.002) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 0-1 (w=0.00-1.70) | Tot ≈ -0.003 (W ≈ 0.000, L ≈ -0.003)
+vs Age (ES)                  (#10.5) | 1-1 (w=1.00-1.00) | Loss ≈ 3.358 | Vitt Tot ≈ 0.036 (Med ≈ 0.036) | Sconf Tot ≈ -0.964 (Med ≈ -0.964) | Tot ≈ -0.928 (Med ≈ -0.464) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-1 (w=1.00-1.00) | Tot ≈ -0.928 (W ≈ 0.036, L ≈ -0.964)
+
+Tournament summary (by absolute impact):
+  - Spanish C tiers: 5-2 (w=5.00-2.00) | Abs ≈ 1.244 | Signed ≈ -0.612
+  - Trifulca Tropical 5: 3-1 (w=5.10-1.70) | Abs ≈ 0.621 | Signed ≈ 0.615
+Total sets across tournaments: 11 | Total signed impact ≈ 0.003 | Total abs impact ≈ 1.865
+
+Tournaments by signed impact (best -> worst):
+  - Trifulca Tropical 5: 3-1 | Signed ≈ 0.615 | Abs ≈ 0.621
+  - Spanish C tiers: 5-2 | Signed ≈ -0.612 | Abs ≈ 1.244
+
+Quick summary:
+  - Most impactful (by Abs): Spanish C tiers.csv -> 5-2 | Abs ≈ 1.244 | Signed ≈ -0.612
+  - Best tournament (by Signed): Trifulca Tropical 5.csv -> 3-1 | Signed ≈ 0.615 | Abs ≈ 0.621
+  - Worst tournament (by Signed): Spanish C tiers.csv -> 5-2 | Signed ≈ -0.612 | Abs ≈ 1.244

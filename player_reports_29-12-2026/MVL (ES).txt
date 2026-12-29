@@ -1,0 +1,63 @@
+Report per MVL (ES) (#5.5)
+Ability: 10.8044
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 0-0 (0.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Age (ES)                  (#10.5) | 3-0 (w=3.00-0.00) | Loss ≈ 0.830 | Vitt Tot ≈ 0.725 (Med ≈ 0.242) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.725 (Med ≈ 0.242) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 3-0 (w=3.00-0.00) | Tot ≈ 0.725 (W ≈ 0.725, L ≈ -0.000)
+vs Utop-ian (ES)             (#4.5) | 2-1 (w=2.00-1.00) | Loss ≈ 2.052 | Vitt Tot ≈ 0.972 (Med ≈ 0.486) | Sconf Tot ≈ -0.514 (Med ≈ -0.514) | Tot ≈ 0.458 (Med ≈ 0.153) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 2-1 (w=2.00-1.00) | Tot ≈ 0.458 (W ≈ 0.972, L ≈ -0.514)
+vs EvilYaka (ES)             (#15.5) | 2-0 (w=2.00-0.00) | Loss ≈ 0.264 | Vitt Tot ≈ 0.248 (Med ≈ 0.124) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.248 (Med ≈ 0.124) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 2-0 (w=2.00-0.00) | Tot ≈ 0.248 (W ≈ 0.248, L ≈ -0.000)
+vs gafce (ES)                (#11.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.182 | Vitt Tot ≈ 0.167 (Med ≈ 0.167) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.167 (Med ≈ 0.167) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.167 (W ≈ 0.167, L ≈ -0.000)
+vs Sir Nacho (ES)            (#12.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.161 | Vitt Tot ≈ 0.149 (Med ≈ 0.149) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.149 (Med ≈ 0.149) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.149 (W ≈ 0.149, L ≈ -0.000)
+vs Dras (ES)                 (#16.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.105 | Vitt Tot ≈ 0.100 (Med ≈ 0.100) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.100 (Med ≈ 0.100) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.100 (W ≈ 0.100, L ≈ -0.000)
+vs Pepo (ES)                 (#17.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.098 | Vitt Tot ≈ 0.093 (Med ≈ 0.093) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.093 (Med ≈ 0.093) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.093 (W ≈ 0.093, L ≈ -0.000)
+vs king (ES)                 (#22.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.065 | Vitt Tot ≈ 0.063 (Med ≈ 0.063) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.063 (Med ≈ 0.063) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.063 (W ≈ 0.063, L ≈ -0.000)
+vs fran13 (ES)               (#22.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.064 | Vitt Tot ≈ 0.062 (Med ≈ 0.062) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.062 (Med ≈ 0.062) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.062 (W ≈ 0.062, L ≈ -0.000)
+vs rmoragar (ES)             (#55.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.011 | Vitt Tot ≈ 0.011 (Med ≈ 0.011) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.011 (Med ≈ 0.011) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.011 (W ≈ 0.011, L ≈ -0.000)
+vs Vidad (ES)                (#1.5) | 0-1 (w=0.00-1.00) | Loss ≈ 0.111 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.105 (Med ≈ -0.105) | Tot ≈ -0.105 (Med ≈ -0.105) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 0-1 (w=0.00-1.00) | Tot ≈ -0.105 (W ≈ 0.000, L ≈ -0.105)
+vs eltonif79 (ES)            (#4.5) | 0-2 (w=0.00-2.00) | Loss ≈ 1.353 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.983 (Med ≈ -0.491) | Tot ≈ -0.983 (Med ≈ -0.491) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 0-2 (w=0.00-2.00) | Tot ≈ -0.983 (W ≈ 0.000, L ≈ -0.983)
+vs Patozalo (ES)             (#48.5) | 0-1 (w=0.00-1.00) | Loss ≈ 4.201 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.985 (Med ≈ -0.985) | Tot ≈ -0.985 (Med ≈ -0.985) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 0-1 (w=0.00-1.00) | Tot ≈ -0.985 (W ≈ 0.000, L ≈ -0.985)
+
+Tournament summary (by absolute impact):
+  - Spanish C tiers: 14-5 (w=14.00-5.00) | Abs ≈ 4.149 | Signed ≈ 0.002
+Total sets across tournaments: 19 | Total signed impact ≈ 0.002 | Total abs impact ≈ 4.149
+
+Tournaments by signed impact (best -> worst):
+  - Spanish C tiers: 14-5 | Signed ≈ 0.002 | Abs ≈ 4.149
+
+Quick summary:
+  - Most impactful (by Abs): Spanish C tiers.csv -> 14-5 | Abs ≈ 4.149 | Signed ≈ 0.002
+  - Best tournament (by Signed): Spanish C tiers.csv -> 14-5 | Signed ≈ 0.002 | Abs ≈ 4.149
+  - Worst tournament (by Signed): Spanish C tiers.csv -> 14-5 | Signed ≈ 0.002 | Abs ≈ 4.149

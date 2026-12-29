@@ -1,0 +1,187 @@
+Report per genyo (#140) (#103)
+Ability: 4.1434
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-3 (0.0%)
+Record vs Top 50 ITA: 0-6 (0.0%)
+Record vs Tutti: 28-24 (53.8%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs IDK                       (#74) | 1-0 (w=1.50-0.00) | Loss ≈ 3.058 | Vitt Tot ≈ 1.305 (Med ≈ 0.870) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.305 (Med ≈ 0.870) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 1.305 (W ≈ 1.305, L ≈ -0.000)
+vs BRZ_Bald                  (#98) | 1-0 (w=1.50-0.00) | Loss ≈ 2.243 | Vitt Tot ≈ 1.164 (Med ≈ 0.776) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.164 (Med ≈ 0.776) | Tournaments: Milano Smash District - XXXIV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXIV: 1-0 (w=1.50-0.00) | Tot ≈ 1.164 (W ≈ 1.164, L ≈ -0.000)
+vs Foxelby                   (#162) | 2-0 (w=3.20-0.00) | Loss ≈ 1.207 | Vitt Tot ≈ 1.006 (Med ≈ 0.314) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.006 (Med ≈ 0.314) | Tournaments: Boja Taunt! 1, Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.534 (W ≈ 0.534, L ≈ -0.000)
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.471 (W ≈ 0.471, L ≈ -0.000)
+vs Gogh                      (#153) | 1-0 (w=1.50-0.00) | Loss ≈ 0.808 | Vitt Tot ≈ 0.625 (Med ≈ 0.417) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.625 (Med ≈ 0.417) | Tournaments: Milano Smash District - XXXVII
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVII: 1-0 (w=1.50-0.00) | Tot ≈ 0.625 (W ≈ 0.625, L ≈ -0.000)
+vs Macho                     (#100) | 1-0 (w=0.75-0.00) | Loss ≈ 0.986 | Vitt Tot ≈ 0.549 (Med ≈ 0.732) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.549 (Med ≈ 0.732) | Tournaments: Victory Road 42
+  Tournaments by impact (most -> least):
+    - Victory Road 42: 1-0 (w=0.75-0.00) | Tot ≈ 0.549 (W ≈ 0.549, L ≈ -0.000)
+vs Yggi                      (#133) | 1-0 (w=1.00-0.00) | Loss ≈ 0.784 | Vitt Tot ≈ 0.543 (Med ≈ 0.543) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.543 (Med ≈ 0.543) | Tournaments: Victory Road 44
+  Tournaments by impact (most -> least):
+    - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.543 (W ≈ 0.543, L ≈ -0.000)
+vs MAGNUS                    (#165) | 1-0 (w=1.50-0.00) | Loss ≈ 0.563 | Vitt Tot ≈ 0.469 (Med ≈ 0.313) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.469 (Med ≈ 0.313) | Tournaments: Milano Smash District - XXXV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXV: 1-0 (w=1.50-0.00) | Tot ≈ 0.469 (W ≈ 0.469, L ≈ -0.000)
+vs ATLAS                     (#161) | 1-0 (w=1.00-0.00) | Loss ≈ 0.464 | Vitt Tot ≈ 0.371 (Med ≈ 0.371) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.371 (Med ≈ 0.371) | Tournaments: Victory Road 44
+  Tournaments by impact (most -> least):
+    - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.371 (W ≈ 0.371, L ≈ -0.000)
+vs Ikleos                    (#171) | 1-0 (w=1.00-0.00) | Loss ≈ 0.307 | Vitt Tot ≈ 0.265 (Med ≈ 0.265) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.265 (Med ≈ 0.265) | Tournaments: Victory Road 44
+  Tournaments by impact (most -> least):
+    - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.265 (W ≈ 0.265, L ≈ -0.000)
+vs DonCascone                (#190) | 1-0 (w=1.70-0.00) | Loss ≈ 0.269 | Vitt Tot ≈ 0.249 (Med ≈ 0.146) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.249 (Med ≈ 0.146) | Tournaments: Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.249 (W ≈ 0.249, L ≈ -0.000)
+vs Xentor                    (#188) | 1-0 (w=1.50-0.00) | Loss ≈ 0.252 | Vitt Tot ≈ 0.232 (Med ≈ 0.155) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.232 (Med ≈ 0.155) | Tournaments: Milano Smash District - XXXV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXV: 1-0 (w=1.50-0.00) | Tot ≈ 0.232 (W ≈ 0.232, L ≈ -0.000)
+vs Olaf                      (#114) | 1-1 (w=0.75-0.75) | Loss ≈ 1.105 | Vitt Tot ≈ 0.483 (Med ≈ 0.644) | Sconf Tot ≈ -0.267 (Med ≈ -0.356) | Tot ≈ 0.216 (Med ≈ 0.144) | Tournaments: Victory Road 42
+  Tournaments by impact (most -> least):
+    - Victory Road 42: 1-1 (w=0.75-0.75) | Tot ≈ 0.216 (W ≈ 0.483, L ≈ -0.267)
+vs Señor Murder              (#212) | 1-0 (w=1.50-0.00) | Loss ≈ 0.115 | Vitt Tot ≈ 0.111 (Med ≈ 0.074) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.111 (Med ≈ 0.074) | Tournaments: Milano Smash District - XXXV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXV: 1-0 (w=1.50-0.00) | Tot ≈ 0.111 (W ≈ 0.111, L ≈ -0.000)
+vs Kapra                     (#254) | 1-0 (w=1.00-0.00) | Loss ≈ 0.022 | Vitt Tot ≈ 0.022 (Med ≈ 0.022) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.022 (Med ≈ 0.022) | Tournaments: Victory Road 43
+  Tournaments by impact (most -> least):
+    - Victory Road 43: 1-0 (w=1.00-0.00) | Tot ≈ 0.022 (W ≈ 0.022, L ≈ -0.000)
+vs Minos                     (#270) | 1-0 (w=1.50-0.00) | Loss ≈ 0.020 | Vitt Tot ≈ 0.019 (Med ≈ 0.013) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.019 (Med ≈ 0.013) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.019 (W ≈ 0.019, L ≈ -0.000)
+vs Vento (Veneto)            (#274) | 1-0 (w=1.00-0.00) | Loss ≈ 0.012 | Vitt Tot ≈ 0.011 (Med ≈ 0.011) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.011 (Med ≈ 0.011) | Tournaments: Victory Road 43
+  Tournaments by impact (most -> least):
+    - Victory Road 43: 1-0 (w=1.00-0.00) | Tot ≈ 0.011 (W ≈ 0.011, L ≈ -0.000)
+vs Synterface                (#277) | 1-0 (w=1.00-0.00) | Loss ≈ 0.009 | Vitt Tot ≈ 0.009 (Med ≈ 0.009) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.009 (Med ≈ 0.009) | Tournaments: Victory Road 41
+  Tournaments by impact (most -> least):
+    - Victory Road 41: 1-0 (w=1.00-0.00) | Tot ≈ 0.009 (W ≈ 0.009, L ≈ -0.000)
+vs AlanFir3                  (#275) | 1-0 (w=0.75-0.00) | Loss ≈ 0.007 | Vitt Tot ≈ 0.007 (Med ≈ 0.010) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.007 (Med ≈ 0.010) | Tournaments: Victory Road 42
+  Tournaments by impact (most -> least):
+    - Victory Road 42: 1-0 (w=0.75-0.00) | Tot ≈ 0.007 (W ≈ 0.007, L ≈ -0.000)
+vs rolly                     (#310) | 1-0 (w=1.50-0.00) | Loss ≈ 0.006 | Vitt Tot ≈ 0.006 (Med ≈ 0.004) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.006 (Med ≈ 0.004) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.006 (W ≈ 0.006, L ≈ -0.000)
+vs Ixumy                     (#313) | 1-0 (w=1.50-0.00) | Loss ≈ 0.005 | Vitt Tot ≈ 0.005 (Med ≈ 0.003) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.005 (Med ≈ 0.003) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.005 (W ≈ 0.005, L ≈ -0.000)
+vs Ayona                     (#359) | 1-0 (w=1.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 1-0 (w=1.50-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs Shizu                     (#369) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Victory Road 43
+  Tournaments by impact (most -> least):
+    - Victory Road 43: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Sir Richard PUNTO         (#374) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Milano Smash District - XXXVII
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVII: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Sprite                    (#408) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Milano Smash District - XXXVII
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVII: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Luci-Belmont              (#451) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs gioco solo ganondorf      (#502) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Victory Road 44
+  Tournaments by impact (most -> least):
+    - Victory Road 44: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs ichigo kurosaki           (#510) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Victory Road 41
+  Tournaments by impact (most -> least):
+    - Victory Road 41: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Shad                      (#7) | 0-1 (w=0.00-1.00) | Loss ≈ 0.002 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.002 (Med ≈ -0.002) | Tot ≈ -0.002 (Med ≈ -0.002) | Tournaments: Victory Road 44
+  Tournaments by impact (most -> least):
+    - Victory Road 44: 0-1 (w=0.00-1.00) | Tot ≈ -0.002 (W ≈ 0.000, L ≈ -0.002)
+vs RaffoBaffo                (#10) | 0-1 (w=0.00-1.50) | Loss ≈ 0.004 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.004 (Med ≈ -0.003) | Tot ≈ -0.004 (Med ≈ -0.003) | Tournaments: Milano Smash District - XXXIV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXIV: 0-1 (w=0.00-1.50) | Tot ≈ -0.004 (W ≈ 0.000, L ≈ -0.004)
+vs Siron                     (#12) | 0-1 (w=0.00-1.50) | Loss ≈ 0.009 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.009 (Med ≈ -0.006) | Tot ≈ -0.009 (Med ≈ -0.006) | Tournaments: Milano Smash District - XXXV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXV: 0-1 (w=0.00-1.50) | Tot ≈ -0.009 (W ≈ 0.000, L ≈ -0.009)
+vs Francyyy                  (#40) | 0-1 (w=0.00-1.50) | Loss ≈ 0.055 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.054 (Med ≈ -0.036) | Tot ≈ -0.054 (Med ≈ -0.036) | Tournaments: Milano Smash District - XXXVII
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVII: 0-1 (w=0.00-1.50) | Tot ≈ -0.054 (W ≈ 0.000, L ≈ -0.054)
+vs Pato                      (#49) | 0-1 (w=0.00-1.50) | Loss ≈ 0.064 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.063 (Med ≈ -0.042) | Tot ≈ -0.063 (Med ≈ -0.042) | Tournaments: Milano Smash District - XXXV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXV: 0-1 (w=0.00-1.50) | Tot ≈ -0.063 (W ≈ 0.000, L ≈ -0.063)
+vs Loewe                     (#56) | 0-1 (w=0.00-2.50) | Loss ≈ 0.191 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.184 (Med ≈ -0.074) | Tot ≈ -0.184 (Med ≈ -0.074) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.184 (W ≈ 0.000, L ≈ -0.184)
+vs Tamenko                   (#81) | 0-1 (w=0.00-1.50) | Loss ≈ 0.249 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.230 (Med ≈ -0.153) | Tot ≈ -0.230 (Med ≈ -0.153) | Tournaments: Milano Smash District - XXXVII
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVII: 0-1 (w=0.00-1.50) | Tot ≈ -0.230 (W ≈ 0.000, L ≈ -0.230)
+vs Extrick                   (#89) | 0-1 (w=0.00-1.50) | Loss ≈ 0.358 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.319 (Med ≈ -0.212) | Tot ≈ -0.319 (Med ≈ -0.212) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.319 (W ≈ 0.000, L ≈ -0.319)
+vs Mattroid                  (#90) | 0-1 (w=0.00-1.50) | Loss ≈ 0.374 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.331 (Med ≈ -0.221) | Tot ≈ -0.331 (Med ≈ -0.221) | Tournaments: Boja Taunt! 1
+  Tournaments by impact (most -> least):
+    - Boja Taunt! 1: 0-1 (w=0.00-1.50) | Tot ≈ -0.331 (W ≈ 0.000, L ≈ -0.331)
+vs Diragon                   (#66) | 0-2 (w=0.00-3.20) | Loss ≈ 0.350 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.332 (Med ≈ -0.104) | Tot ≈ -0.332 (Med ≈ -0.104) | Tournaments: Milano Smash District - XMAS, Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XMAS: 0-1 (w=0.00-1.50) | Tot ≈ -0.156 (W ≈ 0.000, L ≈ -0.156)
+    - Milano Smash District - XXXVI: 0-1 (w=0.00-1.70) | Tot ≈ -0.176 (W ≈ 0.000, L ≈ -0.176)
+vs Yazbat                    (#92) | 0-2 (w=0.00-1.75) | Loss ≈ 0.442 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.391 (Med ≈ -0.223) | Tot ≈ -0.391 (Med ≈ -0.223) | Tournaments: Victory Road 41, Victory Road 42
+  Tournaments by impact (most -> least):
+    - Victory Road 42: 0-1 (w=0.00-0.75) | Tot ≈ -0.167 (W ≈ 0.000, L ≈ -0.167)
+    - Victory Road 41: 0-1 (w=0.00-1.00) | Tot ≈ -0.223 (W ≈ 0.000, L ≈ -0.223)
+vs ProMeteor                 (#77) | 0-2 (w=0.00-4.50) | Loss ≈ 0.662 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.615 (Med ≈ -0.137) | Tot ≈ -0.615 (Med ≈ -0.137) | Tournaments: L'Arena Dei Pupi, Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.274 (W ≈ 0.000, L ≈ -0.274)
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.342 (W ≈ 0.000, L ≈ -0.342)
+vs Draglen                   (#155) | 0-1 (w=0.00-1.00) | Loss ≈ 0.965 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.619 (Med ≈ -0.619) | Tot ≈ -0.619 (Med ≈ -0.619) | Tournaments: Victory Road 43
+  Tournaments by impact (most -> least):
+    - Victory Road 43: 0-1 (w=0.00-1.00) | Tot ≈ -0.619 (W ≈ 0.000, L ≈ -0.619)
+vs Suor Genoveffa            (#136) | 0-1 (w=0.00-1.50) | Loss ≈ 0.939 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.698 (Med ≈ -0.465) | Tot ≈ -0.698 (Med ≈ -0.465) | Tournaments: Milano Smash District - XXXIV
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXIV: 0-1 (w=0.00-1.50) | Tot ≈ -0.698 (W ≈ 0.000, L ≈ -0.698)
+vs Arima                     (#109) | 0-1 (w=0.00-2.00) | Loss ≈ 0.894 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.721 (Med ≈ -0.360) | Tot ≈ -0.721 (Med ≈ -0.360) | Tournaments: L'Arena Dei Pupi
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.721 (W ≈ 0.000, L ≈ -0.721)
+vs LorenzoMS                 (#121) | 0-2 (w=0.00-2.00) | Loss ≈ 0.967 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.767 (Med ≈ -0.384) | Tot ≈ -0.767 (Med ≈ -0.384) | Tournaments: Victory Road 41, Victory Road 44
+  Tournaments by impact (most -> least):
+    - Victory Road 41: 0-1 (w=0.00-1.00) | Tot ≈ -0.384 (W ≈ 0.000, L ≈ -0.384)
+    - Victory Road 44: 0-1 (w=0.00-1.00) | Tot ≈ -0.384 (W ≈ 0.000, L ≈ -0.384)
+vs Ribal                     (#176) | 0-1 (w=0.00-1.00) | Loss ≈ 1.483 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.773 (Med ≈ -0.773) | Tot ≈ -0.773 (Med ≈ -0.773) | Tournaments: Victory Road 43
+  Tournaments by impact (most -> least):
+    - Victory Road 43: 0-1 (w=0.00-1.00) | Tot ≈ -0.773 (W ≈ 0.000, L ≈ -0.773)
+vs QK (SLV)                  (#115) | 0-2 (w=0.00-3.20) | Loss ≈ 1.307 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.073 (Med ≈ -0.335) | Tot ≈ -1.073 (Med ≈ -0.335) | Tournaments: Milano Smash District - XMAS, Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XMAS: 0-1 (w=0.00-1.50) | Tot ≈ -0.503 (W ≈ 0.000, L ≈ -0.503)
+    - Milano Smash District - XXXVI: 0-1 (w=0.00-1.70) | Tot ≈ -0.570 (W ≈ 0.000, L ≈ -0.570)
+
+Tournament summary (by absolute impact):
+  - Boja Taunt! 1: 6-2 (w=9.00-3.00) | Abs ≈ 2.457 | Signed ≈ 1.157
+  - Milano Smash District - XXXIV: 1-2 (w=1.50-3.00) | Abs ≈ 1.866 | Signed ≈ 0.461
+  - Victory Road 44: 4-2 (w=4.00-2.00) | Abs ≈ 1.565 | Signed ≈ 0.793
+  - Milano Smash District - XXXVI: 3-2 (w=5.10-3.40) | Abs ≈ 1.529 | Signed ≈ 0.037
+  - Victory Road 43: 3-2 (w=3.00-2.00) | Abs ≈ 1.425 | Signed ≈ -1.358
+  - L'Arena Dei Pupi: 0-2 (w=0.00-4.00) | Abs ≈ 0.994 | Signed ≈ -0.994
+  - Victory Road 42: 3-2 (w=2.25-1.50) | Abs ≈ 0.939 | Signed ≈ 0.605
+  - Milano Smash District - XXXVII: 3-2 (w=4.50-3.00) | Abs ≈ 0.909 | Signed ≈ 0.342
+  - Milano Smash District - XXXV: 3-2 (w=4.50-3.00) | Abs ≈ 0.884 | Signed ≈ 0.741
+  - Milano Smash District - XMAS: 0-2 (w=0.00-3.00) | Abs ≈ 0.658 | Signed ≈ -0.658
+  - Victory Road 41: 2-2 (w=2.00-2.00) | Abs ≈ 0.616 | Signed ≈ -0.597
+  - Smash Masterclass 6: 0-2 (w=0.00-5.00) | Abs ≈ 0.526 | Signed ≈ -0.526
+Total sets across tournaments: 52 | Total signed impact ≈ 0.001 | Total abs impact ≈ 14.369
+
+Tournaments by signed impact (best -> worst):
+  - Boja Taunt! 1: 6-2 | Signed ≈ 1.157 | Abs ≈ 2.457
+  - Victory Road 44: 4-2 | Signed ≈ 0.793 | Abs ≈ 1.565
+  - Milano Smash District - XXXV: 3-2 | Signed ≈ 0.741 | Abs ≈ 0.884
+  - Victory Road 42: 3-2 | Signed ≈ 0.605 | Abs ≈ 0.939
+  - Milano Smash District - XXXIV: 1-2 | Signed ≈ 0.461 | Abs ≈ 1.866
+  - Milano Smash District - XXXVII: 3-2 | Signed ≈ 0.342 | Abs ≈ 0.909
+  - Milano Smash District - XXXVI: 3-2 | Signed ≈ 0.037 | Abs ≈ 1.529
+  - Smash Masterclass 6: 0-2 | Signed ≈ -0.526 | Abs ≈ 0.526
+  - Victory Road 41: 2-2 | Signed ≈ -0.597 | Abs ≈ 0.616
+  - Milano Smash District - XMAS: 0-2 | Signed ≈ -0.658 | Abs ≈ 0.658
+  - L'Arena Dei Pupi: 0-2 | Signed ≈ -0.994 | Abs ≈ 0.994
+  - Victory Road 43: 3-2 | Signed ≈ -1.358 | Abs ≈ 1.425
+
+Quick summary:
+  - Most impactful (by Abs): Boja Taunt! 1.csv -> 6-2 | Abs ≈ 2.457 | Signed ≈ 1.157
+  - Best tournament (by Signed): Boja Taunt! 1.csv -> 6-2 | Signed ≈ 1.157 | Abs ≈ 2.457
+  - Worst tournament (by Signed): Victory Road 43.csv -> 3-2 | Signed ≈ -1.358 | Abs ≈ 1.425

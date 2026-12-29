@@ -1,0 +1,41 @@
+Report per Clouddo (#255)
+Ability: 0.4290
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 0-1 (0.0%)
+Record vs Tutti: 1-4 (20.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Ixumy                     (#313) | 1-0 (w=1.50-0.00) | Loss ≈ 0.210 | Vitt Tot ≈ 0.196 (Med ≈ 0.130) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.196 (Med ≈ 0.130) | Tournaments: Milano Smash District - XMAS
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XMAS: 1-0 (w=1.50-0.00) | Tot ≈ 0.196 (W ≈ 0.196, L ≈ -0.000)
+vs Sasyzza                   (#21) | 0-1 (w=0.00-2.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.000) | Tot ≈ -0.001 (Med ≈ -0.000) | Tournaments: L'Arena Dei Pupi
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
+vs Diragon                   (#66) | 0-1 (w=0.00-1.50) | Loss ≈ 0.004 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.004 (Med ≈ -0.002) | Tot ≈ -0.004 (Med ≈ -0.002) | Tournaments: Milano Smash District - XMAS
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XMAS: 0-1 (w=0.00-1.50) | Tot ≈ -0.004 (W ≈ 0.000, L ≈ -0.004)
+vs QK (SLV)                  (#115) | 0-1 (w=0.00-1.50) | Loss ≈ 0.016 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.016 (Med ≈ -0.011) | Tot ≈ -0.016 (Med ≈ -0.011) | Tournaments: Milano Smash District - XMAS
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XMAS: 0-1 (w=0.00-1.50) | Tot ≈ -0.016 (W ≈ 0.000, L ≈ -0.016)
+vs LilSeba                   (#185) | 0-1 (w=0.00-2.00) | Loss ≈ 0.184 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.175 (Med ≈ -0.088) | Tot ≈ -0.175 (Med ≈ -0.088) | Tournaments: L'Arena Dei Pupi
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.175 (W ≈ 0.000, L ≈ -0.175)
+
+Tournament summary (by absolute impact):
+  - Milano Smash District - XMAS: 1-2 (w=1.50-3.00) | Abs ≈ 0.215 | Signed ≈ 0.176
+  - L'Arena Dei Pupi: 0-2 (w=0.00-4.00) | Abs ≈ 0.176 | Signed ≈ -0.176
+Total sets across tournaments: 5 | Total signed impact ≈ 0.000 | Total abs impact ≈ 0.391
+
+Tournaments by signed impact (best -> worst):
+  - Milano Smash District - XMAS: 1-2 | Signed ≈ 0.176 | Abs ≈ 0.215
+  - L'Arena Dei Pupi: 0-2 | Signed ≈ -0.176 | Abs ≈ 0.176
+
+Quick summary:
+  - Most impactful (by Abs): Milano Smash District - XMAS.csv -> 1-2 | Abs ≈ 0.215 | Signed ≈ 0.176
+  - Best tournament (by Signed): Milano Smash District - XMAS.csv -> 1-2 | Signed ≈ 0.176 | Abs ≈ 0.215
+  - Worst tournament (by Signed): L'Arena Dei Pupi.csv -> 0-2 | Signed ≈ -0.176 | Abs ≈ 0.176

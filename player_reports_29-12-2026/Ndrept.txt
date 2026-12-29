@@ -1,0 +1,88 @@
+Report per Ndrept (#166) (#117)
+Ability: 3.2646
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-4 (0.0%)
+Record vs Tutti: 7-15 (31.8%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Diragon                   (#66) | 1-1 (w=0.75-1.70) | Loss ≈ 2.415 | Vitt Tot ≈ 0.717 (Med ≈ 0.956) | Sconf Tot ≈ -0.075 (Med ≈ -0.044) | Tot ≈ 0.642 (Med ≈ 0.262) | Tournaments: Dehscension XLVI, Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Dehscension XLVI: 1-0 (w=0.75-0.00) | Tot ≈ 0.717 (W ≈ 0.717, L ≈ -0.000)
+    - Milano Smash District - XXXVI: 0-1 (w=0.00-1.70) | Tot ≈ -0.075 (W ≈ 0.000, L ≈ -0.075)
+vs Ragazzo Sam               (#93) | 1-1 (w=0.75-0.75) | Loss ≈ 1.974 | Vitt Tot ≈ 0.691 (Med ≈ 0.922) | Sconf Tot ≈ -0.059 (Med ≈ -0.078) | Tot ≈ 0.633 (Med ≈ 0.422) | Tournaments: Dehscension XLIV
+  Tournaments by impact (most -> least):
+    - Dehscension XLIV: 1-1 (w=0.75-0.75) | Tot ≈ 0.633 (W ≈ 0.691, L ≈ -0.059)
+vs Hell shake                (#128) | 1-0 (w=0.75-0.00) | Loss ≈ 1.101 | Vitt Tot ≈ 0.577 (Med ≈ 0.770) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.577 (Med ≈ 0.770) | Tournaments: Dehscension XLIV
+  Tournaments by impact (most -> least):
+    - Dehscension XLIV: 1-0 (w=0.75-0.00) | Tot ≈ 0.577 (W ≈ 0.577, L ≈ -0.000)
+vs Rio-ST                    (#167) | 1-0 (w=1.00-0.00) | Loss ≈ 0.706 | Vitt Tot ≈ 0.506 (Med ≈ 0.506) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.506 (Med ≈ 0.506) | Tournaments: Dehscension XLV
+  Tournaments by impact (most -> least):
+    - Dehscension XLV: 1-0 (w=1.00-0.00) | Tot ≈ 0.506 (W ≈ 0.506, L ≈ -0.000)
+vs Señor Murder              (#212) | 1-0 (w=1.70-0.00) | Loss ≈ 0.309 | Vitt Tot ≈ 0.282 (Med ≈ 0.166) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.282 (Med ≈ 0.166) | Tournaments: Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVI: 1-0 (w=1.70-0.00) | Tot ≈ 0.282 (W ≈ 0.282, L ≈ -0.000)
+vs DxK                       (#230) | 1-0 (w=0.75-0.00) | Loss ≈ 0.092 | Vitt Tot ≈ 0.087 (Med ≈ 0.116) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.087 (Med ≈ 0.116) | Tournaments: Dehscension XLIV
+  Tournaments by impact (most -> least):
+    - Dehscension XLIV: 1-0 (w=0.75-0.00) | Tot ≈ 0.087 (W ≈ 0.087, L ≈ -0.000)
+vs Paciurio                  (#334) | 1-0 (w=0.75-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.002) | Tournaments: Dehscension XLVI
+  Tournaments by impact (most -> least):
+    - Dehscension XLVI: 1-0 (w=0.75-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs Picio                     (#22) | 0-1 (w=0.00-1.00) | Loss ≈ 0.006 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.006 (Med ≈ -0.006) | Tot ≈ -0.006 (Med ≈ -0.006) | Tournaments: Dehscension XLV
+  Tournaments by impact (most -> least):
+    - Dehscension XLV: 0-1 (w=0.00-1.00) | Tot ≈ -0.006 (W ≈ 0.000, L ≈ -0.006)
+vs Oshawott2206              (#35) | 0-2 (w=0.00-1.50) | Loss ≈ 0.018 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.017 (Med ≈ -0.012) | Tot ≈ -0.017 (Med ≈ -0.012) | Tournaments: Dehscension XLIV
+  Tournaments by impact (most -> least):
+    - Dehscension XLIV: 0-2 (w=0.00-1.50) | Tot ≈ -0.017 (W ≈ 0.000, L ≈ -0.017)
+vs Midoriss                  (#27) | 0-1 (w=0.00-2.50) | Loss ≈ 0.019 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.018 (Med ≈ -0.007) | Tot ≈ -0.018 (Med ≈ -0.007) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.018 (W ≈ 0.000, L ≈ -0.018)
+vs MIG                       (#71) | 0-1 (w=0.00-0.75) | Loss ≈ 0.033 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.032 (Med ≈ -0.043) | Tot ≈ -0.032 (Med ≈ -0.043) | Tournaments: Dehscension XLVI
+  Tournaments by impact (most -> least):
+    - Dehscension XLVI: 0-1 (w=0.00-0.75) | Tot ≈ -0.032 (W ≈ 0.000, L ≈ -0.032)
+vs Phoenix                   (#106) | 0-3 (w=0.00-3.00) | Loss ≈ 0.484 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.447 (Med ≈ -0.149) | Tot ≈ -0.447 (Med ≈ -0.149) | Tournaments: Dehscension XLV, Dehscension XLVII, Dehtour III
+  Tournaments by impact (most -> least):
+    - Dehscension XLV: 0-1 (w=0.00-1.00) | Tot ≈ -0.149 (W ≈ 0.000, L ≈ -0.149)
+    - Dehscension XLVII: 0-1 (w=0.00-1.00) | Tot ≈ -0.149 (W ≈ 0.000, L ≈ -0.149)
+    - Dehtour III: 0-1 (w=0.00-1.00) | Tot ≈ -0.149 (W ≈ 0.000, L ≈ -0.149)
+vs Holiday Ougi              (#137) | 0-2 (w=0.00-1.75) | Loss ≈ 0.534 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.460 (Med ≈ -0.263) | Tot ≈ -0.460 (Med ≈ -0.263) | Tournaments: Dehscension XLVI, Dehscension XLVII
+  Tournaments by impact (most -> least):
+    - Dehscension XLVI: 0-1 (w=0.00-0.75) | Tot ≈ -0.197 (W ≈ 0.000, L ≈ -0.197)
+    - Dehscension XLVII: 0-1 (w=0.00-1.00) | Tot ≈ -0.263 (W ≈ 0.000, L ≈ -0.263)
+vs Jungle                    (#139) | 0-1 (w=0.00-1.70) | Loss ≈ 0.642 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.535 (Med ≈ -0.315) | Tot ≈ -0.535 (Med ≈ -0.315) | Tournaments: Milano Smash District - XXXVI
+  Tournaments by impact (most -> least):
+    - Milano Smash District - XXXVI: 0-1 (w=0.00-1.70) | Tot ≈ -0.535 (W ≈ 0.000, L ≈ -0.535)
+vs Krya patata (GR)          (#132.5) | 0-1 (w=0.00-2.50) | Loss ≈ 0.692 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.605 (Med ≈ -0.242) | Tot ≈ -0.605 (Med ≈ -0.242) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.605 (W ≈ 0.000, L ≈ -0.605)
+vs ForzaPanino               (#183) | 0-1 (w=0.00-1.00) | Loss ≈ 0.935 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.607 (Med ≈ -0.607) | Tot ≈ -0.607 (Med ≈ -0.607) | Tournaments: Dehtour III
+  Tournaments by impact (most -> least):
+    - Dehtour III: 0-1 (w=0.00-1.00) | Tot ≈ -0.607 (W ≈ 0.000, L ≈ -0.607)
+
+Tournament summary (by absolute impact):
+  - Dehscension XLIV: 3-3 (w=2.25-2.25) | Abs ≈ 1.314 | Signed ≈ 1.280
+  - Dehscension XLVI: 2-2 (w=1.50-1.50) | Abs ≈ 0.947 | Signed ≈ 0.489
+  - Milano Smash District - XXXVI: 1-2 (w=1.70-3.40) | Abs ≈ 0.892 | Signed ≈ -0.328
+  - Dehtour III: 0-2 (w=0.00-2.00) | Abs ≈ 0.756 | Signed ≈ -0.756
+  - Dehscension XLV: 1-2 (w=1.00-2.00) | Abs ≈ 0.661 | Signed ≈ 0.352
+  - Smash Masterclass 6: 0-2 (w=0.00-5.00) | Abs ≈ 0.623 | Signed ≈ -0.623
+  - Dehscension XLVII: 0-2 (w=0.00-2.00) | Abs ≈ 0.412 | Signed ≈ -0.412
+Total sets across tournaments: 22 | Total signed impact ≈ 0.001 | Total abs impact ≈ 5.606
+
+Tournaments by signed impact (best -> worst):
+  - Dehscension XLIV: 3-3 | Signed ≈ 1.280 | Abs ≈ 1.314
+  - Dehscension XLVI: 2-2 | Signed ≈ 0.489 | Abs ≈ 0.947
+  - Dehscension XLV: 1-2 | Signed ≈ 0.352 | Abs ≈ 0.661
+  - Milano Smash District - XXXVI: 1-2 | Signed ≈ -0.328 | Abs ≈ 0.892
+  - Dehscension XLVII: 0-2 | Signed ≈ -0.412 | Abs ≈ 0.412
+  - Smash Masterclass 6: 0-2 | Signed ≈ -0.623 | Abs ≈ 0.623
+  - Dehtour III: 0-2 | Signed ≈ -0.756 | Abs ≈ 0.756
+
+Quick summary:
+  - Most impactful (by Abs): Dehscension XLIV.csv -> 3-3 | Abs ≈ 1.314 | Signed ≈ 1.280
+  - Best tournament (by Signed): Dehscension XLIV.csv -> 3-3 | Signed ≈ 1.280 | Abs ≈ 1.314
+  - Worst tournament (by Signed): Dehtour III.csv -> 0-2 | Signed ≈ -0.756 | Abs ≈ 0.756

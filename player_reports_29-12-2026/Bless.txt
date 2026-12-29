@@ -1,0 +1,56 @@
+Report per Bless (#129)
+Ability: 4.3730
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-4 (0.0%)
+Record vs Tutti: 6-4 (60.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Shadey                    (#187) | 1-0 (w=1.00-0.00) | Loss ≈ 0.121 | Vitt Tot ≈ 0.114 (Med ≈ 0.114) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.114 (Med ≈ 0.114) | Tournaments: Toucan's Fight Club 32
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.114 (W ≈ 0.114, L ≈ -0.000)
+vs Ryusei                    (#223) | 1-0 (w=1.00-0.00) | Loss ≈ 0.041 | Vitt Tot ≈ 0.040 (Med ≈ 0.040) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.040 (Med ≈ 0.040) | Tournaments: Toucan's Fight Club 32
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.040 (W ≈ 0.040, L ≈ -0.000)
+vs McFreaky (HN)             (#240) | 1-0 (w=1.00-0.00) | Loss ≈ 0.025 | Vitt Tot ≈ 0.025 (Med ≈ 0.025) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.025 (Med ≈ 0.025) | Tournaments: Path to Glory 24
+  Tournaments by impact (most -> least):
+    - Path to Glory 24: 1-0 (w=1.00-0.00) | Tot ≈ 0.025 (W ≈ 0.025, L ≈ -0.000)
+vs Manhattan                 (#241) | 1-0 (w=1.00-0.00) | Loss ≈ 0.022 | Vitt Tot ≈ 0.022 (Med ≈ 0.022) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.022 (Med ≈ 0.022) | Tournaments: Path to Glory 24
+  Tournaments by impact (most -> least):
+    - Path to Glory 24: 1-0 (w=1.00-0.00) | Tot ≈ 0.022 (W ≈ 0.022, L ≈ -0.000)
+vs Alienh                    (#276) | 1-0 (w=1.00-0.00) | Loss ≈ 0.007 | Vitt Tot ≈ 0.006 (Med ≈ 0.006) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.006 (Med ≈ 0.006) | Tournaments: Toucan's Fight Club 32
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.006 (W ≈ 0.006, L ≈ -0.000)
+vs Gog (Campania)            (#438) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Toucan's Fight Club 32
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 32: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Hale_17                   (#29) | 0-1 (w=0.00-1.00) | Loss ≈ 0.032 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.031 (Med ≈ -0.031) | Tot ≈ -0.031 (Med ≈ -0.031) | Tournaments: Path to Glory 24
+  Tournaments by impact (most -> least):
+    - Path to Glory 24: 0-1 (w=0.00-1.00) | Tot ≈ -0.031 (W ≈ 0.000, L ≈ -0.031)
+vs Otrebor                   (#33) | 0-1 (w=0.00-1.00) | Loss ≈ 0.041 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.040 (Med ≈ -0.040) | Tot ≈ -0.040 (Med ≈ -0.040) | Tournaments: Toucan's Fight Club 32
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 32: 0-1 (w=0.00-1.00) | Tot ≈ -0.040 (W ≈ 0.000, L ≈ -0.040)
+vs Leagh                     (#37) | 0-1 (w=0.00-1.00) | Loss ≈ 0.043 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.042 (Med ≈ -0.042) | Tot ≈ -0.042 (Med ≈ -0.042) | Tournaments: Path to Glory 24
+  Tournaments by impact (most -> least):
+    - Path to Glory 24: 0-1 (w=0.00-1.00) | Tot ≈ -0.042 (W ≈ 0.000, L ≈ -0.042)
+vs Raffaele                  (#62) | 0-1 (w=0.00-1.00) | Loss ≈ 0.099 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.094 (Med ≈ -0.094) | Tot ≈ -0.094 (Med ≈ -0.094) | Tournaments: Toucan's Fight Club 32
+  Tournaments by impact (most -> least):
+    - Toucan's Fight Club 32: 0-1 (w=0.00-1.00) | Tot ≈ -0.094 (W ≈ 0.000, L ≈ -0.094)
+
+Tournament summary (by absolute impact):
+  - Toucan's Fight Club 32: 4-2 (w=4.00-2.00) | Abs ≈ 0.295 | Signed ≈ 0.027
+  - Path to Glory 24: 2-2 (w=2.00-2.00) | Abs ≈ 0.120 | Signed ≈ -0.026
+Total sets across tournaments: 10 | Total signed impact ≈ 0.001 | Total abs impact ≈ 0.415
+
+Tournaments by signed impact (best -> worst):
+  - Toucan's Fight Club 32: 4-2 | Signed ≈ 0.027 | Abs ≈ 0.295
+  - Path to Glory 24: 2-2 | Signed ≈ -0.026 | Abs ≈ 0.120
+
+Quick summary:
+  - Most impactful (by Abs): Toucan's Fight Club 32.csv -> 4-2 | Abs ≈ 0.295 | Signed ≈ 0.027
+  - Best tournament (by Signed): Toucan's Fight Club 32.csv -> 4-2 | Signed ≈ 0.027 | Abs ≈ 0.295
+  - Worst tournament (by Signed): Path to Glory 24.csv -> 2-2 | Signed ≈ -0.026 | Abs ≈ 0.120

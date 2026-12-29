@@ -1,0 +1,66 @@
+Report per Ale (Marche) (#252) (#163)
+Ability: 0.6215
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-2 (0.0%)
+Record vs Top 50 ITA: 0-2 (0.0%)
+Record vs Tutti: 6-8 (42.9%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs StillEx                   (#189) | 1-1 (w=1.50-1.00) | Loss ≈ 3.173 | Vitt Tot ≈ 1.301 (Med ≈ 0.867) | Sconf Tot ≈ -0.133 (Med ≈ -0.133) | Tot ≈ 1.169 (Med ≈ 0.467) | Tournaments: SUP#34 Spicy Ultimate Party, StraSmash #21
+  Tournaments by impact (most -> least):
+    - SUP#34 Spicy Ultimate Party: 1-0 (w=1.50-0.00) | Tot ≈ 1.301 (W ≈ 1.301, L ≈ -0.000)
+    - StraSmash #21: 0-1 (w=0.00-1.00) | Tot ≈ -0.133 (W ≈ 0.000, L ≈ -0.133)
+vs Hoddrick                  (#414) | 1-0 (w=1.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: SUP#34 Spicy Ultimate Party
+  Tournaments by impact (most -> least):
+    - SUP#34 Spicy Ultimate Party: 1-0 (w=1.50-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs Koru                      (#413) | 1-0 (w=1.50-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: SUP#34 Spicy Ultimate Party
+  Tournaments by impact (most -> least):
+    - SUP#34 Spicy Ultimate Party: 1-0 (w=1.50-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs Giadde                    (#416) | 1-0 (w=1.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: StraSmash #23
+  Tournaments by impact (most -> least):
+    - StraSmash #23: 1-0 (w=1.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs spiderdeus                (#529) | 1-0 (w=1.00-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: StraSmash #21
+  Tournaments by impact (most -> least):
+    - StraSmash #21: 1-0 (w=1.00-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs RaffoBaffo                (#10) | 0-1 (w=0.00-1.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: SUP#34 Spicy Ultimate Party
+  Tournaments by impact (most -> least):
+    - SUP#34 Spicy Ultimate Party: 0-1 (w=0.00-1.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Ryng                      (#11) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: StraSmash #21
+  Tournaments by impact (most -> least):
+    - StraSmash #21: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Orochix                   (#72) | 0-1 (w=0.00-1.50) | Loss ≈ 0.006 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.006 (Med ≈ -0.004) | Tot ≈ -0.006 (Med ≈ -0.004) | Tournaments: SUP#34 Spicy Ultimate Party
+  Tournaments by impact (most -> least):
+    - SUP#34 Spicy Ultimate Party: 0-1 (w=0.00-1.50) | Tot ≈ -0.006 (W ≈ 0.000, L ≈ -0.006)
+vs TimesUp                   (#180) | 0-1 (w=0.00-0.75) | Loss ≈ 0.066 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.063 (Med ≈ -0.084) | Tot ≈ -0.063 (Med ≈ -0.084) | Tournaments: StraSmash #24
+  Tournaments by impact (most -> least):
+    - StraSmash #24: 0-1 (w=0.00-0.75) | Tot ≈ -0.063 (W ≈ 0.000, L ≈ -0.063)
+vs LoSciista                 (#213) | 0-1 (w=0.00-1.00) | Loss ≈ 0.280 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.244 (Med ≈ -0.244) | Tot ≈ -0.244 (Med ≈ -0.244) | Tournaments: StraSmash #23
+  Tournaments by impact (most -> least):
+    - StraSmash #23: 0-1 (w=0.00-1.00) | Tot ≈ -0.244 (W ≈ 0.000, L ≈ -0.244)
+vs Ringo_                    (#271) | 1-2 (w=1.00-1.75) | Loss ≈ 2.363 | Vitt Tot ≈ 0.324 (Med ≈ 0.324) | Sconf Tot ≈ -1.183 (Med ≈ -0.676) | Tot ≈ -0.858 (Med ≈ -0.312) | Tournaments: StraSmash #21, StraSmash #23, StraSmash #24
+  Tournaments by impact (most -> least):
+    - StraSmash #21: 1-0 (w=1.00-0.00) | Tot ≈ 0.324 (W ≈ 0.324, L ≈ -0.000)
+    - StraSmash #24: 0-1 (w=0.00-0.75) | Tot ≈ -0.507 (W ≈ 0.000, L ≈ -0.507)
+    - StraSmash #23: 0-1 (w=0.00-1.00) | Tot ≈ -0.676 (W ≈ 0.000, L ≈ -0.676)
+
+Tournament summary (by absolute impact):
+  - SUP#34 Spicy Ultimate Party: 3-2 (w=4.50-3.00) | Abs ≈ 1.309 | Signed ≈ 1.298
+  - StraSmash #23: 1-2 (w=1.00-2.00) | Abs ≈ 0.921 | Signed ≈ -0.919
+  - StraSmash #24: 0-2 (w=0.00-1.50) | Abs ≈ 0.570 | Signed ≈ -0.570
+  - StraSmash #21: 2-2 (w=2.00-2.00) | Abs ≈ 0.457 | Signed ≈ 0.192
+Total sets across tournaments: 14 | Total signed impact ≈ 0.000 | Total abs impact ≈ 3.257
+
+Tournaments by signed impact (best -> worst):
+  - SUP#34 Spicy Ultimate Party: 3-2 | Signed ≈ 1.298 | Abs ≈ 1.309
+  - StraSmash #21: 2-2 | Signed ≈ 0.192 | Abs ≈ 0.457
+  - StraSmash #24: 0-2 | Signed ≈ -0.570 | Abs ≈ 0.570
+  - StraSmash #23: 1-2 | Signed ≈ -0.919 | Abs ≈ 0.921
+
+Quick summary:
+  - Most impactful (by Abs): SUP#34 Spicy Ultimate Party.csv -> 3-2 | Abs ≈ 1.309 | Signed ≈ 1.298
+  - Best tournament (by Signed): SUP#34 Spicy Ultimate Party.csv -> 3-2 | Signed ≈ 1.298 | Abs ≈ 1.309
+  - Worst tournament (by Signed): StraSmash #23.csv -> 1-2 | Signed ≈ -0.919 | Abs ≈ 0.921

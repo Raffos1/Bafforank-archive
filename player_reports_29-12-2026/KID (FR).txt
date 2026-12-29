@@ -1,0 +1,33 @@
+Report per KID (FR) (#1.5)
+Ability: 18.4590
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 0-0 (0.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Vidad (ES)                (#1.5) | 1-0 (w=1.70-0.00) | Loss ≈ 0.003 | Vitt Tot ≈ 0.003 (Med ≈ 0.002) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.003 (Med ≈ 0.002) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 1-0 (w=1.70-0.00) | Tot ≈ 0.003 (W ≈ 0.003, L ≈ -0.000)
+vs Azalea (UK)               (#2.5) | 1-0 (w=1.70-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 1-0 (w=1.70-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs Soud03 (ES)               (#10.5) | 1-0 (w=1.70-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 1-0 (w=1.70-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+
+Tournament summary (by absolute impact):
+  - Trifulca Tropical 5: 3-0 (w=5.10-0.00) | Abs ≈ 0.004 | Signed ≈ 0.004
+Total sets across tournaments: 3 | Total signed impact ≈ 0.004 | Total abs impact ≈ 0.004
+
+Tournaments by signed impact (best -> worst):
+  - Trifulca Tropical 5: 3-0 | Signed ≈ 0.004 | Abs ≈ 0.004
+
+Quick summary:
+  - Most impactful (by Abs): Trifulca Tropical 5.csv -> 3-0 | Abs ≈ 0.004 | Signed ≈ 0.004
+  - Best tournament (by Signed): Trifulca Tropical 5.csv -> 3-0 | Signed ≈ 0.004 | Abs ≈ 0.004
+  - Worst tournament (by Signed): Trifulca Tropical 5.csv -> 3-0 | Signed ≈ 0.004 | Abs ≈ 0.004

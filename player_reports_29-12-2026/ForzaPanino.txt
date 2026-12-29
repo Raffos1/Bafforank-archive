@@ -1,0 +1,41 @@
+Report per ForzaPanino (#183)
+Ability: 2.7609
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 1-4 (20.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Ndrept                    (#166) | 1-0 (w=1.00-0.00) | Loss ≈ 0.935 | Vitt Tot ≈ 0.607 (Med ≈ 0.607) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.607 (Med ≈ 0.607) | Tournaments: Dehtour III
+  Tournaments by impact (most -> least):
+    - Dehtour III: 1-0 (w=1.00-0.00) | Tot ≈ 0.607 (W ≈ 0.607, L ≈ -0.000)
+vs MIG                       (#71) | 0-1 (w=0.00-1.00) | Loss ≈ 0.029 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.028 (Med ≈ -0.028) | Tot ≈ -0.028 (Med ≈ -0.028) | Tournaments: Dehtour III
+  Tournaments by impact (most -> least):
+    - Dehtour III: 0-1 (w=0.00-1.00) | Tot ≈ -0.028 (W ≈ 0.000, L ≈ -0.028)
+vs Fede64                    (#124) | 0-1 (w=0.00-1.00) | Loss ≈ 0.167 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.154 (Med ≈ -0.154) | Tot ≈ -0.154 (Med ≈ -0.154) | Tournaments: Dehscension XLV
+  Tournaments by impact (most -> least):
+    - Dehscension XLV: 0-1 (w=0.00-1.00) | Tot ≈ -0.154 (W ≈ 0.000, L ≈ -0.154)
+vs Hell shake                (#128) | 0-1 (w=0.00-1.00) | Loss ≈ 0.177 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.162 (Med ≈ -0.162) | Tot ≈ -0.162 (Med ≈ -0.162) | Tournaments: Dehtour III
+  Tournaments by impact (most -> least):
+    - Dehtour III: 0-1 (w=0.00-1.00) | Tot ≈ -0.162 (W ≈ 0.000, L ≈ -0.162)
+vs Sig. Cell                 (#158) | 0-1 (w=0.00-1.00) | Loss ≈ 0.305 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.263 (Med ≈ -0.263) | Tot ≈ -0.263 (Med ≈ -0.263) | Tournaments: Dehscension XLV
+  Tournaments by impact (most -> least):
+    - Dehscension XLV: 0-1 (w=0.00-1.00) | Tot ≈ -0.263 (W ≈ 0.000, L ≈ -0.263)
+
+Tournament summary (by absolute impact):
+  - Dehtour III: 1-2 (w=1.00-2.00) | Abs ≈ 0.798 | Signed ≈ 0.417
+  - Dehscension XLV: 0-2 (w=0.00-2.00) | Abs ≈ 0.416 | Signed ≈ -0.416
+Total sets across tournaments: 5 | Total signed impact ≈ 0.001 | Total abs impact ≈ 1.214
+
+Tournaments by signed impact (best -> worst):
+  - Dehtour III: 1-2 | Signed ≈ 0.417 | Abs ≈ 0.798
+  - Dehscension XLV: 0-2 | Signed ≈ -0.416 | Abs ≈ 0.416
+
+Quick summary:
+  - Most impactful (by Abs): Dehtour III.csv -> 1-2 | Abs ≈ 0.798 | Signed ≈ 0.417
+  - Best tournament (by Signed): Dehtour III.csv -> 1-2 | Signed ≈ 0.417 | Abs ≈ 0.798
+  - Worst tournament (by Signed): Dehscension XLV.csv -> 0-2 | Signed ≈ -0.416 | Abs ≈ 0.416

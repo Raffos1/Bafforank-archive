@@ -1,0 +1,33 @@
+Report per Kendrick Olimar (UK) (#2.5)
+Ability: 11.7406
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 0-0 (0.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Utop-ian (ES)             (#4.5) | 1-0 (w=1.70-0.00) | Loss ≈ 0.496 | Vitt Tot ≈ 0.430 (Med ≈ 0.253) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.430 (Med ≈ 0.253) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 1-0 (w=1.70-0.00) | Tot ≈ 0.430 (W ≈ 0.430, L ≈ -0.000)
+vs Réhann (FR)               (#1.5) | 0-1 (w=0.00-1.70) | Loss ≈ 0.007 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.007 (Med ≈ -0.004) | Tot ≈ -0.007 (Med ≈ -0.004) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 0-1 (w=0.00-1.70) | Tot ≈ -0.007 (W ≈ 0.000, L ≈ -0.007)
+vs Vidad (ES)                (#1.5) | 0-1 (w=0.00-1.70) | Loss ≈ 0.483 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.420 (Med ≈ -0.247) | Tot ≈ -0.420 (Med ≈ -0.247) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 0-1 (w=0.00-1.70) | Tot ≈ -0.420 (W ≈ 0.000, L ≈ -0.420)
+
+Tournament summary (by absolute impact):
+  - Trifulca Tropical 5: 1-2 (w=1.70-3.40) | Abs ≈ 0.857 | Signed ≈ 0.003
+Total sets across tournaments: 3 | Total signed impact ≈ 0.003 | Total abs impact ≈ 0.857
+
+Tournaments by signed impact (best -> worst):
+  - Trifulca Tropical 5: 1-2 | Signed ≈ 0.003 | Abs ≈ 0.857
+
+Quick summary:
+  - Most impactful (by Abs): Trifulca Tropical 5.csv -> 1-2 | Abs ≈ 0.857 | Signed ≈ 0.003
+  - Best tournament (by Signed): Trifulca Tropical 5.csv -> 1-2 | Signed ≈ 0.003 | Abs ≈ 0.857
+  - Worst tournament (by Signed): Trifulca Tropical 5.csv -> 1-2 | Signed ≈ 0.003 | Abs ≈ 0.857

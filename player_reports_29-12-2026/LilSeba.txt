@@ -1,0 +1,89 @@
+Report per LilSeba (#185) (#129)
+Ability: 2.6902
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 0-6 (0.0%)
+Record vs Tutti: 9-10 (47.4%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Retribis                  (#204) | 1-0 (w=2.00-0.00) | Loss ≈ 0.767 | Vitt Tot ≈ 0.637 (Med ≈ 0.318) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.637 (Med ≈ 0.318) | Tournaments: L'Arena Dei Pupi
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.637 (W ≈ 0.637, L ≈ -0.000)
+vs Clouddo                   (#255) | 1-0 (w=2.00-0.00) | Loss ≈ 0.184 | Vitt Tot ≈ 0.175 (Med ≈ 0.088) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.175 (Med ≈ 0.088) | Tournaments: L'Arena Dei Pupi
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 1-0 (w=2.00-0.00) | Tot ≈ 0.175 (W ≈ 0.175, L ≈ -0.000)
+vs Synterface                (#277) | 1-0 (w=2.50-0.00) | Loss ≈ 0.104 | Vitt Tot ≈ 0.102 (Med ≈ 0.041) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.102 (Med ≈ 0.041) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.102 (W ≈ 0.102, L ≈ -0.000)
+vs Minos                     (#270) | 1-0 (w=1.70-0.00) | Loss ≈ 0.098 | Vitt Tot ≈ 0.095 (Med ≈ 0.056) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.095 (Med ≈ 0.056) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.095 (W ≈ 0.095, L ≈ -0.000)
+vs Wertyu                    (#268) | 1-0 (w=1.50-0.00) | Loss ≈ 0.098 | Vitt Tot ≈ 0.094 (Med ≈ 0.063) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.094 (Med ≈ 0.063) | Tournaments: Genova Christmas Gauntlet 2026
+  Tournaments by impact (most -> least):
+    - Genova Christmas Gauntlet 2026: 1-0 (w=1.50-0.00) | Tot ≈ 0.094 (W ≈ 0.094, L ≈ -0.000)
+vs Lil Cate                  (#286) | 1-0 (w=1.50-0.00) | Loss ≈ 0.046 | Vitt Tot ≈ 0.046 (Med ≈ 0.030) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.046 (Med ≈ 0.030) | Tournaments: Genova Christmas Gauntlet 2026
+  Tournaments by impact (most -> least):
+    - Genova Christmas Gauntlet 2026: 1-0 (w=1.50-0.00) | Tot ≈ 0.046 (W ≈ 0.046, L ≈ -0.000)
+vs Riøt                      (#385) | 1-0 (w=1.70-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs Peto Astrale              (#386) | 1-0 (w=1.70-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 1-0 (w=1.70-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs Corien                    (#393) | 1-0 (w=1.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Genova Christmas Gauntlet 2026
+  Tournaments by impact (most -> least):
+    - Genova Christmas Gauntlet 2026: 1-0 (w=1.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs y0lT                      (#4) | 0-1 (w=0.00-2.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: L'Arena Dei Pupi
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Ghendai                   (#24) | 0-1 (w=0.00-1.50) | Loss ≈ 0.005 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.005 (Med ≈ -0.004) | Tot ≈ -0.005 (Med ≈ -0.004) | Tournaments: Genova Christmas Gauntlet 2026
+  Tournaments by impact (most -> least):
+    - Genova Christmas Gauntlet 2026: 0-1 (w=0.00-1.50) | Tot ≈ -0.005 (W ≈ 0.000, L ≈ -0.005)
+vs Oshawott2206              (#35) | 0-1 (w=0.00-1.50) | Loss ≈ 0.010 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.010 (Med ≈ -0.006) | Tot ≈ -0.010 (Med ≈ -0.006) | Tournaments: Genova Christmas Gauntlet 2026
+  Tournaments by impact (most -> least):
+    - Genova Christmas Gauntlet 2026: 0-1 (w=0.00-1.50) | Tot ≈ -0.010 (W ≈ 0.000, L ≈ -0.010)
+vs Zhab                      (#38) | 0-1 (w=0.00-2.00) | Loss ≈ 0.015 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.015 (Med ≈ -0.008) | Tot ≈ -0.015 (Med ≈ -0.008) | Tournaments: L'Arena Dei Pupi
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.015 (W ≈ 0.000, L ≈ -0.015)
+vs Raicuta                   (#46) | 0-1 (w=0.00-1.70) | Loss ≈ 0.017 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.017 (Med ≈ -0.010) | Tot ≈ -0.017 (Med ≈ -0.010) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.017 (W ≈ 0.000, L ≈ -0.017)
+vs Cacca Dura                (#53) | 0-1 (w=0.00-1.70) | Loss ≈ 0.020 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.020 (Med ≈ -0.012) | Tot ≈ -0.020 (Med ≈ -0.012) | Tournaments: Genova Summer Gauntlet
+  Tournaments by impact (most -> least):
+    - Genova Summer Gauntlet: 0-1 (w=0.00-1.70) | Tot ≈ -0.020 (W ≈ 0.000, L ≈ -0.020)
+vs Jix                       (#70) | 0-1 (w=0.00-2.50) | Loss ≈ 0.077 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.076 (Med ≈ -0.030) | Tot ≈ -0.076 (Med ≈ -0.030) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.076 (W ≈ 0.000, L ≈ -0.076)
+vs Burzof                    (#95) | 0-1 (w=0.00-2.20) | Loss ≈ 0.110 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.107 (Med ≈ -0.049) | Tot ≈ -0.107 (Med ≈ -0.049) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -0.107 (W ≈ 0.000, L ≈ -0.107)
+vs Macho                     (#100) | 0-1 (w=0.00-2.50) | Loss ≈ 0.194 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.187 (Med ≈ -0.075) | Tot ≈ -0.187 (Med ≈ -0.075) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.187 (W ≈ 0.000, L ≈ -0.187)
+vs Foxelby                   (#162) | 0-1 (w=0.00-2.20) | Loss ≈ 0.863 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.714 (Med ≈ -0.324) | Tot ≈ -0.714 (Med ≈ -0.324) | Tournaments: Ducato Binding Blade
+  Tournaments by impact (most -> least):
+    - Ducato Binding Blade: 0-1 (w=0.00-2.20) | Tot ≈ -0.714 (W ≈ 0.000, L ≈ -0.714)
+
+Tournament summary (by absolute impact):
+  - L'Arena Dei Pupi: 2-2 (w=4.00-4.00) | Abs ≈ 0.828 | Signed ≈ 0.797
+  - Ducato Binding Blade: 0-2 (w=0.00-4.40) | Abs ≈ 0.821 | Signed ≈ -0.821
+  - Smash Masterclass 6: 1-2 (w=2.50-5.00) | Abs ≈ 0.365 | Signed ≈ -0.160
+  - Genova Christmas Gauntlet 2026: 3-2 (w=4.50-3.00) | Abs ≈ 0.155 | Signed ≈ 0.125
+  - Genova Summer Gauntlet: 3-2 (w=5.10-3.40) | Abs ≈ 0.134 | Signed ≈ 0.059
+Total sets across tournaments: 19 | Total signed impact ≈ 0.001 | Total abs impact ≈ 2.303
+
+Tournaments by signed impact (best -> worst):
+  - L'Arena Dei Pupi: 2-2 | Signed ≈ 0.797 | Abs ≈ 0.828
+  - Genova Christmas Gauntlet 2026: 3-2 | Signed ≈ 0.125 | Abs ≈ 0.155
+  - Genova Summer Gauntlet: 3-2 | Signed ≈ 0.059 | Abs ≈ 0.134
+  - Smash Masterclass 6: 1-2 | Signed ≈ -0.160 | Abs ≈ 0.365
+  - Ducato Binding Blade: 0-2 | Signed ≈ -0.821 | Abs ≈ 0.821
+
+Quick summary:
+  - Most impactful (by Abs): L'Arena Dei Pupi.csv -> 2-2 | Abs ≈ 0.828 | Signed ≈ 0.797
+  - Best tournament (by Signed): L'Arena Dei Pupi.csv -> 2-2 | Signed ≈ 0.797 | Abs ≈ 0.828
+  - Worst tournament (by Signed): Ducato Binding Blade.csv -> 0-2 | Signed ≈ -0.821 | Abs ≈ 0.821

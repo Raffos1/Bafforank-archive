@@ -1,0 +1,48 @@
+Report per Lync (#186)
+Ability: 2.5362
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-1 (0.0%)
+Record vs Tutti: 4-4 (50.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs B.Garry                   (#160) | 1-1 (w=1.00-2.00) | Loss ≈ 1.929 | Vitt Tot ≈ 0.719 (Med ≈ 0.719) | Sconf Tot ≈ -0.563 (Med ≈ -0.281) | Tot ≈ 0.156 (Med ≈ 0.052) | Tournaments: Path to Glory 25, Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Path to Glory 25: 1-0 (w=1.00-0.00) | Tot ≈ 0.719 (W ≈ 0.719, L ≈ -0.000)
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.563 (W ≈ 0.000, L ≈ -0.563)
+vs Azel                      (#317) | 1-0 (w=1.00-0.00) | Loss ≈ 0.008 | Vitt Tot ≈ 0.008 (Med ≈ 0.008) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.008 (Med ≈ 0.008) | Tournaments: Path to Glory 25
+  Tournaments by impact (most -> least):
+    - Path to Glory 25: 1-0 (w=1.00-0.00) | Tot ≈ 0.008 (W ≈ 0.008, L ≈ -0.000)
+vs Pi314                     (#384) | 1-0 (w=2.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.000) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 1-0 (w=2.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs WoodlandCharlie           (#375) | 1-0 (w=1.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Path to Glory 25
+  Tournaments by impact (most -> least):
+    - Path to Glory 25: 1-0 (w=1.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs Hale_17                   (#29) | 0-1 (w=0.00-1.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.004 (Med ≈ -0.004) | Tot ≈ -0.004 (Med ≈ -0.004) | Tournaments: Path to Glory 25
+  Tournaments by impact (most -> least):
+    - Path to Glory 25: 0-1 (w=0.00-1.00) | Tot ≈ -0.004 (W ≈ 0.000, L ≈ -0.004)
+vs Azz                       (#65) | 0-1 (w=0.00-2.00) | Loss ≈ 0.046 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.046 (Med ≈ -0.023) | Tot ≈ -0.046 (Med ≈ -0.023) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.046 (W ≈ 0.000, L ≈ -0.046)
+vs Adlo                      (#122) | 0-1 (w=0.00-1.00) | Loss ≈ 0.122 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.115 (Med ≈ -0.115) | Tot ≈ -0.115 (Med ≈ -0.115) | Tournaments: Path to Glory 25
+  Tournaments by impact (most -> least):
+    - Path to Glory 25: 0-1 (w=0.00-1.00) | Tot ≈ -0.115 (W ≈ 0.000, L ≈ -0.115)
+
+Tournament summary (by absolute impact):
+  - Path to Glory 25: 3-2 (w=3.00-2.00) | Abs ≈ 0.847 | Signed ≈ 0.608
+  - Red Carpet 2026: 1-2 (w=2.00-4.00) | Abs ≈ 0.609 | Signed ≈ -0.607
+Total sets across tournaments: 8 | Total signed impact ≈ 0.001 | Total abs impact ≈ 1.456
+
+Tournaments by signed impact (best -> worst):
+  - Path to Glory 25: 3-2 | Signed ≈ 0.608 | Abs ≈ 0.847
+  - Red Carpet 2026: 1-2 | Signed ≈ -0.607 | Abs ≈ 0.609
+
+Quick summary:
+  - Most impactful (by Abs): Path to Glory 25.csv -> 3-2 | Abs ≈ 0.847 | Signed ≈ 0.608
+  - Best tournament (by Signed): Path to Glory 25.csv -> 3-2 | Signed ≈ 0.608 | Abs ≈ 0.847
+  - Worst tournament (by Signed): Red Carpet 2026.csv -> 1-2 | Signed ≈ -0.607 | Abs ≈ 0.609

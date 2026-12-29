@@ -1,0 +1,81 @@
+Report per Coree (#522) (#234)
+Ability: -12.3551
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-1 (0.0%)
+Record vs Top 50 ITA: 0-1 (0.0%)
+Record vs Tutti: 2-13 (13.3%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Andoominio                (#546) | 1-0 (w=0.75-0.00) | Loss ≈ 0.008 | Vitt Tot ≈ 0.008 (Med ≈ 0.011) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.008 (Med ≈ 0.011) | Tournaments: Cariddi Smash Reboot A Volte Ritornano
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot A Volte Ritornano: 1-0 (w=0.75-0.00) | Tot ≈ 0.008 (W ≈ 0.008, L ≈ -0.000)
+vs Slendy                    (#547) | 1-0 (w=0.75-0.00) | Loss ≈ 0.004 | Vitt Tot ≈ 0.004 (Med ≈ 0.005) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.004 (Med ≈ 0.005) | Tournaments: Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 1-0 (w=0.75-0.00) | Tot ≈ 0.004 (W ≈ 0.004, L ≈ -0.000)
+vs y0lT                      (#4) | 0-1 (w=0.00-2.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: L'Arena Dei Pupi
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Peppino                   (#19) | 0-1 (w=0.00-1.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Winds of Piracy 20
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 20: 0-1 (w=0.00-1.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Sparkyy                   (#151) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Victory Road 43
+  Tournaments by impact (most -> least):
+    - Victory Road 43: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Retribis                  (#204) | 0-1 (w=0.00-2.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: L'Arena Dei Pupi
+  Tournaments by impact (most -> least):
+    - L'Arena Dei Pupi: 0-1 (w=0.00-2.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Nova                      (#266) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Cariddi Smash Reboot ReScarponi Di Babbo Natale
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot ReScarponi Di Babbo Natale: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Meltedheart               (#309) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Cariddi Smash Reboot A Volte Ritornano
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot A Volte Ritornano: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs 70x1c                     (#333) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs ZeroTwo                   (#336) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Cariddi Smash Reboot ReScarponi Di Babbo Natale
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot ReScarponi Di Babbo Natale: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Alpha                     (#342) | 0-1 (w=0.00-1.50) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Winds of Piracy 20
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 20: 0-1 (w=0.00-1.50) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Relakiin                  (#347) | 0-1 (w=0.00-2.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Red Carpet 2026
+  Tournaments by impact (most -> least):
+    - Red Carpet 2026: 0-1 (w=0.00-2.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Shizu                     (#369) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Victory Road 43
+  Tournaments by impact (most -> least):
+    - Victory Road 43: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Noppy                     (#379) | 0-1 (w=0.00-0.75) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 0-1 (w=0.00-0.75) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Zavok65                   (#474) | 0-1 (w=0.00-0.75) | Loss ≈ 0.014 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.014 (Med ≈ -0.018) | Tot ≈ -0.014 (Med ≈ -0.018) | Tournaments: Cariddi Smash Reboot A Volte Ritornano
+  Tournaments by impact (most -> least):
+    - Cariddi Smash Reboot A Volte Ritornano: 0-1 (w=0.00-0.75) | Tot ≈ -0.014 (W ≈ 0.000, L ≈ -0.014)
+
+Tournament summary (by absolute impact):
+  - Cariddi Smash Reboot A Volte Ritornano: 1-2 (w=0.75-1.50) | Abs ≈ 0.022 | Signed ≈ -0.006
+  - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 1-2 (w=0.75-1.50) | Abs ≈ 0.004 | Signed ≈ 0.003
+  - Victory Road 43: 0-2 (w=0.00-2.00) | Abs ≈ 0.000 | Signed ≈ -0.000
+  - Red Carpet 2026: 0-1 (w=0.00-2.00) | Abs ≈ 0.000 | Signed ≈ -0.000
+  - Winds of Piracy 20: 0-2 (w=0.00-3.00) | Abs ≈ 0.000 | Signed ≈ -0.000
+  - Cariddi Smash Reboot ReScarponi Di Babbo Natale: 0-2 (w=0.00-1.50) | Abs ≈ 0.000 | Signed ≈ -0.000
+  - L'Arena Dei Pupi: 0-2 (w=0.00-4.00) | Abs ≈ 0.000 | Signed ≈ -0.000
+Total sets across tournaments: 15 | Total signed impact ≈ -0.003 | Total abs impact ≈ 0.026
+
+Tournaments by signed impact (best -> worst):
+  - Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo: 1-2 | Signed ≈ 0.003 | Abs ≈ 0.004
+  - L'Arena Dei Pupi: 0-2 | Signed ≈ -0.000 | Abs ≈ 0.000
+  - Cariddi Smash Reboot ReScarponi Di Babbo Natale: 0-2 | Signed ≈ -0.000 | Abs ≈ 0.000
+  - Winds of Piracy 20: 0-2 | Signed ≈ -0.000 | Abs ≈ 0.000
+  - Red Carpet 2026: 0-1 | Signed ≈ -0.000 | Abs ≈ 0.000
+  - Victory Road 43: 0-2 | Signed ≈ -0.000 | Abs ≈ 0.000
+  - Cariddi Smash Reboot A Volte Ritornano: 1-2 | Signed ≈ -0.006 | Abs ≈ 0.022
+
+Quick summary:
+  - Most impactful (by Abs): Cariddi Smash Reboot A Volte Ritornano.csv -> 1-2 | Abs ≈ 0.022 | Signed ≈ -0.006
+  - Best tournament (by Signed): Cariddi Smash Reboot Hai provato a spegnerlo e riaccenderlo.csv -> 1-2 | Signed ≈ 0.003 | Abs ≈ 0.004
+  - Worst tournament (by Signed): Cariddi Smash Reboot A Volte Ritornano.csv -> 1-2 | Signed ≈ -0.006 | Abs ≈ 0.022

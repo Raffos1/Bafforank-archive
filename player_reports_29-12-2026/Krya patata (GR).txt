@@ -1,0 +1,56 @@
+Report per Krya patata (GR) (#132.5)
+Ability: 4.3176
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 0-0 (0.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Ndrept                    (#166) | 1-0 (w=2.50-0.00) | Loss ≈ 0.692 | Vitt Tot ≈ 0.605 (Med ≈ 0.242) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.605 (Med ≈ 0.242) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.605 (W ≈ 0.605, L ≈ -0.000)
+vs Mike_BL (GR)              (#331.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Big Blue 15
+  Tournaments by impact (most -> least):
+    - Big Blue 15: 1-0 (w=1.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs doperman (GR)             (#339.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.001 | Vitt Tot ≈ 0.001 (Med ≈ 0.001) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.001 (Med ≈ 0.001) | Tournaments: Big Blue 18
+  Tournaments by impact (most -> least):
+    - Big Blue 18: 1-0 (w=1.00-0.00) | Tot ≈ 0.001 (W ≈ 0.001, L ≈ -0.000)
+vs 3rM4tt0                   (#470) | 1-0 (w=2.50-0.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.000 (Med ≈ 0.000) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 1-0 (w=2.50-0.00) | Tot ≈ 0.000 (W ≈ 0.000, L ≈ -0.000)
+vs Picio                     (#22) | 0-1 (w=0.00-2.50) | Loss ≈ 0.046 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.046 (Med ≈ -0.018) | Tot ≈ -0.046 (Med ≈ -0.018) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.046 (W ≈ 0.000, L ≈ -0.046)
+vs KHS (GR)                  (#56.5) | 0-2 (w=0.00-2.00) | Loss ≈ 0.123 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.120 (Med ≈ -0.060) | Tot ≈ -0.120 (Med ≈ -0.060) | Tournaments: Big Blue 18, Limit Break 2026
+  Tournaments by impact (most -> least):
+    - Big Blue 18: 0-1 (w=0.00-1.00) | Tot ≈ -0.060 (W ≈ 0.000, L ≈ -0.060)
+    - Limit Break 2026: 0-1 (w=0.00-1.00) | Tot ≈ -0.060 (W ≈ 0.000, L ≈ -0.060)
+vs Cacca Dura                (#53) | 0-2 (w=0.00-2.00) | Loss ≈ 0.133 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.129 (Med ≈ -0.064) | Tot ≈ -0.129 (Med ≈ -0.064) | Tournaments: Big Blue 15, Big Blue 18
+  Tournaments by impact (most -> least):
+    - Big Blue 15: 0-1 (w=0.00-1.00) | Tot ≈ -0.064 (W ≈ 0.000, L ≈ -0.064)
+    - Big Blue 18: 0-1 (w=0.00-1.00) | Tot ≈ -0.064 (W ≈ 0.000, L ≈ -0.064)
+vs Fyze                      (#64) | 0-1 (w=0.00-2.50) | Loss ≈ 0.332 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.311 (Med ≈ -0.124) | Tot ≈ -0.311 (Med ≈ -0.124) | Tournaments: Smash Masterclass 6
+  Tournaments by impact (most -> least):
+    - Smash Masterclass 6: 0-1 (w=0.00-2.50) | Tot ≈ -0.311 (W ≈ 0.000, L ≈ -0.311)
+
+Tournament summary (by absolute impact):
+  - Smash Masterclass 6: 2-2 (w=5.00-5.00) | Abs ≈ 0.961 | Signed ≈ 0.248
+  - Big Blue 18: 1-2 (w=1.00-2.00) | Abs ≈ 0.125 | Signed ≈ -0.124
+  - Big Blue 15: 1-1 (w=1.00-1.00) | Abs ≈ 0.065 | Signed ≈ -0.064
+  - Limit Break 2026: 0-1 (w=0.00-1.00) | Abs ≈ 0.060 | Signed ≈ -0.060
+Total sets across tournaments: 10 | Total signed impact ≈ 0.001 | Total abs impact ≈ 1.211
+
+Tournaments by signed impact (best -> worst):
+  - Smash Masterclass 6: 2-2 | Signed ≈ 0.248 | Abs ≈ 0.961
+  - Limit Break 2026: 0-1 | Signed ≈ -0.060 | Abs ≈ 0.060
+  - Big Blue 15: 1-1 | Signed ≈ -0.064 | Abs ≈ 0.065
+  - Big Blue 18: 1-2 | Signed ≈ -0.124 | Abs ≈ 0.125
+
+Quick summary:
+  - Most impactful (by Abs): Smash Masterclass 6.csv -> 2-2 | Abs ≈ 0.961 | Signed ≈ 0.248
+  - Best tournament (by Signed): Smash Masterclass 6.csv -> 2-2 | Signed ≈ 0.248 | Abs ≈ 0.961
+  - Worst tournament (by Signed): Big Blue 18.csv -> 1-2 | Signed ≈ -0.124 | Abs ≈ 0.125

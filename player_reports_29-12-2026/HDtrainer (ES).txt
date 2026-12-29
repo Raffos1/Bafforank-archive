@@ -1,0 +1,38 @@
+Report per HDtrainer (ES) (#19.5)
+Ability: 8.6417
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 0-0 (0.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs RawBean                   (#15) | 1-0 (w=1.70-0.00) | Loss ≈ 1.065 | Vitt Tot ≈ 0.791 (Med ≈ 0.465) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.791 (Med ≈ 0.465) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 1-0 (w=1.70-0.00) | Tot ≈ 0.791 (W ≈ 0.791, L ≈ -0.000)
+vs Sisqui (ES)               (#0.5) | 0-1 (w=0.00-1.00) | Loss ≈ 0.000 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.000 (Med ≈ -0.000) | Tot ≈ -0.000 (Med ≈ -0.000) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 0-1 (w=0.00-1.00) | Tot ≈ -0.000 (W ≈ 0.000, L ≈ -0.000)
+vs YunaLaPuffa (ES)          (#5.5) | 0-1 (w=0.00-1.70) | Loss ≈ 0.180 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.171 (Med ≈ -0.100) | Tot ≈ -0.171 (Med ≈ -0.100) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 0-1 (w=0.00-1.70) | Tot ≈ -0.171 (W ≈ 0.000, L ≈ -0.171)
+vs Molo (ES)                 (#28.5) | 0-1 (w=0.00-1.00) | Loss ≈ 0.964 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.619 (Med ≈ -0.619) | Tot ≈ -0.619 (Med ≈ -0.619) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 0-1 (w=0.00-1.00) | Tot ≈ -0.619 (W ≈ 0.000, L ≈ -0.619)
+
+Tournament summary (by absolute impact):
+  - Trifulca Tropical 5: 1-1 (w=1.70-1.70) | Abs ≈ 0.962 | Signed ≈ 0.621
+  - Spanish C tiers: 0-2 (w=0.00-2.00) | Abs ≈ 0.619 | Signed ≈ -0.619
+Total sets across tournaments: 4 | Total signed impact ≈ 0.002 | Total abs impact ≈ 1.580
+
+Tournaments by signed impact (best -> worst):
+  - Trifulca Tropical 5: 1-1 | Signed ≈ 0.621 | Abs ≈ 0.962
+  - Spanish C tiers: 0-2 | Signed ≈ -0.619 | Abs ≈ 0.619
+
+Quick summary:
+  - Most impactful (by Abs): Trifulca Tropical 5.csv -> 1-1 | Abs ≈ 0.962 | Signed ≈ 0.621
+  - Best tournament (by Signed): Trifulca Tropical 5.csv -> 1-1 | Signed ≈ 0.621 | Abs ≈ 0.962
+  - Worst tournament (by Signed): Spanish C tiers.csv -> 0-2 | Signed ≈ -0.619 | Abs ≈ 0.619

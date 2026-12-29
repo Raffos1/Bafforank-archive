@@ -1,0 +1,33 @@
+Report per Ikki (#184)
+Ability: 2.7112
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-1 (0.0%)
+Record vs Tutti: 1-2 (33.3%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Greed                     (#154) | 1-0 (w=1.50-0.00) | Loss ≈ 1.826 | Vitt Tot ≈ 1.056 (Med ≈ 0.704) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 1.056 (Med ≈ 0.704) | Tournaments: Winds of Piracy 21
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 21: 1-0 (w=1.50-0.00) | Tot ≈ 1.056 (W ≈ 1.056, L ≈ -0.000)
+vs Ludo                      (#30) | 0-1 (w=0.00-1.50) | Loss ≈ 0.009 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.009 (Med ≈ -0.006) | Tot ≈ -0.009 (Med ≈ -0.006) | Tournaments: Winds of Piracy 21
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 21: 0-1 (w=0.00-1.50) | Tot ≈ -0.009 (W ≈ 0.000, L ≈ -0.009)
+vs RedXenomorph              (#201) | 0-1 (w=0.00-1.50) | Loss ≈ 1.793 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -1.046 (Med ≈ -0.697) | Tot ≈ -1.046 (Med ≈ -0.697) | Tournaments: Winds of Piracy 21
+  Tournaments by impact (most -> least):
+    - Winds of Piracy 21: 0-1 (w=0.00-1.50) | Tot ≈ -1.046 (W ≈ 0.000, L ≈ -1.046)
+
+Tournament summary (by absolute impact):
+  - Winds of Piracy 21: 1-2 (w=1.50-3.00) | Abs ≈ 2.111 | Signed ≈ 0.001
+Total sets across tournaments: 3 | Total signed impact ≈ 0.001 | Total abs impact ≈ 2.111
+
+Tournaments by signed impact (best -> worst):
+  - Winds of Piracy 21: 1-2 | Signed ≈ 0.001 | Abs ≈ 2.111
+
+Quick summary:
+  - Most impactful (by Abs): Winds of Piracy 21.csv -> 1-2 | Abs ≈ 2.111 | Signed ≈ 0.001
+  - Best tournament (by Signed): Winds of Piracy 21.csv -> 1-2 | Signed ≈ 0.001 | Abs ≈ 2.111
+  - Worst tournament (by Signed): Winds of Piracy 21.csv -> 1-2 | Signed ≈ 0.001 | Abs ≈ 2.111

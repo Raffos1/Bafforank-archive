@@ -1,0 +1,45 @@
+Report per Pepo (ES) (#17.5)
+Ability: 8.9162
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 0-0 (0.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Tachyon (ES)              (#11.5) | 1-0 (w=1.00-0.00) | Loss ≈ 1.017 | Vitt Tot ≈ 0.638 (Med ≈ 0.638) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.638 (Med ≈ 0.638) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.638 (W ≈ 0.638, L ≈ -0.000)
+vs Julious (ES)              (#56.5) | 1-0 (w=1.00-0.00) | Loss ≈ 0.101 | Vitt Tot ≈ 0.096 (Med ≈ 0.096) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.096 (Med ≈ 0.096) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.096 (W ≈ 0.096, L ≈ -0.000)
+vs Xabi (ES)                 (#1.5) | 0-1 (w=0.00-1.70) | Loss ≈ 0.001 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.001 (Med ≈ -0.001) | Tot ≈ -0.001 (Med ≈ -0.001) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 0-1 (w=0.00-1.70) | Tot ≈ -0.001 (W ≈ 0.000, L ≈ -0.001)
+vs MVL (ES)                  (#5.5) | 0-1 (w=0.00-1.00) | Loss ≈ 0.098 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.093 (Med ≈ -0.093) | Tot ≈ -0.093 (Med ≈ -0.093) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 0-1 (w=0.00-1.00) | Tot ≈ -0.093 (W ≈ 0.000, L ≈ -0.093)
+vs Paquito (ES)              (#10.5) | 0-1 (w=0.00-1.00) | Loss ≈ 0.248 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.219 (Med ≈ -0.219) | Tot ≈ -0.219 (Med ≈ -0.219) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 0-1 (w=0.00-1.00) | Tot ≈ -0.219 (W ≈ 0.000, L ≈ -0.219)
+vs JupiNya (ES)              (#37.5) | 1-1 (w=1.70-1.00) | Loss ≈ 1.948 | Vitt Tot ≈ 0.366 (Med ≈ 0.215) | Sconf Tot ≈ -0.785 (Med ≈ -0.785) | Tot ≈ -0.419 (Med ≈ -0.155) | Tournaments: Spanish C tiers, Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 1-0 (w=1.70-0.00) | Tot ≈ 0.366 (W ≈ 0.366, L ≈ -0.000)
+    - Spanish C tiers: 0-1 (w=0.00-1.00) | Tot ≈ -0.785 (W ≈ 0.000, L ≈ -0.785)
+
+Tournament summary (by absolute impact):
+  - Spanish C tiers: 2-3 (w=2.00-3.00) | Abs ≈ 1.832 | Signed ≈ -0.363
+  - Trifulca Tropical 5: 1-1 (w=1.70-1.70) | Abs ≈ 0.367 | Signed ≈ 0.365
+Total sets across tournaments: 7 | Total signed impact ≈ 0.002 | Total abs impact ≈ 2.199
+
+Tournaments by signed impact (best -> worst):
+  - Trifulca Tropical 5: 1-1 | Signed ≈ 0.365 | Abs ≈ 0.367
+  - Spanish C tiers: 2-3 | Signed ≈ -0.363 | Abs ≈ 1.832
+
+Quick summary:
+  - Most impactful (by Abs): Spanish C tiers.csv -> 2-3 | Abs ≈ 1.832 | Signed ≈ -0.363
+  - Best tournament (by Signed): Trifulca Tropical 5.csv -> 1-1 | Signed ≈ 0.365 | Abs ≈ 0.367
+  - Worst tournament (by Signed): Spanish C tiers.csv -> 2-3 | Signed ≈ -0.363 | Abs ≈ 1.832

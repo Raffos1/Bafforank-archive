@@ -1,0 +1,33 @@
+Report per Owdy btw (FR) (#19.5)
+Ability: 8.6291
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 0-0 (0.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Tachyon (ES)              (#11.5) | 1-0 (w=1.00-0.00) | Loss ≈ 1.091 | Vitt Tot ≈ 0.664 (Med ≈ 0.664) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.664 (Med ≈ 0.664) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 1-0 (w=1.00-0.00) | Tot ≈ 0.664 (W ≈ 0.664, L ≈ -0.000)
+vs eltonif79 (ES)            (#4.5) | 0-1 (w=0.00-1.00) | Loss ≈ 0.085 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.082 (Med ≈ -0.082) | Tot ≈ -0.082 (Med ≈ -0.082) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 0-1 (w=0.00-1.00) | Tot ≈ -0.082 (W ≈ 0.000, L ≈ -0.082)
+vs fran13 (ES)               (#22.5) | 0-1 (w=0.00-1.00) | Loss ≈ 0.869 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.581 (Med ≈ -0.581) | Tot ≈ -0.581 (Med ≈ -0.581) | Tournaments: Spanish C tiers
+  Tournaments by impact (most -> least):
+    - Spanish C tiers: 0-1 (w=0.00-1.00) | Tot ≈ -0.581 (W ≈ 0.000, L ≈ -0.581)
+
+Tournament summary (by absolute impact):
+  - Spanish C tiers: 1-2 (w=1.00-2.00) | Abs ≈ 1.326 | Signed ≈ 0.002
+Total sets across tournaments: 3 | Total signed impact ≈ 0.002 | Total abs impact ≈ 1.326
+
+Tournaments by signed impact (best -> worst):
+  - Spanish C tiers: 1-2 | Signed ≈ 0.002 | Abs ≈ 1.326
+
+Quick summary:
+  - Most impactful (by Abs): Spanish C tiers.csv -> 1-2 | Abs ≈ 1.326 | Signed ≈ 0.002
+  - Best tournament (by Signed): Spanish C tiers.csv -> 1-2 | Signed ≈ 0.002 | Abs ≈ 1.326
+  - Worst tournament (by Signed): Spanish C tiers.csv -> 1-2 | Signed ≈ 0.002 | Abs ≈ 1.326

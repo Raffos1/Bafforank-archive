@@ -1,0 +1,41 @@
+Report per Raarchyor (FR) (#2.5)
+Ability: 11.5449
+Data head-to-head: 29-12-2026
+
+Statistiche Aggregate:
+----------------------
+Record vs Top 20 ITA: 0-0 (0.0%)
+Record vs Top 50 ITA: 0-0 (0.0%)
+Record vs Tutti: 0-0 (0.0%)
+
+Head-to-Head dettagliati (modello Bradley-Terry):
+------------------------------------------------------
+vs Soud03 (ES)               (#10.5) | 1-0 (w=1.70-0.00) | Loss ≈ 0.308 | Vitt Tot ≈ 0.282 (Med ≈ 0.166) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.282 (Med ≈ 0.166) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 1-0 (w=1.70-0.00) | Tot ≈ 0.282 (W ≈ 0.282, L ≈ -0.000)
+vs Mondi (UK)                (#17.5) | 1-0 (w=3.40-0.00) | Loss ≈ 0.224 | Vitt Tot ≈ 0.217 (Med ≈ 0.064) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.217 (Med ≈ 0.064) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 1-0 (w=3.40-0.00) | Tot ≈ 0.217 (W ≈ 0.217, L ≈ -0.000)
+vs Zant (ES)                 (#48.5) | 1-0 (w=1.70-0.00) | Loss ≈ 0.016 | Vitt Tot ≈ 0.016 (Med ≈ 0.009) | Sconf Tot ≈ -0.000 (Med ≈ 0.000) | Tot ≈ 0.016 (Med ≈ 0.009) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 1-0 (w=1.70-0.00) | Tot ≈ 0.016 (W ≈ 0.016, L ≈ -0.000)
+vs SOLO (NL)                 (#1.5) | 0-1 (w=0.00-1.70) | Loss ≈ 0.004 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.004 (Med ≈ -0.003) | Tot ≈ -0.004 (Med ≈ -0.003) | Tournaments: Trifulca Tropical 5
+  Tournaments by impact (most -> least):
+    - Trifulca Tropical 5: 0-1 (w=0.00-1.70) | Tot ≈ -0.004 (W ≈ 0.000, L ≈ -0.004)
+vs Azalea (UK)               (#2.5) | 0-1 (w=0.00-1.00) | Loss ≈ 0.707 | Vitt Tot ≈ 0.000 (Med ≈ 0.000) | Sconf Tot ≈ -0.507 (Med ≈ -0.507) | Tot ≈ -0.507 (Med ≈ -0.507) | Tournaments: Ultimate Fighting Arena 2026
+  Tournaments by impact (most -> least):
+    - Ultimate Fighting Arena 2026: 0-1 (w=0.00-1.00) | Tot ≈ -0.507 (W ≈ 0.000, L ≈ -0.507)
+
+Tournament summary (by absolute impact):
+  - Trifulca Tropical 5: 3-1 (w=6.80-1.70) | Abs ≈ 0.518 | Signed ≈ 0.509
+  - Ultimate Fighting Arena 2026: 0-1 (w=0.00-1.00) | Abs ≈ 0.507 | Signed ≈ -0.507
+Total sets across tournaments: 5 | Total signed impact ≈ 0.002 | Total abs impact ≈ 1.025
+
+Tournaments by signed impact (best -> worst):
+  - Trifulca Tropical 5: 3-1 | Signed ≈ 0.509 | Abs ≈ 0.518
+  - Ultimate Fighting Arena 2026: 0-1 | Signed ≈ -0.507 | Abs ≈ 0.507
+
+Quick summary:
+  - Most impactful (by Abs): Trifulca Tropical 5.csv -> 3-1 | Abs ≈ 0.518 | Signed ≈ 0.509
+  - Best tournament (by Signed): Trifulca Tropical 5.csv -> 3-1 | Signed ≈ 0.509 | Abs ≈ 0.518
+  - Worst tournament (by Signed): Ultimate Fighting Arena 2026.csv -> 0-1 | Signed ≈ -0.507 | Abs ≈ 0.507
